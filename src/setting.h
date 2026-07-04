@@ -56,6 +56,9 @@ public:
     bool mSlowPass = false;
     bool mTryFindOneKickPassOppClose = true;
     bool mUseOneVsOneFeint = true;
+    bool mUseCenterInsideSelectionPreference = false;
+    double mCenterInsideSelectionPreferenceScoreMargin = 8.0;
+    int mCenterInsideSelectionPreferenceMaxInsideRank = 3;
 };
 
 class StrategySetting{

@@ -63,10 +63,35 @@
 #include <rcsc/common/logger.h>
 #include "../bhv_basic_move.h"
 #include "../strategy.h"
+#include "../debug/game_analysis_center_inside_selection_preference_probe.h"
 
 using namespace rcsc;
 
 namespace {
+
+const char *
+cooperativeCategoryString( const CooperativeAction::ActionCategory category )
+{
+    switch ( category )
+    {
+    case CooperativeAction::Hold:
+        return "hold";
+    case CooperativeAction::Dribble:
+        return "dribble";
+    case CooperativeAction::Pass:
+        return "pass";
+    case CooperativeAction::Shoot:
+        return "shoot";
+    case CooperativeAction::Clear:
+        return "clear";
+    case CooperativeAction::Move:
+        return "move";
+    case CooperativeAction::NoAction:
+        return "no_action";
+    default:
+        return "unknown";
+    }
+}
 
 class IntentionTurnTo
 		: public SoccerIntention {
@@ -223,6 +248,8 @@ Bhv_ChainAction::execute( PlayerAgent * agent )
     if (M_chain_graph.getAllChain().empty())
         return false;
 	const CooperativeAction & first_action = M_chain_graph.getFirstAction();
+    const char * selected_action = cooperativeCategoryString( first_action.category() );
+    gameAnalysisLogCenterInsideSelectionPreferenceProbe( wm, selected_action, M_chain_graph );
     agent->debugClient().setTarget(first_action.targetPoint());
 //    dlog.addCircle(Logger::ACTION_CHAIN,first_action.targetPoint(),0.1,150,150,0,false);
 	ActionChainGraph::debug_send_chain( agent, M_chain_graph.getAllChain() );

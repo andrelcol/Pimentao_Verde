@@ -17,7 +17,10 @@
 		"DangerEvalForward": [32, 26, 20, 14, 10, 6, 2, 0, 0, 0, 0, 0, 0, 0, 0],
 		"DangerEvalPenalty": [12, 9, 6, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
 		"SlowPass": false,
-		"TryFindOneKickPassOppClose": false
+		"TryFindOneKickPassOppClose": false,
+		"UseCenterInsideSelectionPreference": false,
+		"CenterInsideSelectionPreferenceScoreMargin": 8.0,
+		"CenterInsideSelectionPreferenceMaxInsideRank": 3
 	},
 	"OffensiveMove": {
 		"Is9BrokeOffside": false,
