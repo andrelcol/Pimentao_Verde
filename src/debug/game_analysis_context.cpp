@@ -109,3 +109,44 @@ gameAnalysisScores( const rcsc::WorldModel & wm,
         their_score = left;
     }
 }
+
+bool
+gameAnalysisPositionValid( const rcsc::Vector2D & pos )
+{
+    return pos.isValid()
+        && std::fabs( pos.x ) <= rcsc::ServerParam::i().pitchHalfLength() + 1.0
+        && std::fabs( pos.y ) <= rcsc::ServerParam::i().pitchHalfWidth() + 1.0;
+}
+
+double
+gameAnalysisDistToGoal( const rcsc::WorldModel & wm,
+                        const rcsc::Vector2D & pos )
+{
+    (void)wm;
+    return pos.dist( rcsc::ServerParam::i().theirTeamGoalPos() );
+}
+
+const char *
+gameAnalysisAttackLane( double y )
+{
+    const double ay = std::fabs( y );
+    if ( ay < 10.0 )
+    {
+        return "center";
+    }
+    if ( ay < 20.0 )
+    {
+        return "half_space";
+    }
+    return "wing";
+}
+
+const char *
+gameAnalysisAttackLaneFromPos( const rcsc::Vector2D & pos )
+{
+    if ( ! gameAnalysisPositionValid( pos ) )
+    {
+        return "unknown";
+    }
+    return gameAnalysisAttackLane( pos.y );
+}

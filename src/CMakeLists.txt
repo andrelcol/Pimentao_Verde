@@ -82,6 +82,10 @@ bhv_basic_offensive_kick.cpp
 sample_player.cpp
 debug/game_analysis_logger.cpp
 debug/game_analysis_context.cpp
+debug/game_analysis_pass_receiver.cpp
+debug/game_analysis_trainer_context.cpp
+debug/game_analysis_chain_candidate_breakdown.cpp
+debug/game_analysis_center_inside_selection_preference_probe.cpp
 bhv_basic_move.cpp
 sample_coach.cpp
 setting.cpp
@@ -106,6 +110,7 @@ chain_action/DataExtractor.cpp
 chain_action/strict_check_pass_generator.cpp
 chain_action/actgen_shoot.cpp
 chain_action/action_chain_graph.cpp
+chain_action/center_inside_selection_preference.cpp
 chain_action/cross_generator.cpp
 chain_action/shoot_generator.cpp
 chain_action/pass.cpp

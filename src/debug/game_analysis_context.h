@@ -31,4 +31,17 @@ gameAnalysisScores( const rcsc::WorldModel & wm,
 std::string
 gameAnalysisFieldZoneString( GameAnalysisFieldZone zone );
 
+bool
+gameAnalysisPositionValid( const rcsc::Vector2D & pos );
+
+double
+gameAnalysisDistToGoal( const rcsc::WorldModel & wm,
+                        const rcsc::Vector2D & pos );
+
+const char *
+gameAnalysisAttackLane( double y );
+
+const char *
+gameAnalysisAttackLaneFromPos( const rcsc::Vector2D & pos );
+
 #endif

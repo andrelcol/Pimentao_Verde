@@ -51,6 +51,14 @@ class WorldModel;
 class CooperativeAction;
 class PredictState;
 
+#include "action_state_pair.h"
+#include "center_inside_selection_preference.h"
+
+struct ActionChainFirstStepCandidate {
+    ActionStatePair pair;
+    double evaluation;
+};
+
 class SimpleActionValue{
 public:
     rcsc::Vector2D target;
@@ -100,6 +108,11 @@ private:
     double M_best_evaluation_danger;
     double M_best_evaluation_one_kick;
     double M_best_evaluation_one_kick_danger;
+
+    bool M_danger_evaluation_enabled;
+    std::vector< ActionChainFirstStepCandidate > M_first_step_candidates;
+    CenterInsideSelectionPreferenceState M_center_inside_selection_preference;
+    const char * M_final_choice_reason;
 
 	void calculateResult( const rcsc::PlayerAgent * agent );
 	void add_hold_to_result(const rcsc::WorldModel & wm);
@@ -159,6 +172,26 @@ public:
 	 {
          return (*(M_best_chain.rbegin())).state();
 	 };
+
+	 const std::vector< ActionChainFirstStepCandidate > & firstStepCandidates() const
+	 {
+         return M_first_step_candidates;
+	 }
+
+	 const CenterInsideSelectionPreferenceState & centerInsideSelectionPreference() const
+	 {
+         return M_center_inside_selection_preference;
+	 }
+
+	 bool centerInsideSelectionPreferenceEvaluated() const
+	 {
+         return M_center_inside_selection_preference.evaluated;
+	 }
+
+	 double bestEvaluation() const
+	 {
+         return M_best_evaluation;
+	 }
 
 public:
 	 static

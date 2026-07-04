@@ -105,6 +105,21 @@ ChainActionSetting::ChainActionSetting(Value & value){
     {
         mUseOneVsOneFeint = value["UseOneVsOneFeint"].GetBool();
     }
+    if ( value.HasMember( "UseCenterInsideSelectionPreference" ) )
+    {
+        mUseCenterInsideSelectionPreference
+            = value["UseCenterInsideSelectionPreference"].GetBool();
+    }
+    if ( value.HasMember( "CenterInsideSelectionPreferenceScoreMargin" ) )
+    {
+        mCenterInsideSelectionPreferenceScoreMargin
+            = value["CenterInsideSelectionPreferenceScoreMargin"].GetDouble();
+    }
+    if ( value.HasMember( "CenterInsideSelectionPreferenceMaxInsideRank" ) )
+    {
+        mCenterInsideSelectionPreferenceMaxInsideRank
+            = value["CenterInsideSelectionPreferenceMaxInsideRank"].GetInt();
+    }
 }
 
 GameAnalysisSetting::GameAnalysisSetting( Value & value )

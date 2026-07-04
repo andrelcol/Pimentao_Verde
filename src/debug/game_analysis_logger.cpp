@@ -215,6 +215,39 @@ GameAnalysisLogger::ensureMatchDir( const rcsc::WorldModel & wm )
 
 /*-------------------------------------------------------------------*/
 
+bool
+GameAnalysisLogger::ensureMatchDirForPlayer( const rcsc::WorldModel & wm )
+{
+    const GameAnalysisSetting * ga = Setting::i()->mGameAnalysis;
+    if ( ! ga || ! ga->mEnableGameAnalysisLog )
+    {
+        return false;
+    }
+
+    M_enabled = true;
+    return ensureMatchDir( wm );
+}
+
+/*-------------------------------------------------------------------*/
+
+bool
+GameAnalysisLogger::appendPlayerDecisionLine( const rcsc::WorldModel & wm,
+                                              const char * json_line )
+{
+    if ( ! M_match_ready || M_match_dir.empty() )
+    {
+        return false;
+    }
+
+    char filename[32];
+    std::snprintf( filename, sizeof( filename ),
+                   "player_%02d_decision.jsonl",
+                   wm.self().unum() );
+    return appendJsonLine( filename, json_line );
+}
+
+/*-------------------------------------------------------------------*/
+
 void
 GameAnalysisLogger::writeMatchMeta( const rcsc::WorldModel & wm )
 {

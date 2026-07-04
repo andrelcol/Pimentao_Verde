@@ -510,6 +510,28 @@ ActionChainGraph::calculateResult( const PlayerAgent* agent)
         }
     }
     #endif
+
+    M_center_inside_selection_preference = CenterInsideSelectionPreferenceState();
+    M_final_choice_reason = 0;
+    const Setting * global_setting = Setting::i();
+    const ChainActionSetting * chain_setting
+        = global_setting ? global_setting->mChainAction : 0;
+    const bool center_inside_active
+        = chain_setting
+        && ( chain_setting->mUseCenterInsideSelectionPreference
+             || ( global_setting->mGameAnalysis
+                  && global_setting->mGameAnalysis->mEnableGameAnalysisLog ) );
+    if ( ! M_best_chain.empty() && center_inside_active )
+    {
+        applyCenterInsideSelectionPreference( wm,
+                                              M_best_chain,
+                                              M_first_step_candidates,
+                                              chain_setting,
+                                              M_danger_evaluation_enabled,
+                                              &M_best_evaluation,
+                                              &M_final_choice_reason,
+                                              &M_center_inside_selection_preference );
+    }
 }
 
 /*-------------------------------------------------------------------*/
@@ -804,6 +826,7 @@ ActionChainGraph::calculateResultBestFirstSearch( const WorldModel & wm,
     M_best_evaluation = -std::numeric_limits< double >::max();
     M_best_evaluation_pass = -std::numeric_limits< double >::max();
     M_best_chain_pass.clear();
+    M_first_step_candidates.clear();
     *(n_evaluated) = 0;
 
 
@@ -811,6 +834,7 @@ ActionChainGraph::calculateResultBestFirstSearch( const WorldModel & wm,
     if(wm.self().isKickable())
         if(is_anti_offense(wm))
             use_danger_eval = false;
+    M_danger_evaluation_enabled = use_danger_eval;
     //
     // create priority queue
     //
@@ -1044,6 +1068,11 @@ ActionChainGraph::calculateResultBestFirstSearch( const WorldModel & wm,
                     M_best_evaluation_pass = ev;
                     M_best_chain_pass = candidate_series;
                 }
+            }
+            if ( candidate_series.size() == 1 )
+            {
+                M_first_step_candidates.push_back(
+                    ActionChainFirstStepCandidate{ candidate_series[0], ev } );
             }
 
             ++(*n_evaluated);

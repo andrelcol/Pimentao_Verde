@@ -17,6 +17,11 @@ public:
 
     void flush();
 
+    bool ensureMatchDirForPlayer( const rcsc::WorldModel & wm );
+
+    bool appendPlayerDecisionLine( const rcsc::WorldModel & wm,
+                                   const char * json_line );
+
 private:
     GameAnalysisLogger();
     GameAnalysisLogger( const GameAnalysisLogger & );
