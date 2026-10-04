@@ -733,8 +733,9 @@ IntentionNormalDribble::doDash( PlayerAgent * agent )
 #include "basic_actions/body_kick_one_step.h"
 Bhv_NormalDribble::Bhv_NormalDribble( const CooperativeAction & action,
                                       NeckAction::Ptr neck,
-                                      ViewAction::Ptr view )
-    : M_target_point( action.targetPoint() ),
+                                      ViewAction::Ptr view,
+                                      const Vector2D & target_override )
+    : M_target_point( target_override.isValid() ? target_override : action.targetPoint() ),
       M_intermediate_pos( action.intermediatePoint()),
       M_first_ball_speed( action.firstBallSpeed() ),
       M_first_turn_moment( action.firstTurnMoment() ),

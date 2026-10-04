@@ -39,6 +39,8 @@
 #include <vector>
 
 namespace rcsc {
+class AbstractPlayerObject;
+class AngleDeg;
 class PlayerAgent;
 class PlayerObject;
 class WorldModel;
@@ -128,6 +130,112 @@ private:
 
     //! cached calculated shoot pathes
     Container M_courses;
+
+    //! diagnostics for game analysis logging (observability only)
+    double M_diag_opp_dist_thr;
+    int M_diag_target_points_tested;
+    int M_diag_courses_pushed;
+    int M_diag_rejected_goalie_precheck;
+    int M_diag_rejected_opponent_reach;
+    int M_diag_rejected_inner_failed;
+    int M_diag_rejected_other;
+    const char * M_diag_early_exit;
+
+    double M_diag_self_dist_to_goal;
+    double M_diag_ball_dist_to_goal;
+    bool M_diag_ball_in_final_third;
+
+    int M_diag_targets_first_fail_goalie_precheck;
+    int M_diag_targets_first_fail_opponent_reach;
+    int M_diag_targets_first_fail_speed_search_failed;
+    int M_diag_targets_first_fail_pushed;
+    int M_diag_targets_first_fail_unknown;
+
+    int M_diag_goalie_precheck_events;
+    int M_diag_goalie_pos_count_min;
+    int M_diag_goalie_pos_count_max;
+    int M_diag_dir_count_min;
+    int M_diag_dir_count_max;
+    bool M_diag_goalie_precheck_diag_valid;
+    int M_diag_goalie_out_of_goal_true_count;
+
+    bool M_diag_goal_range_logged;
+    double M_diag_goal_l_x;
+    double M_diag_goal_l_y;
+    double M_diag_goal_r_x;
+    double M_diag_goal_r_y;
+    double M_diag_goal_width_after_safe;
+
+    bool M_diag_use_side_aware_shoot_goal;
+    double M_diag_attack_goal_x;
+    double M_diag_attack_goal_y;
+    double M_diag_dist_to_left_goal;
+    double M_diag_dist_to_right_goal;
+
+    bool M_diag_opponent_reach_valid;
+    int M_diag_opponent_reach_block_count;
+    int M_diag_first_blocking_opponent_unum;
+    int M_diag_most_frequent_blocking_opponent_unum;
+    int M_diag_block_count_by_unum[12];
+    double M_diag_nearest_blocking_opponent_dist_min;
+    double M_diag_nearest_blocking_opponent_dist_sum;
+    int M_diag_nearest_blocking_opponent_dist_samples;
+    int M_diag_opponent_reach_cycle_diff_min;
+    int M_diag_opponent_reach_cycle_diff_max;
+    int M_diag_opponent_reach_cycle_diff_sum;
+    int M_diag_opponent_reach_cycle_diff_samples;
+    double M_diag_blocked_target_y_min;
+    double M_diag_blocked_target_y_max;
+    int M_diag_blocked_target_count;
+    int M_diag_blocked_target_y_seen[64];
+    int M_diag_current_target_index;
+    rcsc::Vector2D M_diag_current_target_point;
+
+    struct TargetBlockDiagEntry {
+        int target_index = -1;
+        rcsc::Vector2D target_point = rcsc::Vector2D::INVALIDATED;
+        const char * target_lane = "";
+        const char * first_fail_reason = "";
+        int blocking_opponent_unum = 0;
+        rcsc::Vector2D blocking_opponent_pos = rcsc::Vector2D::INVALIDATED;
+        double blocking_opponent_dist_to_shot_path = -1.0;
+        int opponent_reach_cycle = -1;
+        int ball_travel_cycle = -1;
+        int opponent_reach_margin = 0;
+        bool blocker_is_goalie = false;
+        int nearest_opponent_to_ball_unum = 0;
+        double nearest_opponent_to_ball_dist = -1.0;
+        int nearest_opponent_to_self_unum = 0;
+        double nearest_opponent_to_self_dist = -1.0;
+        rcsc::Vector2D goalie_pos = rcsc::Vector2D::INVALIDATED;
+        double goalie_dist_to_target_line = -1.0;
+    };
+    std::vector< TargetBlockDiagEntry > M_diag_target_block_details;
+
+    void resetDiagnostics();
+    void setCurrentTargetContext( const int target_index,
+                                  const rcsc::Vector2D & target_point );
+    void recordTargetBlockDetail( const rcsc::WorldModel & wm,
+                                  const char * first_fail_reason,
+                                  const rcsc::AbstractPlayerObject * blocker,
+                                  const rcsc::Vector2D & blocker_pos,
+                                  const bool blocker_pos_valid,
+                                  const double blocker_dist_to_shot_path,
+                                  const int opponent_reach_cycle,
+                                  const int ball_travel_cycle,
+                                  const int opponent_reach_margin );
+    void recordOpponentReachBlock( const int opponent_unum,
+                                   const double opponent_to_ball_dist,
+                                   const double target_y,
+                                   const int ball_cycle,
+                                   const int opp_reach_cycle_adj );
+    void finalizeOpponentReachDiagnostics();
+    void recordGoaliePrecheckDiag( const rcsc::WorldModel & wm,
+                                   const rcsc::AbstractPlayerObject * goalie,
+                                   const rcsc::AngleDeg & ball_move_angle );
+    void recordTargetFirstFail( int first_fail_kind );
+    void maybeLogDiagnostics( const rcsc::WorldModel & wm );
+
     // private for singleton
     ShootGenerator();
 
@@ -150,6 +258,16 @@ public:
       {
           generate( wm , thr);
           return M_courses;
+      }
+
+    int diagCoursesPushed() const
+      {
+          return M_diag_courses_pushed;
+      }
+
+    int diagTargetPointsTested() const
+      {
+          return M_diag_target_points_tested;
       }
 
 private:

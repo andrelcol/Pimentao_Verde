@@ -1,0 +1,79 @@
+[
+  {
+    "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+    "candidate_id": "dir-90_r5.0_k0",
+    "mag": 0.046612492579985586,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+    "candidate_id": "dir-90_r3.5_k0",
+    "mag": 0.04010997374375548,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+    "candidate_id": "dir-90_r2.0_k0",
+    "mag": 0.06848296274774329,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+    "candidate_id": "dir-90_r2.0_k0",
+    "mag": 0.03598765982959893,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+    "candidate_id": "dir-60_r5.0_k0",
+    "mag": 0.019541869172926708,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+    "candidate_id": "dir90_r2.0_k0",
+    "mag": 0.060297537418504986,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+    "candidate_id": "dir-90_r2.0_k0",
+    "mag": 0.05739688423087801,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+    "candidate_id": "dir-30_r5.0_k0",
+    "mag": 0.09446717301829408,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+    "candidate_id": "dir90_r5.0_k0",
+    "mag": 0.07276123090516205,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+    "candidate_id": "dir-30_r5.0_k0",
+    "mag": 0.027474763149489892,
+    "physics_fail": false,
+    "tackle": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "candidate_id": "dir-90_r5.0_k0",
+    "mag": 0.8845744889924142,
+    "physics_fail": true,
+    "tackle": true
+  }
+]

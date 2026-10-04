@@ -1,0 +1,13 @@
+{
+  "document": "DRAFT_PRE_EXPERIMENT_MANIFEST_V1",
+  "status": "DRAFT_NOT_EXECUTABLE",
+  "protocol_sha256": "77e532ef146ffe2d40026c1ef9cee3bd09b6737a2d731e354d732edf9d4da662",
+  "primary_id": "K0_TOUCH_RETAINED_POSSESSION_WITH_NONNEGATIVE_BALL_PROGRESS_AT_10",
+  "human_alias": "RETAINED_POSSESSION_WITH_NONNEGATIVE_PROGRESS",
+  "rct_implementation_authorized": false,
+  "default_enable_authorized": false,
+  "benefit_claim_authorized": false,
+  "reuse_v222_ledger": false,
+  "observability_pass": true,
+  "recommended_path": "K0_V2_1_2_PILOT_REQUIRED_BEFORE_RCT"
+}

@@ -1,0 +1,89 @@
+{
+  "document": "EPISODE_DEDUPLICATION",
+  "raw_evals": 1014,
+  "unique_evals": 1014,
+  "unique_episodes": 850,
+  "unique_possessions": 850,
+  "possessions_with_completed_pass": 392,
+  "possessions_no_pass": 184,
+  "possessions_censored": 50,
+  "evals_per_possession": {
+    "min": 1,
+    "max": 17,
+    "mean": 1.1929411764705882,
+    "hist": {
+      "1": 776,
+      "4": 7,
+      "2": 38,
+      "3": 19,
+      "17": 1,
+      "6": 2,
+      "11": 1,
+      "5": 5,
+      "12": 1
+    }
+  },
+  "per_match": [
+    {
+      "match": "match_1",
+      "n_shadow": 334,
+      "n_possessions_rcg": 134,
+      "n_episodes": 281,
+      "label_status": {
+        "no_pass_in_window": 85,
+        "pass_completed_proxy": 139,
+        "pass_without_receiver_control_t10": 77,
+        "censored_not_play_on": 4,
+        "pass_intercepted_proxy": 12,
+        "censored_restart_or_stop": 17
+      },
+      "n_completed": 139
+    },
+    {
+      "match": "match_2",
+      "n_shadow": 380,
+      "n_possessions_rcg": 184,
+      "n_episodes": 313,
+      "label_status": {
+        "no_pass_in_window": 74,
+        "pass_without_receiver_control_t10": 119,
+        "censored_not_play_on": 2,
+        "pass_completed_proxy": 165,
+        "censored_restart_or_stop": 9,
+        "pass_intercepted_proxy": 11
+      },
+      "n_completed": 165
+    },
+    {
+      "match": "match_3",
+      "n_shadow": 300,
+      "n_possessions_rcg": 139,
+      "n_episodes": 256,
+      "label_status": {
+        "no_pass_in_window": 40,
+        "censored_restart_or_stop": 28,
+        "pass_completed_proxy": 138,
+        "pass_without_receiver_control_t10": 83,
+        "pass_intercepted_proxy": 11
+      },
+      "n_completed": 138
+    }
+  ],
+  "per_carrier_episodes": {
+    "10": 82,
+    "8": 85,
+    "11": 112,
+    "6": 60,
+    "5": 89,
+    "4": 46,
+    "3": 66,
+    "9": 120,
+    "7": 95,
+    "2": 80,
+    "1": 15
+  },
+  "P9_episodes": 120,
+  "P9_completed": 32,
+  "canonical_unit": "match_id|possession_id_rcg|carrier_unum|first_eligible_cycle",
+  "logged_possession_id_note": "shadow possession_id was self-carrier-cycle (not canonical); rebuilt from RCG kickable segments"
+}

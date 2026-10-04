@@ -71,7 +71,8 @@ private:
                   const CooperativeAction & pass );
 
     bool doPassKick( rcsc::PlayerAgent * agent,
-                     const CooperativeAction & pass );
+                     const CooperativeAction & pass,
+                     const char * executor_path = "standard_pass_kick" );
 
     bool doCheckReceiver( rcsc::PlayerAgent * agent,
                           const CooperativeAction & pass );

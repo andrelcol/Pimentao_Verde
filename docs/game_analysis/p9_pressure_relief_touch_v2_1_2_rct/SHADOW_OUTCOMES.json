@@ -1,0 +1,9 @@
+{
+  "document": "SHADOW_OUTCOMES",
+  "status": "SKIPPED",
+  "reason": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "n_counted": 0,
+  "rows": [],
+  "dual_run": null,
+  "note": "First V2.1.2 SAFE per P9 possession would be the control unit; not counted."
+}

@@ -1,0 +1,58 @@
+{
+  "document": "ACTUATION_EVENTS",
+  "n": 5198,
+  "eligible": 62,
+  "offered": 62,
+  "selected": 51,
+  "applied": 51,
+  "offered_not_selected": 11,
+  "no_op_same_target": 0,
+  "blocked_by_reason": {
+    "target_fresh": 687,
+    "already_in_control_fov": 1132,
+    "not_with_ball_path": 2518,
+    "possession_latched": 268,
+    "neck_geometry_infeasible": 371,
+    "ball_visibility_conflict": 49,
+    "not_play_on": 35,
+    "target_ghost": 19,
+    "critical_object_conflict": 6
+  },
+  "repeated": 0,
+  "per_match": [
+    {
+      "match": "valid_acq_match_1",
+      "port": 49200,
+      "score": "0-0",
+      "eligible": 27,
+      "offered": 27,
+      "selected": 23,
+      "applied": 23,
+      "blocked": 1875
+    },
+    {
+      "match": "valid_acq_match_2",
+      "port": 49220,
+      "score": "0-1",
+      "eligible": 21,
+      "offered": 21,
+      "selected": 17,
+      "applied": 17,
+      "blocked": 1690
+    },
+    {
+      "match": "valid_acq_match_3",
+      "port": 49240,
+      "score": "0-0",
+      "eligible": 14,
+      "offered": 14,
+      "selected": 11,
+      "applied": 11,
+      "blocked": 1520
+    }
+  ],
+  "p9_applied": 4,
+  "p9_gate_explicit_miss": false,
+  "post_events": 51,
+  "post_seen_or_improved_rate": 0.9215686274509803
+}

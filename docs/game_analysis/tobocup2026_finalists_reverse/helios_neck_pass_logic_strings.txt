@@ -1,0 +1,15 @@
+14Neck_ChaseBall
+19Neck_TurnToReceiver
+21IntentionFindReceiver
+23Bhv_PassRequestMove2026
+25Neck_DefaultInterceptNeck
+27Neck_OffensiveInterceptNeck
+basic_actions/neck_chase_ball.cpp: Neck_ChaseBall
+IntentionFindReceiver%.0f
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] no receiver
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] out of neck range. target_neck_angle = %.1f
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] self reach cycle >= 2 
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] target not found
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [true] receiver=%d face_angle=%.1f
+sequence_planner+/bhv_pass.cpp: (IntentionFindReceiver::execute) facePoint=(%.1f %.1f) faceAngle=%.1f
+sequence_planner+/neck_turn_to_receiver.cpp: (doTurnToReceiver) target not found

@@ -1,0 +1,22 @@
+{
+  "document": "ATTENTION_ALLOCATION",
+  "label": "EXPLORATORY_POST_RCT",
+  "USEFUL_ATTENTION_GAIN": 4,
+  "REDUNDANT_ATTENTION_GAIN": 23,
+  "WRONG_TARGET_ATTENTION_GAIN": 2,
+  "CURRENT_RECEIVER_VISIBILITY_DISPLACED": {
+    "value": null,
+    "status": "NOT_OBSERVABLE"
+  },
+  "NO_PASS_AFTER_ATTENTION_GAIN": 6,
+  "future_receiver_class_counts": {
+    "NO_FUTURE_PASS": 28,
+    "DNN_TARGET_EQUALS_FUTURE_RECEIVER": 6,
+    "FUTURE_RECEIVER_NOT_OBSERVABLE": 19,
+    "DNN_TARGET_DIFFERS_FUTURE_RECEIVER": 10
+  },
+  "notes": [
+    "CURRENT_RECEIVER_VISIBILITY_DISPLACED requires per-object FOV reconstruction; gaze-only logs insufficient.",
+    "DNN Top-1/2/3 probabilities not logged in pilot events."
+  ]
+}

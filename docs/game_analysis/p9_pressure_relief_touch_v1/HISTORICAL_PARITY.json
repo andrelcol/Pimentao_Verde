@@ -1,0 +1,33 @@
+{
+  "verdict": "HISTORICAL_PARITY_OK",
+  "bit_reference": "live_python_frozen_algorithm_same_dumps",
+  "offline_results_decimal_note": "OFFLINE_RESULTS.json stores some doubles as decimal JSON; bit equality is vs live Python recompute + C++ hex. Discrete eligibility/candidate_id also checked against frozen OFFLINE_RESULTS.",
+  "n": 47,
+  "field_match_rates": {
+    "eligible": 1.0,
+    "exclusion": 1.0,
+    "relief_class": 1.0,
+    "candidate_id": 1.0,
+    "direction": 1.0,
+    "first_speed": 1.0,
+    "touch_target": 1.0,
+    "self_ball_dist": 1.0,
+    "raw_reserve": 1.0,
+    "net_reserve": 1.0,
+    "opp_t1": 1.0,
+    "offline_discrete_eligible": 1.0,
+    "offline_discrete_cid": 1.0
+  },
+  "n_mismatch_events": 0,
+  "mismatches_head": [],
+  "sanity": {
+    "n_NO_SUPPORT": 47,
+    "n_eligible_cpp": 29,
+    "n_eligible_offline_frozen": 29,
+    "after_shot_pass_backpass_offline": 41,
+    "kind_share_offline": {
+      "LATERAL_ESCAPE": 0.41379310344827586,
+      "CONTROLLED_DRIBBLE": 0.5862068965517241
+    }
+  }
+}

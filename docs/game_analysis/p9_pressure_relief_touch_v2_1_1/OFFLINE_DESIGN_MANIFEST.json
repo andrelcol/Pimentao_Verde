@@ -1,0 +1,50 @@
+{
+  "document": "OFFLINE_DESIGN_MANIFEST",
+  "version": "v2.1.1",
+  "label": "K0_V2_1_1_CONSERVATIVE_GATE_OFFLINE_ONLY",
+  "written_before_counting": true,
+  "scope": {
+    "production_cpp_player_integration": false,
+    "new_flags": false,
+    "matches": false,
+    "shadow": false,
+    "apply": false,
+    "pre_experiment": false,
+    "rct": false,
+    "commit": false,
+    "runner_modification": false,
+    "isolated_cpp_fixtures_bench_ok": true
+  },
+  "gate_protocol_path": "CONSERVATIVE_GATE_PROTOCOL_V2_1_1.json",
+  "v1_v2_v21_preserved": true,
+  "datasets": [
+    "c3_hybrid_shadow_smoke_20260928_203614 NO_SUPPORT (47)",
+    "k0_touch_actuation_sanity_20260928_233848 K0_APPLIED (11)",
+    "event 1218 WM",
+    "k0_touch_shadow_smoke prospective dumps if distinct"
+  ],
+  "funnel_order": [
+    "NO_SUPPORT",
+    "structural_prefilter",
+    "K0_V1_eligible",
+    "V2_1_1_conservative_outer_envelope",
+    "K0_V2_1_1_eligible"
+  ],
+  "exposure_bars": {
+    "min_NO_SUPPORT_events": 30,
+    "min_K0_V2_1_1_eligible": 12,
+    "max_dry_rate_among_structural_prefilter": 0.60,
+    "do_not_shrink_envelope_for_exposure": true,
+    "do_not_force_29": true
+  },
+  "safety_bars": {
+    "event_1218_wm_must_reject": true,
+    "reject_code_1218": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+    "zero_false_accepts": true,
+    "no_trig_pow_hypot_sqrt_in_decision": true,
+    "params_not_hardcoded": true
+  },
+  "runtime_bars": {
+    "budget_usec_p99": 400
+  }
+}

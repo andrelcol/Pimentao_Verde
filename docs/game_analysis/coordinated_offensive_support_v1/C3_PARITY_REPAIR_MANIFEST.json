@@ -1,0 +1,108 @@
+{
+  "document": "C3_PARITY_REPAIR_MANIFEST",
+  "version": "v1",
+  "written_before_repair": true,
+  "label": "PARITY_REPAIR_NOT_RCT",
+  "frozen_prior_smoke": {
+    "archive": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_191835",
+    "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_191835/match_slot_1/match_1_match_20260928_191850_Rinobot-Team_vs_unknown_right",
+    "persist": "/home/andrelcol/Desktop/pv_debug_archives/c3_hybrid_shadow_smoke_20260928_191835",
+    "prior_parity": 0.9988459319099827,
+    "prior_matched": 1731,
+    "prior_total": 1733,
+    "prior_mismatches": 2,
+    "prior_results": {
+      "eligible": 32,
+      "OUTLET_AVAILABLE": 5,
+      "NO_SUPPORT_REGION": 27,
+      "utility_pass_safety_fail": 19
+    },
+    "do_not_overwrite": [
+      "C3_SHADOW_RESULTS.json",
+      "C3_RUNTIME_PARITY.json",
+      "C3_SHADOW_IMPLEMENTATION_REPORT.md"
+    ]
+  },
+  "hashes_before_repair": {
+    "src/debug/c3_hybrid_shadow.cpp": "4975bfaf376405be",
+    "script/c3_hybrid_shadow.py": "5754bb5e58068cb9",
+    "script/analyze_c3_runtime_parity.py": "c5862fdf706e9036",
+    "C3_SHADOW_RESULTS.json": "85463356ab5a6108",
+    "note": "sha256 prefix 16 hex; full hashes recorded in C3_PARITY_BEFORE_AFTER.json"
+  },
+  "mismatches_frozen": [
+    {
+      "mismatch_id": "MM1_cycle_298",
+      "match": "match_1_match_20260928_191850_Rinobot-Team_vs_unknown_right",
+      "cycle": 298,
+      "possession_id": "c3poss-298",
+      "runtime_decision": "OUTLET_AVAILABLE",
+      "runtime_runner": 11,
+      "runtime_target": [0.9999719792208799, -21.985994834214704],
+      "offline_python_decision": "OUTLET_AVAILABLE",
+      "offline_python_runner": 10,
+      "first_divergent_component": "runner_11_utility_or_safety_count (runtime util=28/safe=11 vs python util=29/safe=5); selection then prefers different runner",
+      "candidate_index_runtime": null,
+      "hypothesis_category": "CPP_PYTHON_OPERATION_ORDER"
+    },
+    {
+      "mismatch_id": "MM2_cycle_967",
+      "match": "match_1_match_20260928_191850_Rinobot-Team_vs_unknown_right",
+      "cycle": 967,
+      "possession_id": "c3poss-967",
+      "runtime_decision": "OUTLET_AVAILABLE",
+      "runtime_runner": 10,
+      "runtime_target": [24.585234926862785, -7.005621087971957],
+      "offline_python_decision": "NO_SUPPORT_REGION",
+      "offline_python_classification": "utility_pass_safety_fail",
+      "first_divergent_component": "runner_10_utility_count (runtime util=4/safe=2 vs python util=1/safe=0)",
+      "candidate_index_runtime": null,
+      "hypothesis_category": "CPP_PYTHON_OPERATION_ORDER"
+    }
+  ],
+  "repair_policy": {
+    "must_not_change": [
+      "eligibility",
+      "candidate generation geometry",
+      "thresholds",
+      "utility hard gates",
+      "defensive safety hard gates",
+      "intentional tie-break order",
+      "fallback semantics",
+      "player behavior / apply flags"
+    ],
+    "allowed_changes": [
+      "JSON serialization precision (max_digits10)",
+      "extract pure evaluateC3HybridDecision(POD view)",
+      "C++ dump replay reusing same evaluator",
+      "candidate_id logging",
+      "schema fields for full reconstructibility",
+      "Python analyzer compares C++ replay output instead of reimplementing gates"
+    ],
+    "prefer_runtime_spec_over_python_reimplementation": true
+  },
+  "success_criteria_new_smoke": {
+    "runtime_cpp_replay_parity": 1.0,
+    "decision_parity": 1.0,
+    "candidate_identity_parity": 1.0,
+    "component_parity": 1.0,
+    "min_eligible_possessions": 20,
+    "observe_outlet_and_no_support": true,
+    "zero_contamination": true,
+    "p99_usec_le": 1200,
+    "do_not_exclude_mismatches_to_claim_1_0": true
+  },
+  "repair_completed": {
+    "prospective_archive": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614",
+    "verdict": "C3_SHADOW_VALIDATED",
+    "old_archive_verdict": "LOG_PRECISION_PREVENTS_OLD_REPLAY",
+    "mm_categories": {
+      "MM1_cycle_298": "CPP_PYTHON_OPERATION_ORDER",
+      "MM2_cycle_967": "CPP_PYTHON_OPERATION_ORDER"
+    }
+  },
+  "rct_blocked": true,
+  "apply_outlet": false,
+  "apply_carrier_fallback": false,
+  "f15_v222": false
+}

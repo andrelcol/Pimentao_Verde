@@ -1,0 +1,19 @@
+{
+  "n": 2,
+  "field_match_rates": {
+    "eligible": 1.0,
+    "exclusion_reason": 1.0,
+    "relief_class": 1.0,
+    "candidate_id": 1.0,
+    "direction": 1.0,
+    "first_speed": 1.0,
+    "touch_target": 1.0,
+    "self_ball_dist": 1.0,
+    "raw_reserve": 1.0,
+    "net_reserve": 1.0,
+    "opp_t1": 1.0
+  },
+  "all_1": true,
+  "n_mismatch": 0,
+  "mismatches_head": []
+}

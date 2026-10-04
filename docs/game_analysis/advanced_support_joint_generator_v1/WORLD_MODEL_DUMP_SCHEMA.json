@@ -1,0 +1,126 @@
+{
+  "document": "WORLD_MODEL_DUMP_SCHEMA",
+  "version": "v1_prospective",
+  "purpose": "Byte-for-byte offline replay of a future joint-generator decision. Required before any confirmatory RCT manifesto freeze.",
+  "cycle_scope": "decision_cycle_only",
+  "must_precede_rct": true,
+  "forbidden_in_dump_as_inputs": [
+    "rcg_ground_truth_as_runtime_input",
+    "future_cycles",
+    "historical_outcomes",
+    "arm_labels"
+  ],
+  "record": {
+    "meta": {
+      "run_id": "string",
+      "match_id": "string",
+      "cycle": "int",
+      "playmode": "string",
+      "side": "string",
+      "attack_direction_normalized": "float (+1 or -1 into team_attack_plus_x)",
+      "field": {"length": "float_m", "width": "float_m"},
+      "generator_id": "string|null (J0|J1|J2|none until chosen)",
+      "generator_version": "string",
+      "frozen_window_cycles": 15,
+      "frozen_horizon_s": 1.5
+    },
+    "perceived_ball": {
+      "pos": ["x_m", "y_m"],
+      "vel": ["vx", "vy"],
+      "confidence": "float",
+      "age_cycles": "int"
+    },
+    "perceived_p9_carrier": {
+      "unum": "int",
+      "pos": ["x_m", "y_m"],
+      "vel": ["vx", "vy"],
+      "body_deg": "float",
+      "confidence": "float",
+      "count": "int",
+      "age_cycles": "int"
+    },
+    "perceived_runner": {
+      "unum": "int (10|11)",
+      "pos": ["x_m", "y_m"],
+      "vel": ["vx", "vy"],
+      "body_deg": "float",
+      "confidence": "float",
+      "count": "int",
+      "age_cycles": "int"
+    },
+    "perceived_offside_line": {
+      "x_m": "float",
+      "source": "string",
+      "confidence": "float",
+      "age_cycles": "int"
+    },
+    "perceived_opponents_complete": {
+      "required": true,
+      "note": "ALL opponents present in WorldModel this cycle — not a sparse subset. Missing entries invalidate lane/race offline parity.",
+      "items": [
+        {
+          "unum": "int|null",
+          "pos": ["x_m", "y_m"],
+          "vel": ["vx", "vy"],
+          "body_deg": "float|null",
+          "confidence": "float",
+          "count": "int",
+          "age_cycles": "int"
+        }
+      ]
+    },
+    "perceived_teammates_complete": {
+      "required": true,
+      "items": [
+        {
+          "unum": "int",
+          "pos": ["x_m", "y_m"],
+          "vel": ["vx", "vy"],
+          "body_deg": "float|null",
+          "confidence": "float",
+          "count": "int",
+          "age_cycles": "int"
+        }
+      ]
+    },
+    "generator_trace": {
+      "raw_candidates": [
+        {
+          "index": "int",
+          "pos": ["x_m", "y_m"],
+          "family_seed": "string",
+          "utility_components": {
+            "in_field": "bool",
+            "onside_margin_m": "float",
+            "pass_dist_m": "float",
+            "team_sep_m": "float",
+            "lane_clearance_m": "float",
+            "runner_eta_s": "float",
+            "defender_eta_s": "float",
+            "race_margin_s": "float",
+            "gain_x_m": "float",
+            "full_pass": "bool",
+            "fail_gate": "string|null"
+          }
+        }
+      ],
+      "n_raw": "int",
+      "n_after_invariants": "int",
+      "n_after_joint": "int",
+      "n_full_pass": "int",
+      "selected": {
+        "index": "int|null",
+        "pos": ["x_m", "y_m"] ,
+        "score_tuple": "array|null",
+        "empty_reason": "string|null"
+      },
+      "elapsed_usec": "int",
+      "budget_usec": "int",
+      "budget_exhausted": "bool"
+    }
+  },
+  "parity_requirement": {
+    "runtime_offline_decision_parity": 1.0,
+    "method": "Re-run generator offline on this dump alone; selected pos and empty_reason must match runtime byte-for-byte (within float freeze policy)."
+  }
+}

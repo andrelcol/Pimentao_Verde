@@ -1,0 +1,47 @@
+{
+  "document": "IMPLEMENTATION_READINESS_SERVER_PROVENANCE",
+  "binary_path": "/usr/local/bin/rcssserver",
+  "rcssserver_version_stdout": "rcssserver-19.0.0",
+  "binary_sha256": "640ecb363670c4c8b143e6d1beccd79fcc0d69ce443b290a73440ba8913ac903",
+  "archive_match_log_version": "rcssserver-19.0.0",
+  "archive_cmdline": "rcssserver (logs/rcssserver_cmdline.txt match_block_8)",
+  "formula_source_tree_audited": "/home/andrelcol/Downloads/rcssserver-18.0.0",
+  "formula_source_file": "/home/andrelcol/Downloads/rcssserver-18.0.0/src/player.cpp::Player::tackle",
+  "binary_embedded_build_path": "/tmp/rcssserver-19.0.0/src",
+  "source_tree_matches_binary_runtime": false,
+  "mismatch_detail": "Audited source is rcssserver-18.0.0; runtime binary reports rcssserver-19.0.0 and embeds /tmp/rcssserver-19.0.0/src. No 19.0.0 source tree is present for audit.",
+  "rcg_path": "/home/andrelcol/Desktop/pv_debug_archives/k0_touch_actuation_sanity_20260928_233848/k0_touch_actuation_sanity_20260928_233848/phase_B_actuation/match_block_8/match_1_match_20260929_000024_Rinobot-Team_vs_unknown_right/raw_match/20260929000012-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+  "rcg_server_param_tackle": {
+    "tackle_dist": "2",
+    "tackle_back_dist": "0",
+    "tackle_width": "1.25",
+    "tackle_exponent": "6",
+    "tackle_cycles": "10",
+    "tackle_power_rate": "0.027",
+    "tackle_rand_factor": "2",
+    "max_tackle_power": "100",
+    "max_back_tackle_power": "0",
+    "foul_exponent": "10"
+  },
+  "client_ServerParam_defaults_compile_time": {
+    "tackle_dist": 2.0,
+    "tackle_back_dist": 0.0,
+    "tackle_width": 1.25,
+    "tackle_exponent": 6.0,
+    "source": "lib/rcsc/common/server_param.cpp DEFAULT_TACKLE_*"
+  },
+  "client_vs_rcg_tackle_param_match": true,
+  "runtime_must_consume_live_ServerParam": true,
+  "hardcoded_2_0_0_1_25_6_forbidden_in_runtime": true,
+  "tackle_dist": 2.0,
+  "tackle_back_dist": 0.0,
+  "tackle_width": 1.25,
+  "tackle_exponent": 6.0,
+  "verdict": "K0_V2_SERVER_PROVENANCE_MISMATCH",
+  "param_verdict": "MATCH",
+  "gate_ready_for_cpp": false,
+  "notes": [
+    "RCG tackle geometry params match client DEFAULT_TACKLE_* numerically; SERVER_PARAM_MISMATCH not triggered.",
+    "Fail-closed provenance rule fires: audited source tree does not correspond to binary/runtime."
+  ]
+}

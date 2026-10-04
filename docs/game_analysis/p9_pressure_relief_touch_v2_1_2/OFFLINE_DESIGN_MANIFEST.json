@@ -1,0 +1,32 @@
+{
+  "document": "OFFLINE_DESIGN_MANIFEST",
+  "version": "K0_V2_1_2",
+  "task": "Resolve empty considered-opponent contract fail-closed; offline + isolated C++ only",
+  "inherits_geometry_from": "K0_V2_1_1",
+  "datasets": [
+    "47 NO_SUPPORT (C3 hybrid shadow archive frozen)",
+    "41 structural prefilter",
+    "29 K0 V1 eligible",
+    "event 1218 WM",
+    "11 actuation V1 sanity"
+  ],
+  "expected_funnel_regression_not_forced": "47 → 41 → 29 → 23",
+  "bars": {
+    "NO_SUPPORT_ge": 30,
+    "eligible_ge": 12,
+    "dry_rate_structural_le": 0.60,
+    "false_accepts": 0,
+    "empty_set_safe_accepts": 0,
+    "event_1218_reject": true,
+    "reject_code_1218": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+    "compute_p99_us_le": 400
+  },
+  "property_bars": {
+    "false_accepts": 0,
+    "empty_set_safe_accepts": 0,
+    "permutation_decision_mismatches": 0
+  },
+  "isolated_cpp": "tools/k0_v212_conservative_gate/",
+  "do_not_overwrite_v211_tools": true,
+  "do_not_edit_v211_docs": true
+}

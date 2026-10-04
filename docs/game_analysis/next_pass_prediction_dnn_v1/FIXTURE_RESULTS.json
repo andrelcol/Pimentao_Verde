@@ -1,0 +1,13 @@
+{
+  "document": "FIXTURE_RESULTS",
+  "FIXTURES_OK": true,
+  "checks": {
+    "sha256": true,
+    "feature_schema_463": true,
+    "output_mapping_doc": true,
+    "cpp_fixtures": true,
+    "compute_budget": true
+  },
+  "model_sha256": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2",
+  "cpp_returncode": 0
+}

@@ -1,0 +1,76 @@
+{
+  "document": "AUDIT_PROTOCOL",
+  "audit_id": "P9_DRIBBLE_VS_CENTRAL_PASS_AUDIT_V1",
+  "analysis_mode": "EXPLORATORY_POST_PROBE",
+  "causal_claims": "FORBIDDEN_FOR_COUNTERFACTUAL_PASS",
+  "archive_read_only": "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532",
+  "matches": [
+    "valid_acq_match_1",
+    "valid_acq_match_2",
+    "valid_acq_match_3"
+  ],
+  "no_matches_smoke_or_acquisition": true,
+  "no_cpp_settings_flags_formation_chain_behavior_changes": true,
+  "preserve": {
+    "probe_verdict": "MIXED_NO_DOMINANT_ATTACK_BOTTLENECK",
+    "offline_evaluator": "OFFLINE_ROUTE_EVALUATOR_PARITY_FAILED",
+    "classifier_and_routes": "FROZEN",
+    "experimental_flags": false,
+    "archives": "READ_ONLY",
+    "commit": "NONE"
+  },
+  "reproduction_targets": {
+    "p9_carrier_snapshots": 232,
+    "p9_with_central_route_in_chain": 88,
+    "p9_dribble_despite_central_route": 58
+  },
+  "frozen_definitions_source": {
+    "ROUTE_DEFINITIONS.json": "docs/game_analysis/finalists_attack_inspired_probe_v1/ROUTE_DEFINITIONS.json",
+    "DEFENSIVE_SHAPE_CLASSIFIER_V1.json": "docs/game_analysis/finalists_attack_inspired_probe_v1/DEFENSIVE_SHAPE_CLASSIFIER_V1.json",
+    "corridors": {
+      "CENTER": "abs_y<=8.5",
+      "HALF_SPACE": "8.5<abs_y<=20.0"
+    },
+    "forward": "target_x - ball_x >= +0.5",
+    "accepted": "safe_with_noise && danger<=0",
+    "central_route": "accepted Pass AND corridor in {CENTER,HALF_SPACE} AND direction FORWARD"
+  },
+  "offline_evaluator_usage": "DO_NOT_USE_TO_CREATE_OR_VALIDATE_NEW_PASSES",
+  "candidate_universe": "ONLY_CHAIN_REGISTERED_FIRST_STEP_CANDIDATES",
+  "episode_key_base": "match_id | possession_cluster | carrier_unum=9",
+  "possession_cluster_rule": "Recluster consecutive P9-carrier probe events in same match with cycle gap<=3; logged possession_id=carrier|cycle is not a stable possession key",
+  "episode_split_events": [
+    "new_effective_body_action",
+    "dribble_target_change",
+    "best_central_pass_change",
+    "pass",
+    "shot",
+    "possession_loss_or_end",
+    "gap_gt_3_cycles_without_eligible_decision"
+  ],
+  "exposure_gate": {
+    "min_observable_decision_episodes": 30,
+    "must_span_matches": 3
+  },
+  "verdict_dominance": {
+    "min_share": 0.4,
+    "min_ratio_vs_second": 1.5,
+    "must_appear_in_all_3_matches": true
+  },
+  "score_policy": "If score types incomparable mark SCORES_NOT_COMPARABLE; do not normalize after seeing results",
+  "rcg_policy": "Do not use RCG to replace missing WorldModel fields",
+  "stages": [
+    "E0_protocol",
+    "E1_reproduction",
+    "E2_episodes",
+    "E3_selection_pipeline",
+    "E4_temporal_validity",
+    "E5_central_quality",
+    "E6_danger_semantics",
+    "E7_dribble_outcomes",
+    "E8_cause_class",
+    "E9_shape_receiver",
+    "E10_maps",
+    "verdict"
+  ]
+}

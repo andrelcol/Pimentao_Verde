@@ -1,0 +1,106 @@
+{
+  "run_id": "finalists_attack_inspired_probe_20261004_110532",
+  "archive": "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532",
+  "protocol_sha256": "2f26fc6bb3820d8e2ce2514fb8c884da46de880bac7eed47b13357ec1831b15b",
+  "disk_initial_gib": 8.16790771484375,
+  "disk_final_gib": 7.627666473388672,
+  "smoke": [
+    {
+      "index": 1,
+      "port": 49460,
+      "label": "smoke_A",
+      "log_probe": false,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 0,
+      "n_events": 0,
+      "p9_events": 0,
+      "shape_counts": {},
+      "disk_min_gib": 8.014945983886719,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532/valid_smoke_A",
+      "runner_rc": 0
+    },
+    {
+      "index": 2,
+      "port": 49480,
+      "label": "smoke_B",
+      "log_probe": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 0,
+      "n_events": 157,
+      "p9_events": 13,
+      "shape_counts": {
+        "UNCLASSIFIED": 106,
+        "MID_BLOCK": 20,
+        "DEEP_BLOCK": 30,
+        "HIGH_COMPACT_LINE": 1
+      },
+      "disk_min_gib": 7.945178985595703,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532/valid_smoke_B",
+      "runner_rc": 0
+    }
+  ],
+  "acquisition": [
+    {
+      "index": 1,
+      "port": 49500,
+      "label": "acq_match_1",
+      "log_probe": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 2,
+      "n_events": 299,
+      "p9_events": 81,
+      "shape_counts": {
+        "UNCLASSIFIED": 196,
+        "MID_BLOCK": 58,
+        "DEEP_BLOCK": 45
+      },
+      "disk_min_gib": 7.896083831787109,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532/valid_acq_match_1",
+      "runner_rc": 0
+    },
+    {
+      "index": 2,
+      "port": 49520,
+      "label": "acq_match_2",
+      "log_probe": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 0,
+      "n_events": 274,
+      "p9_events": 63,
+      "shape_counts": {
+        "MID_BLOCK": 44,
+        "UNCLASSIFIED": 185,
+        "DEEP_BLOCK": 45
+      },
+      "disk_min_gib": 8.116985321044922,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532/valid_acq_match_2",
+      "runner_rc": 0
+    },
+    {
+      "index": 3,
+      "port": 49540,
+      "label": "acq_match_3",
+      "log_probe": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 0,
+      "n_events": 408,
+      "p9_events": 88,
+      "shape_counts": {
+        "UNCLASSIFIED": 248,
+        "MID_BLOCK": 91,
+        "DEEP_BLOCK": 65,
+        "HIGH_COMPACT_LINE": 4
+      },
+      "disk_min_gib": 7.949817657470703,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532/valid_acq_match_3",
+      "runner_rc": 0
+    }
+  ],
+  "smoke_ok": true,
+  "stopping_ok": true
+}

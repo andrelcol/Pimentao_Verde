@@ -1,0 +1,17 @@
+{
+  "document": "PRIMARY_OUTCOME_CONTRACT",
+  "name": "FRESH_TARGETED_PASS_WITHIN_15",
+  "window_cycles": 15,
+  "success": {
+    "pass_action": true,
+    "receiver_unum_valid_teammate": true,
+    "receiver_pos_count_le": 1,
+    "same_enrolled_carrier": true
+  },
+  "failure_includes_no_pass": true,
+  "not_observable_instrumentation_only": true,
+  "pass_source_primary": "ActionChainHolder.first_action.category==Pass + targetPlayerUnum",
+  "divergence_rule": "internal_primary_rcl_secondary_flag_only",
+  "itt": true,
+  "offered_not_selected_remains_treatment": true
+}

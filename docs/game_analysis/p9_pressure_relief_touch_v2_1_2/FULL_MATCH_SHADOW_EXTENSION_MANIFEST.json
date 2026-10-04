@@ -1,0 +1,71 @@
+{
+  "document": "FULL_MATCH_SHADOW_EXTENSION_MANIFEST",
+  "created_before_first_match": true,
+  "task": "K0 V2.1.2 Arm C full regulatory match shadow exposure extension",
+  "no_code_changes_to_gate": true,
+  "no_actuation": true,
+  "frozen_offline_protocol_sha256": {
+    "OPPONENT_CONTRACT_PROTOCOL_V2_1_2.json": "cb5f0b06e6c80633f50418cfc2cbd9fe94a7b14b364c3721938fb9d8729d42fa",
+    "OFFLINE_DESIGN_MANIFEST.json": "354fbc905b88ddb94e987ea0f674df4f6f281422e242b0dbf9981eca5b997f55"
+  },
+  "shared_gate_object_sha256": "081544856c8b8874aa66bebf1d51778ce210443b526e2420c664c352e3f65507",
+  "server": {
+    "PV_RCSSSERVER_BIN": "tools/rcssserver-19-audited/bin/rcssserver",
+    "sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9"
+  },
+  "flags_runtime_arm_C": {
+    "PV_ENABLE_C3_HYBRID_SHADOW_EVALUATION": true,
+    "PV_LOG_C3_HYBRID_SHADOW": true,
+    "PV_LOG_P9_PRESSURE_RELIEF_TOUCH_K0_SHADOW": true,
+    "PV_LOG_P9_PRESSURE_RELIEF_TOUCH_K0_V212_SHADOW": true,
+    "PV_LOG_P9_PRESSURE_RELIEF_TOUCH_K0_V21_SHADOW": false,
+    "PV_USE_P9_PRESSURE_RELIEF_TOUCH_K0": false,
+    "PV_USE_P9_PRESSURE_RELIEF_TOUCH_K0_V21": false,
+    "F15_apply": false,
+    "V222_apply": false,
+    "C3_apply": false
+  },
+  "flags_versioned_after_run": "all_false",
+  "lifecycle": {
+    "half_time": 300,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "coach_w_referee": true,
+    "require_two_starts": true,
+    "require_time_over": true,
+    "forbid_force_play_on": true,
+    "forbid_oob_frozen": true,
+    "forbid_time_extended": true,
+    "wall_clock_duration_s": 750
+  },
+  "budget": {
+    "min_matches": 2,
+    "max_matches": 4,
+    "sequential": true,
+    "disk_floor_GiB": 5.0
+  },
+  "stopping_rule": {
+    "v1_candidates_ge": 12,
+    "accepts_ge": 8,
+    "rejects_ge": 2,
+    "valid_matches_with_v212_ge": 2,
+    "parity_complete": 1.0,
+    "K0_V212_APPLIED": 0
+  },
+  "validity_criteria": [
+    "valid_complete_match=true",
+    "start_count=2",
+    "time_over=true",
+    "time_extended=false",
+    "force_play_on=0",
+    "OOB_frozen=0",
+    "server_sha_ok=true",
+    "flags_ok=true",
+    "archive_complete=true",
+    "no_SCORE_AUDIT_MISMATCH"
+  ],
+  "do_not_attach_to": "k0_v212_shadow_smoke_20260929_final",
+  "archive_root_pattern": "$PV_DEBUG_ARCHIVE_ROOT/k0_v212_shadow_full_match_extension_<timestamp>/",
+  "runtime_root_pattern": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_<timestamp>/"
+}

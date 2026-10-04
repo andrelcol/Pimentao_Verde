@@ -1,0 +1,26 @@
+{
+  "document": "BASELINE_COMPARISON",
+  "episode_level": {
+    "MAJORITY_CLASS": 0.16071428571428573,
+    "EMPIRICAL_CLASS_PRIOR": 0.16071428571428573,
+    "CHAIN_SELECTED_RECEIVER": 0.28316326530612246,
+    "GEOM_FORWARD": 0.14540816326530612,
+    "GEOM_NEAREST": 0.29081632653061223,
+    "CURRENT_NECK": null
+  },
+  "strongest_observable_baseline": {
+    "name": "GEOM_NEAREST",
+    "top1": 0.29081632653061223
+  },
+  "dnn_episode_top1": 0.3903061224489796,
+  "dnn_episode_top3": 0.6862244897959183,
+  "lift_top1_pp": 9.948979591836737,
+  "event_level_dnn_top1": 0.3891402714932127,
+  "event_level_chain_top1": 0.27601809954751133,
+  "notes": [
+    "CURRENT_NECK is NOT_OBSERVABLE in archive (current_neck_target=null).",
+    "CHAIN_SELECTED_RECEIVER used as strongest available behavior proxy.",
+    "MAJORITY/EMPIRICAL_PRIOR estimated on the same archive episodes (descriptive, not cross-fitted).",
+    "GEOM_* are exploratory."
+  ]
+}

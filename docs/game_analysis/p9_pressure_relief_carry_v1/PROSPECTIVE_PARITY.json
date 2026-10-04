@@ -1,0 +1,8 @@
+{
+  "document": "PROSPECTIVE_PARITY",
+  "status": "NOT_RUN",
+  "reason": "D0_ACTUATION_SEMANTICS_CONFLICT — prospective smoke gated on semantics audit + fixtures",
+  "parity": null,
+  "n_events": 0,
+  "contamination": null
+}

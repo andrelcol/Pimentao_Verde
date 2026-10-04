@@ -1,0 +1,50 @@
+{
+  "document": "OFFLINE_DESIGN_MANIFEST",
+  "version": "v2",
+  "label": "K0_V2_COLLISION_GATE_OFFLINE_ONLY",
+  "written_before_counting": true,
+  "scope": {
+    "production_cpp": false,
+    "flags": false,
+    "shadow": false,
+    "actuation": false,
+    "matches": false,
+    "pre_experiment": false,
+    "rct": false,
+    "commit": false
+  },
+  "gate_protocol_path": "COLLISION_GATE_PROTOCOL_V2_DRAFT.json",
+  "v1_preserved": true,
+  "datasets": [
+    "c3_hybrid_shadow_smoke_20260928_203614 NO_SUPPORT (47)",
+    "k0_touch_actuation_sanity_20260928_233848 K0_APPLIED (11)",
+    "k0_touch_shadow_smoke prospective dumps if distinct"
+  ],
+  "funnel_order": [
+    "NO_SUPPORT",
+    "shot_pass_backpass_exclusions",
+    "K0_V1_geometrically_eligible",
+    "same_cycle_tackle_gate_V2",
+    "K0_V2_eligible"
+  ],
+  "exposure_bars": {
+    "reused_from_v1": true,
+    "min_NO_SUPPORT_events": 30,
+    "min_K0_V2_eligible": 12,
+    "max_dry_rate_among_structural_prefilter": 0.60,
+    "do_not_relax_tackle_gate_for_exposure": true
+  },
+  "safety_bars": {
+    "event_1218_must_reject": true,
+    "zero_unsafe_accepts_on_deterministic_fixtures": true,
+    "tackle_formula_parity_with_rcssserver": true
+  },
+  "robustness_bars": {
+    "max_accept_to_reject_flip_ok": true,
+    "max_reject_to_accept_flip_rate": 0.05,
+    "boundary_must_stay_conservative": true
+  },
+  "runtime_bars": {
+    "budget_usec": 400
+  }
+}

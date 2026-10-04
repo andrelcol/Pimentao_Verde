@@ -1,0 +1,64 @@
+{
+  "document": "MECHANICAL_SAFETY",
+  "verdict": "K0_V2_1_2_MECHANICAL_SAFETY_FAILED",
+  "n_t1_events": 26,
+  "n_applied_pilot_events": 26,
+  "n_ok": 24,
+  "n_fail": 2,
+  "bars_wm_m": {
+    "ball_pos_error_wm": 0.35,
+    "self_pos_error_wm": 0.4,
+    "self_ball_dist_error_wm": 0.25,
+    "first_speed_error": 0.25
+  },
+  "required_t1": {
+    "wm_p9_kickable": true,
+    "wm_opp_kickable": false,
+    "ball_in_field": true
+  },
+  "certificate_all_SAFE": true,
+  "no_SoccerIntention": true,
+  "execute_all_true": true,
+  "max_abs_errors": {
+    "ball_pos_error_wm": 0.24366595074649317,
+    "self_pos_error_wm": 0.12117311338810544,
+    "self_ball_dist_error_wm": 0.2364989040124872,
+    "first_speed_error": 0.2399067910743995
+  },
+  "fails": [
+    {
+      "match": 5,
+      "cycle": 4453,
+      "apply_cycle": 4452,
+      "candidate_id": "dir-60_r5.0_k0",
+      "ball_pos_error_wm": 0.20674398739584063,
+      "self_pos_error_wm": 0.09905441487126752,
+      "self_ball_dist_error_wm": 0.19952262850639424,
+      "first_speed_error": 0.0012554751057459734,
+      "reasons": [
+        "p9_not_kickable_t1"
+      ],
+      "wm_p9_kickable": false,
+      "wm_opp_kickable": false,
+      "ball_in_field": true
+    },
+    {
+      "match": 8,
+      "cycle": 5337,
+      "apply_cycle": 5336,
+      "candidate_id": "dir-15_r5.0_k0",
+      "ball_pos_error_wm": 0.24366595074649317,
+      "self_pos_error_wm": 0.01657645771954461,
+      "self_ball_dist_error_wm": 0.2364989040124872,
+      "first_speed_error": 0.2399067910743995,
+      "reasons": [
+        "p9_not_kickable_t1"
+      ],
+      "wm_p9_kickable": false,
+      "wm_opp_kickable": false,
+      "ball_in_field": true
+    }
+  ],
+  "all_treatment_within_bars": false,
+  "fail_fast_note": "Post-hoc t+1 audit found P9 not kickable after 2 applied treatments; campaign should have stopped fail-fast."
+}

@@ -1,0 +1,119 @@
+{
+  "document": "OUTCOME_CONTRACT",
+  "verdict": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "primary_id": "RETAINED_POSSESSION_WITH_NONNEGATIVE_PROGRESS",
+  "frozen_for_k0_v212_touch": false,
+  "counting_authorized": false,
+  "candidates": {
+    "touch_v1_review": {
+      "status": "NOT_FROZEN",
+      "source": "docs/game_analysis/p9_pressure_relief_touch_v1/OUTCOME_DEFINITION_REVIEW.md",
+      "sha256": "fb0b6fc13d0338c72c1547a571cf599219a38e204613f26660cefb8a1317c92e",
+      "manifest_flags": {
+        "frozen_in_this_task": false,
+        "pre_experiment_frozen": false,
+        "id": "RETAINED_POSSESSION_WITH_NONNEGATIVE_PROGRESS",
+        "window_cycles": 10
+      },
+      "ciclo_inicial": "t0 = treatment decision cycle (enrollment/decision cycle)",
+      "janela_temporal": "window 10 cycles (through cycle 10)",
+      "definicao_posse": "PREFERRED team possession (any teammate kickable / last kicker ours; opponent never gains). P9-only too strict. P9-retention secondary.",
+      "definicao_retencao": "Team retains ball through window; teammate receive after P9 touch counts as retained.",
+      "referencia_espacial_progresso": "Attack +x (C3/D0). Progress = ball.x(t_end)-ball.x(t0); side-aware if defending left. Ball x, not P9 x.",
+      "tolerancia_nonnegative": "\u0394x \u2265 0; exact 0 succeeds. \u22121.5 m is SAFETY only, not primary loosening.",
+      "tratamento_restart": "Restart / half_end / time_over before cycle 10 \u2192 censor (not success/failure)",
+      "tratamento_playmode": "Via restart/half_end/time_over censoring",
+      "dados_ausentes": "WM incomplete / missing ball \u2192 exclude from primary",
+      "perda_e_recuperacao": "Opponent kickable / tackle / interception \u2192 fail at first failure cycle",
+      "transformacao_LEFT_RIGHT": "side-aware attack +x if defending left",
+      "goleiro_tackle_kickable_bola_livre": "Contested kickable \u2192 Fail. Ball out \u2192 fail. Tackle/intercept \u2192 fail. GK not separately specified.",
+      "NOT_OBSERVABLE": "Censor + missing \u2014 exclude; not SUCCESS/FAILURE",
+      "anti_gaming_lateral": "Large |\u0394y| with \u0394x\u22480 still passes if \u0394x\u22650; LATERAL_ONLY_HOLD secondary only"
+    },
+    "carry_v1_frozen": {
+      "status": "FROZEN_FOR_CARRY_LINE_NOT_TOUCH",
+      "source": "docs/game_analysis/p9_pressure_relief_carry_v1/OUTCOME_DEFINITION.md",
+      "sha256": "d28b8d28f04d51bc686e300aea9965beeecc776b981ba1d21091e95adc5229d9",
+      "manifest": {
+        "id": "RETAINED_POSSESSION_WITH_NONNEGATIVE_PROGRESS",
+        "window_cycles": 10,
+        "retained_possession": true,
+        "opponent_possession_fails": true,
+        "tackle_fails": true,
+        "ball_out_fails": true,
+        "min_net_progress_x_m": 0.0,
+        "max_tolerated_regression_x_m": 1.5,
+        "censoring": [
+          "restart",
+          "time_over",
+          "half_end"
+        ],
+        "missing_policy": "exclude_from_primary_if_wm_incomplete",
+        "must_not_reward_indefinite_lateral": true,
+        "rejected_alternative": "RETAINED_AND_CREATED_OPTION_WITHIN_WINDOW"
+      },
+      "ciclo_inicial": "t0 = treatment decision cycle",
+      "janela_temporal": "Cycles [t0, t0+10]",
+      "definicao_posse": "Team retains possession through window",
+      "definicao_retencao": "Retain AND net ball/carrier progress attack +x \u2265 0.0 m",
+      "referencia_espacial_progresso": "Net ball/carrier progress in attack +x",
+      "tolerancia_nonnegative": "Success \u2265 0.0 m; Fail if progress_x < \u22121.5 m even if possession held (PRIMARY)",
+      "tratamento_restart": "Restart / time_over / half_end \u2192 censored (exclude)",
+      "tratamento_playmode": "censoring: restart, time_over, half_end",
+      "dados_ausentes": "Incomplete WM / log gap \u2192 exclude",
+      "perda_e_recuperacao": "Opponent possession / tackle / ball out \u2192 fail",
+      "transformacao_LEFT_RIGHT": "Not explicitly specified beyond attack +x",
+      "goleiro_tackle_kickable_bola_livre": "Tackle on P9 / ball stripped / ball out / opponent kickable or clear control \u2192 fail. GK/free ball not detailed.",
+      "NOT_OBSERVABLE": "Censoring and missing \u2192 exclude",
+      "anti_gaming_lateral": "Pure lateral with |progress_x| < 0.5 does NOT count as success"
+    }
+  },
+  "incompatibilities": [
+    {
+      "id": "ANTI_GAMING_LATERAL",
+      "changes_classification": true,
+      "example_window": {
+        "possession_retained": true,
+        "delta_x": 0.0,
+        "abs_delta_y": 3.0
+      },
+      "touch_review_label": "SUCCESS",
+      "carry_frozen_label": "FAILURE_OR_NOT_SUCCESS",
+      "detail": "Touch \u00a77: \u0394x==0 succeeds. Carry anti-gaming: |progress_x|<0.5 not success."
+    },
+    {
+      "id": "PROGRESS_SUBJECT",
+      "changes_classification": true,
+      "example_window": {
+        "ball_delta_x": 0.4,
+        "carrier_delta_x": -0.2,
+        "possession_retained": true
+      },
+      "touch_review_label": "SUCCESS (ball)",
+      "carry_frozen_label": "AMBIGUOUS (ball/carrier)",
+      "detail": "Touch: ball only. Carry: ball/carrier wording."
+    },
+    {
+      "id": "REGRESSION_MINUS_1_5_ROLE",
+      "changes_classification": true,
+      "detail": "Touch: \u22121.5 safety secondary. Carry: primary fail if progress_x < \u22121.5 even if possession held."
+    },
+    {
+      "id": "LINEAGE_SCOPE",
+      "changes_classification": true,
+      "detail": "Carry freeze is for PRESSURE_RELIEF_CARRY; touch marks frozen_in_this_task=false."
+    },
+    {
+      "id": "MISSING_OPERATIONAL_DETAIL_TOUCH",
+      "changes_classification": true,
+      "detail": "Touch review does not freeze possession detector, flicker, LEFT/RIGHT algorithm, GK, free-ball rules."
+    }
+  ],
+  "stop_rule": "Incompatible / unfrozen / ambiguity that can change classification \u2192 stop before counting.",
+  "what_would_be_required_next": [
+    "Authorize exactly one frozen OUTCOME_DEFINITION for K0 touch V2.1.2 (new freeze task), OR",
+    "Explicitly adopt/reconcile carry freeze for touch as a new freeze (anti-gaming, progress subject, \u22121.5 role).",
+    "Operationalize team-possession detector, LEFT/RIGHT transform, GK/tackle/kickable/free-ball, NOT_OBSERVABLE taxonomy.",
+    "Re-run observability audit with dual independent analyzer runs."
+  ]
+}

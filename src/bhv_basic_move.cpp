@@ -35,6 +35,7 @@
 
 #include "bhv_basic_move.h"
 #include "strategy.h"
+#include "debug/game_analysis_context.h"
 #include "neck/neck_decision.h"
 #include "move_def/bhv_mark_execute.h"
 #include "move_def/bhv_basic_tackle.h"
@@ -81,9 +82,14 @@ Bhv_BasicMove::execute(PlayerAgent *agent) {
 
 
     if (Body_InterceptPlan().execute(agent)) {
+        gameAnalysisNoteMovementDecision( wm, "basic_move", ball_inertia, "intercept_plan" );
         return true;
     }
     if (Body_TurnToTackle().execute(agent)) {
+        gameAnalysisNoteMovementDecision( wm,
+                                          "basic_move",
+                                          Vector2D::INVALIDATED,
+                                          "turn_to_tackle" );
         return true;
     }
 
@@ -112,6 +118,10 @@ Bhv_BasicMove::execute(PlayerAgent *agent) {
     agent->debugClient().addMessage("BasicMove%.0f", dash_power);
     agent->debugClient().setTarget(target_point);
     agent->debugClient().addCircle(target_point, dist_thr);
+    gameAnalysisNoteMovementDecision( wm,
+                                      "basic_move",
+                                      target_point,
+                                      "fallback_basic_move" );
 
     if (!Body_GoToPoint(target_point, dist_thr, dash_power
                         ).execute(agent)) {

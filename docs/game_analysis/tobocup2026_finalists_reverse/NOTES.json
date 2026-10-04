@@ -1,0 +1,32 @@
+{
+  "source": "bins_final_20260705_0821",
+  "yushan_neck": {
+    "PredictionDNNPath": "data/deep/pass_prediction_yushan_w_fw.txt",
+    "UsePredictionDNN": true,
+    "UsePPIfChain": false,
+    "IgnoreChainPass": false,
+    "IgnoreChainPassByDist": false
+  },
+  "yushan_use_prediction_dnn_default": true,
+  "helios_notable": [
+    "Neck_TurnToReceiver",
+    "IntentionFindReceiver",
+    "Bhv_PassRequestMove2026",
+    "Neck_ChaseBall",
+    "Neck_ScanOpponent",
+    "neural_network_evaluator",
+    "svmrank_evaluator",
+    "strategy/523-yushan2026.json"
+  ],
+  "note": "Collection only during actuation batch; no integration into production this task.",
+  "model_fw_sha256": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2",
+  "model_ww_sha256": "35aeb9d696ca99c3ddea2ed9b16b273e1c301eda77e0db7908724a84237300ac",
+  "helios_nn_model_sha256": "10948b230a4a7b5f0937ae628cfe055cd5ea6b58fbf21fae5e8b8bcfb130e278",
+  "collected_for": "future implementation after actuation sanity; not wired into production this task",
+  "priority_ports": [
+    "YuShan UsePredictionDNN neck candidate path (already mirrored in sanity)",
+    "YuShan Neck_TurnToLowConfTeammate freshness",
+    "HELIOS IntentionFindReceiver / PassRequestMove2026 (post-pass; intentionful \u2014 separate design)",
+    "HELIOS Neck_ChaseBall view-width adaptive chase"
+  ]
+}

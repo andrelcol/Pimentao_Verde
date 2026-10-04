@@ -1,0 +1,113 @@
+{
+  "document": "LIFECYCLE_AUDIT",
+  "matches": [
+    {
+      "index": 1,
+      "port": 48000,
+      "rinobot": null,
+      "helios": null,
+      "lifecycle": "INVALID",
+      "treatment": 4,
+      "control": 1,
+      "primary_T": "0/0",
+      "primary_C": "0/0",
+      "match_dir": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_randomized_pilot_20261003_202114/invalid_match_1",
+      "runner_rc": -1,
+      "note": "reanalyzed_on_resume"
+    },
+    {
+      "index": 2,
+      "port": 48020,
+      "rinobot": 0,
+      "helios": 2,
+      "lifecycle": "VALID",
+      "treatment": 2,
+      "control": 4,
+      "primary_T": "1/2",
+      "primary_C": "3/4",
+      "match_dir": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_randomized_pilot_20261003_202114/valid_match_2",
+      "runner_rc": -1,
+      "note": "reanalyzed_on_resume"
+    },
+    {
+      "index": 3,
+      "port": 48040,
+      "rinobot": 0,
+      "helios": 0,
+      "lifecycle": "VALID",
+      "treatment": 5,
+      "control": 4,
+      "primary_T": "1/5",
+      "primary_C": "1/4",
+      "match_dir": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_randomized_pilot_20261003_202114/valid_match_3",
+      "runner_rc": -1,
+      "note": "reanalyzed_on_resume"
+    },
+    {
+      "index": 4,
+      "port": 48060,
+      "rinobot": 0,
+      "helios": 2,
+      "lifecycle": "VALID",
+      "treatment": 6,
+      "control": 7,
+      "primary_T": "3/6",
+      "primary_C": "1/7",
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_randomized_pilot_20261003_202114/match_slot_4/match_4_match_20261003_211334_Rinobot-Team_vs_unknown_right",
+      "runner_rc": 0
+    },
+    {
+      "index": 5,
+      "port": 48080,
+      "rinobot": 0,
+      "helios": 0,
+      "lifecycle": "VALID",
+      "treatment": 3,
+      "control": 4,
+      "primary_T": "1/3",
+      "primary_C": "1/4",
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_randomized_pilot_20261003_202114/match_slot_5/match_5_match_20261003_212516_Rinobot-Team_vs_unknown_right",
+      "runner_rc": 0
+    },
+    {
+      "index": 6,
+      "port": 48100,
+      "rinobot": 0,
+      "helios": 0,
+      "lifecycle": "VALID",
+      "treatment": 4,
+      "control": 3,
+      "primary_T": "1/4",
+      "primary_C": "1/3",
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_randomized_pilot_20261003_202114/match_slot_6/match_6_match_20261003_213700_Rinobot-Team_vs_unknown_right",
+      "runner_rc": 0
+    },
+    {
+      "index": 7,
+      "port": 48120,
+      "rinobot": 0,
+      "helios": 4,
+      "lifecycle": "VALID",
+      "treatment": 2,
+      "control": 4,
+      "primary_T": "1/2",
+      "primary_C": "2/4",
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_randomized_pilot_20261003_202114/match_slot_7/match_7_match_20261003_214841_Rinobot-Team_vs_unknown_right",
+      "runner_rc": 0
+    },
+    {
+      "index": 8,
+      "port": 48140,
+      "rinobot": 0,
+      "helios": 1,
+      "lifecycle": "VALID",
+      "treatment": 4,
+      "control": 3,
+      "primary_T": "0/4",
+      "primary_C": "1/3",
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_randomized_pilot_20261003_202114/match_slot_8/match_8_match_20261003_220023_Rinobot-Team_vs_unknown_right",
+      "runner_rc": 0
+    }
+  ],
+  "n_valid": 7
+}

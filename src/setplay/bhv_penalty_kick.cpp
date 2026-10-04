@@ -30,6 +30,7 @@
 
 #include "bhv_penalty_kick.h"
 #include "../move_def/bhv_basic_tackle.h"
+#include "../setting.h"
 #include "strategy.h"
 
 #include "goalie/bhv_goalie_chase_ball.h"
@@ -1176,12 +1177,61 @@ Bhv_PenaltyKick::doOneKickShoot( PlayerAgent* agent )
 
     // Alvo: canto com margem para não errar para fora (goalHalfWidth - 1.8 ~ 0.5m dentro do poste)
     const ServerParam & SP = ServerParam::i();
+    const WorldModel & wm = agent->world();
     Vector2D shoot_point = SP.theirTeamGoalPos();
-    const double corner_margin = 1.8; // mais para dentro = menos falhas para fora
-    double corner_y = SP.goalHalfWidth() - corner_margin;
+    const double corner_margin = 1.8;
+    const double corner_y = SP.goalHalfWidth() - corner_margin;
 
-    const AbstractPlayerObject * opp_goalie = agent->world().getTheirGoalie();
-    if ( opp_goalie )
+    const AbstractPlayerObject * opp_goalie = wm.getTheirGoalie();
+    const bool quick_win = Setting::i()->mChainAction
+        && Setting::i()->mChainAction->mUsePenaltyKickQuickWin;
+
+    if ( quick_win )
+    {
+        const int side_seed = ( wm.time().cycle() + wm.self().unum() ) % 2;
+        const double pick_y = ( side_seed == 0 ? corner_y : -corner_y );
+        const char * reason = "deterministic_no_goalie";
+
+        shoot_point.x = SP.theirTeamGoalPos().x;
+        if ( opp_goalie )
+        {
+            if ( opp_goalie->pos().absY() > 0.5 )
+            {
+                shoot_point.y = ( opp_goalie->pos().y > 0.0 ? -corner_y : corner_y );
+            }
+            else if ( opp_goalie->bodyCount() < 2 )
+            {
+                shoot_point.y = ( opp_goalie->body().degree() > 0.0 ? -corner_y : corner_y );
+            }
+            else
+            {
+                shoot_point.y = pick_y;
+            }
+            reason = "goalie_opposite_corner";
+        }
+        else
+        {
+            shoot_point.y = pick_y;
+        }
+
+        const char * side_label = "center";
+        if ( shoot_point.y > 0.1 )
+        {
+            side_label = "left";
+        }
+        else if ( shoot_point.y < -0.1 )
+        {
+            side_label = "right";
+        }
+
+        dlog.addText( Logger::TEAM,
+                      __FILE__": penalty_quick_win cycle=%d unum=%d enabled=1 "
+                      "target=(%.2f %.2f) side=%s reason=%s",
+                      wm.time().cycle(), wm.self().unum(),
+                      shoot_point.x, shoot_point.y,
+                      side_label, reason );
+    }
+    else if ( opp_goalie )
     {
         shoot_point.y = corner_y;
         if ( opp_goalie->pos().absY() > 0.5 )

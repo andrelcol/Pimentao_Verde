@@ -1,0 +1,19 @@
+{
+  "document": "PRE_EXPERIMENT_MANIFEST",
+  "status": "PILOT_NONCONFIRMATORY",
+  "run_id": "k0_v212_randomized_pilot_20261003_202114",
+  "primary_protocol_sha256": "77e532ef146ffe2d40026c1ef9cee3bd09b6737a2d731e354d732edf9d4da662",
+  "actuation_protocol_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+  "randomization_plan_sha256": "e1003e5e1a030753596e8d1a3f03cda5f6fb18964895e7a2e222947b53bfe774",
+  "sequence_sha256": {
+    "CONTROLLED_DRIBBLE": "1697cbb51ff98e36d0c1401758bd92af5e1fbe546ca3556cf4adfd8ea2054b54",
+    "LATERAL_ESCAPE": "7fb64c84634d6de657dcc11dc4efafc88ab2e8f88283556fd24d290fa01767f7"
+  },
+  "experiment_seed": 20261004,
+  "confirmatory_rct_authorized": false,
+  "efficacy_authorized": false,
+  "default_enable_authorized": false,
+  "retune_thresholds_authorized": false,
+  "reuse_v222_ledger": false,
+  "frozen_before_first_match": true
+}

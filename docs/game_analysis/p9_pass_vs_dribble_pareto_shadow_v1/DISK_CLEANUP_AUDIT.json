@@ -1,0 +1,22 @@
+{
+  "document": "DISK_CLEANUP_AUDIT",
+  "utc": "2026-10-04T12:54:19.949518+00:00",
+  "free_before_gib": 14.985115051269531,
+  "free_after_gib": 15.324665069580078,
+  "required_gib": 8.0,
+  "removed": [
+    "/tmp/pv_parallel_opponent",
+    "/tmp/pv_parallel_runtime",
+    "/tmp/pv_parallel_logs",
+    "/tmp/pv_parallel_debug",
+    "/tmp/pv_debug/batch_runs"
+  ],
+  "kept_archives": "/home/andrelcol/Desktop/pv_debug_archives",
+  "never_removed": [
+    "canonical archives",
+    "unique RCG/RCL",
+    "protocol",
+    "historical audit docs"
+  ],
+  "sufficient": true
+}

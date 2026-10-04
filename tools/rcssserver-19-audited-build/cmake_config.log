@@ -1,0 +1,37 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+-- Found BISON: /usr/bin/bison (found version "3.8.2") 
+-- Found FLEX: /usr/bin/flex (found version "2.6.4") 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found suitable version "1.83.0", minimum required is "1.44.0") found components: system 
+-- Looking for C++ include sys/socket.h
+-- Looking for C++ include sys/socket.h - found
+-- Looking for C++ include sys/param.h
+-- Looking for C++ include sys/param.h - found
+-- Looking for C++ include sys/time.h
+-- Looking for C++ include sys/time.h - found
+-- Looking for C++ include netinet/in.h
+-- Looking for C++ include netinet/in.h - found
+-- Looking for C++ include arpa/inet.h
+-- Looking for C++ include arpa/inet.h - found
+-- Looking for C++ include netdb.h
+-- Looking for C++ include netdb.h - found
+-- Looking for C++ include unistd.h
+-- Looking for C++ include unistd.h - found
+-- Looking for C++ include poll.h
+-- Looking for C++ include poll.h - found
+-- Looking for C++ include pwd.h
+-- Looking for C++ include pwd.h - found
+-- Configuring done (2.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-build

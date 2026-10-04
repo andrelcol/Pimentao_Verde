@@ -1,0 +1,313 @@
+{
+  "document": "INTERVAL_PATH_FIXTURES",
+  "note": "Complementary fixtures exercising C2/C3; does NOT rewrite historical CERTIFICATION_FIXTURES.json",
+  "algorithm_frozen": true,
+  "FIXTURES_OK": true,
+  "verdict": "INTERVAL_PATH_VALIDATED",
+  "cases": [
+    {
+      "fixture_id": "interval_path_certified_safe_interval",
+      "inputs": {
+        "opp": [
+          0,
+          0
+        ],
+        "body_deg": 0.0,
+        "ball": [
+          2.05,
+          0.0
+        ],
+        "uncertainty": {
+          "pos_radius_m": 0.0,
+          "body_halfwidth_deg": 0.0,
+          "full_body_sweep": false,
+          "ghost": false,
+          "pos_count": 0,
+          "body_count": 0
+        },
+        "node_limit": 2000,
+        "depth_limit": 24,
+        "server_params": {
+          "tackle_dist": 2.0,
+          "tackle_back_dist": 0.0,
+          "tackle_width": 1.25,
+          "tackle_exponent": 6.0
+        }
+      },
+      "c1_would_accept": false,
+      "distance": 2.05,
+      "distance_lower_bound": 2.05,
+      "outer_radius": 2.1510631122379134,
+      "rounding_margin": 2.0000000000000004e-12,
+      "nominal_probability": 0.0,
+      "decision": "CERTIFIED_SAFE_INTERVAL",
+      "certificate_type": "CERTIFIED_SAFE_INTERVAL",
+      "nodes_visited": 1,
+      "max_depth": 0,
+      "resolved_safe": true,
+      "threat_or_unresolved_reason": null,
+      "bnb_executed": true
+    },
+    {
+      "fixture_id": "interval_path_uncertainty_tackle_threat",
+      "inputs": {
+        "opp": [
+          0,
+          0
+        ],
+        "body_deg": 0.0,
+        "ball": [
+          1.75,
+          1.25
+        ],
+        "uncertainty": {
+          "pos_radius_m": 0.0,
+          "body_halfwidth_deg": 180.0,
+          "full_body_sweep": true,
+          "ghost": false,
+          "pos_count": 0,
+          "body_count": 0
+        },
+        "node_limit": 2000,
+        "depth_limit": 24,
+        "server_params": {
+          "tackle_dist": 2.0,
+          "tackle_back_dist": 0.0,
+          "tackle_width": 1.25,
+          "tackle_exponent": 6.0
+        }
+      },
+      "c1_would_accept": false,
+      "distance": 2.1505813167606567,
+      "distance_lower_bound": 2.1505813167606567,
+      "outer_radius": 2.1510631122379134,
+      "rounding_margin": 2.0000000000000004e-12,
+      "nominal_probability": 0.0,
+      "decision": "UNCERTAINTY_TACKLE_THREAT",
+      "certificate_type": "UNCERTAINTY_TACKLE_THREAT",
+      "nodes_visited": 18,
+      "max_depth": 7,
+      "resolved_safe": false,
+      "threat_or_unresolved_reason": "witness_p_gt_eps",
+      "bnb_executed": true
+    },
+    {
+      "fixture_id": "interval_path_unresolved_node_limit",
+      "inputs": {
+        "opp": [
+          0,
+          0
+        ],
+        "body_deg": 0.0,
+        "ball": [
+          2.0,
+          0.8
+        ],
+        "uncertainty": {
+          "pos_radius_m": 0.15,
+          "body_halfwidth_deg": 30.0,
+          "full_body_sweep": false,
+          "ghost": false,
+          "pos_count": 0,
+          "body_count": 0
+        },
+        "node_limit": 3,
+        "depth_limit": 24,
+        "server_params": {
+          "tackle_dist": 2.0,
+          "tackle_back_dist": 0.0,
+          "tackle_width": 1.25,
+          "tackle_exponent": 6.0
+        }
+      },
+      "c1_would_accept": false,
+      "distance": 2.1540659228538015,
+      "distance_lower_bound": 2.0040659228538016,
+      "outer_radius": 2.1510631122379134,
+      "rounding_margin": 2.0000000000000004e-12,
+      "nominal_probability": 0.0,
+      "decision": "TACKLE_BOUND_UNRESOLVED",
+      "certificate_type": "TACKLE_BOUND_UNRESOLVED",
+      "nodes_visited": 4,
+      "max_depth": 3,
+      "resolved_safe": false,
+      "threat_or_unresolved_reason": "node_limit",
+      "bnb_executed": true
+    },
+    {
+      "fixture_id": "interval_path_unresolved_depth_limit",
+      "inputs": {
+        "opp": [
+          0,
+          0
+        ],
+        "body_deg": 0.0,
+        "ball": [
+          2.0,
+          0.8
+        ],
+        "uncertainty": {
+          "pos_radius_m": 0.15,
+          "body_halfwidth_deg": 30.0,
+          "full_body_sweep": false,
+          "ghost": false,
+          "pos_count": 0,
+          "body_count": 0
+        },
+        "node_limit": 2000,
+        "depth_limit": 2,
+        "server_params": {
+          "tackle_dist": 2.0,
+          "tackle_back_dist": 0.0,
+          "tackle_width": 1.25,
+          "tackle_exponent": 6.0
+        }
+      },
+      "c1_would_accept": false,
+      "distance": 2.1540659228538015,
+      "distance_lower_bound": 2.0040659228538016,
+      "outer_radius": 2.1510631122379134,
+      "rounding_margin": 2.0000000000000004e-12,
+      "nominal_probability": 0.0,
+      "decision": "TACKLE_BOUND_UNRESOLVED",
+      "certificate_type": "TACKLE_BOUND_UNRESOLVED",
+      "nodes_visited": 3,
+      "max_depth": 2,
+      "resolved_safe": false,
+      "threat_or_unresolved_reason": "depth_or_min_width",
+      "bnb_executed": true
+    }
+  ],
+  "checks": [
+    {
+      "check": "safe_iv_decision",
+      "pass": true,
+      "detail": "CERTIFIED_SAFE_INTERVAL"
+    },
+    {
+      "check": "safe_iv_c1_failed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "safe_iv_nominal_le_eps",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "safe_iv_nodes_gt0",
+      "pass": true,
+      "detail": 1
+    },
+    {
+      "check": "safe_iv_bnb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "safe_iv_accept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unc_decision",
+      "pass": true,
+      "detail": "UNCERTAINTY_TACKLE_THREAT"
+    },
+    {
+      "check": "unc_c1_failed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unc_nominal_le_eps",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unc_nodes_gt0",
+      "pass": true,
+      "detail": 18
+    },
+    {
+      "check": "unc_bnb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unc_reject",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "node_decision",
+      "pass": true,
+      "detail": "TACKLE_BOUND_UNRESOLVED"
+    },
+    {
+      "check": "node_reason",
+      "pass": true,
+      "detail": "node_limit"
+    },
+    {
+      "check": "node_c1_failed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "node_nominal_le_eps",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "node_nodes_gt0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "node_reject",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "node_limit_hit",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "depth_decision",
+      "pass": true,
+      "detail": "TACKLE_BOUND_UNRESOLVED"
+    },
+    {
+      "check": "depth_reason_contains_depth",
+      "pass": true,
+      "detail": "depth_or_min_width"
+    },
+    {
+      "check": "depth_max_depth_ge_limit",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "check": "depth_c1_failed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "depth_nominal_le_eps",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "depth_nodes_gt0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "depth_reject",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

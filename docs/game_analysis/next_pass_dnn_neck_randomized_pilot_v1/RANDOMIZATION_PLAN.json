@@ -1,0 +1,849 @@
+{
+  "document": "RANDOMIZATION_PLAN",
+  "schema_version": "next_pass_dnn_neck_randomized_pilot_v1",
+  "seed": 20261004,
+  "block_size": 4,
+  "n_arms": 256,
+  "n_blocks": 64,
+  "treatment_label": "DNN_CANDIDATE_ENABLED",
+  "control_label": "NORMAL_NECK_CONTROL_SHADOW",
+  "allocation": "permuted_blocks_2T_2C",
+  "global_index_across_matches": true,
+  "immutable_after_freeze": true,
+  "arms": [
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW",
+    "DNN_CANDIDATE_ENABLED",
+    "DNN_CANDIDATE_ENABLED",
+    "NORMAL_NECK_CONTROL_SHADOW"
+  ],
+  "blocks": [
+    {
+      "block_index": 0,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 1,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 2,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 3,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 4,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 5,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 6,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 7,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 8,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 9,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 10,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 11,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 12,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 13,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 14,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 15,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 16,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 17,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 18,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 19,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 20,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 21,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 22,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 23,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 24,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 25,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 26,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 27,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 28,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 29,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 30,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 31,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 32,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 33,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 34,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 35,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 36,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 37,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 38,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 39,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 40,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 41,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 42,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 43,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 44,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 45,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 46,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 47,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 48,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 49,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 50,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 51,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 52,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 53,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 54,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 55,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 56,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 57,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 58,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 59,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 60,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 61,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    },
+    {
+      "block_index": 62,
+      "arms": [
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED"
+      ]
+    },
+    {
+      "block_index": 63,
+      "arms": [
+        "NORMAL_NECK_CONTROL_SHADOW",
+        "DNN_CANDIDATE_ENABLED",
+        "DNN_CANDIDATE_ENABLED",
+        "NORMAL_NECK_CONTROL_SHADOW"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "fixture_id": "MM1_cycle_298",
+  "cycle": 298,
+  "decision": "OUTLET_AVAILABLE",
+  "schema_version": "c3_hybrid_shadow_v1",
+  "anonymized": true,
+  "source": "frozen_prior_smoke_c3_hybrid_shadow_smoke_20260928_191835",
+  "purpose": "permanent_parity_repair_fixture"
+}

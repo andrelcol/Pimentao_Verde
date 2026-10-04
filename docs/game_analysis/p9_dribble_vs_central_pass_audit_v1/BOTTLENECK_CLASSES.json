@@ -1,0 +1,47 @@
+{
+  "document": "BOTTLENECK_CLASSES",
+  "cause_counts": {
+    "C_PASS_BELOW_PRIORITY_THRESHOLD": 31,
+    "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 27
+  },
+  "utility_counts": {
+    "CENTRAL_PROGRESSIVE_STRONG": 58
+  },
+  "validity_counts": {
+    "VALID_AT_GENERATION_AND_EXECUTION": 58
+  },
+  "outcome_counts": {
+    "DRIBBLE_RETAINED_AND_PROGRESSED": 30,
+    "DRIBBLE_OUTCOME_NOT_OBSERVABLE": 6,
+    "DRIBBLE_CREATED_LATER_PASS": 17,
+    "DRIBBLE_RETAINED_NO_PROGRESS": 5
+  },
+  "matches_by_cause": {
+    "C_PASS_BELOW_PRIORITY_THRESHOLD": [
+      "valid_acq_match_1",
+      "valid_acq_match_2",
+      "valid_acq_match_3"
+    ],
+    "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": [
+      "valid_acq_match_1",
+      "valid_acq_match_2",
+      "valid_acq_match_3"
+    ]
+  },
+  "dominance_single_cause": null,
+  "b_plus_c": 58,
+  "ranking_dominance": true,
+  "strong_central_n": 58,
+  "observable_episodes": 58,
+  "low_exposure": false,
+  "verdict": "P9_DRIBBLE_RANKING_BOTTLENECK",
+  "priority": [
+    "A_CHAIN_TOP_PASS_OVERRIDDEN",
+    "E_PASS_INVALIDATED_BEFORE_EXECUTION",
+    "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS",
+    "C_PASS_BELOW_PRIORITY_THRESHOLD",
+    "D_CENTRAL_PASS_LOW_UTILITY",
+    "F_MODULE_OR_LOG_MISMATCH",
+    "G_NOT_OBSERVABLE"
+  ]
+}

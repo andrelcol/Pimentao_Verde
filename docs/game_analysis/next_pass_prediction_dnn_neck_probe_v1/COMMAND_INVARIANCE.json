@@ -1,0 +1,11 @@
+{
+  "document": "COMMAND_INVARIANCE",
+  "result": "PASS",
+  "fixture_bit_identical": true,
+  "mechanism": [
+    "When LogNextPassDNNNeckMechanism=false: observer unregistered / no-op; zero probe events; zero model load from this feature.",
+    "When true: observer records setNeckAction types only; maybeLogAfterCommands reads effector turn_neck and computes private DNN FOV; never calls setNeckAction/doTurnNeck/doChangeView/setBody with DNN proposal.",
+    "FakeCommands fingerprint identical for flag false vs true in fixtures."
+  ],
+  "lib_hook": "PlayerAgent::setNeckActionObserver null-default; no behavior change when unset"
+}

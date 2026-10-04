@@ -1,0 +1,168 @@
+{
+  "experiment_name": "advanced_support_v222_worldmodel_shadow",
+  "written_before_first_match": true,
+  "timestamp": "20260927_133727",
+  "written_at_unix": 1790527047,
+  "schema_version": "v222_wm_shadow_v1",
+  "git_hash": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+  "git_status_porcelain_sha256": "7372661d1617d7976c4f901d8ca2af002247ceb1b8df456b5a8a7e54f4e6d23f",
+  "f15_params_sha256": "70cb58f6dd1682168d6c89d42e232c2a2b05b8d7c9dd5b840b4dc8d6b3b4b2da",
+  "v222_shadow_code_fingerprint_sha256": "01b7103210521f3cee3da5ee7a3952a16c3fcf7b37102364d8b887dfe530c45c",
+  "frozen_f15": {
+    "version": "v2_2_2_region_aware_pocket",
+    "radials": [
+      0.95,
+      0.8,
+      0.65
+    ],
+    "angles_deg": [
+      0.0,
+      15.0,
+      -15.0,
+      30.0,
+      -30.0
+    ],
+    "max_candidates": 15,
+    "reach_m": 8.0,
+    "centering": "runner",
+    "selection": "first_valid_in_generation_order",
+    "algorithm_retune_forbidden": true
+  },
+  "flags": {
+    "UseAdvancedOffensiveSupportV22": true,
+    "AdvancedSupportV22EnableReachablePocket": true,
+    "UseAdvancedOffensiveSupportV221PocketSearch": false,
+    "UseAdvancedOffensiveSupportV222RegionPocket": {
+      "control": false,
+      "experiment": true
+    },
+    "LogAdvancedSupportActuation": true,
+    "LogAdvancedSupportV222WorldModelShadow": true,
+    "defaults_in_versioned_json": {
+      "UseAdvancedOffensiveSupportV222RegionPocket": false,
+      "LogAdvancedSupportV222WorldModelShadow": false,
+      "LogAdvancedSupportActuation": false
+    }
+  },
+  "modes": {
+    "control_shadow": "V222=false, shadow dump only, no assignment apply",
+    "experiment_applied": "V222=true, real F15 apply + dump"
+  },
+  "treated_p9_definition": {
+    "mode": "experiment_applied",
+    "carrier_unum": 9,
+    "search_result": "selected",
+    "assignment_created": true,
+    "posterior_window_observable": true
+  },
+  "shadow_control_p9_definition": {
+    "mode": "control_shadow",
+    "carrier_unum": 9,
+    "shadow_would_select": true,
+    "p9_shadow_selectable": true,
+    "assignment_created": false,
+    "behavior_applied": false,
+    "posterior_window_observable": true
+  },
+  "stopping_rule": {
+    "type": "data_availability_only",
+    "min_treated_p9": 15,
+    "min_shadow_selectable_p9": 15,
+    "min_matches_per_group": 3,
+    "max_valid_blocks": 15,
+    "duration_s": 600,
+    "stop_on_first_of": [
+      "data_targets_met",
+      "max_blocks"
+    ],
+    "outcome_based_early_stop_forbidden": true
+  },
+  "match_config": {
+    "opponent": "HELIOS2025",
+    "duration_s": 600,
+    "side": "Rinobot=RIGHT (supported)",
+    "seeds": "post-hoc (rcssserver-19 cannot set random_seed)",
+    "blocks_not_causally_paired": true
+  },
+  "parity_gate": {
+    "generation_parity_required": 1.0,
+    "validation_parity_required": 1.0,
+    "selection_parity_required": 1.0,
+    "target_coord_tol_m": 0.0001,
+    "source": "perceived_worldmodel_dump_only",
+    "rcg_ground_truth_forbidden_for_parity": true
+  },
+  "matching": {
+    "method": "nearest_neighbor",
+    "replacement": false,
+    "sensitivity_with_replacement": true,
+    "caliper": 1.5,
+    "prefer_same_runner": true,
+    "prefer_same_slot": true,
+    "min_adequate_pairs": 10,
+    "variables_pre_treatment": [
+      "carrier_x",
+      "carrier_abs_y",
+      "runner_x",
+      "runner_abs_y",
+      "ball_x",
+      "ball_abs_y",
+      "runner_unum",
+      "slot_origin",
+      "selected_radial",
+      "selected_angle",
+      "nearest_opp_carrier",
+      "nearest_opp_target",
+      "opp_count_5",
+      "opp_count_8",
+      "opp_count_12",
+      "tm_count_5",
+      "tm_count_8",
+      "tm_count_12",
+      "offside_line",
+      "possession_age",
+      "existing_forward_options",
+      "existing_lateral_options",
+      "score_diff",
+      "game_time_bucket",
+      "carrier_posCount",
+      "runner_posCount"
+    ]
+  },
+  "outcomes_primary": [
+    "REAL_FORWARD_OPTION_CREATED",
+    "ANY_REAL_PASS_OPTION_CREATED",
+    "RUNNER_REACHED_USEFUL_REGION",
+    "OPTION_LIFETIME",
+    "POSSESSION_PROGRESSION",
+    "P9_ACTION_AFTER_OPTION"
+  ],
+  "evidence_labels": [
+    "BEHAVIORAL_SIGNAL_POSITIVE",
+    "BEHAVIORAL_SIGNAL_NEGATIVE",
+    "BEHAVIORAL_SIGNAL_MIXED",
+    "BEHAVIORAL_DATA_INSUFFICIENT"
+  ],
+  "bottlenecks": [
+    "TARGET_GEOMETRY",
+    "ARRIVAL",
+    "OPTION_PERSISTENCE",
+    "CARRIER_DECISION",
+    "CONTINUATION",
+    "POSSESSION_HORIZON",
+    "MIXED",
+    "DATA_INSUFFICIENT"
+  ],
+  "v222_flag_remains_default_false": true,
+  "historical_reports_immutable": true,
+  "retune_forbidden": true,
+  "paths": {
+    "tmp_batch": "/tmp/pv_debug/advanced_support_v222_worldmodel_shadow_20260927_133727",
+    "persist_archive": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_20260927_133727"
+  },
+  "limitations": [
+    "Blocks alternate control/experiment without shared seed \u2014 not causally paired.",
+    "geometric_pass_lane for outcomes != SimplePassChecker.",
+    "Shadow dumping adds logging I/O only; decision checksum compares structural neutrality flags, not bit-identical trajectories across unmatched seeds."
+  ]
+}

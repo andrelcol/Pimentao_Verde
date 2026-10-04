@@ -1,0 +1,80 @@
+{
+  "protocol_id": "k0_v212_limiting_diagnostic_repair_20260929",
+  "purpose": "Repair only the diagnostic semantics of limiting_opponent and aggregate certificate margin in K0 V2.1.2. Decisions, geometry, thresholds, and actuation remain frozen.",
+  "evidence_pack": {
+    "path": "/home/andrelcol/Desktop/k0_v212_actuation_design_evidence_20260929.tar.xz",
+    "sha256": "9d96c0223f7d1d931baf0bec95e2587ae1d6e730476758b04a526c133124020d"
+  },
+  "corpus": {
+    "events": 86,
+    "accepts": 84,
+    "rejects": 2,
+    "match_distribution": [30, 30, 26]
+  },
+  "corrected_definition": {
+    "signed_margin_i": "lower_d2_i - upper_threshold_d2_i",
+    "limiting_opponent": "argmin(signed_margin_i) among effectively evaluated opponents with finite lower_d2 and upper_threshold_d2",
+    "tie_break": "ascending unum",
+    "aggregate_fields_must_come_from_selected_opponent": [
+      "limiting_opponent_unum",
+      "limiting_lower_d2",
+      "limiting_lower_d2_hex",
+      "limiting_upper_threshold_d2",
+      "limiting_upper_threshold_d2_hex",
+      "certificate_margin_lower_d2_minus_upper_T2",
+      "certificate_margin_hex"
+    ],
+    "binary_values_only": "Do not recompute aggregate margin from rounded decimal text; use evaluation doubles and hex of those doubles."
+  },
+  "special_cases": {
+    "NO_VALID_OPPONENT": {
+      "limiting_opponent_unum": null,
+      "limiting_numeric_fields": null
+    },
+    "INVALID_SERVER_PARAMS": {
+      "limiting_opponent_unum": null,
+      "failure_separate_from_limiting": true
+    },
+    "INVALID_OPPONENT_STATE": {
+      "limiting_opponent_unum": null,
+      "failure_opponent_unum": "set when known; never labeled limiting"
+    },
+    "NUMERIC_CERTIFICATION_FAILED": {
+      "limiting_opponent_unum": null,
+      "failure_opponent_unum": "set when known",
+      "aggregate_margin": null
+    }
+  },
+  "invariants": {
+    "decision_unchanged_on_corpus": "86/86",
+    "v212_eligible_unchanged": true,
+    "reject_unchanged": true,
+    "certificate_decision_unchanged": true,
+    "geometry_unchanged": true,
+    "positional_uncertainty_unchanged": true,
+    "rounding_unchanged": true,
+    "server_params_unchanged": true,
+    "hook_order_unchanged": true,
+    "flags_unchanged": true,
+    "body_command_unchanged": true,
+    "no_matches": true,
+    "no_actuation": true,
+    "regression_stop_code": "K0_V2_1_2_DIAGNOSTIC_REPAIR_DECISION_REGRESSION"
+  },
+  "schema": {
+    "new": "k0_v212_shadow_v2",
+    "legacy_readable": "k0_v212_shadow_v1",
+    "legacy_limiting_note": "V1 limiting fields on accepts are not semantically trustworthy"
+  },
+  "prohibitions": [
+    "no matches",
+    "no Body_KickOneStep actuation",
+    "no apply flags",
+    "no new thresholds",
+    "no retune",
+    "no PRE_EXPERIMENT/RCT",
+    "no commit",
+    "no raw archive mutation",
+    "no canonical log deletion"
+  ]
+}

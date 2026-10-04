@@ -1,0 +1,56 @@
+{
+  "document": "SHAPE_AND_RECEIVER_ANALYSIS",
+  "by_shape_cause": {
+    "DEEP_BLOCK": {
+      "C_PASS_BELOW_PRIORITY_THRESHOLD": 4,
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 1
+    },
+    "UNCLASSIFIED": {
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 17,
+      "C_PASS_BELOW_PRIORITY_THRESHOLD": 23
+    },
+    "MID_BLOCK": {
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 9,
+      "C_PASS_BELOW_PRIORITY_THRESHOLD": 4
+    }
+  },
+  "by_receiver_cause": {
+    "11": {
+      "C_PASS_BELOW_PRIORITY_THRESHOLD": 10,
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 7
+    },
+    "10": {
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 8,
+      "C_PASS_BELOW_PRIORITY_THRESHOLD": 5
+    },
+    "other": {
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 12,
+      "C_PASS_BELOW_PRIORITY_THRESHOLD": 16
+    }
+  },
+  "by_route_cause": {
+    "LEAD_PASS": {
+      "C_PASS_BELOW_PRIORITY_THRESHOLD": 31,
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 24
+    },
+    "THROUGH_PASS": {
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 2
+    },
+    "DIRECT_PASS": {
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 1
+    }
+  },
+  "by_corridor_cause": {
+    "HALF_SPACE": {
+      "C_PASS_BELOW_PRIORITY_THRESHOLD": 26,
+      "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": 27
+    },
+    "CENTER": {
+      "C_PASS_BELOW_PRIORITY_THRESHOLD": 5
+    }
+  },
+  "notes": [
+    "UNCLASSIFIED remains a valid category; no retrospective reclassification.",
+    "No classifier retuning performed."
+  ]
+}

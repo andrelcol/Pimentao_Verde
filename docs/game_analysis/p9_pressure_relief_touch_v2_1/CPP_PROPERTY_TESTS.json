@@ -1,0 +1,8 @@
+{
+  "document": "CPP_PROPERTY_TESTS",
+  "seed": 21,
+  "note": "Synthetic coverage in k0_v21_fixtures_main + offline property tests reused; C++ fixtures FIXTURES_OK",
+  "cpp_fixtures_ok": true,
+  "interval_path_validated": true,
+  "pass": true
+}

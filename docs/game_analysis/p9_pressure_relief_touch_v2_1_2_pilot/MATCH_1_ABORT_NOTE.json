@@ -1,0 +1,6 @@
+{
+  "document": "MATCH_1_ABORT_NOTE",
+  "reason": "wall_timeout_750s_insufficient_for_sim_speed",
+  "action": "archived_incomplete_rcg_rcl; enrollments remain consumed as invalid/missing; resume from match 2 with timeout 1800s",
+  "n_enrollments_match_1": 5
+}

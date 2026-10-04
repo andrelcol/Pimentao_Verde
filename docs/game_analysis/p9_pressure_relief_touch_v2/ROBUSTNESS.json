@@ -1,0 +1,8 @@
+{
+  "n_trials": 435,
+  "flips_accept_to_reject": 7,
+  "flips_reject_to_accept": 0,
+  "reject_to_accept_rate": 0.0,
+  "bar_max_reject_to_accept": 0.05,
+  "pass": true
+}

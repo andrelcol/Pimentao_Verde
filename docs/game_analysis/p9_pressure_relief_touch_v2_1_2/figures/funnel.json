@@ -1,0 +1,26 @@
+{
+  "funnel": [
+    [
+      "NO_SUPPORT",
+      47
+    ],
+    [
+      "structural",
+      41
+    ],
+    [
+      "V1",
+      29
+    ],
+    [
+      "V2_1_2",
+      23
+    ]
+  ],
+  "vs_v211": {
+    "v211_eligible": 23,
+    "v212_eligible": 23,
+    "delta": 0,
+    "note": "Geometry identical; only empty-set aggregation changed. Historical 29 had >=11 valid so funnel expected equal."
+  }
+}

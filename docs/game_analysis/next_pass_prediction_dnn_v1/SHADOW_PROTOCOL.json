@@ -1,0 +1,25 @@
+{
+  "document": "SHADOW_PROTOCOL",
+  "schema": "next_pass_prediction_dnn_shadow_v1",
+  "flag": "LogNextPassPredictionDNNShadow",
+  "flag_default": false,
+  "runtime_env": "PV_LOG_NEXT_PASS_PREDICTION_DNN_SHADOW",
+  "UsePredictionDNN_must_remain": false,
+  "isolation": {
+    "private_DeepNueralNetwork_instance": true,
+    "does_not_call_setNeckAction": true,
+    "does_not_call_addTarget": true,
+    "does_not_modify_body_view_comm": true,
+    "does_not_write_Chain": true,
+    "hook_point": "SamplePlayer::actionImpl after role/comm decisions"
+  },
+  "model_path_default": "data/deep/pass_prediction_yushan_w_fw.txt",
+  "model_sha256": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2",
+  "dedup": {
+    "max_one_eval_per_carrier_per_5_cycles": true,
+    "key": "match|possession|carrier|evaluation_cycle"
+  },
+  "label_window_cycles": 10,
+  "label_rule": "first_team_pass_kick_then_first_exclusive_teammate_control_or_none",
+  "not_chain_candidate_label": true
+}

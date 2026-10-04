@@ -1,0 +1,436 @@
+{
+  "canonical_event": {
+    "run_id": "k0_touch_actuation_sanity_20260928_233848",
+    "match_id": "match_1_match_20260929_000024_Rinobot-Team_vs_unknown_right",
+    "block": "match_block_8",
+    "side": "RIGHT",
+    "unum": 9,
+    "cycle_plan": 1218,
+    "cycle_command": 1218,
+    "possession_episode_id": "k0poss-live-1218",
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "candidate_id": "dir-90_r5.0_k0",
+    "relief_class": "LATERAL_ESCAPE",
+    "play_mode": "play_on",
+    "player_type_id_rcg": {
+      "pos": [
+        49.7593,
+        -23.359
+      ],
+      "vel": [
+        -0.1249,
+        0.24
+      ],
+      "body_team": -81.488,
+      "body_raw": 98.512,
+      "flags": "0x1",
+      "type": 14
+    },
+    "direction_normalized_deg": -90.0,
+    "direction_global_team_deg": -90.0,
+    "target": [
+      49.20940201569766,
+      -23.849869720247302
+    ],
+    "target_hex": [
+      "hex:40489acdaf6c91a8",
+      "hex:c037d9910fde52a5"
+    ],
+    "first_speed": 0.7015730938355593,
+    "first_speed_hex": "hex:3fe673496ab8df5e",
+    "force_mode": false
+  },
+  "temporal_association": {
+    "rule": "Agent decision cycle C logs K0_APPLIED; RCL 'Recv ... (kick)' appears at cycle C; RCG (show C) is pre-command state; (show C+1) is first affected frame. Analyzer compared plan vs WM at C+1 (outcome type k0_touch_outcome_t1).",
+    "divergent": {
+      "plan_cycle": 1218,
+      "rcl_kick_cycle": 1218,
+      "rcg_pre": 1218,
+      "rcg_first_affected": 1219,
+      "wm_vs_rcg_t1_align_m": 0.01681358843514512,
+      "analyzer_frame_correct": true,
+      "playmode_transition": false,
+      "synch_issue_observed": false
+    },
+    "all_touches_align_ok": true,
+    "analyzer_errata": "NONE \u2014 V1 analyzer compared the correct t+1 frame; do not reclassify V1 as approved."
+  },
+  "coordinate_audit": {
+    "candidate_id": "dir-90_r5.0_k0",
+    "meaning": "dir-90 = unit angle -90 deg in TEAM frame (lateral toward -y when attack +x)",
+    "side": "RIGHT",
+    "plan_target_team": [
+      49.20940201569766,
+      -23.849869720247302
+    ],
+    "rcg_ball_t_team": {
+      "pos": [
+        49.2659,
+        -23.1381
+      ],
+      "vel": [
+        -0.3817,
+        1.561
+      ],
+      "raw": {
+        "x": -49.2659,
+        "y": 23.1381,
+        "vx": 0.3817,
+        "vy": -1.561
+      }
+    },
+    "rcg_ball_tp1_team": {
+      "pos": [
+        48.4518,
+        -24.3065
+      ],
+      "vel": [
+        -0.7653,
+        -1.0984
+      ],
+      "raw": {
+        "x": -48.4518,
+        "y": 24.3065,
+        "vx": 0.7653,
+        "vy": 1.0984
+      }
+    },
+    "y_axis_sign_check": "team y = - raw y for right side; consistent across approved dir-90 events",
+    "degrees_not_radians": true,
+    "other_dir90_events": [
+      {
+        "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+        "candidate_id": "dir-90_r5.0_k0",
+        "physics_fail": false,
+        "plan_rcg_mag": 0.046612492579985586,
+        "opp_tackle": false
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+        "candidate_id": "dir-90_r3.5_k0",
+        "physics_fail": false,
+        "plan_rcg_mag": 0.04010997374375548,
+        "opp_tackle": false
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+        "candidate_id": "dir-90_r2.0_k0",
+        "physics_fail": false,
+        "plan_rcg_mag": 0.06848296274774329,
+        "opp_tackle": false
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+        "candidate_id": "dir-90_r2.0_k0",
+        "physics_fail": false,
+        "plan_rcg_mag": 0.03598765982959893,
+        "opp_tackle": false
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+        "candidate_id": "dir90_r2.0_k0",
+        "physics_fail": false,
+        "plan_rcg_mag": 0.060297537418504986,
+        "opp_tackle": false
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+        "candidate_id": "dir-90_r2.0_k0",
+        "physics_fail": false,
+        "plan_rcg_mag": 0.05739688423087801,
+        "opp_tackle": false
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+        "candidate_id": "dir90_r5.0_k0",
+        "physics_fail": false,
+        "plan_rcg_mag": 0.07276123090516205,
+        "opp_tackle": false
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+        "candidate_id": "dir-90_r5.0_k0",
+        "physics_fail": true,
+        "plan_rcg_mag": 0.8845744889924142,
+        "opp_tackle": true
+      }
+    ],
+    "exclusive_to_divergent": "Same-cycle opponent tackle with opp inside tackle_dist=2.0; also unique among fails. Other dir-90 applies passed physics."
+  },
+  "divergent_timeline": {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "cycles": {
+      "t-1": {
+        "rcg_cycle": 1217,
+        "ball_team": {
+          "pos": [
+            49.672,
+            -24.7987
+          ],
+          "vel": [
+            -0.3992,
+            1.7331
+          ],
+          "raw": {
+            "x": -49.672,
+            "y": 24.7987,
+            "vx": 0.3992,
+            "vy": -1.7331
+          }
+        },
+        "p9_team": {
+          "pos": [
+            50.018,
+            -23.8562
+          ],
+          "vel": [
+            -0.1323,
+            0.1798
+          ],
+          "body_team": -81.488,
+          "body_raw": 98.512,
+          "flags": "0x1",
+          "type": 14
+        },
+        "playmode_assumed": "play_on"
+      },
+      "t": {
+        "rcg_cycle": 1218,
+        "ball_team": {
+          "pos": [
+            49.2659,
+            -23.1381
+          ],
+          "vel": [
+            -0.3817,
+            1.561
+          ],
+          "raw": {
+            "x": -49.2659,
+            "y": 23.1381,
+            "vx": 0.3817,
+            "vy": -1.561
+          }
+        },
+        "p9_team": {
+          "pos": [
+            49.7593,
+            -23.359
+          ],
+          "vel": [
+            -0.1249,
+            0.24
+          ],
+          "body_team": -81.488,
+          "body_raw": 98.512,
+          "flags": "0x1",
+          "type": 14
+        },
+        "playmode_assumed": "play_on"
+      },
+      "t+1": {
+        "rcg_cycle": 1219,
+        "ball_team": {
+          "pos": [
+            48.4518,
+            -24.3065
+          ],
+          "vel": [
+            -0.7653,
+            -1.0984
+          ],
+          "raw": {
+            "x": -48.4518,
+            "y": 24.3065,
+            "vx": 0.7653,
+            "vy": 1.0984
+          }
+        },
+        "p9_team": {
+          "pos": [
+            49.6344,
+            -23.1221
+          ],
+          "vel": [
+            -0.0603,
+            0.1143
+          ],
+          "body_team": -81.488,
+          "body_raw": 98.512,
+          "flags": "0x3",
+          "type": 14
+        },
+        "playmode_assumed": "play_on"
+      },
+      "t+2": {
+        "rcg_cycle": 1220,
+        "ball_team": {
+          "pos": [
+            47.6729,
+            -25.3917
+          ],
+          "vel": [
+            -0.7322,
+            -1.0201
+          ],
+          "raw": {
+            "x": -47.6729,
+            "y": 25.3917,
+            "vx": 0.7322,
+            "vy": 1.0201
+          }
+        },
+        "p9_team": {
+          "pos": [
+            49.5946,
+            -23.1181
+          ],
+          "vel": [
+            0.0033,
+            -0.0059
+          ],
+          "body_team": -168.214,
+          "body_raw": 11.786,
+          "flags": "0x801",
+          "type": 14
+        },
+        "playmode_assumed": "play_on"
+      },
+      "t+3": {
+        "rcg_cycle": 1221,
+        "ball_team": {
+          "pos": [
+            46.9344,
+            -26.4198
+          ],
+          "vel": [
+            -0.6941,
+            -0.9664
+          ],
+          "raw": {
+            "x": -46.9344,
+            "y": 26.4198,
+            "vx": 0.6941,
+            "vy": 0.9664
+          }
+        },
+        "p9_team": {
+          "pos": [
+            49.1078,
+            -23.2344
+          ],
+          "vel": [
+            -0.2349,
+            -0.0561
+          ],
+          "body_team": -168.214,
+          "body_raw": 11.786,
+          "flags": "0x1",
+          "type": 14
+        },
+        "playmode_assumed": "play_on"
+      }
+    }
+  },
+  "all_timelines_compact": {
+    "k0touch-k0poss-live-521-521-dir-90_r5.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-858-875-dir-90_r3.5_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-904-904-dir-90_r2.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-698-698-dir-90_r2.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-976-976-dir-60_r5.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-992-992-dir90_r2.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-383-387-dir-90_r2.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-901-901-dir-30_r5.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    },
+    "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0": {
+      "cycles": [
+        "t-1",
+        "t",
+        "t+1",
+        "t+2",
+        "t+3"
+      ]
+    }
+  }
+}

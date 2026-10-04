@@ -1,0 +1,141 @@
+{
+  "document": "ACTUATION_PROTOCOL",
+  "schema_version": "next_pass_dnn_neck_actuation_sanity_v1",
+  "frozen_before_implementation": true,
+  "immutable_after_first_match": true,
+  "created_utc": "2026-10-04T04:15:00Z",
+  "prior_verdict": "DNN_NECK_COUNTERFACTUAL_MECHANISM_SUPPORTED",
+  "prior_probe_protocol_sha256": "68951eaf17b568ac2fbaafa784f9efcba14fda585aeaadfc87f5453cd3511697",
+  "model": {
+    "path": "src/data/deep/pass_prediction_yushan_w_fw.txt",
+    "sha256": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2"
+  },
+  "source_hashes_pre_impl": {
+    "next_pass_predictor.cpp": "a083aa486f8c42fe4e943bf550ae8754b0498c13cbc90d1559e96ff989c6de22",
+    "next_pass_predictor.h": "a0adf1485ca262565c5ecab35a1d43fc37a406c83ed2ac6f3801eef1e54fd6f4",
+    "neck_decision.cpp": "af3a15e6cdb0f9af1693ffc82fb6d197ff42a34fe8dcf154505224b036a494e9",
+    "neck_decision.h": "13348c9d297788f0bba54faa1d19e8d7716de90657e6feccb579991f9bfcb52c"
+  },
+  "integration_point": "NeckDecisionWithBall::advancedWithBall only (intercept/dribbling). Reuses NextPassPredictor::nextReceiverCandidates / predict_pass mapping; inserts ObserveTargetEval via addTarget; normal neckEvaluator+execute selects. UsePredictionDNN remains false.",
+  "flags": {
+    "UsePredictionDNN": false,
+    "UseNextPassDNNNeckActuationSanity_default": false,
+    "LogNextPassDNNNeckActuation_default": false,
+    "LogNextPassPredictionDNNShadow_must_remain_false": true,
+    "LogNextPassDNNNeckMechanism_must_remain_false": true,
+    "all_K0_false": true
+  },
+  "possession_unit": {
+    "runtime_key": "carrier_unum|streak_start_cycle",
+    "streak": "contiguous cycles with kickable or selfStep<=3; gap>8 starts new streak",
+    "one_offer_per_possession": true,
+    "latch_on_first_eligible_regardless_of_selection": true
+  },
+  "eligibility_runtime": [
+    "advancedWithBall path (with-ball neck decision)",
+    "identifiable possession streak",
+    "Top-1 class in 1..11",
+    "teammate valid non-ghost",
+    "target outside control planned FOV",
+    "STALE_POS_COUNT_GE_2",
+    "neck turn geometrically feasible",
+    "ball preserved in DNN counterfactual FOV",
+    "no critical-object loss vs control FOV",
+    "normal path can addTarget"
+  ],
+  "forbidden_runtime_inputs": [
+    "future_real_receiver",
+    "pass_outcome",
+    "posthoc_DNN_ONLY_COVERS_RECEIVER",
+    "score",
+    "RCG_only_fields"
+  ],
+  "semantics": {
+    "ELIGIBLE": "passed runtime gates",
+    "OFFERED": "candidate inserted into normal selector",
+    "SELECTED": "neckEvaluator chose a neck covering DNN target preferentially vs control",
+    "APPLIED": "final setNeckAction differs from control and aligns with DNN target gaze",
+    "NO_OP_SAME_TARGET": "control already same command/FOV",
+    "OFFERED_NOT_SELECTED": "other candidate won",
+    "BLOCKED": "failed gate before offer",
+    "REPEATED": "must be zero"
+  },
+  "control_counterfactual": {
+    "method": "pure evaluate on pre-DNN M_target copy; no setNeckAction; no effector mutation",
+    "unsafe_verdict": "DNN_NECK_CONTROL_COUNTERFACTUAL_UNSAFE"
+  },
+  "freshness": {"rule": "STALE_POS_COUNT_GE_2", "frozen": true},
+  "post_action_window": {"t_plus_min": 1, "t_plus_max": 3},
+  "tolerances": {
+    "fov_edge_eps_deg": 0.5,
+    "observation_age_improve_or_seen_rate_min": 0.90,
+    "planned_vs_sent_parity": 1.0
+  },
+  "safety_gates": [
+    "ball_preserved",
+    "critical_object_preserved",
+    "no_body_mutation_same_cycle",
+    "no_view_width_mutation",
+    "no_SoccerIntention_from_this_feature",
+    "no_repeat_per_possession"
+  ],
+  "smoke": {
+    "A": {"actuation": false, "log": false},
+    "B": {"actuation": false, "log": true},
+    "C": {"actuation": true, "log": true, "max_applied": 5}
+  },
+  "ports": {"match_1": 49200, "match_2": 49220, "match_3": 49240},
+  "lifecycle": {
+    "server_bin": "tools/rcssserver-19-audited/bin/rcssserver",
+    "server_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+    "half_time": 300,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "coach_w_referee": true,
+    "safe_kickoff_two_start": true,
+    "require_time_over": true,
+    "force_play_on_count_must_be_zero": true
+  },
+  "disk_policy": {
+    "required_gib": "max(8, p90_match_size_gib * remaining_matches * 2 * 1.5)",
+    "p90_match_size_gib_prior": 0.12,
+    "cleanup_only_inactive_tmp_with_intact_canonical": true
+  },
+  "stopping_rule": {
+    "max_complete_matches": 3,
+    "stop_on": ["FIXTURES_FAIL", "SMOKE_MECHANICAL_FAILED", "CONTROL_UNSAFE", "INSUFFICIENT_DISK", "SEMANTICS_CONFLICT"]
+  },
+  "gates_for_DNN_NECK_ACTUATION_SANITY_VALIDATED": [
+    "protocol_hash_preserved",
+    "fixtures_invariance_pass",
+    "smoke_pass",
+    "3_valid_matches",
+    "offered>=20",
+    "applied>=10",
+    "applied_in_>=2_matches",
+    "p9_applied>=3_or_explicit_miss",
+    "planned_vs_sent_100",
+    "target_in_fov_100_observable",
+    "seen_or_age_improved_>=90",
+    "ball_ok_100",
+    "zero_critical_loss_attributable",
+    "body_intact_100",
+    "view_intact_100",
+    "zero_intention",
+    "zero_repeats",
+    "next_cycle_normal_100",
+    "no_retune"
+  ],
+  "alternate_verdicts": [
+    "DNN_NECK_ACTUATION_SEMANTICS_CONFLICT",
+    "DNN_NECK_CONTROL_COUNTERFACTUAL_UNSAFE",
+    "DNN_NECK_ACTUATION_MECHANICAL_FAILED",
+    "DNN_NECK_ACTUATION_LOW_EXPOSURE",
+    "DNN_NECK_CANDIDATE_NOT_COMPETITIVE",
+    "INSUFFICIENT_DISK_CAPACITY"
+  ],
+  "no_tactical_claims": true,
+  "no_rct": true,
+  "pilot_draft_only_if_gate_passes": true
+}

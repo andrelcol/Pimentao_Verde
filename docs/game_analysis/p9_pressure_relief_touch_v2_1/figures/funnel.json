@@ -1,0 +1,20 @@
+{
+  "funnel_counts": [
+    [
+      "NO_SUPPORT",
+      47
+    ],
+    [
+      "structural",
+      41
+    ],
+    [
+      "V1_eligible",
+      29
+    ],
+    [
+      "V2_1_eligible",
+      29
+    ]
+  ]
+}

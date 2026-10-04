@@ -1,0 +1,22 @@
+{
+  "n_events": 153,
+  "generation_parity": 1.0,
+  "validation_parity": 1.0,
+  "selection_parity": 1.0,
+  "target_parity": 1.0,
+  "overall_parity": 1.0,
+  "pass": true,
+  "by_mode": {
+    "control_shadow": {
+      "n": 103,
+      "ok": 103
+    },
+    "experiment_applied": {
+      "n": 50,
+      "ok": 50
+    }
+  },
+  "selected_count": 105,
+  "no_valid_count": 48,
+  "p9_selectable_count": 85
+}

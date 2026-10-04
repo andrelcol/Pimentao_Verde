@@ -1,0 +1,12 @@
+{
+  "note": "Explanatory only; physical gate remains authoritative",
+  "among_v1_eligible": 29,
+  "counts_reject": {
+    "physical_A": 0,
+    "disk_B_tackle_dist": 0,
+    "disk_C_plus_0.25": 0
+  },
+  "physical_reject_disk_accept": 0,
+  "disk_reject_physical_accept": 0,
+  "interpretation": "Disk B false positives = disk_reject_physical_accept; disk B false negatives = physical_reject_disk_accept (orientation/width cases)."
+}

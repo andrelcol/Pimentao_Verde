@@ -56,6 +56,8 @@
 #include <cmath>
 #include "../debugs.h"
 #include "../setting.h"
+#include "simple_pass_checker_diagnostic.h"
+#include "predict_state.h"
 
 // #define CREATE_SEVERAL_CANDIDATES_ON_SAME_POINT
 
@@ -1227,6 +1229,7 @@ void StrictCheckPassGenerator::createPassCommon(const WorldModel & wm,
         max_pass_number = 3;
     int pass_number = 0;
     bool safe_with_pos_count = true;
+    const char * safe_with_noise_reason = "";
     int danger = 0;
     for (int step = min_step; step <= max_step; ++step) {
         ++M_total_count;
@@ -1245,11 +1248,13 @@ void StrictCheckPassGenerator::createPassCommon(const WorldModel & wm,
         #endif
         danger = 0;
         safe_with_pos_count = true;
+        safe_with_noise_reason = "";
         if (receiver.player_->posCount() > 5){
             #ifdef DEBUG_PASS
             dlog.addText(M_pass_logger, "|  pass is danger for receiver pos count > 5");
             #endif
             danger += ((receiver.player_->posCount() - 5)/5 + 1);
+            safe_with_noise_reason = "receiver_uncertain";
         }
 
         if (first_ball_speed < min_first_ball_speed) {
@@ -1347,7 +1352,8 @@ void StrictCheckPassGenerator::createPassCommon(const WorldModel & wm,
 
         int o_step = predictOpponentsReachStep(wm, M_first_point,
                                                first_ball_speed, ball_move_angle, receive_point,
-                                               step + 1/*(kick_count - 1) + 5*/, &opponent, opp_dif_cycle,safe_with_pos_count);
+                                               step + 1/*(kick_count - 1) + 5*/, &opponent, opp_dif_cycle,safe_with_pos_count,
+                                               &safe_with_noise_reason);
 
         bool failed = false;
         if (M_pass_type == 'T') {
@@ -1400,8 +1406,40 @@ void StrictCheckPassGenerator::createPassCommon(const WorldModel & wm,
             break;
         }
 
+        if ( ! safe_with_pos_count && safe_with_noise_reason[0] == '\0' )
+        {
+            if ( o_step < step )
+            {
+                safe_with_noise_reason = "opponent_reaches_before_receiver";
+            }
+            else if ( o_step == step )
+            {
+                safe_with_noise_reason = "opponent_same_cycle";
+            }
+            else if ( opponent && opponent->posCount() > 5 )
+            {
+                safe_with_noise_reason = "opponent_uncertain";
+            }
+            else if ( receiver.player_->posCount() > 5 )
+            {
+                safe_with_noise_reason = "receiver_uncertain";
+            }
+            else if ( first_ball_speed < 1.8 || ball_move_dist > 30.0 )
+            {
+                safe_with_noise_reason = "speed_or_distance_limit";
+            }
+            else
+            {
+                safe_with_noise_reason = "unknown_safe_with_noise_false";
+            }
+        }
+
         if(high_dist){
             danger++;
+            if ( safe_with_noise_reason[0] == '\0' )
+            {
+                safe_with_noise_reason = "speed_or_distance_limit";
+            }
             #ifdef DEBUG_PASS
             dlog.addText(M_pass_logger, "|  pass is danger for high dist");
             #endif
@@ -1412,7 +1450,24 @@ void StrictCheckPassGenerator::createPassCommon(const WorldModel & wm,
                     new Pass(M_passer->unum(), receiver.player_->unum(),
                              receive_point, first_ball_speed, step + kick_count,
                              kick_count, FieldAnalyzer::to_be_final_action(wm),
-                             description,safe_with_pos_count,tm_dif_cycle,opp_dif_cycle,danger));
+                             description,safe_with_pos_count,tm_dif_cycle,opp_dif_cycle,danger,
+                             safe_with_noise_reason));
+        pass->M_generator_ball_move_step = step;
+        pass->M_generator_receiver_step = receiver_step;
+        pass->M_generator_opponent_step = o_step;
+        pass->M_generator_kick_count = kick_count;
+        pass->M_generator_o_step = o_step;
+        pass->M_generator_self_step = wm.interceptTable().selfStep();
+        pass->M_generator_tm_step = pass->M_tm_min_dif_cycle;
+        pass->M_generator_opp_step = wm.interceptTable().opponentStep();
+        pass->M_generator_opp_minus_receiver_step = o_step - receiver_step;
+        pass->M_generator_opp_minus_ball_step = o_step - step;
+        pass->M_generator_opp_minus_kick_count = o_step - kick_count;
+        pass->M_generator_blocking_opponent_unum = opponent ? opponent->unum() : 0;
+        pass->M_generator_blocking_opponent_pos
+            = ( opponent ? opponent->pos() : Vector2D::INVALIDATED );
+        pass->M_generator_receiver_pos = receiver.pos_;
+        pass->M_generator_ball_pos = M_first_point;
         pass->setIndex(M_total_count);
 
         switch (M_pass_type) {
@@ -1701,7 +1756,8 @@ int StrictCheckPassGenerator::predictReceiverReachStep(
 int StrictCheckPassGenerator::predictOpponentsReachStep(const WorldModel & wm,
                                                         const Vector2D & first_ball_pos, const double & first_ball_speed,
                                                         const AngleDeg & ball_move_angle, const Vector2D & receive_point,
-                                                        const int max_cycle, const AbstractPlayerObject ** opponent,int & opp_dif_cycle,bool & safe_with_pos_count) {
+                                                        const int max_cycle, const AbstractPlayerObject ** opponent,int & opp_dif_cycle,bool & safe_with_pos_count,
+                                                        const char ** safe_with_noise_reason) {
     const Vector2D first_ball_vel = Vector2D::polar2vector(first_ball_speed,
                                                            ball_move_angle);
 
@@ -1716,7 +1772,8 @@ int StrictCheckPassGenerator::predictOpponentsReachStep(const WorldModel & wm,
          o != M_opponents.end(); ++o) {
         int step = predictOpponentReachStep(wm, *o, first_ball_pos,
                                             first_ball_vel, ball_move_angle, receive_point,
-                                            std::min(max_cycle, min_step),opp_dif_cycle,safe_with_pos_count);
+                                            std::min(max_cycle, min_step),opp_dif_cycle,safe_with_pos_count,
+                                            safe_with_noise_reason);
         if (step < min_step
                 || (step == min_step && o->bonus_distance_ > bonus_dist)) {
             bonus_dist = o->bonus_distance_;
@@ -1747,7 +1804,8 @@ int StrictCheckPassGenerator::predictOpponentReachStep(const WorldModel & wm,
                                                        const Opponent & opponent, const Vector2D & first_ball_pos,
                                                        const Vector2D & first_ball_vel, const AngleDeg & ball_move_angle,
                                                        const Vector2D & receive_point, const int max_cycle,
-                                                       int & opp_dif_cycle,bool & safe_with_pos_count) {
+                                                       int & opp_dif_cycle,bool & safe_with_pos_count,
+                                                       const char ** safe_with_noise_reason) {
     int our_score = ( wm.ourSide() == LEFT
                       ? wm.gameMode().scoreLeft()
                       : wm.gameMode().scoreRight() );
@@ -1793,7 +1851,10 @@ int StrictCheckPassGenerator::predictOpponentReachStep(const WorldModel & wm,
 
     double dist_opp_pass = Line2D(first_ball_pos, receive_point).dist(opp_pos);
     if(dist_opp_pass < opponent.player_->playerTypePtr()->kickableArea() / 2)
+    {
         safe_with_pos_count = false;
+        if ( safe_with_noise_reason ) *safe_with_noise_reason = "opponent_close_to_path";
+    }
     for (int cycle = std::max(1, min_cycle); cycle <= max_cycle; ++cycle) {
         const Vector2D ball_pos = inertia_n_step_point(first_ball_pos,
                                                        first_ball_vel, cycle, SP.ballDecay());
@@ -1989,7 +2050,10 @@ int StrictCheckPassGenerator::predictOpponentReachStep(const WorldModel & wm,
                               "|      cant reach in bs:%d(%.2f,%.2f) with out noise c_step=%d, t_step=%d, d_step=%d, n_step=%d, bce=%d, pce=%d, scs=%d, odc:%d, pc:%d, bc:%d",cycle,ball_pos.x,ball_pos.y,c_step,turn_step,dash_step,n_step,body_count_effect,pos_count_effect,view_step,opp_dif_cycle,pos_count,body_count );
                 #endif
                 if(wm.self().isKickable() && !(M_pass_type == 'T' && receive_point.x > wm.offsideLineX() + 5))
+                {
                     safe_with_pos_count = false;
+                    if ( safe_with_noise_reason ) *safe_with_noise_reason = "opponent_reaches_before_receiver";
+                }
             }
         }
 
@@ -2059,6 +2123,507 @@ std::vector<SimplePredictPlayer> StrictCheckPassGenerator::OppPredictGenerator(c
         ret.push_back(tmp);
     }
     return ret;
+}
+
+/*-------------------------------------------------------------------*/
+namespace {
+
+double
+estimateBallSpeedForPass( const double distance )
+{
+    double d = 0.0;
+    double v = 1.3;
+    while ( d < distance )
+    {
+        v /= ServerParam::i().ballDecay();
+        d += v;
+    }
+    return v;
+}
+
+const char *
+mapStrictRejectReason( const char * internal )
+{
+    if ( ! internal || internal[0] == '\0' )
+    {
+        return "unknown";
+    }
+    if ( std::strcmp( internal, "ball_speed_below_min" ) == 0 )
+    {
+        return "ball_speed_too_low";
+    }
+    if ( std::strcmp( internal, "ball_speed_above_max" ) == 0 )
+    {
+        return "ball_speed_too_high";
+    }
+    if ( std::strcmp( internal, "receive_speed_below_min" ) == 0 )
+    {
+        return "ball_speed_too_low";
+    }
+    if ( std::strcmp( internal, "receive_speed_above_max" ) == 0 )
+    {
+        return "ball_speed_too_high";
+    }
+    if ( std::strcmp( internal, "opponent_reaches_first" ) == 0 )
+    {
+        return "opponent_intercepts_before_receiver";
+    }
+    if ( std::strcmp( internal, "opponent_same_cycle" ) == 0 )
+    {
+        return "opponent_same_cycle";
+    }
+    if ( std::strcmp( internal, "kick_count_opp_near" ) == 0 )
+    {
+        return "opponent_same_cycle";
+    }
+    if ( std::strcmp( internal, "receiver_not_candidate" ) == 0 )
+    {
+        return "receiver_cannot_reach";
+    }
+    if ( std::strcmp( internal, "other_receiver_closer" ) == 0 )
+    {
+        return "path_blocked";
+    }
+    if ( std::strcmp( internal, "ball_move_dist_out_of_range" ) == 0 )
+    {
+        return "unknown";
+    }
+    if ( std::strcmp( internal, "out_of_bounds" ) == 0 )
+    {
+        return "invalid_field";
+    }
+    if ( std::strcmp( internal, "no_feasible_step" ) == 0 )
+    {
+        return "receiver_cannot_reach";
+    }
+    return internal;
+}
+
+} // namespace
+
+int
+StrictCheckPassGenerator::predictReceiverReachStepAtPos( const Receiver & receiver,
+                                                          const Vector2D & receiver_base_pos,
+                                                          const Vector2D & pos,
+                                                          const WorldModel & wm,
+                                                          const bool use_penalty ) const
+{
+    const PlayerType * ptype = receiver.player_->playerTypePtr();
+    const double target_dist = receiver_base_pos.dist( pos );
+
+    int n_turn_original = FieldAnalyzer::predict_player_turn_cycle(
+        ptype,
+        receiver.player_->body(),
+        receiver.speed_,
+        target_dist,
+        ( pos - receiver_base_pos ).th(),
+        ptype->kickableArea(),
+        false );
+    int body_count_effect = bound( 0, receiver.player_->bodyCount(), 2 );
+
+    if ( M_pass_type == 'T' )
+    {
+        if ( receiver.player_->pos().x > wm.offsideLineX() - 5 )
+        {
+            body_count_effect = std::min( 1, body_count_effect );
+        }
+    }
+
+    int n_turn = 0;
+    if ( body_count_effect < n_turn_original )
+    {
+        n_turn = n_turn_original;
+    }
+    else
+    {
+        n_turn = body_count_effect;
+    }
+
+    int effective_pos_count_in_body_count
+        = bound( 0, body_count_effect - n_turn, 2 );
+    int pos_count_effect
+        = bound( 0,
+                 receiver.player_->posCount() - effective_pos_count_in_body_count,
+                 receiver.player_->posCount() );
+    double dash_dist = target_dist;
+
+    if ( use_penalty )
+    {
+        dash_dist += FieldAnalyzer::estimate_virtual_dash_distance( receiver.player_,
+                                                                    pos_count_effect );
+    }
+
+    if ( M_pass_type == 'L' )
+    {
+        dash_dist *= 1.05;
+        const AngleDeg dash_angle = ( pos - receiver_base_pos ).th();
+        if ( dash_angle.abs() > 90.0
+             || receiver.player_->bodyCount() > 1
+             || ( dash_angle - receiver.player_->body() ).abs() > 30.0 )
+        {
+            n_turn += 1;
+        }
+    }
+
+    if ( M_pass_type == 'T' )
+    {
+        if ( n_turn == 1 )
+        {
+            dash_dist -= 0.5;
+        }
+    }
+
+    const int n_dash = ptype->cyclesToReachDistance( dash_dist );
+    return ( n_turn == 0 ? n_turn + n_dash : n_turn + n_dash + 1 );
+}
+
+bool
+StrictCheckPassGenerator::dryRunReceivePoint( const WorldModel & wm,
+                                              const int receiver_unum,
+                                              const Vector2D & receive_point,
+                                              DryRunResult & out,
+                                              const Vector2D * receiver_hyp_pos )
+{
+    out = DryRunResult();
+
+    if ( M_update_time != wm.time() )
+    {
+        generate( wm );
+    }
+
+    if ( ! M_passer || ! M_first_point.isValid() )
+    {
+        out.strict_reject_reason = "unknown";
+        return false;
+    }
+
+    const Receiver * receiver = static_cast< const Receiver * >( 0 );
+    for ( ReceiverCont::const_iterator it = M_receiver_candidates.begin();
+          it != M_receiver_candidates.end();
+          ++it )
+    {
+        if ( it->player_->unum() == receiver_unum )
+        {
+            receiver = &( *it );
+            break;
+        }
+    }
+
+    if ( ! receiver )
+    {
+        out.strict_reject_reason = "receiver_cannot_reach";
+        return false;
+    }
+
+    const double ball_speed = estimateBallSpeedForPass( M_first_point.dist( receive_point ) );
+    PredictState predict_state( wm );
+    SimplePassCheckDiag simple_diag;
+    simplePassCheckerDiagnose( predict_state,
+                               *M_passer,
+                               *receiver->player_,
+                               receive_point,
+                               ball_speed,
+                               simple_diag,
+                               receiver_hyp_pos );
+    out.simple_pass_check_ok = simple_diag.pass_check_ok;
+    out.simple_reject_reason = ( simple_diag.reject_reason[0] == '\0'
+                                 ? "unknown"
+                                 : simple_diag.reject_reason );
+
+    for ( std::vector< CooperativeAction::Ptr >::const_iterator it = M_courses.begin();
+          it != M_courses.end();
+          ++it )
+    {
+        const CooperativeAction & action = *( *it );
+        if ( action.category() != CooperativeAction::Pass )
+        {
+            continue;
+        }
+        if ( action.targetPlayerUnum() != receiver_unum )
+        {
+            continue;
+        }
+        if ( action.targetPoint().dist( receive_point ) > 1.5 )
+        {
+            continue;
+        }
+
+        out.strict_accepted = true;
+        out.found_in_generated_courses = true;
+        out.strict_reject_reason = "";
+        out.pass_type_considered = action.description();
+        out.step = action.M_generator_ball_move_step;
+        out.receiver_step = action.M_generator_receiver_step;
+        out.opponent_step = action.M_generator_opponent_step;
+        out.o_step = action.M_generator_o_step;
+        out.kick_count = action.M_generator_kick_count;
+        out.pass_speed = action.firstBallSpeed();
+        out.first_ball_speed = action.firstBallSpeed();
+        out.safety_margin = action.M_generator_opp_minus_ball_step;
+        out.opp_dif_cycle = action.M_generator_opp_minus_receiver_step;
+        out.tm_dif_cycle = action.M_tm_min_dif_cycle;
+        out.safe_with_noise = action.safeWithNoise();
+        out.safe_with_noise_reason = action.safeWithNoiseReason();
+        out.danger = action.danger();
+        out.blocking_opponent_unum = action.M_generator_blocking_opponent_unum;
+        out.blocking_opponent_pos = action.M_generator_blocking_opponent_pos;
+        if ( out.blocking_opponent_unum > 0 )
+        {
+            const AbstractPlayerObject * block_opp
+                = wm.theirPlayer( out.blocking_opponent_unum );
+            if ( block_opp && block_opp->unum() > 0 )
+            {
+                out.opponent_distance_to_target
+                    = block_opp->pos().dist( receive_point );
+                out.opponent_distance_to_path
+                    = Line2D( M_first_point, receive_point ).dist( block_opp->pos() );
+            }
+        }
+        out.opponent_reach_margin = out.safety_margin;
+        return true;
+    }
+
+    out.found_in_generated_courses = false;
+    const char saved_pass_type = M_pass_type;
+    M_pass_type = 'L';
+    out.pass_type_considered = "strictLead_dryrun";
+
+    const bool accepted = dryRunPassCommonForPoint( wm,
+                                                    *receiver,
+                                                    receive_point,
+                                                    out,
+                                                    receiver_hyp_pos );
+    M_pass_type = saved_pass_type;
+
+    out.strict_reject_reason = mapStrictRejectReason( out.strict_reject_reason );
+    return accepted;
+}
+
+bool
+StrictCheckPassGenerator::dryRunPassCommonForPoint( const WorldModel & wm,
+                                                    const Receiver & receiver,
+                                                    const Vector2D & receive_point,
+                                                    DryRunResult & out,
+                                                    const Vector2D * receiver_pos_override )
+{
+    static const int MIN_RECEIVE_STEP = 4;
+    static const double MIN_LEADING_PASS_DIST = 3.0;
+    static const double MAX_LEADING_PASS_DIST = 0.8
+        * inertia_final_distance( ServerParam::i().ballSpeedMax(),
+                                  ServerParam::i().ballDecay() );
+    static const double MAX_RECEIVE_BALL_SPEED = ServerParam::i().ballSpeedMax()
+        * std::pow( ServerParam::i().ballDecay(), MIN_RECEIVE_STEP );
+
+    const ServerParam & SP = ServerParam::i();
+
+    if ( receive_point.x > SP.pitchHalfLength() - 1.0
+         || receive_point.x < -SP.pitchHalfLength() + 3.0
+         || receive_point.absY() > SP.pitchHalfWidth() - 1.0 )
+    {
+        out.strict_reject_reason = "out_of_bounds";
+        return false;
+    }
+
+    const double ball_move_dist = M_first_point.dist( receive_point );
+    out.ball_move_dist = ball_move_dist;
+
+    if ( ball_move_dist < MIN_LEADING_PASS_DIST
+         || MAX_LEADING_PASS_DIST < ball_move_dist )
+    {
+        out.strict_reject_reason = "ball_move_dist_out_of_range";
+        return false;
+    }
+
+    if ( getNearestReceiverUnum( receive_point ) != receiver.player_->unum() )
+    {
+        out.strict_reject_reason = "other_receiver_closer";
+        return false;
+    }
+
+    const PlayerType * ptype = receiver.player_->playerTypePtr();
+    const double max_ball_speed = ( wm.gameMode().type() == GameMode::PlayOn
+                                    ? SP.ballSpeedMax()
+                                    : ( wm.self().isKickable()
+                                        ? wm.self().kickRate() * SP.maxPower()
+                                        : SP.kickPowerRate() * SP.maxPower() ) );
+    const double min_ball_speed = SP.defaultRealSpeedMax();
+    out.min_first_ball_speed = min_ball_speed;
+    out.max_first_ball_speed = max_ball_speed;
+
+    const double max_receive_ball_speed = std::min(
+        MAX_RECEIVE_BALL_SPEED,
+        ptype->kickableArea()
+        + ( SP.maxDashPower() * ptype->dashPowerRate() * ptype->effortMax() ) * 1.5 );
+    const double min_receive_ball_speed = 0.001;
+
+    bool used_penalty = true;
+    if ( ! wm.self().isKickable() )
+    {
+        used_penalty = false;
+    }
+
+    Line2D ball_move_line( M_first_point, receive_point );
+    const double player_line_dist = ball_move_line.dist( receiver.pos_ );
+    const int move_dist_penalty_step
+        = static_cast< int >( std::floor( player_line_dist * 0.3 ) );
+
+    const Vector2D receiver_base_pos
+        = ( receiver_pos_override && receiver_pos_override->isValid()
+            ? *receiver_pos_override
+            : receiver.inertia_pos_ );
+    const int receiver_step = predictReceiverReachStepAtPos( receiver,
+                                                             receiver_base_pos,
+                                                             receive_point,
+                                                             wm,
+                                                             used_penalty )
+        + ( used_penalty ? move_dist_penalty_step : 0 );
+    out.receiver_step = receiver_step;
+
+    const AngleDeg ball_move_angle = ( receive_point - M_first_point ).th();
+    const int min_ball_step = SP.ballMoveStep( SP.ballSpeedMax(), ball_move_dist );
+    const int start_step = std::max( std::max( MIN_RECEIVE_STEP, min_ball_step ),
+                                     receiver_step );
+    const int max_step = start_step + 3;
+
+    const char * last_reason = "no_feasible_step";
+
+    for ( int step = start_step; step <= max_step; ++step )
+    {
+        const double first_ball_speed = calc_first_term_geom_series( ball_move_dist,
+                                                                     SP.ballDecay(),
+                                                                     step );
+        out.first_ball_speed = first_ball_speed;
+        out.pass_speed = first_ball_speed;
+
+        if ( first_ball_speed < min_ball_speed )
+        {
+            last_reason = "ball_speed_below_min";
+            break;
+        }
+
+        if ( max_ball_speed < first_ball_speed )
+        {
+            last_reason = "ball_speed_above_max";
+            continue;
+        }
+
+        const double receive_ball_speed = first_ball_speed * std::pow( SP.ballDecay(), step );
+        if ( receive_ball_speed < min_receive_ball_speed )
+        {
+            last_reason = "receive_speed_below_min";
+            break;
+        }
+
+        if ( max_receive_ball_speed < receive_ball_speed )
+        {
+            last_reason = "receive_speed_above_max";
+            continue;
+        }
+
+        int kick_count = FieldAnalyzer::predict_kick_count( wm,
+                                                            M_passer,
+                                                            first_ball_speed,
+                                                            ball_move_angle );
+
+        if ( wm.opponentsFromSelf().size() > 0
+             && wm.opponentsFromSelf().front()->distFromSelf() < 4.0 )
+        {
+            const AbstractPlayerObject * opp_near_me
+                = wm.theirPlayer( wm.opponentsFromSelf().front()->unum() );
+            if ( opp_near_me && opp_near_me->unum() > 0 )
+            {
+                int dc = 0;
+                int tc = 0;
+                int vc = 0;
+                const int opp_near_cycle
+                    = CutBallCalculator().cycles_to_cut_ball(
+                        opp_near_me,
+                        M_first_point,
+                        4,
+                        true,
+                        dc,
+                        tc,
+                        vc,
+                        opp_near_me->pos() + opp_near_me->vel(),
+                        opp_near_me->vel(),
+                        opp_near_me->body().degree() );
+                if ( kick_count > opp_near_cycle )
+                {
+                    last_reason = "kick_count_opp_near";
+                    continue;
+                }
+            }
+        }
+
+        const AbstractPlayerObject * opponent = static_cast< const AbstractPlayerObject * >( 0 );
+        const int tm_dif_cycle = step - receiver_step;
+        int opp_dif_cycle = 5;
+        bool safe_with_pos_count = true;
+        const char * safe_with_noise_reason = "";
+
+        const int o_step = predictOpponentsReachStep( wm,
+                                                      M_first_point,
+                                                      first_ball_speed,
+                                                      ball_move_angle,
+                                                      receive_point,
+                                                      step + 1,
+                                                      &opponent,
+                                                      opp_dif_cycle,
+                                                      safe_with_pos_count,
+                                                      &safe_with_noise_reason );
+
+        out.step = step;
+        out.o_step = o_step;
+        out.opponent_step = o_step;
+        out.kick_count = kick_count;
+        out.tm_dif_cycle = tm_dif_cycle;
+        out.opp_dif_cycle = opp_dif_cycle;
+        out.safety_margin = o_step - step;
+        out.safe_with_noise = safe_with_pos_count;
+        out.safe_with_noise_reason = safe_with_noise_reason;
+        out.blocking_opponent_unum = ( opponent ? opponent->unum() : 0 );
+        out.blocking_opponent_pos = ( opponent ? opponent->pos() : Vector2D::INVALIDATED );
+        out.opponent_reach_margin = o_step - step;
+        if ( opponent )
+        {
+            out.opponent_distance_to_target = opponent->pos().dist( receive_point );
+            out.opponent_distance_to_path
+                = Line2D( M_first_point, receive_point ).dist( opponent->pos() );
+        }
+
+        if ( o_step <= step )
+        {
+            last_reason = "opponent_reaches_first";
+            if ( o_step == step )
+            {
+                last_reason = "opponent_same_cycle";
+            }
+            break;
+        }
+
+        out.strict_accepted = true;
+        out.strict_reject_reason = "";
+        if ( ! safe_with_pos_count && safe_with_noise_reason[0] != '\0' )
+        {
+            if ( std::strcmp( safe_with_noise_reason, "opponent_same_cycle" ) == 0 )
+            {
+                out.strict_reject_reason = "opponent_same_cycle";
+            }
+            else if ( std::strcmp( safe_with_noise_reason, "opponent_reaches_before_receiver" ) == 0 )
+            {
+                out.strict_reject_reason = "opponent_intercepts_before_receiver";
+            }
+            else
+            {
+                out.strict_reject_reason = safe_with_noise_reason;
+            }
+            out.strict_accepted = false;
+        }
+        return out.strict_accepted;
+    }
+
+    out.strict_reject_reason = last_reason;
+    return false;
 
     //poses.push_back(opp_pos);
     //veles.push_back(opp_vel);

@@ -1,0 +1,11 @@
+{
+  "document": "DRAFT_PRE_EXPERIMENT_MANIFEST",
+  "status": "DRAFT_NOT_EXECUTABLE",
+  "blocked_by": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "primary_outcome_id": "RETAINED_POSSESSION_WITH_NONNEGATIVE_PROGRESS",
+  "contract_frozen": false,
+  "rct_implementation_authorized": false,
+  "default_enable_authorized": false,
+  "benefit_claim_authorized": false,
+  "reuse_v222_ledger": false
+}

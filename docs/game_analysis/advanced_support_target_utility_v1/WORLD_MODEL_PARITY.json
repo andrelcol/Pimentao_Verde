@@ -1,0 +1,149 @@
+{
+  "n": 34,
+  "decision_parity_rate": 1.0,
+  "wm_opponent_dump_complete": false,
+  "opponents_source": "rcg_proxy_offline_only",
+  "recommendation": "Add full perceived opponent (+ confidence/age) dumps at enrollment for prospective RCT; do not fit thresholds on RCG GT.",
+  "sample": [
+    {
+      "trial_index": 0,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 2,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 4,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 6,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 8,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 10,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 12,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 14,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 16,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 19,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 21,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 23,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 25,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 27,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 29,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 31,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 33,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 35,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 37,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    },
+    {
+      "trial_index": 39,
+      "decision_match": true,
+      "action_dump_proxy": "REJECT_NO_USEFUL_TARGET",
+      "action_rcg": "REJECT_NO_USEFUL_TARGET",
+      "offside_delta": 0.0
+    }
+  ]
+}

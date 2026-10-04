@@ -1,0 +1,49 @@
+{
+  "document": "PROSPECTIVE_EVENTS",
+  "by_match": {
+    "valid_acq_match_1": {
+      "raw_events": 122,
+      "units": 12,
+      "pass_preferred": 12,
+      "dribble_retained": 0,
+      "tags": {
+        "PARETO_SHADOW_EVALUATED": 101,
+        "PARETO_PASS_PREFERRED": 21
+      }
+    },
+    "valid_acq_match_2": {
+      "raw_events": 114,
+      "units": 12,
+      "pass_preferred": 10,
+      "dribble_retained": 2,
+      "tags": {
+        "PARETO_SHADOW_EVALUATED": 97,
+        "PARETO_DRIBBLE_RETAINED": 2,
+        "PARETO_PASS_PREFERRED": 15
+      }
+    },
+    "valid_acq_match_3": {
+      "raw_events": 99,
+      "units": 13,
+      "pass_preferred": 12,
+      "dribble_retained": 1,
+      "tags": {
+        "PARETO_SHADOW_EVALUATED": 77,
+        "PARETO_PASS_PREFERRED": 21,
+        "PARETO_DRIBBLE_RETAINED": 1
+      }
+    },
+    "valid_acq_match_4": {
+      "raw_events": 108,
+      "units": 18,
+      "pass_preferred": 16,
+      "dribble_retained": 2,
+      "tags": {
+        "PARETO_SHADOW_EVALUATED": 74,
+        "PARETO_PASS_PREFERRED": 31,
+        "PARETO_DRIBBLE_RETAINED": 3
+      }
+    }
+  },
+  "raw_events": 443
+}

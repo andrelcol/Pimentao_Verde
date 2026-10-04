@@ -1,0 +1,19 @@
+{
+  "document": "DISK_CLEANUP_AUDIT",
+  "utc": "2026-10-04T06:04:22.276190+00:00",
+  "free_before": 7.8352203369140625,
+  "free_after": 9.447338104248047,
+  "removed": [
+    "/tmp/pv_parallel_opponent",
+    "/tmp/pv_parallel_runtime",
+    "/tmp/pv_parallel_logs",
+    "/tmp/pv_debug",
+    "/tmp/pv_parallel_debug/match_1_port_49200",
+    "/tmp/pv_parallel_debug/match_2_port_49220"
+  ],
+  "kept": [
+    "/tmp/pv_parallel_debug/match_1_port_48000"
+  ],
+  "final_free_gib_after_task": 9.001110076904297,
+  "final_utc": "2026-10-04T06:16:42.011370+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "document": "COMMAND_INVARIANCE",
+  "COMMAND_INVARIANCE_WITH_FLAGS_FALSE": "PASS",
+  "NO_BODY_COMMAND_MUTATION": "PASS",
+  "NO_VIEW_WIDTH_MUTATION": "PASS",
+  "NO_SOCCER_INTENTION": "PASS",
+  "call_graph": [
+    "UseNextPassDNNNeckActuationSanity -> NeckDecisionWithBall::advancedWithBall only",
+    "adds ObserveTargetEval via addTarget; selection via neckEvaluator+execute",
+    "UsePredictionDNN remains false; no ActionChain/body/view mutation APIs called"
+  ]
+}

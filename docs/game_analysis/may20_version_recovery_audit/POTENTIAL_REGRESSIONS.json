@@ -1,0 +1,38 @@
+{
+  "document": "POTENTIAL_REGRESSIONS",
+  "baseline": "2a7d845 plus optional StC7 settings overlay",
+  "against": "current dirty worktree on same HEAD",
+  "items": [
+    {
+      "area": "ActionChain / pass generator",
+      "files": ["src/chain_action/strict_check_pass_generator.cpp", "src/chain_action/pass.cpp"],
+      "risk": "Large uncommitted pass search changes after May19 can change kick choice vs victory games."
+    },
+    {
+      "area": "Dribble",
+      "files": ["src/chain_action/bhv_normal_dribble.cpp", "src/chain_action/bhv_improved_dribble.cpp"],
+      "risk": "Later dribble heuristics (including P9-related work) are not in 2a7d845."
+    },
+    {
+      "area": "Shoot",
+      "files": ["src/chain_action/shoot_generator.cpp", "src/chain_action/bhv_smart_shoot.cpp"],
+      "risk": "SmartShoot was flipped after the commit; later generator expansions may diverge from May20 even if the flag is restored."
+    },
+    {
+      "area": "Offensive move / unmark",
+      "files": ["src/move_off/bhv_offensive_move.cpp", "src/move_off/bhv_unmark.cpp"],
+      "risk": "Largest line delta; support positioning vs May20 is unverified."
+    },
+    {
+      "area": "Settings",
+      "files": ["src/data/settings/pimentao_verde.json"],
+      "risk": "Worktree settings are not StC7 and not 2a7d845; using current JSON would not reconstruct May20."
+    },
+    {
+      "area": "P9 / Pareto / game-analysis flags",
+      "files": ["src/setting.cpp", "docs/game_analysis/**"],
+      "risk": "Post-May experiments. Keep flags false if a May20 isolated rebuild is attempted later."
+    }
+  ],
+  "patch_produced": false
+}

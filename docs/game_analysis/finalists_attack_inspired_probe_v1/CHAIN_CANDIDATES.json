@@ -1,0 +1,34 @@
+{
+  "document": "CHAIN_CANDIDATES",
+  "selected_actions": {
+    "dribble": 329,
+    "pass": 616,
+    "hold": 32,
+    "chain_turn_forward": 4
+  },
+  "selected_route_types": {
+    "DRIBBLE": 330,
+    "LEAD_PASS": 434,
+    "DIRECT_PASS": 184,
+    "HOLD": 32,
+    "THROUGH_PASS": 1
+  },
+  "top_rejection_reasons": [
+    [
+      "danger_gt_0",
+      53556
+    ],
+    [
+      "opponent_reaches_before_receiver",
+      15709
+    ],
+    [
+      "opponent_close_to_path",
+      8942
+    ],
+    [
+      "unknown",
+      1689
+    ]
+  ]
+}

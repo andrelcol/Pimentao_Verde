@@ -1,0 +1,51 @@
+{
+  "document": "OFFLINE_DESIGN_MANIFEST",
+  "version": "v2.1",
+  "label": "K0_V2_1_CERTIFIED_GATE_OFFLINE_ONLY",
+  "written_before_counting": true,
+  "scope": {
+    "production_cpp": false,
+    "flags": false,
+    "shadow": false,
+    "actuation": false,
+    "matches": false,
+    "pre_experiment": false,
+    "rct": false,
+    "commit": false,
+    "overwrite_usr_local_rcssserver": false
+  },
+  "gate_protocol_path": "COLLISION_GATE_PROTOCOL_V2_1.json",
+  "v1_preserved": true,
+  "v2_preserved_historical": true,
+  "datasets": [
+    "c3_hybrid_shadow_smoke_20260928_203614 NO_SUPPORT (47)",
+    "k0_touch_actuation_sanity_20260928_233848 K0_APPLIED (11)",
+    "event 1218 WM + RCG ground-truth fixture",
+    "k0_touch_shadow_smoke prospective dumps if distinct"
+  ],
+  "funnel_order": [
+    "NO_SUPPORT",
+    "structural_prefilter",
+    "K0_V1_eligible",
+    "V2_1_certified_tackle_gate",
+    "K0_V2_1_eligible"
+  ],
+  "exposure_bars": {
+    "min_NO_SUPPORT_events": 30,
+    "min_K0_V2_1_eligible": 12,
+    "max_dry_rate_among_structural_prefilter": 0.60,
+    "do_not_relax_tackle_gate_for_exposure": true,
+    "do_not_force_29": true
+  },
+  "safety_bars": {
+    "event_1218_wm_must_reject": true,
+    "angular_gap_1_75_1_25_must_reject": true,
+    "zero_false_accepts_vs_high_precision_oracle": true,
+    "bound_certified": true,
+    "provenance_resolved": true,
+    "params_not_hardcoded_in_evaluator_path": true
+  },
+  "runtime_bars": {
+    "budget_usec_p99": 400
+  }
+}

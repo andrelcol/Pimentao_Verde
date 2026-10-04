@@ -1,0 +1,543 @@
+{
+  "document": "FIXTURES",
+  "FIXTURES_OK": true,
+  "n": 29,
+  "fails": [],
+  "results": [
+    {
+      "fixture_id": "empty_list_NO_VALID",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "NO_VALID_OPPONENT",
+        "evaluated_valid_opponent_count": 0,
+        "threats": [],
+        "limiting_opponent_unum": null,
+        "worst": null
+      }
+    },
+    {
+      "fixture_id": "only_invalid_NO_VALID",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "NO_VALID_OPPONENT",
+        "evaluated_valid_opponent_count": 0,
+        "threats": [],
+        "limiting_opponent_unum": null,
+        "worst": null
+      }
+    },
+    {
+      "fixture_id": "multi_invalid_NO_VALID",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "NO_VALID_OPPONENT",
+        "evaluated_valid_opponent_count": 0,
+        "threats": [],
+        "limiting_opponent_unum": null,
+        "worst": null
+      }
+    },
+    {
+      "fixture_id": "ghost_far_may_accept",
+      "pass": true,
+      "detail": {
+        "reject": false,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 1,
+        "threats": [
+          {
+            "runtime_us": 29.20899714808911,
+            "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.10000000000000002,
+            "threshold": 3.350000000001002,
+            "lower_d2": 98.00999999999995,
+            "upper_threshold_d2": 11.222500000006715,
+            "Lmax": 2.0000000000000004,
+            "unum": 5,
+            "ghost": true
+          }
+        ],
+        "limiting_opponent_unum": 5,
+        "worst": {
+          "runtime_us": 29.20899714808911,
+          "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+          "R_conservative": 3.250000000000001,
+          "pos_radius": 0.10000000000000002,
+          "threshold": 3.350000000001002,
+          "lower_d2": 98.00999999999995,
+          "upper_threshold_d2": 11.222500000006715,
+          "Lmax": 2.0000000000000004,
+          "unum": 5,
+          "ghost": true
+        }
+      }
+    },
+    {
+      "fixture_id": "ghost_near_envelope_reject",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "evaluated_valid_opponent_count": 1,
+        "threats": [
+          {
+            "runtime_us": 8.49200296215713,
+            "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.10000000000000002,
+            "threshold": 3.350000000001002,
+            "lower_d2": 3.609999999999998,
+            "upper_threshold_d2": 11.222500000006715,
+            "Lmax": 2.0000000000000004,
+            "unum": 5,
+            "ghost": true
+          }
+        ],
+        "limiting_opponent_unum": 5,
+        "worst": {
+          "runtime_us": 8.49200296215713,
+          "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+          "R_conservative": 3.250000000000001,
+          "pos_radius": 0.10000000000000002,
+          "threshold": 3.350000000001002,
+          "lower_d2": 3.609999999999998,
+          "upper_threshold_d2": 11.222500000006715,
+          "Lmax": 2.0000000000000004,
+          "unum": 5,
+          "ghost": true
+        }
+      }
+    },
+    {
+      "fixture_id": "normal_far_accept",
+      "pass": true,
+      "detail": {
+        "reject": false,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 1,
+        "threats": [
+          {
+            "runtime_us": 5.531997885555029,
+            "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 99.00249999999993,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 2,
+            "ghost": false
+          }
+        ],
+        "limiting_opponent_unum": 2,
+        "worst": {
+          "runtime_us": 5.531997885555029,
+          "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+          "R_conservative": 3.250000000000001,
+          "pos_radius": 0.05000000000000001,
+          "threshold": 3.3000000000010017,
+          "lower_d2": 99.00249999999993,
+          "upper_threshold_d2": 10.890000000006612,
+          "Lmax": 2.0000000000000004,
+          "unum": 2,
+          "ghost": false
+        }
+      }
+    },
+    {
+      "fixture_id": "normal_near_reject",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "evaluated_valid_opponent_count": 1,
+        "threats": [
+          {
+            "runtime_us": 3.873996320180595,
+            "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 3.802499999999998,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 2,
+            "ghost": false
+          }
+        ],
+        "limiting_opponent_unum": 2,
+        "worst": {
+          "runtime_us": 3.873996320180595,
+          "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+          "R_conservative": 3.250000000000001,
+          "pos_radius": 0.05000000000000001,
+          "threshold": 3.3000000000010017,
+          "lower_d2": 3.802499999999998,
+          "upper_threshold_d2": 10.890000000006612,
+          "Lmax": 2.0000000000000004,
+          "unum": 2,
+          "ghost": false
+        }
+      }
+    },
+    {
+      "fixture_id": "invalids_plus_far_accept",
+      "pass": true,
+      "detail": {
+        "reject": false,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 1,
+        "threats": [
+          {
+            "runtime_us": 3.559005563147366,
+            "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 99.00249999999993,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 8,
+            "ghost": false
+          }
+        ],
+        "limiting_opponent_unum": 8,
+        "worst": {
+          "runtime_us": 3.559005563147366,
+          "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+          "R_conservative": 3.250000000000001,
+          "pos_radius": 0.05000000000000001,
+          "threshold": 3.3000000000010017,
+          "lower_d2": 99.00249999999993,
+          "upper_threshold_d2": 10.890000000006612,
+          "Lmax": 2.0000000000000004,
+          "unum": 8,
+          "ghost": false
+        }
+      }
+    },
+    {
+      "fixture_id": "invalids_plus_near_reject",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "evaluated_valid_opponent_count": 1,
+        "threats": [
+          {
+            "runtime_us": 3.0910014174878597,
+            "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 3.802499999999998,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 8,
+            "ghost": false
+          }
+        ],
+        "limiting_opponent_unum": 8,
+        "worst": {
+          "runtime_us": 3.0910014174878597,
+          "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+          "R_conservative": 3.250000000000001,
+          "pos_radius": 0.05000000000000001,
+          "threshold": 3.3000000000010017,
+          "lower_d2": 3.802499999999998,
+          "upper_threshold_d2": 10.890000000006612,
+          "Lmax": 2.0000000000000004,
+          "unum": 8,
+          "ghost": false
+        }
+      }
+    },
+    {
+      "fixture_id": "nan_INVALID_OPPONENT",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "INVALID_OPPONENT_STATE",
+        "evaluated_valid_opponent_count": 0,
+        "threats": [],
+        "limiting_opponent_unum": 4,
+        "worst": null
+      }
+    },
+    {
+      "fixture_id": "empty_plus_bad_params_INVALID_SERVER",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "INVALID_SERVER_PARAMS",
+        "evaluated_valid_opponent_count": 0,
+        "threats": [],
+        "limiting_opponent_unum": null
+      }
+    },
+    {
+      "fixture_id": "exact_threshold_reject",
+      "pass": true,
+      "detail": {
+        "runtime_us": 5.376990884542465,
+        "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 10.562500000006505,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "ulp_below_reject",
+      "pass": true,
+      "detail": {
+        "runtime_us": 9.454000974074006,
+        "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 10.562500000006503,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "clearly_above_accept",
+      "pass": true,
+      "detail": {
+        "runtime_us": 3.2709940569475293,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 10.896601000006607,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "diagonal_outside_superellipse_inside_envelope_reject",
+      "pass": true,
+      "detail": {
+        "runtime_us": 3.7589925341308117,
+        "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 5.242499999999997,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "exponent_1.0_R_same",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "exponent_2.0_R_same",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "exponent_6.0_R_same",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "exponent_12.0_R_same",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "permutation_same_decision",
+      "pass": true,
+      "detail": {
+        "a": {
+          "reject": true,
+          "decision": "REJECT",
+          "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+          "evaluated_valid_opponent_count": 2,
+          "threats": [
+            {
+              "runtime_us": 3.8720027077943087,
+              "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+              "R_conservative": 3.250000000000001,
+              "pos_radius": 0.05000000000000001,
+              "threshold": 3.3000000000010017,
+              "lower_d2": 99.00249999999993,
+              "upper_threshold_d2": 10.890000000006612,
+              "Lmax": 2.0000000000000004,
+              "unum": 1,
+              "ghost": false
+            },
+            {
+              "runtime_us": 3.5090051824226975,
+              "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+              "R_conservative": 3.250000000000001,
+              "pos_radius": 0.05000000000000001,
+              "threshold": 3.3000000000010017,
+              "lower_d2": 0.20249999999999765,
+              "upper_threshold_d2": 10.890000000006612,
+              "Lmax": 2.0000000000000004,
+              "unum": 9,
+              "ghost": false
+            }
+          ],
+          "limiting_opponent_unum": 9,
+          "worst": {
+            "runtime_us": 3.5090051824226975,
+            "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 0.20249999999999765,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 9,
+            "ghost": false
+          }
+        },
+        "b": {
+          "reject": true,
+          "decision": "REJECT",
+          "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+          "evaluated_valid_opponent_count": 2,
+          "threats": [
+            {
+              "runtime_us": 3.068998921662569,
+              "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+              "R_conservative": 3.250000000000001,
+              "pos_radius": 0.05000000000000001,
+              "threshold": 3.3000000000010017,
+              "lower_d2": 99.00249999999993,
+              "upper_threshold_d2": 10.890000000006612,
+              "Lmax": 2.0000000000000004,
+              "unum": 1,
+              "ghost": false
+            },
+            {
+              "runtime_us": 2.986998879350722,
+              "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+              "R_conservative": 3.250000000000001,
+              "pos_radius": 0.05000000000000001,
+              "threshold": 3.3000000000010017,
+              "lower_d2": 0.20249999999999765,
+              "upper_threshold_d2": 10.890000000006612,
+              "Lmax": 2.0000000000000004,
+              "unum": 9,
+              "ghost": false
+            }
+          ],
+          "limiting_opponent_unum": 9,
+          "worst": {
+            "runtime_us": 2.986998879350722,
+            "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 0.20249999999999765,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 9,
+            "ghost": false
+          }
+        }
+      }
+    },
+    {
+      "fixture_id": "event_1218_wm_reject",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "evaluated_valid_opponent_count": 1,
+        "threats": [
+          {
+            "runtime_us": 4.738991265185177,
+            "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 1.035131716761968,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 5,
+            "ghost": false
+          }
+        ],
+        "limiting_opponent_unum": 5,
+        "worst": {
+          "runtime_us": 4.738991265185177,
+          "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+          "R_conservative": 3.250000000000001,
+          "pos_radius": 0.05000000000000001,
+          "threshold": 3.3000000000010017,
+          "lower_d2": 1.035131716761968,
+          "upper_threshold_d2": 10.890000000006612,
+          "Lmax": 2.0000000000000004,
+          "unum": 5,
+          "ghost": false
+        }
+      }
+    },
+    {
+      "fixture_id": "left_right_same",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "determinism",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "empty_never_safe",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "no_math.sin_in_certify",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "no_math.cos_in_certify",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "no_math.pow_in_certify",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "no_math.hypot_in_certify",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "no_math.sqrt_in_certify",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

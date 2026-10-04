@@ -1,0 +1,439 @@
+{
+  "document": "HISTORICAL_REPLAY",
+  "shared_binary": "/home/andrelcol/Desktop/pimentaoVerde/build/src/k0_v212_parity_replay",
+  "pass": true,
+  "funnel": {
+    "n_NO_SUPPORT": 47,
+    "n_K0_V1_eligible": 29,
+    "n_K0_V2_1_2_accept": 23,
+    "n_K0_V2_1_2_reject": 6,
+    "evaluated_min": 11,
+    "NO_VALID_OPPONENT_historical": 0
+  },
+  "event_1218": {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "cycle": 1218,
+    "reject": true,
+    "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+    "evaluated_valid_opponent_count": 4,
+    "source": "cpp_shared_lib",
+    "event": "1218"
+  },
+  "actuation_v1_eleven": {
+    "n": 11,
+    "would_reject": 2,
+    "would_accept": 9,
+    "rows": [
+      {
+        "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+        "cycle": 698,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "cpp_shared_lib"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+        "cycle": 387,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "cpp_shared_lib"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+        "cycle": 901,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "cpp_shared_lib"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+        "cycle": 1414,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "cpp_shared_lib"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+        "cycle": 521,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 12,
+        "source": "cpp_shared_lib"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+        "cycle": 875,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "cpp_shared_lib"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+        "cycle": 904,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "cpp_shared_lib"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+        "cycle": 1084,
+        "reject": true,
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "cpp_shared_lib"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+        "cycle": 1218,
+        "reject": true,
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "evaluated_valid_opponent_count": 4,
+        "source": "cpp_shared_lib",
+        "event": "1218"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+        "cycle": 976,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "cpp_shared_lib"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+        "cycle": 992,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "cpp_shared_lib"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "cycle": 437,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 2,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 447,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 2,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 453,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 2,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 459,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 2,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 467,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 480,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 483,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 492,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 495,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 498,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 500,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 597,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 1023,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 1027,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 841,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": false,
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "evaluated_valid_opponent_count": 12,
+      "limiting_opponent_unum": 5,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 860,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 1000,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 1115,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 1118,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 364,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": false,
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 11,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 366,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": false,
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 11,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 512,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 579,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 585,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": false,
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 10,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 669,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 673,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 681,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": true,
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 1,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 1542,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": false,
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 10,
+      "source": "cpp_shared_lib"
+    },
+    {
+      "cycle": 1559,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "v1_eligible": true,
+      "v212_eligible": false,
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "evaluated_valid_opponent_count": 11,
+      "limiting_opponent_unum": 10,
+      "source": "cpp_shared_lib"
+    }
+  ]
+}

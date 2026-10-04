@@ -1,0 +1,8 @@
+{
+  "document": "ROUTE_AVAILABILITY",
+  "parity_status": "OFFLINE_ROUTE_EVALUATOR_PARITY_FAILED",
+  "parity_agree_rate": 0.4074379212048312,
+  "parity_n": 60689,
+  "offline_central_feasible_true": 27,
+  "offline_central_feasible_false": 954
+}

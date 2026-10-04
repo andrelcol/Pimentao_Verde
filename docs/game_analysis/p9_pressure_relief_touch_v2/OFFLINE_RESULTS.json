@@ -1,0 +1,154 @@
+{
+  "verdict": "K0_V2_COLLISION_GATE_FEASIBLE",
+  "fails": [],
+  "v1_verdict_immutable": "K0_PHYSICS_PREDICTION_FAILED",
+  "funnel": {
+    "n_NO_SUPPORT": 47,
+    "n_structural_prefilter": 41,
+    "n_K0_V1_eligible": 29,
+    "n_rejected_nominal_tackle": 0,
+    "n_rejected_uncertainty_only": 0,
+    "n_K0_V2_eligible": 29,
+    "selection_rate_v2_of_v1": 1.0,
+    "dry_rate_structural": 0.29268292682926833,
+    "class_mix_v2": {
+      "LATERAL_ESCAPE": 12,
+      "CONTROLLED_DRIBBLE": 17
+    }
+  },
+  "event_1218": {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "cycle": 1218,
+    "v1_applied": true,
+    "physics_fail_v1": true,
+    "v2_would_reject": true,
+    "nominal_p": 0.9799906496256717,
+    "upper_p": 0.9848165157081826,
+    "note": "RCG geometry fixture"
+  },
+  "actuation_v1_eleven": {
+    "n": 11,
+    "known_gate": 11,
+    "would_reject": 1,
+    "would_accept": 10,
+    "note": "Do not claim the other ten are always safe; only report gate on available state.",
+    "rows": [
+      {
+        "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+        "cycle": 698,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+        "cycle": 387,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+        "cycle": 901,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+        "cycle": 1414,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+        "cycle": 521,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+        "cycle": 875,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+        "cycle": 904,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+        "cycle": 1084,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+        "cycle": 1218,
+        "v1_applied": true,
+        "physics_fail_v1": true,
+        "v2_would_reject": true,
+        "nominal_p": 0.9799906496256717,
+        "upper_p": 0.9848165157081826,
+        "note": "RCG geometry fixture"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+        "cycle": 976,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+        "cycle": 992,
+        "v1_applied": true,
+        "physics_fail_v1": false,
+        "v2_would_reject": false,
+        "note": "from_same_cycle_c3_dump",
+        "nominal_p": 0.0,
+        "upper_p": 0.0
+      }
+    ]
+  },
+  "shadow_eligible_dumps": {
+    "n": 1,
+    "rejected": 0
+  },
+  "protocol_hash": "819d5d746c1824b5d73d2db5e1e28733d387b6d57d7fc1ab57fd31e286794751",
+  "fixtures_ok": true
+}

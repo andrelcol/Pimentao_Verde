@@ -1,0 +1,14 @@
+{
+  "document": "DISK_CLEANUP_AUDIT",
+  "utc": "2026-10-04T11:39:13.786528+00:00",
+  "free_before": 7.8877716064453125,
+  "free_after": 8.17672348022461,
+  "removed": [
+    "/tmp/pv_parallel_opponent",
+    "/tmp/pv_parallel_runtime",
+    "/tmp/pv_parallel_logs",
+    "/tmp/pv_debug/batch_runs",
+    "/tmp/pv_parallel_debug/match_2_port_49520"
+  ],
+  "kept_archives": "/home/andrelcol/Desktop/pv_debug_archives"
+}

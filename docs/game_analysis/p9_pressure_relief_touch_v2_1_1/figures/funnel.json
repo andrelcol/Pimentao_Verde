@@ -1,0 +1,38 @@
+{
+  "funnel": [
+    [
+      "NO_SUPPORT",
+      47
+    ],
+    [
+      "structural",
+      41
+    ],
+    [
+      "V1",
+      29
+    ],
+    [
+      "V2_1_1",
+      23
+    ]
+  ],
+  "dry_rate_structural": 0.4390243902439024,
+  "class_mix": {
+    "LATERAL_ESCAPE": 8,
+    "CONTROLLED_DRIBBLE": 15
+  },
+  "reject_reasons_among_v1": {
+    "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE": 6
+  },
+  "vs_v21": {
+    "v21_eligible": 29,
+    "v211_eligible": 23,
+    "delta_rejects_vs_v21": 6
+  },
+  "match_distribution_v211": {
+    "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right": 14,
+    "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right": 4,
+    "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right": 5
+  }
+}

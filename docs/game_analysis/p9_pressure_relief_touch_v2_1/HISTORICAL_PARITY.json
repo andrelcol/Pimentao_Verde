@@ -1,0 +1,126 @@
+{
+  "document": "HISTORICAL_PARITY",
+  "cpp_binary": "/home/andrelcol/Desktop/pimentaoVerde/build/src/k0_v21_parity_replay",
+  "n_NO_SUPPORT": 47,
+  "n_V1_eligible": 29,
+  "n_parity_ok": 47,
+  "n_mismatch": 0,
+  "v1_eligible_all_accept_cpp": true,
+  "actuation_11": {
+    "n": 11,
+    "mismatches": 0,
+    "rows": [
+      {
+        "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+        "cycle": 698,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+        "cycle": 387,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+        "cycle": 901,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+        "cycle": 1414,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+        "cycle": 521,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+        "cycle": 875,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+        "cycle": 904,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+        "cycle": 1084,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+        "cycle": 1218,
+        "py_reject": true,
+        "cpp_reject": true,
+        "cpp_cert": "NOMINAL_TACKLE_THREAT",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+        "cycle": 976,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+        "cycle": 992,
+        "py_reject": false,
+        "cpp_reject": false,
+        "cpp_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "parity_ok": true,
+        "source": "WM_REPLAY"
+      }
+    ]
+  },
+  "event_1218": {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "cycle": 1218,
+    "py_reject": true,
+    "cpp_reject": true,
+    "cpp_cert": "NOMINAL_TACKLE_THREAT",
+    "parity_ok": true,
+    "source": "WM_REPLAY"
+  },
+  "prospective_shadow_nosupport_available": 18,
+  "mismatches": [],
+  "pass": true
+}

@@ -1,0 +1,22 @@
+{
+  "document": "BUILD_DIRECTORY_INVENTORY",
+  "repo_build": {
+    "CMakeCache.txt": {
+      "path": "/home/andrelcol/Desktop/pimentaoVerde/build/CMakeCache.txt",
+      "mtime": "2026-10-04 06:12:53"
+    },
+    "sample_player": "/home/andrelcol/Desktop/pimentaoVerde/build/src/sample_player",
+    "note": "Current CMake cache is October 2026, not a May20 freeze"
+  },
+  "adjacent_config_at_2a7d845": [
+    "src/data/settings/pimentao_verde.json",
+    "src/player.conf",
+    "src/coach.conf",
+    "src/formations-dt (F523 BKO samples are NOT the R-shape; R-shape is C++)",
+    "src/team_logo.xpm",
+    "src/setplay/bhv_custom_before_kick_off.cpp"
+  ],
+  "other_build_trees": [
+    "/home/andrelcol/Desktop/pimentaoVerde_center_inside_clean (worktree 071a050, later feature, do not use for May20)"
+  ]
+}

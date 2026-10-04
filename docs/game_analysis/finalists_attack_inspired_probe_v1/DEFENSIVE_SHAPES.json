@@ -1,0 +1,9 @@
+{
+  "document": "DEFENSIVE_SHAPES",
+  "counts": {
+    "UNCLASSIFIED": 629,
+    "MID_BLOCK": 193,
+    "DEEP_BLOCK": 155,
+    "HIGH_COMPACT_LINE": 4
+  }
+}

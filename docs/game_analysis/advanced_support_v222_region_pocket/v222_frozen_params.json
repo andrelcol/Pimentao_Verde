@@ -1,0 +1,25 @@
+{
+  "version": "v2_2_2_region_aware_pocket",
+  "design": "F15_runner_centered_polar",
+  "chosen_on": "TREINO_acquire_only",
+  "holdout": "ab_control+ab_experiment_must_not_retune",
+  "radials": [0.95, 0.8, 0.65],
+  "angles_deg": [0.0, 15.0, -15.0, 30.0, -30.0],
+  "max_candidates": 15,
+  "reach_m": 8.0,
+  "generation": "runner_pos + polar(reach*radial, atan2(ideal-runner)+angle)",
+  "selection": "first_valid_in_generation_order",
+  "not_used": "primary_pocket_orbit",
+  "design_rationale_train": {
+    "radial_frac_median_approx": 0.97,
+    "abs_ang_vs_ideal_median_deg_approx": 7.5,
+    "abs_ang_vs_ideal_p90_deg_approx": 23.0,
+    "notes": "Lead with 0.95 then 0.80/0.65 to cover nearer lobe; 0/±15/±30 covers observed angular spread vs runner→ideal."
+  },
+  "offline_gate": {
+    "train_recall_min": 0.75,
+    "val_recall_min": 0.70,
+    "observed_train_recall": 0.8939,
+    "observed_val_recall": 0.9697
+  }
+}

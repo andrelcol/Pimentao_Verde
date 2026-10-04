@@ -1,0 +1,309 @@
+{
+  "experiment_name": "advanced_support_v222_worldmodel_shadow_clean",
+  "written_before_first_match": true,
+  "timestamp": "20260927_195509",
+  "written_at_unix": 1790549709,
+  "schema_version": "v222_wm_shadow_v1",
+  "git_hash": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+  "git_status_porcelain_sha256": "d64bf00f374639dd51b358c31203145b357dc7fd2952c8f7d16247e45c9172ec",
+  "f15_params_sha256": "be7a95075be8e64f2caf49dc19b651a5616d8ee660ca8216ed8c4317ac2f56ba",
+  "v222_shadow_code_fingerprint_sha256": "01b7103210521f3cee3da5ee7a3952a16c3fcf7b37102364d8b887dfe530c45c",
+  "frozen_f15": {
+    "version": "v2_2_2_region_aware_pocket",
+    "radials": [
+      0.95,
+      0.8,
+      0.65
+    ],
+    "angles_deg": [
+      0.0,
+      15.0,
+      -15.0,
+      30.0,
+      -30.0
+    ],
+    "max_candidates": 15,
+    "reach_m": 8.0,
+    "centering": "runner",
+    "selection": "first_valid_in_generation_order",
+    "algorithm_retune_forbidden": true
+  },
+  "flags": {
+    "UseAdvancedOffensiveSupportV22": true,
+    "AdvancedSupportV22EnableReachablePocket": true,
+    "UseAdvancedOffensiveSupportV221PocketSearch": false,
+    "UseAdvancedOffensiveSupportV222RegionPocket": {
+      "control": false,
+      "experiment": true
+    },
+    "LogAdvancedSupportActuation": true,
+    "LogAdvancedSupportV222WorldModelShadow": true,
+    "defaults_in_versioned_json": {
+      "UseAdvancedOffensiveSupportV222RegionPocket": false,
+      "LogAdvancedSupportV222WorldModelShadow": false,
+      "LogAdvancedSupportActuation": false
+    }
+  },
+  "modes": {
+    "control_shadow": "V222=false, shadow dump only, no assignment apply",
+    "experiment_applied": "V222=true, real F15 apply + dump"
+  },
+  "treated_p9_definition": {
+    "mode": "experiment_applied",
+    "carrier_unum": 9,
+    "search_result": "selected",
+    "assignment_created": true,
+    "posterior_window_observable": true
+  },
+  "shadow_control_p9_definition": {
+    "mode": "control_shadow",
+    "carrier_unum": 9,
+    "shadow_would_select": true,
+    "p9_shadow_selectable": true,
+    "assignment_created": false,
+    "behavior_applied": false,
+    "posterior_window_observable": true
+  },
+  "stopping_rule": {
+    "type": "data_availability_plus_referee_gate",
+    "min_treated_p9": 15,
+    "min_shadow_selectable_p9": 15,
+    "min_independent_blocks_with_exposure": 3,
+    "min_matches_per_group": 3,
+    "max_valid_blocks": 15,
+    "duration_s": 750,
+    "require_100pct_referee_preflight_pass": true,
+    "require_valid_complete_match_lifecycle": true,
+    "abort_immediately_on": [
+      "oob_frozen_under_play_on",
+      "force_play_on_detected",
+      "coach_without_referee",
+      "stuck_kick_off_l",
+      "second_half_not_started",
+      "normal_time_over_not_observed",
+      "start_command_count_mismatch",
+      "incomplete_match_lifecycle",
+      "time_extended_observed",
+      "penalty_shootout_playmodes",
+      "extra_halfs_enabled",
+      "penalty_shoot_outs_enabled",
+      "termination_config_absent",
+      "termination_config_verify_failed",
+      "termination_config_diverged_from_request",
+      "truncated_before_regulation_time_over"
+    ],
+    "do_not_lower_bar_for_conclusion": true,
+    "stop_on_first_of": [
+      "data_targets_met",
+      "max_blocks",
+      "referee_abort"
+    ],
+    "outcome_based_early_stop_forbidden": true,
+    "note": "Counts only matches with valid_for_behavioral_analysis=true. Historical force_play_on archives must not be appended.",
+    "require_regulation_time_termination": true
+  },
+  "match_config": {
+    "opponent": "HELIOS2025",
+    "duration_s": 750,
+    "half_time_raw_default": 300,
+    "nr_normal_halfs": 2,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "side": "Rinobot=RIGHT (supported)",
+    "seeds": "post-hoc (rcssserver-19 cannot set random_seed)",
+    "blocks_not_causally_paired": true,
+    "note": "duration_s=750 covers both halves + time_over under half_time=300. Runtime MUST force nr_extra_halfs=0 and penalty_shoot_outs=false and verify effective RCG server_param before (start). Never append to 182427 archive.",
+    "golden_goal": false,
+    "termination_verify_before_kickoff": true
+  },
+  "parity_gate": {
+    "generation_parity_required": 1.0,
+    "validation_parity_required": 1.0,
+    "selection_parity_required": 1.0,
+    "target_coord_tol_m": 0.0001,
+    "source": "perceived_worldmodel_dump_only",
+    "rcg_ground_truth_forbidden_for_parity": true
+  },
+  "matching": {
+    "method": "nearest_neighbor",
+    "replacement": false,
+    "sensitivity_with_replacement": true,
+    "caliper": 1.5,
+    "prefer_same_runner": true,
+    "prefer_same_slot": true,
+    "min_adequate_pairs": 10,
+    "variables_pre_treatment": [
+      "carrier_x",
+      "carrier_abs_y",
+      "runner_x",
+      "runner_abs_y",
+      "ball_x",
+      "ball_abs_y",
+      "runner_unum",
+      "slot_origin",
+      "selected_radial",
+      "selected_angle",
+      "nearest_opp_carrier",
+      "nearest_opp_target",
+      "opp_count_5",
+      "opp_count_8",
+      "opp_count_12",
+      "tm_count_5",
+      "tm_count_8",
+      "tm_count_12",
+      "offside_line",
+      "possession_age",
+      "existing_forward_options",
+      "existing_lateral_options",
+      "score_diff",
+      "game_time_bucket",
+      "carrier_posCount",
+      "runner_posCount"
+    ]
+  },
+  "outcomes_primary": [
+    "REAL_FORWARD_OPTION_CREATED",
+    "ANY_REAL_PASS_OPTION_CREATED",
+    "RUNNER_REACHED_USEFUL_REGION",
+    "OPTION_LIFETIME",
+    "POSSESSION_PROGRESSION",
+    "P9_ACTION_AFTER_OPTION"
+  ],
+  "evidence_labels": [
+    "BEHAVIORAL_SIGNAL_POSITIVE",
+    "BEHAVIORAL_SIGNAL_NEGATIVE",
+    "BEHAVIORAL_SIGNAL_MIXED",
+    "BEHAVIORAL_DATA_INSUFFICIENT"
+  ],
+  "bottlenecks": [
+    "TARGET_GEOMETRY",
+    "ARRIVAL",
+    "OPTION_PERSISTENCE",
+    "CARRIER_DECISION",
+    "CONTINUATION",
+    "POSSESSION_HORIZON",
+    "MIXED",
+    "DATA_INSUFFICIENT"
+  ],
+  "v222_flag_remains_default_false": true,
+  "historical_reports_immutable": true,
+  "retune_forbidden": true,
+  "paths": {
+    "tmp_batch": "/tmp/pv_debug/batch_runs/advanced_support_v222_worldmodel_shadow_clean_20260927_195509",
+    "persist_archive": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_195509",
+    "report": "docs/game_analysis/advanced_support_v222_worldmodel_shadow_clean_behavior.md",
+    "historical_invalidation": "docs/game_analysis/advanced_support_v222_historical_validity.json",
+    "regulation_termination_validation": "docs/game_analysis/safe_regulation_time_termination_validation.md",
+    "prior_pilot_archive_do_not_append": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_182427"
+  },
+  "limitations": [
+    "Blocks alternate control/experiment without shared seed — not causally paired.",
+    "geometric_pass_lane for outcomes != SimplePassChecker.",
+    "Shadow dumping adds logging I/O only; decision checksum compares structural neutrality flags, not bit-identical trajectories across unmatched seeds."
+  ],
+  "inherits_f15_from": "advanced_support_v222_worldmodel_shadow/PRE_EXPERIMENT_MANIFEST.json",
+  "referee": {
+    "trainer_scenario": "safe_kickoff",
+    "kickoff_command": "(start)",
+    "expected_start_command_count": 2,
+    "start_reasons": [
+      "first_half_start",
+      "second_half_start"
+    ],
+    "server_coach": true,
+    "server_coach_w_referee": true,
+    "server_auto_mode": false,
+    "forbid_force_play_on": true,
+    "preflight_required": true,
+    "require_complete_match_lifecycle": true,
+    "max_oob_play_on_streak": 25,
+    "lifecycle_gate": {
+      "first_half_started_legally": true,
+      "halftime_observed": true,
+      "second_half_started_legally": true,
+      "normal_time_over_observed": true,
+      "both_halves_have_play_on": true,
+      "valid_complete_match": true,
+      "regulation_time_over_observed": true,
+      "time_extended_observed": false,
+      "extra_halfs_configured": 0,
+      "penalty_shoot_outs_configured": false
+    },
+    "ready_for_clean_acquisition": true,
+    "ready_suspended_reason": null,
+    "lifecycle_validation": {
+      "verdict": "SAFE_FULL_MATCH_LIFECYCLE_VALIDATED",
+      "short_half_archive": "/home/andrelcol/Desktop/pv_debug_archives/safe_full_match_lifecycle_20260927_175119",
+      "real_duration_archive": "/home/andrelcol/Desktop/pv_debug_archives/safe_full_match_lifecycle_real_20260927_175514",
+      "report": "docs/game_analysis/safe_full_match_lifecycle_validation.md",
+      "expected_start_command_count": 2,
+      "note": "Long acquire not started in lifecycle task; next acquire must use duration_s=750 and complete-lifecycle preflight"
+    },
+    "regulation_termination_validation": {
+      "verdict": "SAFE_REGULATION_TIME_TERMINATION_VALIDATED",
+      "report": "docs/game_analysis/safe_regulation_time_termination_validation.md",
+      "tied_short_archive": "/home/andrelcol/Desktop/pv_debug_archives/safe_reg_term_smoke_A_20260927_193624",
+      "non_tied_real_archive": "/home/andrelcol/Desktop/pv_debug_archives/safe_reg_term_real_ht300_20260927_194128",
+      "natural_short_B_tied_exposure_note": "Smoke B natural short also ended 0-0; non-tied covered by fixture test_14 + real half_time=300 match score 2-0."
+    }
+  },
+  "do_not_append_to_archives": [
+    "advanced_support_v222_worldmodel_shadow_20260927_133727",
+    "advanced_support_v222_worldmodel_shadow_clean_20260927_171230",
+    "advanced_support_v222_worldmodel_shadow_clean_20260927_182427"
+  ],
+  "prior_invalid_acquire": {
+    "archive": "advanced_support_v222_worldmodel_shadow_clean_20260927_182427",
+    "status": "INVALID_EXTRA_TIME_CONFIGURATION",
+    "pilot_block_1_status": "VALID_PILOT_INFORMATIONAL_ONLY",
+    "note": "Preserved; excluded from confirmatory dataset. Fresh V2 archive required."
+  },
+  "manifest_revision": "V2",
+  "code_hashes": {
+    "bhv_offensive_move.cpp": "140452ebc1b9c31c9119779dd24998cb3195eca30bfd2f46002c14884f1003ec",
+    "analyze_v222_region_pocket.py": "20e477569065b2f9e735a2a225d8dda7cf22232ceba6308cfbec6e35228d544c",
+    "preflight_referee_validity.py": "7cda7111c5f762440d90c0a0ceebb3669c0c72aeb9ba7bf25ef98d41da8a98ce",
+    "verify_server_termination_config.py": "4adaee97958b48a703b321d33d3d2d84c5f3ef8c847caaedf1d68df6b4e2506e",
+    "sample_trainer.cpp": "cccc01b84432f7be783bee4a91f066f37b4fbbef2b1661b7a4de07604e9c4858",
+    "run_real_match_isolated.sh": "88f943155fba9d28b226a617430aa0919c96ad1fe09872424ef99582de7d21b2",
+    "run_safe_kickoff_match.sh": "225ce5e56ba0a0f0eee164ccf452c18ca10da4c7db5e702cbdd0f82a32c38dec",
+    "run_clean_acquire.sh": "b98a7f8f39a0280093a62c8e94d34d103d39dc2f6e7147f1c5280c84510474e5",
+    "v222_frozen_params.json": "71ba9ee39b6a4871404fdb12ff0d3453f049afea6ebc3f661fd961b0ff6b130e"
+  },
+  "revision": {
+    "from_manifest": "PRE_EXPERIMENT_MANIFEST.json",
+    "from_timestamp": "20260927_182427",
+    "reason": "Failed acquire 20260927_182427 block_2 experiment ended 0-0 and entered referee time_extended because rcssserver defaults (nr_extra_halfs=2, penalty_shoot_outs=true) were not forced/verified at runtime. V2 pins regulation-only termination and adds preflight gates; F15/thresholds/stopping_rule/matching/budget unchanged.",
+    "revealing_archive": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_182427/acquire",
+    "changes_only": [
+      "runtime server::nr_extra_halfs=0",
+      "runtime server::penalty_shoot_outs=false",
+      "runtime server::golden_goal=false",
+      "pre-kickoff verify of effective params",
+      "preflight invalidation on time_extended / pens / config diverge",
+      "new archive paths (never append prior pilot archive)"
+    ],
+    "unchanged": [
+      "F15 geometry/selection",
+      "V2.2.2 thresholds",
+      "WorldModel shadow instrumentation semantics",
+      "stopping_rule numeric targets",
+      "matching method/caliper/variables",
+      "duration_s=750",
+      "parity gates"
+    ]
+  },
+  "prior_acquire_classification": {
+    "archive": "advanced_support_v222_worldmodel_shadow_clean_20260927_182427",
+    "block_1": {
+      "status": "VALID_PILOT_INFORMATIONAL_ONLY",
+      "excluded_from_confirmatory_dataset": true,
+      "note": "Informational pilot only; do not reuse as confirmatory evidence."
+    },
+    "invalid_block_2": {
+      "status": "INVALID_EXTRA_TIME_CONFIGURATION",
+      "excluded_from_confirmatory_dataset": true,
+      "note": "0-0 draw triggered time_extended; runner stopped without silent retry."
+    }
+  }
+}

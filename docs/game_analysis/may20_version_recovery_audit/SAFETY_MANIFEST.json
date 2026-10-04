@@ -1,0 +1,27 @@
+{
+  "document": "SAFETY_MANIFEST",
+  "mode": "READ_ONLY_FORENSIC",
+  "forbidden": [
+    "git reset",
+    "git checkout",
+    "git switch",
+    "git clean",
+    "git restore",
+    "git gc",
+    "git prune",
+    "git reflog expire",
+    "git stash pop",
+    "git fsck --lost-found",
+    "rm",
+    "mv over current files",
+    "restore snapshots",
+    "execute binaries",
+    "run matches",
+    "commit",
+    "create branch",
+    "modify index"
+  ],
+  "allowed_reports_dir": "/home/andrelcol/Desktop/pimentaoVerde/docs/game_analysis/may20_version_recovery_audit",
+  "tmp_policy": "mktemp -d only",
+  "no_copy_full_repo_without_disk_check": true
+}

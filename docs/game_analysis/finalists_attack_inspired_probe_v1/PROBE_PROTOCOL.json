@@ -1,0 +1,102 @@
+{
+  "document": "PROBE_PROTOCOL",
+  "probe_id": "finalists_attack_inspired_probe_v1",
+  "label": "LOG_ONLY_OFFLINE_PROBE",
+  "question": "When the carrier (esp. P9) fails to explore a central/half-space route, is the bottleneck chain ranking, candidate generation, support geometry, or defense-shape dependent?",
+  "prior_decisions": {
+    "dnn_decision": "NEXT_PASS_DNN_NECK_NO_GO_FOR_ENABLE",
+    "dnn_decision_record": "docs/game_analysis/next_pass_dnn_neck_randomized_pilot_v1/DECISION_RECORD.md",
+    "dnn_audit_verdict": "FRESHNESS_NOT_USED_BY_CHAIN",
+    "dnn_audit_report": "docs/game_analysis/next_pass_dnn_neck_transfer_audit_v1/FINAL_REPORT.md"
+  },
+  "forbidden": [
+    "UsePredictionDNN",
+    "DNN softmax into ActionChain",
+    "neck treatment",
+    "K0 actuation",
+    "decompiled finalist code",
+    "post-hoc threshold retune after matches",
+    "RCG ground truth in runtime behavior",
+    "offensive preference / adaptive formation / new pass / off-ball movement / Chain mutation"
+  ],
+  "flag": {
+    "name": "LogFinalistsAttackInspiredProbe",
+    "default": false,
+    "when_false": ["zero_events", "zero_candidate_change", "zero_order_change", "zero_command_change"],
+    "when_true": ["capture_worldmodel", "capture_built_chain_list", "capture_selected_action", "capture_defensive_features"]
+  },
+  "coordinate_frame": {
+    "our_attack": "+x",
+    "our_goal": "-x",
+    "opponent_goal": "+x",
+    "normalize_by_side": true
+  },
+  "corridors_frozen": {
+    "CENTER": {"abs_y_max": 8.5},
+    "HALF_SPACE": {"abs_y_min_exclusive": 8.5, "abs_y_max": 20.0},
+    "WING": {"abs_y_min_exclusive": 20.0}
+  },
+  "direction_frozen": {
+    "FORWARD": {"dx_min": 0.5},
+    "LATERAL": {"abs_dx_max_exclusive": 0.5},
+    "BACKWARD": {"dx_max": -0.5}
+  },
+  "eligibility": {
+    "playmodes": ["play_on"],
+    "our_ball": true,
+    "kickable_or_chain_cycle": true,
+    "min_ball_x_attack_frame": -20.0,
+    "advanced_snapshot": "ball_x_attack_frame >= -5.0 OR final_third OR carrier_unum in {8,9,10,11}"
+  },
+  "bottleneck_priority": [
+    "CENTRAL_ROUTE_SELECTED",
+    "CHAIN_SELECTION_GAP",
+    "CANDIDATE_GENERATION_GAP",
+    "SUPPORT_GEOMETRY_GAP",
+    "NO_FORWARD_ROUTE_BUT_VALID_RECYCLE",
+    "NOT_OBSERVABLE"
+  ],
+  "offline_evaluator": {
+    "reuse_production_hard_gates": true,
+    "parity_required_before_generation_gap_claim": true,
+    "parity_fail_code": "OFFLINE_ROUTE_EVALUATOR_PARITY_FAILED",
+    "no_new_movement_model": true,
+    "no_rcg_ground_truth": true
+  },
+  "acquisition": {
+    "opponent": "helios2025",
+    "ports": [49500, 49520, 49540, 49560, 49580],
+    "half_time": 300,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "coach_w_referee": true,
+    "safe_kickoff_two_starts": true,
+    "time_over_required": true,
+    "force_play_on": false,
+    "min_valid_matches": 3,
+    "max_valid_matches": 5,
+    "stopping_rule": {
+      "min_valid_matches": 3,
+      "min_advanced_classifiable_snapshots": 500,
+      "min_p9_carrier_snapshots": 60,
+      "min_shape_classes_with_n_ge_30": 2,
+      "low_exposure_code": "FINALISTS_ATTACK_PROBE_LOW_EXPOSURE"
+    }
+  },
+  "verdicts": [
+    "CHAIN_SELECTION_BOTTLENECK",
+    "CANDIDATE_GENERATION_BOTTLENECK",
+    "SUPPORT_GEOMETRY_BOTTLENECK",
+    "DEFENSE_SHAPE_DEPENDENT_BOTTLENECK",
+    "MIXED_NO_DOMINANT_ATTACK_BOTTLENECK",
+    "FINALISTS_ATTACK_PROBE_LOW_EXPOSURE"
+  ],
+  "dominance_rule": {
+    "min_fraction_of_classifiable_p9": 0.40,
+    "min_ratio_vs_second": 1.5,
+    "min_matches_present": 3
+  },
+  "outcomes_offline_only": [10, 15],
+  "immutability": "After first prospective match, this protocol and companion frozen JSONs are byte-immutable."
+}

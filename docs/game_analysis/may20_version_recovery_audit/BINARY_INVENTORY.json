@@ -1,0 +1,76 @@
+{
+  "document": "BINARY_INVENTORY",
+  "binaries_executed": false,
+  "ldd_used_only_on": "/home/andrelcol/Desktop/pimentaoVerde/build/src/sample_player",
+  "candidates": [
+    {
+      "path": "/home/andrelcol/Desktop/pimentaoVerde/build/src/sample_player",
+      "mtime": "2026-10-04",
+      "sha256": "b90fcd64289189b9052add90b39afec262091932e48627de30fffdf3028761f6",
+      "build_id": "1f29b4a8bdf7cc8f6759fb7ebd63c21fd35fd65a",
+      "class": "UNRELATED",
+      "note": "Current experiment build, not May20"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pimentaoVerde/src/sample_player",
+      "mtime": "2026-09-28 03:12:31",
+      "size": 5075720,
+      "sha256": "9d64b94c354e9761891613536e5b9b479a41b0145a909a14415ca01d0f735f91",
+      "build_id": "c51c827b41865808f6bbcf7f112b9943b4c8e5cd",
+      "class": "UNRELATED"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/Rinobot/sample_player",
+      "mtime": "2026-07-04 19:04:20",
+      "size": 4951664,
+      "sha256": "f26fd7779756b28fd776f7269daacbe0e141909b40bb24324e4e3ddd9ef1673b",
+      "build_id": "e96c16021d6415806d2bfd254a461574bc16da80",
+      "file": "ELF 64-bit LSB pie, not stripped",
+      "embedded_paths": "Desktop/pimentaoVerde/src/...",
+      "class": "LOW_CONFIDENCE",
+      "note": "Built from this repo but 45 days after May20"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/binaries/Rinobot/sample_player",
+      "mtime": "2026-07-01 17:06:12",
+      "size": 4799208,
+      "sha256": "25aa5aff02eee4bb652d0cf48e3a110b547b1f59864322e484b49e38e60b9084",
+      "build_id": "ff8ae899ee20f0f31368803052b703a23849ce8b",
+      "class": "LOW_CONFIDENCE",
+      "note": "Same SHA as Downloads/Rinobot and bins_final_20260705 copy"
+    },
+    {
+      "path": "/home/andrelcol/Downloads/Rinobot/sample_player",
+      "mtime": "2026-07-01 17:06:12",
+      "size": 4799208,
+      "sha256": "25aa5aff02eee4bb652d0cf48e3a110b547b1f59864322e484b49e38e60b9084",
+      "build_id": "ff8ae899ee20f0f31368803052b703a23849ce8b",
+      "class": "LOW_CONFIDENCE"
+    },
+    {
+      "path": "/home/andrelcol/Downloads/bins_final_20260705_0821/bins/rinobot/bin/sample_player",
+      "mtime": "2026-07-04 19:53:42",
+      "sha256": "25aa5aff02eee4bb652d0cf48e3a110b547b1f59864322e484b49e38e60b9084",
+      "build_id": "ff8ae899ee20f0f31368803052b703a23849ce8b",
+      "class": "LOW_CONFIDENCE"
+    },
+    {
+      "path": "/home/andrelcol/Downloads/Pimentao_Verde(1)/Pimentao_Verde/Rinobot/sample_player",
+      "mtime": "2026-03-08 01:25:27",
+      "size": 2791832,
+      "sha256": "68baf1fca2d331c0fa6b517e09059775316d308c6e7b147335a53cfd39c9fe06",
+      "build_id": "6662d8d9d2f8e26280fcfa7354fa5c0c027767a1",
+      "class": "UNRELATED",
+      "note": "March 2026, too early"
+    }
+  ],
+  "may20_mtime_sample_player": "none_found",
+  "linked_libraries_current_build": [
+    "librcsc.so.18 => pimentao_verde_lib/lib/librcsc.so.18",
+    "libz",
+    "libstdc++",
+    "libm",
+    "libgcc_s",
+    "libc"
+  ]
+}

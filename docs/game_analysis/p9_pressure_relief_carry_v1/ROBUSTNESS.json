@@ -1,0 +1,47 @@
+{
+  "D0_ONE_ACTION_CARRY": {
+    "n_trials": 376,
+    "selected_to_empty_rate": 0.005319148936170213,
+    "direction_flip_rate": 0.07180851063829788,
+    "safety_gate_flip_rate": 0.007978723404255319,
+    "bars": {
+      "perturb_m": 0.15,
+      "perturb_deg": 5.0,
+      "n_trials_per_event": 8,
+      "max_selected_to_empty_rate": 0.25,
+      "max_direction_flip_rate": 0.35,
+      "max_safety_gate_flip_rate": 0.3
+    },
+    "pass": true
+  },
+  "D1_SHORT_LOCKED_CARRY": {
+    "n_trials": 376,
+    "selected_to_empty_rate": 0.005319148936170213,
+    "direction_flip_rate": 0.07180851063829788,
+    "safety_gate_flip_rate": 0.007978723404255319,
+    "bars": {
+      "perturb_m": 0.15,
+      "perturb_deg": 5.0,
+      "n_trials_per_event": 8,
+      "max_selected_to_empty_rate": 0.25,
+      "max_direction_flip_rate": 0.35,
+      "max_safety_gate_flip_rate": 0.3
+    },
+    "pass": true
+  },
+  "D2_EXISTING_DRIBBLE_PRIMITIVE": {
+    "n_trials": 376,
+    "selected_to_empty_rate": 0.005319148936170213,
+    "direction_flip_rate": 0.047872340425531915,
+    "safety_gate_flip_rate": 0.007978723404255319,
+    "bars": {
+      "perturb_m": 0.15,
+      "perturb_deg": 5.0,
+      "n_trials_per_event": 8,
+      "max_selected_to_empty_rate": 0.25,
+      "max_direction_flip_rate": 0.35,
+      "max_safety_gate_flip_rate": 0.3
+    },
+    "pass": true
+  }
+}

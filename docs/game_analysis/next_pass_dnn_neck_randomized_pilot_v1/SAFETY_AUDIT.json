@@ -1,0 +1,9 @@
+{
+  "document": "SAFETY_AUDIT",
+  "contamination_c": 0,
+  "body_mutation": 0,
+  "control_offers": 0,
+  "sequence_ok": true,
+  "protocol_ok": true,
+  "plan_ok": true
+}

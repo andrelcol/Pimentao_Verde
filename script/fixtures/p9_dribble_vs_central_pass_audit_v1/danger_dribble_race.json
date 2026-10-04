@@ -1,0 +1,8 @@
+{
+  "name": "danger_dribble_race",
+  "source": "ShortDribbleGenerator race margin",
+  "inputs": {"opp_reach_minus_ball_cycle_diff": 1},
+  "formula": "if diff <= 3: danger = max(3 - diff, 0)",
+  "expected_danger": 2,
+  "notes": "diff=1 → danger=2; not comparable to pass posCount danger units"
+}

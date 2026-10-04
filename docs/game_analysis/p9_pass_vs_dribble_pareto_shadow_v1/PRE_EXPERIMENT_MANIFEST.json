@@ -1,0 +1,17 @@
+{
+  "document": "PRE_EXPERIMENT_MANIFEST",
+  "shadow_id": "P9_PASS_VS_DRIBBLE_PARETO_SHADOW_V1",
+  "created_utc_note": "hashes generated before prospective matches; must remain byte-identical after first prospective match",
+  "depends_on": {
+    "prior_audit": "docs/game_analysis/p9_dribble_vs_central_pass_audit_v1",
+    "route_definitions": "docs/game_analysis/finalists_attack_inspired_probe_v1/ROUTE_DEFINITIONS.json",
+    "historical_archive": "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532"
+  },
+  "server_sha256_expected": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+  "files_frozen_here": [
+    "SHADOW_PROTOCOL.json",
+    "COMMON_METRICS_CONTRACT.json",
+    "PARETO_COMPARATOR_V1.json",
+    "PRE_EXPERIMENT_MANIFEST.json"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "CURRENT_P9_DECISION_AUDIT.md": {
+    "sha256": "488e2012b43eac9d8176b3bb0d6ca28c492598f6247a1f51fa34dacb7f803a62",
+    "sha256_16": "488e2012b43eac9d",
+    "nbytes": 4209
+  },
+  "DESIGN.md": {
+    "sha256": "d61f97e3bd7e5a1f88aa6aa7397078fe6c001e4cc4f2bd87f36b15ced5d12f83",
+    "sha256_16": "d61f97e3bd7e5a1f",
+    "nbytes": 3061
+  },
+  "FUTURE_RCT_ARCHITECTURE.md": {
+    "sha256": "fe05a65e6391f9003b22e1b8fc41d4fae0a952af983f68dd8228e0c4e3b5a4a3",
+    "sha256_16": "fe05a65e6391f900",
+    "nbytes": 1473
+  },
+  "IMPLEMENTATION_PLAN.md": {
+    "sha256": "19379de797dd5cedd34711056b4dfa8377da7de31e6c8ce4bf6e453edf5171b8",
+    "sha256_16": "19379de797dd5ced",
+    "nbytes": 1475
+  },
+  "OFFLINE_DESIGN_MANIFEST.json": {
+    "sha256": "a57b1e32d88459ef30544345cdc22f2a22e9df0bb8e18c4d25b03aff70e808cb",
+    "sha256_16": "a57b1e32d88459ef",
+    "nbytes": 6324
+  },
+  "OFFLINE_RESULTS.json": {
+    "sha256": "4d68c1920ca1e393df34ad9318651ff72cee9ac89c058d6a7a3125f820362093",
+    "sha256_16": "4d68c1920ca1e393",
+    "nbytes": 66899
+  },
+  "OUTCOME_DEFINITION.md": {
+    "sha256": "d28b8d28f04d51bc686e300aea9965beeecc776b981ba1d21091e95adc5229d9",
+    "sha256_16": "d28b8d28f04d51bc",
+    "nbytes": 2235
+  },
+  "ROBUSTNESS.json": {
+    "sha256": "aceaa20684785330edd5589666e33d339c66181126d1a55297f784d334074c38",
+    "sha256_16": "aceaa20684785330",
+    "nbytes": 1348
+  },
+  "note": "Recorded before any D0 shadow implementation; implementation aborted on D0_ACTUATION_SEMANTICS_CONFLICT"
+}

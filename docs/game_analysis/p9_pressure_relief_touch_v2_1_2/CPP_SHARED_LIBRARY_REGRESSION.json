@@ -1,0 +1,25 @@
+{
+  "document": "CPP_SHARED_LIBRARY_REGRESSION",
+  "fixtures_output": "FIXTURES_OK empty_safe_accepts=0 permutation_mismatches=0",
+  "FIXTURES_OK": true,
+  "historical_pass": true,
+  "historical_funnel": {
+    "n_NO_SUPPORT": 47,
+    "n_K0_V1_eligible": 29,
+    "n_K0_V2_1_2_accept": 23,
+    "n_K0_V2_1_2_reject": 6,
+    "evaluated_min": 11,
+    "NO_VALID_OPPONENT_historical": 0
+  },
+  "shared_benchmark": {
+    "empty_p99_us": 0.163,
+    "one_p99_us": 0.50101,
+    "eleven_p99_us": 3.35226,
+    "combined_p99_us": 3.35226,
+    "budget_us": 400,
+    "pass": true,
+    "note": "shared_lib_decision_only"
+  },
+  "matches_offline_funnel_expectation": true,
+  "pass": true
+}

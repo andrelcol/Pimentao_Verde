@@ -1,0 +1,222 @@
+{
+  "experiment": {
+    "UseAdvancedOffensiveSupportV22": true,
+    "AdvancedSupportV22EnableReachablePocket": true,
+    "UseAdvancedOffensiveSupportV221PocketSearch": false,
+    "UseAdvancedOffensiveSupportV222RegionPocket": true,
+    "LogAdvancedSupportActuation": true
+  },
+  "written_before_first_match": true,
+  "timestamp": "20260927_103311",
+  "written_at_unix": 1790515991,
+  "git_hash": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+  "git_status_porcelain_sha256": "3cae0293ce5316985072dfc8f753b1a2143b83226502211c2a16d6d64c416eb8",
+  "f15_params_sha256": "71ba9ee39b6a4871404fdb12ff0d3453f049afea6ebc3f661fd961b0ff6b130e",
+  "v222_code_fingerprint_sha256": "40e6192c7192fa82ee9da4b5ef69cf06d1741c8d87f73324afb469abb3b161c6",
+  "analyzers_fingerprint_sha256": "db5598f0af909874ce8305a452cac81aef3b288024ff4a775a0de814ea4267c5",
+  "frozen_f15": {
+    "version": "v2_2_2_region_aware_pocket",
+    "design": "F15_runner_centered_polar",
+    "chosen_on": "TREINO_acquire_only",
+    "holdout": "ab_control+ab_experiment_must_not_retune",
+    "radials": [
+      0.95,
+      0.8,
+      0.65
+    ],
+    "angles_deg": [
+      0.0,
+      15.0,
+      -15.0,
+      30.0,
+      -30.0
+    ],
+    "max_candidates": 15,
+    "reach_m": 8.0,
+    "generation": "runner_pos + polar(reach*radial, atan2(ideal-runner)+angle)",
+    "selection": "first_valid_in_generation_order",
+    "not_used": "primary_pocket_orbit",
+    "design_rationale_train": {
+      "radial_frac_median_approx": 0.97,
+      "abs_ang_vs_ideal_median_deg_approx": 7.5,
+      "abs_ang_vs_ideal_p90_deg_approx": 23.0,
+      "notes": "Lead with 0.95 then 0.80/0.65 to cover nearer lobe; 0/\u00b115/\u00b130 covers observed angular spread vs runner\u2192ideal."
+    },
+    "offline_gate": {
+      "train_recall_min": 0.75,
+      "val_recall_min": 0.7,
+      "observed_train_recall": 0.8939,
+      "observed_val_recall": 0.9697
+    }
+  },
+  "algorithm_change_allowed": false,
+  "cpp_behavior_change_allowed": false,
+  "retrain_forbidden": true,
+  "stop_early_forbidden": true,
+  "n_blocks_preregistered": 5,
+  "no_continue_until_significant": true,
+  "historical_reports_immutable": true,
+  "prior_confirmatory_verdict_unchanged": "INCONCLUSIVE_LOW_EXPOSURE",
+  "prior_archives": {
+    "exploratory": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_region_pocket_ab_20260927_013852",
+    "confirmatory": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_confirmatory_ab_20260927_070917",
+    "note": "Included ONLY in cumulative analysis section; extension has its own isolated result"
+  },
+  "prior_posthoc_seeds_excluded_intentional_reuse": [
+    "1790484237",
+    "1790484569",
+    "1790484900",
+    "1790485230",
+    "1790486900",
+    "1790487230",
+    "1790487559",
+    "1790487888",
+    "1790488217",
+    "1790488546",
+    "1790503902",
+    "1790504233",
+    "1790504565",
+    "1790504894",
+    "1790505224",
+    "1790505554",
+    "1790505883",
+    "1790506212",
+    "1790506542",
+    "1790506871",
+    "1790507200",
+    "1790507530",
+    "1790507860",
+    "1790508190",
+    "1790508521",
+    "1790508850",
+    "1790509180",
+    "1790509508",
+    "1790509837",
+    "1790510167",
+    "1790510497",
+    "1790510826"
+  ],
+  "limitations": {
+    "server_random_seed": "rcssserver-19.0.0 has no server::random_seed; seeds post-hoc only; control and experiment within a block do NOT share seed",
+    "side": "Rinobot-Team=RIGHT fixed; HELIOS=LEFT",
+    "causal": "block is sequential control\u2192experiment, NOT a same-seed causal pair; post-intervention exposure divergence is trajectory, not paired randomization"
+  },
+  "control": {
+    "UseAdvancedOffensiveSupportV22": true,
+    "AdvancedSupportV22EnableReachablePocket": true,
+    "UseAdvancedOffensiveSupportV221PocketSearch": false,
+    "UseAdvancedOffensiveSupportV222RegionPocket": false,
+    "LogAdvancedSupportActuation": true
+  },
+  "opponent": "HELIOS2025",
+  "duration_s": 600,
+  "side": "Rinobot-Team=right (fixed)",
+  "planned_blocks": [
+    {
+      "block_id": 1,
+      "planned_label": 107631527,
+      "duration_s": 600,
+      "side": "right"
+    },
+    {
+      "block_id": 2,
+      "planned_label": 306686742,
+      "duration_s": 600,
+      "side": "right"
+    },
+    {
+      "block_id": 3,
+      "planned_label": 268269665,
+      "duration_s": 600,
+      "side": "right"
+    },
+    {
+      "block_id": 4,
+      "planned_label": 700117220,
+      "duration_s": 600,
+      "side": "right"
+    },
+    {
+      "block_id": 5,
+      "planned_label": 699100725,
+      "duration_s": 600,
+      "side": "right"
+    }
+  ],
+  "reserve_blocks": [
+    {
+      "reserve_id": 1,
+      "planned_label": 649678062
+    },
+    {
+      "reserve_id": 2,
+      "planned_label": 421245685
+    },
+    {
+      "reserve_id": 3,
+      "planned_label": 658429846
+    },
+    {
+      "reserve_id": 4,
+      "planned_label": 166587343
+    },
+    {
+      "reserve_id": 5,
+      "planned_label": 180769195
+    }
+  ],
+  "validity_criteria": [
+    "runtime/flags correct per arm",
+    "full duration or normal end",
+    "sufficient PlayOn (not stuck goalie_catch)",
+    "RCG/RCL present",
+    "complete logs + match_meta + support_analysis",
+    "runtime settings archived",
+    "analyzer OK",
+    "post-hoc seed recorded",
+    "no crash",
+    "side confirmed right"
+  ],
+  "low_exposure_does_not_invalidate": true,
+  "invalid_block_policy": "preserve both arms, mark invalid, retry with next reserve planned_label",
+  "metrics_extension_isolated_first": true,
+  "metrics_cumulative_second": true,
+  "decision_criteria_preregistered": {
+    "technical": {
+      "TECHNICALLY_CONFIRMED": {
+        "min_cumulative_searches": 40,
+        "min_independent_executions_with_selection": 5,
+        "min_cumulative_selection_rate": 0.2,
+        "unsafe_accepts": 0,
+        "f15_identical_across_batches": true,
+        "no_relevant_operational_regression": true
+      },
+      "other": [
+        "TECHNICALLY_MARGINAL",
+        "TECHNICALLY_REJECTED",
+        "TECHNICALLY_INCONCLUSIVE"
+      ]
+    },
+    "behavioral": {
+      "BEHAVIORALLY_PROMISING": [
+        "occ15 does not worsen",
+        "useful rate does not worsen",
+        "replicated improvement in >1 execution on at least one of: P9 safe-forward, central/HS ahead, 10/11 ahead, forward/lateral passes, final-third progression",
+        "no guardrail worsen"
+      ],
+      "other": [
+        "BEHAVIORALLY_MARGINAL",
+        "BEHAVIOR_UNPROVEN",
+        "BEHAVIORALLY_HARMFUL"
+      ],
+      "composite_if_tech_ok_behavior_unproven": "TECHNICALLY_CONFIRMED_BEHAVIOR_UNPROVEN"
+    }
+  },
+  "flag_remains_false_regardless": true,
+  "paths": {
+    "tmp_batch": "/tmp/pv_debug/batch_runs/advanced_support_v222_extension_20260927_103311",
+    "persist_archive": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_extension_20260927_103311",
+    "report_md": "docs/game_analysis/advanced_support_v222_extension_confirmatory.md",
+    "manifest_doc": "docs/game_analysis/advanced_support_v222_extension/PRE_EXPERIMENT_MANIFEST.json"
+  }
+}

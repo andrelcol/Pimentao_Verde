@@ -1,0 +1,17 @@
+{
+  "document": "OBSERVABILITY_AUDIT",
+  "verdict": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "bars_evaluated": false,
+  "bars": {
+    "treatment_observable_ge_95pct": null,
+    "shadow_first_safe_observable_ge_95pct": null,
+    "deterministic_rerun_100pct": null,
+    "no_generic_exceptions": null,
+    "schema_parity_arms": null,
+    "unique_episode_keys": null,
+    "zero_window_overlap": null,
+    "left_right_validated": null,
+    "explicit_not_observable_reason": null
+  },
+  "note": "Bars require frozen analyzer; contract unresolved precedes bar evaluation."
+}

@@ -1,0 +1,115 @@
+{
+  "document": "COLLISION_GATE_PROTOCOL_V2_1",
+  "version": "v2.1",
+  "written_before_offline_counting": true,
+  "label": "K0_V2_1_CERTIFIED_SAME_CYCLE_TACKLE_GATE",
+  "lineage": {
+    "v1_verdict_immutable": "K0_PHYSICS_PREDICTION_FAILED",
+    "v2_offline_verdict_immutable": "K0_V2_COLLISION_GATE_FEASIBLE",
+    "v2_not_implementation_ready": [
+      "K0_V2_UPPER_BOUND_NOT_CERTIFIED",
+      "K0_V2_SERVER_PROVENANCE_MISMATCH"
+    ],
+    "v2_sampled_max_preserved_as_historical": true,
+    "v2_1_replaces_sampled_upper_bound": true
+  },
+  "server_params": {
+    "source": "live ServerParam / RCG server_param — never hardcode 2.0/0.0/1.25/6 in runtime",
+    "offline_default_from_audited_rcssserver_19": {
+      "tackle_dist": 2.0,
+      "tackle_back_dist": 0.0,
+      "tackle_width": 1.25,
+      "tackle_exponent": 6.0
+    },
+    "provenance": "RCSSSERVER_19_BUILD_MANIFEST.json"
+  },
+  "numeric_epsilon": {
+    "value": 1e-15,
+    "derivation": "IEEE754 double comparison margin; frozen BEFORE dataset evaluation; NOT fit to selection rate",
+    "accept_only_if": "certified continuous uncertainty set has tackle probability <= epsilon everywhere"
+  },
+  "decision_logic": {
+    "SAFE": "continuous uncertainty set does not intersect any configuration with tackle_probability > 1e-15",
+    "UNSAFE_OR_UNRESOLVED": "threat exists OR solver cannot prove SAFE",
+    "only_SAFE_may_accept_K0": true,
+    "reject_codes": [
+      "CERTIFIED_SAFE_OUTER_RADIUS",
+      "CERTIFIED_SAFE_INTERVAL",
+      "NOMINAL_TACKLE_THREAT",
+      "UNCERTAINTY_TACKLE_THREAT",
+      "TACKLE_BOUND_UNRESOLVED",
+      "INVALID_SERVER_PARAMS"
+    ]
+  },
+  "removed_from_v2_acceptance": [
+    "sampled_max called upper_bound",
+    "center + 8 circle samples as acceptance criterion",
+    "5 degree body sweep as acceptance criterion"
+  ],
+  "worldmodel_uncertainty_envelope_preregistered": {
+    "preserved_from_v2": true,
+    "formal_change": "body_sweep_step_deg removed from acceptance; continuous body interval used",
+    "pos_radius_m": "0.05 + 0.10 * min(pos_count, 20); ghost doubles radius",
+    "body_halfwidth_deg": "0 if body_count==0 and body valid; else min(180, 15*body_count); full 180 if ghost or body_count>=8 or body invalid",
+    "vel_ignored_for_same_cycle_static_region": true,
+    "side_transform": "team frame as K0 geometry (attack +x)",
+    "note": "Envelope NOT tuned to outcomes"
+  },
+  "certified_bound_algorithm": {
+    "C1_fast_outer_radius": {
+      "superellipse": "(|x|/L)^e + (|y|/W)^e < 1",
+      "e_gt_2": "r=2e/(e-2); R_outer=(L^r + W^r)^(1/r) via Hoelder (certified upper on Euclidean reach)",
+      "e_eq_2": "R_outer = max(L, W)",
+      "e_lt_2": "R_outer = hypot(L, W) AABB-corner conservative",
+      "L_front_back": "R = max(R(tackle_dist), R(tackle_back_dist if >1e-5 else 0))",
+      "accept_if": "dist(opp,ball) - pos_uncertainty > R_outer + certified_rounding_margin",
+      "certificate": "CERTIFIED_SAFE_OUTER_RADIUS",
+      "inside_outer_circle": "must not accept on C1 alone"
+    },
+    "C2_interval_arithmetic": {
+      "variables": ["opponent_position_disk_box_overapprox", "body_angle_interval", "front_back_branch"],
+      "disk_to_axis_aligned_box": "conservative overapproximation",
+      "per_cell": [
+        "outward-rounded sin/cos of angle interval",
+        "body-relative (x,y) intervals",
+        "split cells crossing relative_x=0 into front/back",
+        "certified lower_fail = (|x|_min/L)^e + (|y|_min/W)^e with |·|_min=0 if interval contains 0",
+        "certified upper_p = max(0, 1 - lower_fail)"
+      ],
+      "cell_SAFE_iff": "upper_p <= 1e-15",
+      "state_SAFE_iff": "all cells SAFE"
+    },
+    "C3_branch_and_bound": {
+      "frozen_before_counting": true,
+      "subdivision_order": "split longest dimension among {pos_x_width, pos_y_width, angle_width_m_equiv}; angle preferred when angle_width_deg >= 4x pos diagonal contribution heuristic; else longest abs width",
+      "axis_choice_rule": "if angle_halfwidth_deg > 5 and angle_span == max(pos_x_span, pos_y_span, angle_span_m): split angle; else split max(pos_x_span, pos_y_span)",
+      "node_limit": 2000,
+      "depth_limit": 24,
+      "min_position_width_m": 1e-6,
+      "min_angle_width_deg": 0.01,
+      "outward_rounding": "math.nextafter toward +/-inf on every critical float op; mpmath high-precision oracle for fixtures",
+      "overflow_nan": "INVALID_SERVER_PARAMS or TACKLE_BOUND_UNRESOLVED (reject)",
+      "on_node_or_depth_limit": "TACKLE_BOUND_UNRESOLVED — never accept"
+    }
+  },
+  "exposure_bars_reused_from_k0_v1": {
+    "min_NO_SUPPORT_events": 30,
+    "min_K0_V2_1_eligible": 12,
+    "max_dry_rate_among_structural_prefilter": 0.60,
+    "do_not_relax_for_exposure": true
+  },
+  "runtime_bars": {
+    "budget_usec_p99": 400,
+    "python_offline_note": "If Python path is not runtime-comparable, verdict COMPUTE_NOT_RUNTIME_COMPARABLE / CERTIFIED_OFFLINE_RUNTIME_BUDGET_PENDING"
+  },
+  "allowed_verdicts": [
+    "K0_V2_1_CERTIFIED_GATE_FEASIBLE",
+    "K0_V2_1_SERVER_PROVENANCE_FAILED",
+    "K0_V2_1_BOUND_CERTIFICATION_FAILED",
+    "K0_V2_1_EXPOSURE_TOO_LOW",
+    "K0_V2_1_DRY_RATE_TOO_HIGH",
+    "K0_V2_1_TOO_MANY_UNRESOLVED",
+    "K0_V2_1_COMPUTE_BUDGET_FAILED",
+    "K0_V2_1_COMPUTE_NOT_RUNTIME_COMPARABLE"
+  ]
+}

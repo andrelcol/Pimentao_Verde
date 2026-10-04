@@ -1,0 +1,18 @@
+{
+  "document": "FORENSIC_MANIFEST",
+  "v1_verdict_immutable": "K0_PHYSICS_PREDICTION_FAILED",
+  "archive_readonly": "/home/andrelcol/Desktop/pv_debug_archives/k0_touch_actuation_sanity_20260928_233848/k0_touch_actuation_sanity_20260928_233848",
+  "n_applied": 11,
+  "divergent_touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+  "divergent_candidate_id": "dir-90_r5.0_k0",
+  "divergent_cycle": 1218,
+  "divergent_block": "match_block_8",
+  "tolerances_unchanged": {
+    "ball_pos_wm_vs_pred_m": 0.35,
+    "self_ball_dist_wm_vs_pred_m": 0.25,
+    "ball_speed_vs_first_speed_mps": 0.25
+  },
+  "no_production_cpp_change": true,
+  "no_matches": true,
+  "no_retune": true
+}

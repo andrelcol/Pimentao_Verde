@@ -1,0 +1,54 @@
+{
+  "verdict": "RESUME_IMPLEMENTATION_VALIDATED",
+  "etapa1": {
+    "free_gib": 19.663532257080078,
+    "required_gib": 17.434,
+    "disk_ok": true,
+    "recover_next_index": 19,
+    "next_arm": "CONTROL_SHADOW",
+    "match15_class": "INVALID_ENOSPC_AFTER_ENROLLMENT",
+    "block16_absent": true
+  },
+  "runner_changes": [
+    "script/run_v222_possession_randomized_acquire.sh: --resume / --resume-dry-run",
+    "script/v222_possession_randomized_resume.py: fail-closed preflight + disk guard",
+    "script/test_v222_possession_randomized_resume.py: fixtures 01-22 + clone cycle"
+  ],
+  "fixtures_ok": true,
+  "clone_test_ok": true,
+  "dry_run": {
+    "safe_to_resume": true,
+    "mutated": false,
+    "hashes_before": {
+      "ledger_events": "67def5a9cc3150020ea8dceb633355b8fa1a4a4f8aabec3f95838a56443b0713",
+      "ledger_header": "98f69f80318ddbd3e712c6d87d3a7b041c55264f14898b855831f17d544b6915",
+      "persist_events": "67def5a9cc3150020ea8dceb633355b8fa1a4a4f8aabec3f95838a56443b0713",
+      "recovery": "337c9fe138afded3bda750af0c980c50b93e9285b9a93b331d0fde0e6a8a4ef7",
+      "checkpoint": "c58fd3af2e7df6a1d108fe94287c6a3f322dcd7a62464d86cef452515c6750ea"
+    },
+    "hashes_after": {
+      "ledger_events": "67def5a9cc3150020ea8dceb633355b8fa1a4a4f8aabec3f95838a56443b0713",
+      "ledger_header": "98f69f80318ddbd3e712c6d87d3a7b041c55264f14898b855831f17d544b6915",
+      "persist_events": "67def5a9cc3150020ea8dceb633355b8fa1a4a4f8aabec3f95838a56443b0713",
+      "recovery": "337c9fe138afded3bda750af0c980c50b93e9285b9a93b331d0fde0e6a8a4ef7",
+      "checkpoint": "c58fd3af2e7df6a1d108fe94287c6a3f322dcd7a62464d86cef452515c6750ea"
+    },
+    "block16_before": false,
+    "block16_after": false,
+    "du_tmp_before": 1685252612,
+    "du_tmp_after": 1685252612,
+    "n_files_before": 699,
+    "n_files_after": 699
+  },
+  "zero_new_matches": true,
+  "trial_19_not_consumed": true,
+  "flags_default_false": true,
+  "resume_command": "PV_V222_RESUME=1 PV_V222_RESUME_RUN_ID=v222_poss_rand_acquire_20260928_063627 PV_V222_TRIAL_TMP=/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627 PV_DEBUG_ARCHIVE_ROOT=/home/andrelcol/Desktop/pv_debug_archives PV_V222_RESUME_NEXT_MATCH_INDEX=16 PV_V222_RESUME_MATCHES_ALREADY_ATTEMPTED=15 PV_PORT_BASE=45300 bash script/run_v222_possession_randomized_acquire.sh --resume",
+  "negatives": {
+    "RESUME_STATE_MISMATCH": false,
+    "RESUME_DRY_RUN_MUTATED_STATE": false,
+    "DISK_CAPACITY_STILL_INSUFFICIENT": false,
+    "LEDGER_CONTINUITY_FAILED": false,
+    "ARCHIVE_CONTINUITY_FAILED": false
+  }
+}

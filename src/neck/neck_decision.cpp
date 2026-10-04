@@ -12,6 +12,8 @@
 #include "basic_actions/neck_turn_to_ball.h"
 #include "basic_actions/neck_turn_to_ball_or_scan.h"
 #include "next_pass_predictor.h"
+#include "next_pass_dnn_neck_actuation.h"
+#include "next_pass_dnn_neck_randomized_pilot.h"
 #include "../chain_action/neck_turn_to_receiver.h"
 #include "../debugs.h"
 #include "../setting.h"
@@ -19,6 +21,11 @@
 
 bool NeckDecisionWithBall::setNeck(PlayerAgent *agent, NeckDecisionType type) {
     init(agent);
+    // Resolve pending post-action observation on any with-ball neck entry.
+    NextPassDnnNeckActuation::i().maybeLogPostAction(agent);
+    if (next_pass_dnn_neck_randomized_pilot::pilotEnabled()) {
+        next_pass_dnn_neck_randomized_pilot::onCycle(agent);
+    }
     switch (type) {
         case intercept:
         case dribbling:
@@ -40,12 +47,99 @@ bool NeckDecisionWithBall::setNeck(PlayerAgent *agent, NeckDecisionType type) {
 void NeckDecisionWithBall::advancedWithBall(PlayerAgent *agent){
     const WorldModel & wm = agent->world();
     addShootTargets(wm);
+    // Production UsePredictionDNN path (must remain false for sanity isolation).
     addPredictorTargets(wm);
     addChainTargets(wm);
     addHandyPlayerTargets(wm);
     addHandyTargets(wm);
+
+    using namespace next_pass_dnn_neck_actuation;
+    const std::string body_before = makeBodyFp(agent);
+    const std::string view_fp = makeViewFp(agent);
+
+    // Control counterfactual: pure evaluate on current targets (no setNeckAction).
+    PureNeckResult control = evaluatePure(
+        M_target, wm, M_self_pos, M_self_body, M_next_view_width,
+        M_ball_angle, M_should_check_ball, M_can_see_ball);
+
+    OfferDecision offer;
+    bool offered = false;
+    const bool pilot_on = next_pass_dnn_neck_randomized_pilot::pilotEnabled();
+    if (pilot_on) {
+        // Randomized pilot: enroll blind, then offer only on TREATMENT.
+        // Mutually exclusive with actuation-sanity path.
+        offered = next_pass_dnn_neck_randomized_pilot::maybeOfferCandidate(
+            agent, control, M_self_pos, M_next_view_width, &offer);
+        if (offered && offer.dnn_pos.isValid()) {
+            addTarget(offer.dnn_pos, 20.0);
+        }
+    } else if (actuationEnabled() || logEnabled()) {
+        offer = NextPassDnnNeckActuation::i().evaluateOffer(
+            agent, control, M_self_pos, M_self_body, M_next_view_width);
+        if (offer.offered && offer.dnn_pos.isValid()) {
+            addTarget(offer.dnn_pos, 20.0);
+            offered = true;
+        }
+    }
+
     bool isValid = neckEvaluator(wm);
     execute(agent, isValid);
+
+    PureNeckResult treated = evaluatePure(
+        M_target, wm, M_self_pos, M_self_body, M_next_view_width,
+        M_ball_angle, M_should_check_ball, M_can_see_ball);
+    // Align treated with actual evaluator choice
+    if (isValid) {
+        treated.valid = true;
+        treated.best_neck_deg = M_best_neck.degree();
+        treated.gaze_deg = M_best_neck.degree();
+        treated.best_eval = M_best_eval;
+    }
+
+    bool selected = false;
+    bool applied = false;
+    if (offered && offer.dnn_pos.isValid() && treated.valid) {
+        const double ang = (offer.dnn_pos - M_self_pos).th().degree();
+        const double half = M_next_view_width * 0.5;
+        const bool in_treated = angleInFov(treated.gaze_deg, half, ang);
+        const bool in_control = control.valid && angleInFov(control.gaze_deg, half, ang);
+        if (in_treated && !in_control) {
+            selected = true;
+            if (!pilot_on) NextPassDnnNeckActuation::i().noteSelected();
+            // APPLIED if final neck action differs from control gaze
+            if (std::fabs(AngleDeg(treated.gaze_deg - control.gaze_deg).degree()) > 1.0) {
+                applied = true;
+                if (!pilot_on) {
+                    if (!NextPassDnnNeckActuation::i().tryNoteApplied()) {
+                        applied = false;
+                        offer.block_reason = "max_applied_cap";
+                    } else {
+                        const AbstractPlayerObject * tm = wm.ourPlayer(offer.dnn_unum);
+                        const int age_before = (tm ? tm->posCount() : -1);
+                        NextPassDnnNeckActuation::i().armPostAction(
+                            wm.time().cycle(), wm.self().unum(), offer.dnn_unum,
+                            age_before, offer.possession_id);
+                    }
+                }
+            }
+        } else if (in_treated && in_control) {
+            offer.block_reason = "NO_OP_SAME_TARGET";
+        } else if (offered && !in_treated) {
+            offer.block_reason = "CANDIDATE_OFFERED_NOT_SELECTED";
+        }
+    }
+
+    const std::string body_after = makeBodyFp(agent);
+    if (pilot_on) {
+        next_pass_dnn_neck_randomized_pilot::afterNeckDecision(
+            agent, control, treated, offer, offered, selected, applied,
+            body_before.c_str(), body_after.c_str(), view_fp.c_str());
+        next_pass_dnn_neck_randomized_pilot::onCycle(agent);
+    } else if (logEnabled()) {
+        NextPassDnnNeckActuation::i().logCycle(
+            agent, control, treated, offer, selected, applied,
+            body_before.c_str(), body_after.c_str(), view_fp.c_str());
+    }
 }
 
 void NeckDecisionWithBall::simpleWithBall(PlayerAgent *agent) {

@@ -26,6 +26,8 @@
 #include <rcsc/common/logger.h>
 #include <rcsc/common/server_param.h>
 
+#include "../debug/game_analysis_decision_log.h"
+
 #include <algorithm>
 
 using namespace rcsc;
@@ -218,12 +220,23 @@ Bhv_OpenGoalShoot::execute( PlayerAgent * agent )
 
     if ( executeBestOneKickCourse( agent, wm, relaxed_opp_dist_thr ) )
     {
+        GameAnalysisKickDecisionRecord rec;
+        rec.decision_path = "open_goal_shoot";
+        rec.selected_action = "open_goal_shoot";
+        GameAnalysisDecisionLog::logKickDecision( wm, rec );
         return true;
     }
 
     if ( openShootAngle( wm ) > 0.0 )
     {
-        return Body_ForceShoot().execute( agent );
+        if ( Body_ForceShoot().execute( agent ) )
+        {
+            GameAnalysisKickDecisionRecord rec;
+            rec.decision_path = "open_goal_shoot";
+            rec.selected_action = "open_goal_shoot";
+            GameAnalysisDecisionLog::logKickDecision( wm, rec );
+            return true;
+        }
     }
 
     return false;

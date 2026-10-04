@@ -1,0 +1,11 @@
+{
+  "document": "PROPERTY_TEST_RESULTS",
+  "seed": 42,
+  "n": 1200,
+  "accepts": 1112,
+  "rejects": 88,
+  "boundary_biased": 240,
+  "false_accepts": 0,
+  "min_safety_gap_among_accepts": 0.027399096253128974,
+  "pass": true
+}

@@ -1,0 +1,39 @@
+{
+  "document": "SCORE_SUMMARY",
+  "matches": [
+    {
+      "index": 1,
+      "port": 49000,
+      "rinobot": 0,
+      "helios": 1,
+      "lifecycle": "VALID",
+      "dnn_eval": 334,
+      "labeled": 141,
+      "top1": 0.3900709219858156,
+      "top3": 0.7092198581560284
+    },
+    {
+      "index": 2,
+      "port": 49020,
+      "rinobot": 0,
+      "helios": 0,
+      "lifecycle": "VALID",
+      "dnn_eval": 380,
+      "labeled": 165,
+      "top1": 0.34545454545454546,
+      "top3": 0.6363636363636364
+    },
+    {
+      "index": 3,
+      "port": 49040,
+      "rinobot": 0,
+      "helios": 1,
+      "lifecycle": "VALID",
+      "dnn_eval": 300,
+      "labeled": 140,
+      "top1": 0.44285714285714284,
+      "top3": 0.7428571428571429
+    }
+  ],
+  "WDL_rinobot": "0-1-2"
+}

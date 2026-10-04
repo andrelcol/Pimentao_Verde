@@ -1,0 +1,63 @@
+{
+  "document": "MATCH_SCHEDULE",
+  "seed_shared": false,
+  "rinobot_side_policy": "Within each opponent block, arms play both LEFT and RIGHT: 1 LEFT, 2 RIGHT, 3 LEFT, 4 RIGHT (arm order as specified).",
+  "matches": [
+    {
+      "index": 1,
+      "arm": "MAY20",
+      "opponent": "HELIOS2025",
+      "port": 49700,
+      "rinobot_side": "LEFT"
+    },
+    {
+      "index": 2,
+      "arm": "CURRENT",
+      "opponent": "HELIOS2025",
+      "port": 49720,
+      "rinobot_side": "RIGHT"
+    },
+    {
+      "index": 3,
+      "arm": "CURRENT",
+      "opponent": "HELIOS2025",
+      "port": 49740,
+      "rinobot_side": "LEFT"
+    },
+    {
+      "index": 4,
+      "arm": "MAY20",
+      "opponent": "HELIOS2025",
+      "port": 49760,
+      "rinobot_side": "RIGHT"
+    },
+    {
+      "index": 5,
+      "arm": "MAY20",
+      "opponent": "TitasDaRobotica",
+      "port": 49800,
+      "rinobot_side": "LEFT"
+    },
+    {
+      "index": 6,
+      "arm": "CURRENT",
+      "opponent": "TitasDaRobotica",
+      "port": 49820,
+      "rinobot_side": "RIGHT"
+    },
+    {
+      "index": 7,
+      "arm": "CURRENT",
+      "opponent": "TitasDaRobotica",
+      "port": 49840,
+      "rinobot_side": "LEFT"
+    },
+    {
+      "index": 8,
+      "arm": "MAY20",
+      "opponent": "TitasDaRobotica",
+      "port": 49860,
+      "rinobot_side": "RIGHT"
+    }
+  ]
+}

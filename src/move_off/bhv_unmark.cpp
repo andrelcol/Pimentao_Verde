@@ -7,6 +7,7 @@
 
 #include "bhv_unmark.h"
 #include "../strategy.h"
+#include "../debug/game_analysis_context.h"
 #include <rcsc/common/logger.h>
 #include "basic_actions/body_go_to_point.h"
 #include <rcsc/common/server_param.h>
@@ -482,15 +483,24 @@ bool bhv_unmark::execute(PlayerAgent * agent) {
         agent->debugClient().addCircle(target_pos, 0.3);
         agent->debugClient().setTarget(target_pos);
         dlog.addCircle(Logger::POSITIONING, target_pos, 0.1, 255,0,0, true);
+        gameAnalysisNoteMovementDecision( wm, "unmark", new_target, "classic_unmark" );
         Body_GoToPoint(new_target, 0.3, dash_power).execute(agent);
     }
     else if (abs(target_body - wm.self().body().degree()) > 10
              || !ServerParam::i().theirPenaltyArea().contains(target_pos)) {
         agent->debugClient().addMessage("UnmarkTurn");
+        gameAnalysisNoteMovementDecision( wm,
+                                          "unmark",
+                                          Vector2D::INVALIDATED,
+                                          "classic_unmark_turn" );
         Body_TurnToAngle(target_body).execute(agent);
     }
     else if (self_pos.dist(Vector2D(52.0, 0.0)) < 25.0) {
         agent->debugClient().addMessage("UnmarkDirect");
+        gameAnalysisNoteMovementDecision( wm,
+                                          "unmark",
+                                          Vector2D::INVALIDATED,
+                                          "classic_unmark_direct_dash" );
         agent->doDash(100, 0);
     }
     if (wm.kickableOpponent() && wm.ball().distFromSelf() < 18.0) {

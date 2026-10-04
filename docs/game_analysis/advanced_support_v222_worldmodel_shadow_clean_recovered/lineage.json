@@ -1,0 +1,137 @@
+{
+  "written_at_unix": 1790573008,
+  "archive": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_195509/acquire",
+  "archive_support_preflight_sha256": "d32b9fd2dc3b494b095d4d383581d881f32ec0fff2f127c3788fc8441b5ab528",
+  "archive_rcg_sizes": [
+    [
+      "block_1/control/match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right/logs/20260927231259-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23756720
+    ],
+    [
+      "block_1/control/match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right/raw_match/20260927231259-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23756720
+    ],
+    [
+      "block_1/experiment/match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right/logs/20260927232603-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+      23587555
+    ],
+    [
+      "block_1/experiment/match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right/raw_match/20260927232603-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+      23587555
+    ],
+    [
+      "block_2/control/match_1_match_20260927_233919_Rinobot-Team_vs_unknown_right/logs/20260927233906-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23695783
+    ],
+    [
+      "block_2/control/match_1_match_20260927_233919_Rinobot-Team_vs_unknown_right/raw_match/20260927233906-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23695783
+    ],
+    [
+      "block_2/experiment/match_1_match_20260927_235222_Rinobot-Team_vs_unknown_right/logs/20260927235210-HELIOS2025_1-vs-Rinobot-Team_0.rcg",
+      23270677
+    ],
+    [
+      "block_2/experiment/match_1_match_20260927_235222_Rinobot-Team_vs_unknown_right/raw_match/20260927235210-HELIOS2025_1-vs-Rinobot-Team_0.rcg",
+      23270677
+    ],
+    [
+      "block_3/control/match_1_match_20260928_000524_Rinobot-Team_vs_unknown_right/logs/20260928000512-HELIOS2025_1-vs-Rinobot-Team_0.rcg",
+      22944078
+    ],
+    [
+      "block_3/control/match_1_match_20260928_000524_Rinobot-Team_vs_unknown_right/raw_match/20260928000512-HELIOS2025_1-vs-Rinobot-Team_0.rcg",
+      22944078
+    ],
+    [
+      "block_3/experiment/match_1_match_20260928_001828_Rinobot-Team_vs_unknown_right/logs/20260928001815-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23578556
+    ],
+    [
+      "block_3/experiment/match_1_match_20260928_001828_Rinobot-Team_vs_unknown_right/raw_match/20260928001815-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23578556
+    ],
+    [
+      "block_4/control/match_1_match_20260928_003132_Rinobot-Team_vs_unknown_right/logs/20260928003119-HELIOS2025_1-vs-Rinobot-Team_0.rcg",
+      23220349
+    ],
+    [
+      "block_4/control/match_1_match_20260928_003132_Rinobot-Team_vs_unknown_right/raw_match/20260928003119-HELIOS2025_1-vs-Rinobot-Team_0.rcg",
+      23220349
+    ],
+    [
+      "block_4/experiment/match_1_match_20260928_004436_Rinobot-Team_vs_unknown_right/logs/20260928004423-HELIOS2025_1-vs-Rinobot-Team_0.rcg",
+      23534112
+    ],
+    [
+      "block_4/experiment/match_1_match_20260928_004436_Rinobot-Team_vs_unknown_right/raw_match/20260928004423-HELIOS2025_1-vs-Rinobot-Team_0.rcg",
+      23534112
+    ],
+    [
+      "block_5/control/match_1_match_20260928_005737_Rinobot-Team_vs_unknown_right/logs/20260928005725-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+      23573796
+    ],
+    [
+      "block_5/control/match_1_match_20260928_005737_Rinobot-Team_vs_unknown_right/raw_match/20260928005725-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+      23573796
+    ],
+    [
+      "block_5/experiment/match_1_match_20260928_011041_Rinobot-Team_vs_unknown_right/logs/20260928011029-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23478734
+    ],
+    [
+      "block_5/experiment/match_1_match_20260928_011041_Rinobot-Team_vs_unknown_right/raw_match/20260928011029-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23478734
+    ],
+    [
+      "pilot_block_1/control/match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right/logs/20260927231259-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23756720
+    ],
+    [
+      "pilot_block_1/control/match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right/raw_match/20260927231259-HELIOS2025_2-vs-Rinobot-Team_0.rcg",
+      23756720
+    ],
+    [
+      "pilot_block_1/experiment/match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right/logs/20260927232603-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+      23587555
+    ],
+    [
+      "pilot_block_1/experiment/match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right/raw_match/20260927232603-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+      23587555
+    ]
+  ],
+  "n_rcg": 24,
+  "manifest_v2": "docs/game_analysis/advanced_support_v222_worldmodel_shadow_clean/PRE_EXPERIMENT_MANIFEST_V2.json",
+  "manifest_v2_sha256": "ed7adb86a709e4a230d4087d21f51643413a3041f8123847754780912854a16b",
+  "criteria_version": "docs/game_analysis/advanced_support_v222_p9_behavior/ANALYSIS_MANIFEST.json",
+  "criteria_sha256": "deecb00117c1d00043fd2514ab1b313f7556c90156f88062681365f7dca5b831",
+  "analyzer_previous_behavior": {
+    "note": "Preliminary run used pre-fix analyzer; source bytes not preserved. Prior outputs hashed.",
+    "behavior_summary_sha256": "3eb177450ec388c4edb2085dcad8217c931476394803c4ee81e8a3c25432b020",
+    "episode_dataset_sha256": "6e8d4e7dafc98f0a55759c5f16a3184af32f607358bb6c5d377f4305754b933f",
+    "matched_pairs_sha256": "d9011fa54375eb9024c66a99129efa05810a9331b29fe9fcac75d59877e1aca4",
+    "treated_all_H_error": "'key'"
+  },
+  "analyzer_corrected": {
+    "path": "script/analyze_advanced_support_v222_worldmodel_shadow_behavior.py",
+    "sha256": "4a0fe5aeeb3c6f34684454c2e5300e522e42a01644447ed8a334dd85dd32198a",
+    "p9_simulate_path": "script/analyze_advanced_support_v222_p9_behavior.py",
+    "p9_simulate_sha256": "605e525187b692f88241521f8029313afc204f1b7d762c51624a2322843f22e7",
+    "bugfix": "synthetic episode omitted derived join field `key`; simulate_episode returned ep['key']",
+    "classification": "ANALYZER_SCHEMA_MISMATCH"
+  },
+  "recovered_outputs": {
+    "analysis_errors.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "behavior_summary.json": "c5494a31a9e36053d97f7bc2c5ad241e7df3faed60d5be206e832bb6a02b3831",
+    "behavioral_summary.json": "c5494a31a9e36053d97f7bc2c5ad241e7df3faed60d5be206e832bb6a02b3831",
+    "episode_dataset.json": "bd8bbe960e76bc71c79d4f45b4bdffa901e4b4e7b6c839d8a7fcc67005f6e5b2",
+    "matched_pairs.json": "d9011fa54375eb9024c66a99129efa05810a9331b29fe9fcac75d59877e1aca4",
+    "matching_diagnostics.json": "a34f4048d4f1e2cd948ee83d676ee221ef0c8a9f209ab5d8e91607f85644fc66",
+    "parity_details.json": "9147b42331c078ccb04e806b76db7ae1fde38d62972aa751329e14d46a32d07f",
+    "parity_summary.json": "d689a64c037d131db67650e229d59c3209b81fbcde616dee7ff5576264099cac",
+    "shadow_outcomes.json": "3fb17be63a261927ad604f41850c62b4c09cd3b69b6bc46ba6ba34438d7d7335",
+    "treated_outcomes.json": "224c888fc18cd39b4c56d8c4818c37c4f45c6d165632cde99e7c254aa499debc"
+  },
+  "raw_files_modified": false,
+  "raw_fingerprint_note": "support_analysis.jsonl + referee_preflight.json content hash; rcg path+size inventory"
+}

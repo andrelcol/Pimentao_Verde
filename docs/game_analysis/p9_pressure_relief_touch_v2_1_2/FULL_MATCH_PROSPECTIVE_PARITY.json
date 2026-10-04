@@ -1,0 +1,17 @@
+{
+  "document": "FULL_MATCH_PROSPECTIVE_PARITY",
+  "n_events": 86,
+  "parity_ok": 86,
+  "mismatches": [],
+  "rates": {
+    "event_key": 1.0,
+    "inputs_hex": 1.0,
+    "opponent_set": 1.0,
+    "evaluated_valid_opponent_count": 1.0,
+    "v1_eligibility": 1.0,
+    "v212_decision": 1.0,
+    "reason_code": 1.0,
+    "limiting_opponent": 1.0,
+    "numeric_certificate_bits": 1.0
+  }
+}

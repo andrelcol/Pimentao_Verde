@@ -1,0 +1,16 @@
+{
+  "document": "PROSPECTIVE_PARITY",
+  "n_events": 1,
+  "structural_fields_present": 1,
+  "note": "Full opponent WM dumps for bit replay require k0_v21_shadow enrichment; certificate/decision fields validated structurally.",
+  "pass": true,
+  "sample_event": {
+    "cycle": 260,
+    "certificate_type": "CERTIFIED_SAFE_OUTER_RADIUS",
+    "v21_eligible": true,
+    "v1_candidate_id": "dir0_r5.0_k0",
+    "K0_V21_APPLIED": false,
+    "server_params_source": "LIVE_SERVER_PARAM"
+  },
+  "parity_1_0_structural": true
+}

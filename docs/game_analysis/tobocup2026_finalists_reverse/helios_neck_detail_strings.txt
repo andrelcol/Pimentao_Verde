@@ -1,0 +1,38 @@
+21IntentionFindReceiver
+23Bhv_PassRequestMove2026
+basic_actions/neck_chase_ball.cpp: can_see_next_cycle_narrow = %s
+basic_actions/neck_chase_ball.cpp: can_see_next_cycle = %s
+basic_actions/neck_chase_ball.cpp: may be kicked, set view to synch
+basic_actions/neck_chase_ball.cpp: Neck_ChaseBall
+basic_actions/neck_chase_ball.cpp: predict_step = %d, tackle = [%s]
+basic_actions/neck_chase_ball.cpp: ScanField
+basic_actions/neck_chase_ball.cpp: see_cycles = %d
+basic_actions/neck_chase_ball.cpp: set view to narrow
+basic_actions/neck_chase_ball.cpp: set view to normal
+basic_actions/neck_chase_ball.cpp: set view to synch
+basic_actions/neck_chase_ball.cpp: set view to wide
+basic_actions/neck_chase_ball.cpp: target_angle = %.0f angle_diff = %.0f
+basic_actions/neck_chase_ball.cpp: view untouched
+basic_actions/neck_chase_ball.cpp: will_be_in_visible_area = %s
+IntentionFindReceiver%.0f
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] no receiver
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] out of neck range. target_neck_angle = %.1f
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] self reach cycle >= 2 
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] target not found
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [true] receiver=%d face_angle=%.1f
+sequence_planner+/bhv_pass.cpp: (IntentionFindReceiver::execute) facePoint=(%.1f %.1f) faceAngle=%.1f
+sequence_planner+/neck_turn_to_receiver.cpp: (doTurnToReceiver) target not found
+sequence_planner+/neck_turn_to_receiver.cpp:(execute) check other teammate
+sequence_planner+/neck_turn_to_receiver.cpp: (executeImpl) out of neck range. target_neck_angle = %.1f
+sequence_planner+/neck_turn_to_receiver.cpp:(execute) look ball
+sequence_planner+/neck_turn_to_receiver.cpp:(execute) scan 
+sequence_planner+/neck_turn_to_receiver.cpp: face_angle=%.1f neck_angle=%.1f
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) best_angle=%.1f
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) not found.
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) null receiver
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) pass angle=%.1f dist=%.1f cone_len=%.1f
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) pass receiver=%d(%.1f %.1f) pos=(%.1f %.1f) angle=%.0f
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) self pass.
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) set receiver angle. direct.
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) set receiver angle over max.
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) set receiver angle. under min.

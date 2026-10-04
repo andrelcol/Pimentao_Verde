@@ -1,0 +1,642 @@
+{
+  "type": "c3_hybrid_shadow",
+  "schema_version": "c3_hybrid_shadow_v1",
+  "cycle": 298,
+  "stopped_cycle": 0,
+  "playmode": "play_on",
+  "self_unum": 9,
+  "side": "r",
+  "attack_direction": 1.0,
+  "possession_id": "c3poss-298",
+  "evaluation_index_in_possession": 0,
+  "elapsed_usec": 156,
+  "budget_usec": 1200,
+  "budget_exhausted": false,
+  "decision": "OUTLET_AVAILABLE",
+  "not_eligible_reason": null,
+  "ball": {
+    "pos": [
+      2.794312341303371,
+      -11.100448740053439
+    ],
+    "vel": [
+      0.4342650714384862,
+      -0.0951014413028661
+    ],
+    "pos_count": 0,
+    "vel_count": 2,
+    "ghost": false
+  },
+  "p9": {
+    "unum": 9,
+    "pos": [
+      2.2200183608304496,
+      -10.280271936557043
+    ],
+    "kickable": true,
+    "is_carrier": true,
+    "vel": [
+      0.37825055537952795,
+      -0.03642138595768511
+    ],
+    "body_deg": -10.0,
+    "pos_count": 0,
+    "vel_count": 0,
+    "body_count": 0,
+    "ghost": false
+  },
+  "offside_line_x": 11.671569609592058,
+  "perceived_opponents_complete": [
+    {
+      "unum": 3,
+      "pos": [
+        9.880542088991577,
+        -14.573703568767364
+      ],
+      "vel": [
+        0.07778959363181413,
+        -0.01867562910847243
+      ],
+      "body_deg": 64.0,
+      "pos_count": 2,
+      "vel_count": 2,
+      "body_count": 2,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.3333333333333333,
+      "age_cycles": 2,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 6,
+      "pos": [
+        10.34823568153909,
+        -6.315875462301732
+      ],
+      "vel": [
+        0.15424442804127295,
+        0.01224827157436549
+      ],
+      "body_deg": -153.0,
+      "pos_count": 0,
+      "vel_count": 0,
+      "body_count": 0,
+      "ghost": false,
+      "valid": true,
+      "confidence": 1.0,
+      "age_cycles": 0,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 7,
+      "pos": [
+        -0.9394913289659417,
+        1.5111787527692617
+      ],
+      "vel": [
+        0.33712327619910726,
+        -0.047441407200968164
+      ],
+      "body_deg": -1.0,
+      "pos_count": 0,
+      "vel_count": 0,
+      "body_count": 0,
+      "ghost": false,
+      "valid": true,
+      "confidence": 1.0,
+      "age_cycles": 0,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 2,
+      "pos": [
+        11.671569609592058,
+        3.2179421399827777
+      ],
+      "vel": [
+        0.23700971073972574,
+        0.06247651816221089
+      ],
+      "body_deg": -9.0,
+      "pos_count": 0,
+      "vel_count": 0,
+      "body_count": 0,
+      "ghost": false,
+      "valid": true,
+      "confidence": 1.0,
+      "age_cycles": 0,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 5,
+      "pos": [
+        11.654375405252955,
+        -24.672990864671547
+      ],
+      "vel": [
+        0.15487157823428888,
+        0.03732771084827988
+      ],
+      "body_deg": -26.0,
+      "pos_count": 2,
+      "vel_count": 2,
+      "body_count": 2,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.3333333333333333,
+      "age_cycles": 2,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 10,
+      "pos": [
+        -21.500000000000046,
+        -17.000000000000053
+      ],
+      "vel": [
+        0.2099095976353991,
+        -0.001288166147760672
+      ],
+      "body_deg": 2.0,
+      "pos_count": 4,
+      "vel_count": 30,
+      "body_count": 30,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.2,
+      "age_cycles": 4,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 8,
+      "pos": [
+        -22.26000000000002,
+        -19.510000000000023
+      ],
+      "vel": [
+        0.010146175339352387,
+        -0.014667427531917576
+      ],
+      "body_deg": 5.0,
+      "pos_count": 3,
+      "vel_count": 30,
+      "body_count": 30,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.25,
+      "age_cycles": 3,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 4,
+      "pos": [
+        11.512051365182359,
+        15.24937892372685
+      ],
+      "vel": [
+        0.46729516116228753,
+        -0.06883097198457774
+      ],
+      "body_deg": -8.0,
+      "pos_count": 0,
+      "vel_count": 0,
+      "body_count": 0,
+      "ghost": false,
+      "valid": true,
+      "confidence": 1.0,
+      "age_cycles": 0,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 11,
+      "pos": [
+        -24.77999999999997,
+        -6.279999999999999
+      ],
+      "vel": [
+        0.30428630079709146,
+        -0.04966273416694442
+      ],
+      "body_deg": 6.0,
+      "pos_count": 17,
+      "vel_count": 22,
+      "body_count": 22,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.05555555555555555,
+      "age_cycles": 17,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 9,
+      "pos": [
+        -24.055894022439997,
+        1.7355257534764716
+      ],
+      "vel": [
+        0.28432405582999914,
+        0.09338875220002435
+      ],
+      "body_deg": 43.0,
+      "pos_count": 13,
+      "vel_count": 13,
+      "body_count": 13,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.07142857142857142,
+      "age_cycles": 13,
+      "goalie": false,
+      "home_pos": [
+        null,
+        null
+      ]
+    },
+    {
+      "unum": 1,
+      "pos": [
+        33.202121966264954,
+        -3.2557157355165445
+      ],
+      "vel": [
+        0.0,
+        0.0
+      ],
+      "body_deg": 0.8625563161949097,
+      "pos_count": 2,
+      "vel_count": 1000,
+      "body_count": 19,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.3333333333333333,
+      "age_cycles": 2,
+      "goalie": true,
+      "home_pos": [
+        null,
+        null
+      ]
+    }
+  ],
+  "perceived_teammates_complete": [
+    {
+      "unum": 1,
+      "pos": [
+        -48.71286975731652,
+        -4.790833609151971
+      ],
+      "vel": [
+        0.0,
+        0.0
+      ],
+      "body_deg": 148.0,
+      "pos_count": 22,
+      "vel_count": 1000,
+      "body_count": 30,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.043478260869565216,
+      "age_cycles": 22,
+      "goalie": true,
+      "home_pos": [
+        -50.004744473476116,
+        0.0
+      ]
+    },
+    {
+      "unum": 2,
+      "pos": [
+        -18.064921489190326,
+        -9.99588887346302
+      ],
+      "vel": [
+        0.2684522287747654,
+        -0.13014737768782095
+      ],
+      "body_deg": -33.0,
+      "pos_count": 4,
+      "vel_count": 22,
+      "body_count": 22,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.2,
+      "age_cycles": 4,
+      "goalie": false,
+      "home_pos": [
+        -12.272814319423624,
+        -5.567630888225103
+      ]
+    },
+    {
+      "unum": 3,
+      "pos": [
+        -27.5,
+        -22.0
+      ],
+      "vel": [
+        -0.032512452624744254,
+        -0.008287432880266732
+      ],
+      "body_deg": -28.0,
+      "pos_count": 6,
+      "vel_count": 30,
+      "body_count": 6,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.14285714285714285,
+      "age_cycles": 6,
+      "goalie": false,
+      "home_pos": [
+        -11.414807469524703,
+        -22.226992044729368
+      ]
+    },
+    {
+      "unum": 4,
+      "pos": [
+        -14.877412764384413,
+        10.83329714402464
+      ],
+      "vel": [
+        0.0,
+        0.0
+      ],
+      "body_deg": -11.0,
+      "pos_count": 0,
+      "vel_count": 1000,
+      "body_count": 9,
+      "ghost": false,
+      "valid": true,
+      "confidence": 1.0,
+      "age_cycles": 0,
+      "goalie": false,
+      "home_pos": [
+        -11.0923501330331,
+        10.740564718884034
+      ]
+    },
+    {
+      "unum": 5,
+      "pos": [
+        -19.73999999999993,
+        -16.359999999999935
+      ],
+      "vel": [
+        0.35130530121711645,
+        -0.10895058112434369
+      ],
+      "body_deg": -14.0,
+      "pos_count": 6,
+      "vel_count": 30,
+      "body_count": 14,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.14285714285714285,
+      "age_cycles": 6,
+      "goalie": false,
+      "home_pos": [
+        -2.1248677811187235,
+        -14.532950132941473
+      ]
+    },
+    {
+      "unum": 6,
+      "pos": [
+        -10.920000000000009,
+        -6.280000000000006
+      ],
+      "vel": [
+        0.2395527203972502,
+        -0.007655743467511217
+      ],
+      "body_deg": -8.0,
+      "pos_count": 5,
+      "vel_count": 13,
+      "body_count": 13,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.16666666666666666,
+      "age_cycles": 5,
+      "goalie": false,
+      "home_pos": [
+        0.406149150972097,
+        -5.344375277493485
+      ]
+    },
+    {
+      "unum": 7,
+      "pos": [
+        -22.89000000000021,
+        -23.290000000000216
+      ],
+      "vel": [
+        -0.03271213203114895,
+        0.011014064656731493
+      ],
+      "body_deg": -20.0,
+      "pos_count": 3,
+      "vel_count": 30,
+      "body_count": 23,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.25,
+      "age_cycles": 3,
+      "goalie": false,
+      "home_pos": [
+        2.331528593086362,
+        -27.310176343517885
+      ]
+    },
+    {
+      "unum": 8,
+      "pos": [
+        -10.446069989958351,
+        5.361044552253772
+      ],
+      "vel": [
+        0.3509729621860186,
+        -0.058510345389777785
+      ],
+      "body_deg": 10.0,
+      "pos_count": 0,
+      "vel_count": 0,
+      "body_count": 0,
+      "ghost": false,
+      "valid": true,
+      "confidence": 1.0,
+      "age_cycles": 0,
+      "goalie": false,
+      "home_pos": [
+        5.613628458631603,
+        6.616036006973104
+      ]
+    },
+    {
+      "unum": 9,
+      "pos": [
+        2.2200183608304496,
+        -10.280271936557043
+      ],
+      "vel": [
+        0.37825055537952795,
+        -0.03642138595768511
+      ],
+      "body_deg": -10.0,
+      "pos_count": 0,
+      "vel_count": 0,
+      "body_count": 0,
+      "ghost": false,
+      "valid": true,
+      "confidence": 1.0,
+      "age_cycles": 0,
+      "goalie": false,
+      "home_pos": [
+        10.654375405252955,
+        -29.80462509619215
+      ]
+    },
+    {
+      "unum": 10,
+      "pos": [
+        -0.44194031646164683,
+        -6.091363807565911
+      ],
+      "vel": [
+        0.2583167000182688,
+        -0.10566522963545771
+      ],
+      "body_deg": -24.0,
+      "pos_count": 0,
+      "vel_count": 0,
+      "body_count": 0,
+      "ghost": false,
+      "valid": true,
+      "confidence": 1.0,
+      "age_cycles": 0,
+      "goalie": false,
+      "home_pos": [
+        10.654375405252955,
+        -8.628817674040615
+      ]
+    },
+    {
+      "unum": 11,
+      "pos": [
+        -2.5000000000000004,
+        -21.99999999999997
+      ],
+      "vel": [
+        0.38069176908570124,
+        -0.10037508868844838
+      ],
+      "body_deg": 5.0,
+      "pos_count": 3,
+      "vel_count": 7,
+      "body_count": 7,
+      "ghost": false,
+      "valid": true,
+      "confidence": 0.25,
+      "age_cycles": 3,
+      "goalie": false,
+      "home_pos": [
+        10.654375405252955,
+        -20.572136554175522
+      ]
+    }
+  ],
+  "runners": {
+    "10": {
+      "present": true,
+      "pos": [
+        -0.44194031646164683,
+        -6.091363807565911
+      ]
+    },
+    "11": {
+      "present": true,
+      "pos": [
+        -2.5000000000000004,
+        -21.99999999999997
+      ]
+    }
+  },
+  "per_runner_funnel": {
+    "10": {
+      "n_raw": 35,
+      "n_after_utility": 12,
+      "n_after_defensive_safety": 6,
+      "empty_reason": null
+    },
+    "11": {
+      "n_raw": 35,
+      "n_after_utility": 28,
+      "n_after_defensive_safety": 11,
+      "empty_reason": null
+    }
+  },
+  "selected": {
+    "runner_unum": 11,
+    "target": [
+      0.9999719792208799,
+      -21.985994834214704
+    ],
+    "classification": "utility_pass_safety_pass",
+    "selection_reason": "best_utility_and_safety_among_10_11",
+    "utility": {
+      "race_margin": 1.0488817066603415,
+      "clearance": 8.0643292895286,
+      "runner_eta": 0.5208333333333333,
+      "gain_x": -1.2200463816095697,
+      "onside_margin": 10.671597630371178
+    },
+    "defensive_safety": {
+      "pass": true,
+      "open_central_corridor": false,
+      "home_displacement_m": 9.757381859321447,
+      "recovery_eta_s": 0.0,
+      "players_ahead_of_ball": 0
+    }
+  },
+  "no_support": null,
+  "purity_markers": {
+    "assignment_created": false,
+    "behavior_applied": false,
+    "commands_mutated": false,
+    "p9_decision_mutated": false,
+    "randomization_consumed": false
+  }
+}

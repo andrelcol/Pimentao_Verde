@@ -1,0 +1,6 @@
+{
+  "server_path": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited/bin/rcssserver",
+  "expected_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+  "observed_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+  "pin_ok": true
+}

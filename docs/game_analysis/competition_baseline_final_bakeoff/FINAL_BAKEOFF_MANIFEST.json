@@ -1,0 +1,83 @@
+{
+  "document": "FINAL_BAKEOFF_MANIFEST",
+  "archive": "/home/andrelcol/Desktop/pv_debug_archives/competition_baseline_final_bakeoff_20261004_122200",
+  "PARETO_APPLIED": 0,
+  "OPPONENT_VERSION_NOT_EXACTLY_PROVEN": true,
+  "server": {
+    "path": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited/bin/rcssserver",
+    "sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9"
+  },
+  "opponents": {
+    "HELIOS2025_helios_player": "d7873de0c613e079f0759b737d97bba5efa80c1d6e81882fe0693bde9334db79",
+    "Titas_sample_player": "64cbce4c8f50c9c2bc03cf29e2b91926545b246b76601837be949a465cfb36c2"
+  },
+  "schedule": [
+    {
+      "index": 1,
+      "arm": "CURRENT",
+      "opponent": "HELIOS",
+      "rinobot_side": "LEFT",
+      "port": 49900
+    },
+    {
+      "index": 2,
+      "arm": "MAY20",
+      "opponent": "HELIOS",
+      "rinobot_side": "RIGHT",
+      "port": 49920
+    },
+    {
+      "index": 3,
+      "arm": "MAY20",
+      "opponent": "HELIOS",
+      "rinobot_side": "LEFT",
+      "port": 49940
+    },
+    {
+      "index": 4,
+      "arm": "CURRENT",
+      "opponent": "HELIOS",
+      "rinobot_side": "RIGHT",
+      "port": 49960
+    },
+    {
+      "index": 5,
+      "arm": "CURRENT",
+      "opponent": "Titas",
+      "rinobot_side": "RIGHT",
+      "port": 50000
+    },
+    {
+      "index": 6,
+      "arm": "MAY20",
+      "opponent": "Titas",
+      "rinobot_side": "LEFT",
+      "port": 50020
+    },
+    {
+      "index": 7,
+      "arm": "MAY20",
+      "opponent": "Titas",
+      "rinobot_side": "RIGHT",
+      "port": 50040
+    },
+    {
+      "index": 8,
+      "arm": "CURRENT",
+      "opponent": "Titas",
+      "rinobot_side": "LEFT",
+      "port": 50060
+    }
+  ],
+  "kickoff": {
+    "coach_w_referee": true,
+    "safe_kickoff": true,
+    "starts": 2,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "force_play_on": 0
+  },
+  "prior_archive_readonly": "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500",
+  "disk_free_gib_at_start": 14.428611755371094
+}

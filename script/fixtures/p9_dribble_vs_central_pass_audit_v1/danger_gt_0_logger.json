@@ -1,0 +1,10 @@
+{
+  "name": "danger_gt_0_logger",
+  "source": "game_analysis_finalists_attack_inspired_probe.cpp accepted predicate",
+  "cases": [
+    {"safe_with_noise": true, "danger": 0, "expected_accepted": true, "expected_rejection_reason": ""},
+    {"safe_with_noise": true, "danger": 1, "expected_accepted": false, "expected_rejection_reason": "danger_gt_0"},
+    {"safe_with_noise": false, "danger": 0, "expected_accepted": false, "expected_rejection_reason": "unsafe_or_reason"},
+    {"safe_with_noise": false, "danger": 2, "expected_accepted": false, "expected_rejection_reason": "unsafe_or_reason"}
+  ]
+}

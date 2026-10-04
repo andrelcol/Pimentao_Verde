@@ -1,0 +1,9 @@
+{
+  "document": "ACTUATION_OUTCOMES",
+  "status": "SKIPPED",
+  "reason": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "n_episodes_available": 25,
+  "n_counted": 0,
+  "rows": [],
+  "dual_run": null
+}

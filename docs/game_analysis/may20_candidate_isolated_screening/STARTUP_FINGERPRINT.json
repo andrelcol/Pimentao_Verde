@@ -1,0 +1,105 @@
+{
+  "document": "STARTUP_FINGERPRINT",
+  "canonical": "v1_moves_plus_sorted_team_graphic",
+  "entries": {
+    "hist_titas": {
+      "left_name": "Rinobot-Team",
+      "right_name": "TitasDaRobotica",
+      "rinobot_side": "LEFT",
+      "n_tiles": 224,
+      "formation_sha256": "ca53d1b9047ef571a1c2a45e2b72be6670fb5874b0d56e8c22e8281db98e0fa8",
+      "team_graphic_sha256": "9544b525ee81c04729a21e88f9c4e93541b2ab11baa229da7b8e9d3633ac784e",
+      "n_points": 11,
+      "inits": {
+        "init_count": 12,
+        "versions": [
+          18
+        ]
+      }
+    },
+    "hist_helios": {
+      "left_name": "HELIOS2025",
+      "right_name": "Rinobot-Team",
+      "rinobot_side": "RIGHT",
+      "n_tiles": 224,
+      "formation_sha256": "ca53d1b9047ef571a1c2a45e2b72be6670fb5874b0d56e8c22e8281db98e0fa8",
+      "team_graphic_sha256": "9544b525ee81c04729a21e88f9c4e93541b2ab11baa229da7b8e9d3633ac784e",
+      "n_points": 11,
+      "inits": {
+        "init_count": 12,
+        "versions": [
+          18
+        ]
+      }
+    },
+    "match_-1_CURRENT_HELIOS2025_49620": {
+      "left_name": "HELIOS2025",
+      "right_name": "Rinobot-Team",
+      "rinobot_side": "RIGHT",
+      "n_tiles": 224,
+      "formation_sha256": "ca53d1b9047ef571a1c2a45e2b72be6670fb5874b0d56e8c22e8281db98e0fa8",
+      "team_graphic_sha256": "9544b525ee81c04729a21e88f9c4e93541b2ab11baa229da7b8e9d3633ac784e",
+      "n_points": 11,
+      "inits": {
+        "init_count": 12,
+        "versions": [
+          18
+        ]
+      },
+      "inferred_side": "RIGHT"
+    },
+    "match_-2_MAY20_TitasDaRobotica_49640": {
+      "left_name": "TitasDaRobotica",
+      "right_name": "Rinobot-Team",
+      "rinobot_side": "RIGHT",
+      "n_tiles": 224,
+      "formation_sha256": "ca53d1b9047ef571a1c2a45e2b72be6670fb5874b0d56e8c22e8281db98e0fa8",
+      "team_graphic_sha256": "9544b525ee81c04729a21e88f9c4e93541b2ab11baa229da7b8e9d3633ac784e",
+      "n_points": 11,
+      "inits": {
+        "init_count": 12,
+        "versions": [
+          18
+        ]
+      },
+      "inferred_side": "RIGHT"
+    },
+    "match_-3_CURRENT_TitasDaRobotica_49660": {
+      "left_name": "Rinobot-Team",
+      "right_name": "TitasDaRobotica",
+      "rinobot_side": "LEFT",
+      "n_tiles": 224,
+      "formation_sha256": "ca53d1b9047ef571a1c2a45e2b72be6670fb5874b0d56e8c22e8281db98e0fa8",
+      "team_graphic_sha256": "9544b525ee81c04729a21e88f9c4e93541b2ab11baa229da7b8e9d3633ac784e",
+      "n_points": 11,
+      "inits": {
+        "init_count": 12,
+        "versions": [
+          18
+        ]
+      },
+      "inferred_side": "LEFT"
+    },
+    "match_0_MAY20_HELIOS2025_49600": {
+      "left_name": "Rinobot-Team",
+      "right_name": "HELIOS2025",
+      "rinobot_side": "LEFT",
+      "n_tiles": 224,
+      "formation_sha256": "ca53d1b9047ef571a1c2a45e2b72be6670fb5874b0d56e8c22e8281db98e0fa8",
+      "team_graphic_sha256": "9544b525ee81c04729a21e88f9c4e93541b2ab11baa229da7b8e9d3633ac784e",
+      "n_points": 11,
+      "inits": {
+        "init_count": 12,
+        "versions": [
+          18
+        ]
+      },
+      "inferred_side": "LEFT"
+    }
+  },
+  "MAY20_CANDIDATE_STARTUP_FINGERPRINT_MISMATCH": false,
+  "hist_titas_vs_hist_helios": {
+    "formation_equal": true,
+    "team_graphic_equal": true
+  }
+}

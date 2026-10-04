@@ -36,6 +36,8 @@
 #include "shoot_generator.h"
 
 #include "field_analyzer.h"
+#include "../debug/game_analysis_context.h"
+#include "../debug/game_analysis_shoot_log.h"
 #include "../setting.h"
 #include "basic_actions/kick_table.h"
 
@@ -44,8 +46,13 @@
 #include <rcsc/player/cut_ball_calculator.h>
 #include <rcsc/common/logger.h>
 #include <rcsc/common/server_param.h>
+#include <rcsc/geom/segment_2d.h>
 #include <rcsc/math_util.h>
+#include <rcsc/types.h>
 #include <rcsc/timer.h>
+
+#include <algorithm>
+#include <cstring>
 
 //#define SEARCH_UNTIL_MAX_SPEED_AT_SAME_POINT
 
@@ -58,6 +65,119 @@
 // #define DEBUG_PRINT_EVALUATE
 
 using namespace rcsc;
+
+namespace {
+
+static const double SHOOTABLE_RADIUS = 30.0;
+
+enum {
+    TARGET_FIRST_FAIL_UNKNOWN = 0,
+    TARGET_FIRST_FAIL_GOALIE_PRECHECK = 1,
+    TARGET_FIRST_FAIL_OPPONENT_REACH = 2,
+    TARGET_FIRST_FAIL_SPEED_SEARCH_FAILED = 3,
+    TARGET_FIRST_FAIL_PUSHED = 4
+};
+
+const char *
+targetLaneLabel( const double y )
+{
+    const double ay = std::fabs( y );
+    if ( ay < 10.0 ) return "center";
+    if ( ay < 20.0 ) return "half_space";
+    return "wing";
+}
+
+const char *
+gateFailedString( const char * early_exit )
+{
+    if ( ! early_exit )
+    {
+        return "none";
+    }
+
+    if ( std::strcmp( early_exit, "over_distance" ) == 0 )
+    {
+        return "self_distance";
+    }
+
+    if ( std::strcmp( early_exit, "game_mode" ) == 0 )
+    {
+        return "game_mode";
+    }
+
+    return early_exit;
+}
+
+// attackGoalPos: default theirTeamGoalPos() (+X) matches team-centric WorldModel.
+// UseSideAwareShootGoal is experimental only; stadium-signed goals double-flip RIGHT WM.
+Vector2D
+attackGoalPos( const WorldModel & wm,
+               const ServerParam & SP,
+               const bool use_side_aware_shoot_goal )
+{
+    if ( wm.gameMode().isPenaltyKickMode() )
+    {
+        Vector2D goal_pos = SP.theirTeamGoalPos();
+        if ( wm.ball().pos().x < 0 )
+        {
+            goal_pos *= -1.0;
+        }
+        return goal_pos;
+    }
+
+    if ( use_side_aware_shoot_goal )
+    {
+        const double dir = ( wm.ourSide() == LEFT ? 1.0 : -1.0 );
+        return Vector2D( dir * SP.pitchHalfLength(), 0.0 );
+    }
+
+    return SP.theirTeamGoalPos();
+}
+
+double
+attackGoalLineX( const WorldModel & wm,
+                   const ServerParam & SP,
+                   const bool use_side_aware_shoot_goal )
+{
+    if ( wm.gameMode().isPenaltyKickMode() )
+    {
+        return SP.pitchHalfLength() * sign( wm.ball().pos().x );
+    }
+
+    if ( use_side_aware_shoot_goal )
+    {
+        return ( wm.ourSide() == LEFT ? 1.0 : -1.0 ) * SP.pitchHalfLength();
+    }
+
+    return SP.pitchHalfLength();
+}
+
+void
+recordAttackGoalDiagnostics( const WorldModel & wm,
+                             const ServerParam & SP,
+                             const Vector2D & attack_goal_pos,
+                             const bool use_side_aware_shoot_goal,
+                             double & self_dist_to_goal,
+                             double & ball_dist_to_goal,
+                             bool & use_side_aware_diag,
+                             double & attack_goal_x,
+                             double & attack_goal_y,
+                             double & dist_to_left_goal,
+                             double & dist_to_right_goal )
+{
+    const Vector2D left_goal( -SP.pitchHalfLength(), 0.0 );
+    const Vector2D right_goal( SP.pitchHalfLength(), 0.0 );
+
+    self_dist_to_goal = wm.self().pos().dist( attack_goal_pos );
+    ball_dist_to_goal = wm.ball().pos().dist( attack_goal_pos );
+    use_side_aware_diag = use_side_aware_shoot_goal;
+    attack_goal_x = attack_goal_pos.x;
+    attack_goal_y = attack_goal_pos.y;
+    dist_to_left_goal = wm.self().pos().dist( left_goal );
+    dist_to_right_goal = wm.self().pos().dist( right_goal );
+}
+
+}
 
 /*-------------------------------------------------------------------*/
 /*!
@@ -90,6 +210,428 @@ ShootGenerator::clear()
 {
     M_total_count = 0;
     M_courses.clear();
+    resetDiagnostics();
+}
+
+/*-------------------------------------------------------------------*/
+/*!
+
+ */
+void
+ShootGenerator::resetDiagnostics()
+{
+    M_diag_opp_dist_thr = 0.0;
+    M_diag_target_points_tested = 0;
+    M_diag_courses_pushed = 0;
+    M_diag_rejected_goalie_precheck = 0;
+    M_diag_rejected_opponent_reach = 0;
+    M_diag_rejected_inner_failed = 0;
+    M_diag_rejected_other = 0;
+    M_diag_early_exit = 0;
+
+    M_diag_self_dist_to_goal = 0.0;
+    M_diag_ball_dist_to_goal = 0.0;
+    M_diag_ball_in_final_third = false;
+
+    M_diag_targets_first_fail_goalie_precheck = 0;
+    M_diag_targets_first_fail_opponent_reach = 0;
+    M_diag_targets_first_fail_speed_search_failed = 0;
+    M_diag_targets_first_fail_pushed = 0;
+    M_diag_targets_first_fail_unknown = 0;
+
+    M_diag_goalie_precheck_events = 0;
+    M_diag_goalie_pos_count_min = 0;
+    M_diag_goalie_pos_count_max = 0;
+    M_diag_dir_count_min = 0;
+    M_diag_dir_count_max = 0;
+    M_diag_goalie_precheck_diag_valid = false;
+    M_diag_goalie_out_of_goal_true_count = 0;
+
+    M_diag_goal_range_logged = false;
+    M_diag_goal_l_x = 0.0;
+    M_diag_goal_l_y = 0.0;
+    M_diag_goal_r_x = 0.0;
+    M_diag_goal_r_y = 0.0;
+    M_diag_goal_width_after_safe = 0.0;
+
+    M_diag_use_side_aware_shoot_goal = false;
+    M_diag_attack_goal_x = 0.0;
+    M_diag_attack_goal_y = 0.0;
+    M_diag_dist_to_left_goal = 0.0;
+    M_diag_dist_to_right_goal = 0.0;
+
+    M_diag_opponent_reach_valid = false;
+    M_diag_opponent_reach_block_count = 0;
+    M_diag_first_blocking_opponent_unum = 0;
+    M_diag_most_frequent_blocking_opponent_unum = 0;
+    std::memset( M_diag_block_count_by_unum, 0, sizeof( M_diag_block_count_by_unum ) );
+    M_diag_nearest_blocking_opponent_dist_min = 0.0;
+    M_diag_nearest_blocking_opponent_dist_sum = 0.0;
+    M_diag_nearest_blocking_opponent_dist_samples = 0;
+    M_diag_opponent_reach_cycle_diff_min = 0;
+    M_diag_opponent_reach_cycle_diff_max = 0;
+    M_diag_opponent_reach_cycle_diff_sum = 0;
+    M_diag_opponent_reach_cycle_diff_samples = 0;
+    M_diag_blocked_target_y_min = 0.0;
+    M_diag_blocked_target_y_max = 0.0;
+    M_diag_blocked_target_count = 0;
+    std::memset( M_diag_blocked_target_y_seen, 0, sizeof( M_diag_blocked_target_y_seen ) );
+    M_diag_current_target_index = -1;
+    M_diag_current_target_point = Vector2D::INVALIDATED;
+    M_diag_target_block_details.clear();
+}
+
+/*-------------------------------------------------------------------*/
+/*!
+
+ */
+void
+ShootGenerator::setCurrentTargetContext( const int target_index,
+                                         const Vector2D & target_point )
+{
+    M_diag_current_target_index = target_index;
+    M_diag_current_target_point = target_point;
+}
+
+/*-------------------------------------------------------------------*/
+/*!
+
+ */
+void
+ShootGenerator::recordTargetBlockDetail( const WorldModel & wm,
+                                         const char * first_fail_reason,
+                                         const AbstractPlayerObject * blocker,
+                                         const Vector2D & blocker_pos,
+                                         const bool,
+                                         const double blocker_dist_to_shot_path,
+                                         const int opponent_reach_cycle,
+                                         const int ball_travel_cycle,
+                                         const int opponent_reach_margin )
+{
+    if ( M_diag_current_target_index < 0 || ! M_diag_current_target_point.isValid() )
+    {
+        return;
+    }
+
+    TargetBlockDiagEntry entry;
+    entry.target_index = M_diag_current_target_index;
+    entry.target_point = M_diag_current_target_point;
+    entry.target_lane = targetLaneLabel( M_diag_current_target_point.y );
+    entry.first_fail_reason = first_fail_reason ? first_fail_reason : "";
+    if ( blocker )
+    {
+        entry.blocking_opponent_unum = blocker->unum();
+        entry.blocker_is_goalie = blocker->goalie();
+    }
+    entry.blocking_opponent_pos = blocker_pos;
+    entry.blocking_opponent_dist_to_shot_path = blocker_dist_to_shot_path;
+    entry.opponent_reach_cycle = opponent_reach_cycle;
+    entry.ball_travel_cycle = ball_travel_cycle;
+    entry.opponent_reach_margin = opponent_reach_margin;
+
+    if ( const AbstractPlayerObject * nball = wm.getOpponentNearestToBall( 10 ) )
+    {
+        entry.nearest_opponent_to_ball_unum = nball->unum();
+        entry.nearest_opponent_to_ball_dist = nball->distFromBall();
+    }
+    if ( ! wm.opponentsFromSelf().empty() && wm.opponentsFromSelf().front() )
+    {
+        const AbstractPlayerObject * nself = wm.opponentsFromSelf().front();
+        entry.nearest_opponent_to_self_unum = nself->unum();
+        entry.nearest_opponent_to_self_dist = nself->distFromSelf();
+    }
+    if ( const AbstractPlayerObject * goalie = wm.getTheirGoalie() )
+    {
+        entry.goalie_pos = goalie->pos();
+        if ( goalie->pos().isValid() )
+        {
+            const Segment2D shot_line( M_first_ball_pos, M_diag_current_target_point );
+            entry.goalie_dist_to_target_line = shot_line.dist( goalie->pos() );
+        }
+    }
+    M_diag_target_block_details.push_back( entry );
+}
+
+/*-------------------------------------------------------------------*/
+/*!
+
+ */
+void
+ShootGenerator::recordOpponentReachBlock( const int opponent_unum,
+                                            const double opponent_to_ball_dist,
+                                            const double target_y,
+                                            const int ball_cycle,
+                                            const int opp_reach_cycle_adj )
+{
+    ++M_diag_opponent_reach_block_count;
+
+    if ( opponent_unum >= 1 && opponent_unum <= 11 )
+    {
+        ++M_diag_block_count_by_unum[ opponent_unum ];
+    }
+
+    const int cycle_diff = ball_cycle - opp_reach_cycle_adj;
+
+    if ( ! M_diag_opponent_reach_valid )
+    {
+        M_diag_opponent_reach_valid = true;
+        M_diag_first_blocking_opponent_unum = opponent_unum;
+        M_diag_nearest_blocking_opponent_dist_min = opponent_to_ball_dist;
+        M_diag_blocked_target_y_min = target_y;
+        M_diag_blocked_target_y_max = target_y;
+        M_diag_opponent_reach_cycle_diff_min = cycle_diff;
+        M_diag_opponent_reach_cycle_diff_max = cycle_diff;
+    }
+    else
+    {
+        M_diag_nearest_blocking_opponent_dist_min
+            = std::min( M_diag_nearest_blocking_opponent_dist_min, opponent_to_ball_dist );
+        M_diag_blocked_target_y_min = std::min( M_diag_blocked_target_y_min, target_y );
+        M_diag_blocked_target_y_max = std::max( M_diag_blocked_target_y_max, target_y );
+        M_diag_opponent_reach_cycle_diff_min
+            = std::min( M_diag_opponent_reach_cycle_diff_min, cycle_diff );
+        M_diag_opponent_reach_cycle_diff_max
+            = std::max( M_diag_opponent_reach_cycle_diff_max, cycle_diff );
+    }
+
+    M_diag_nearest_blocking_opponent_dist_sum += opponent_to_ball_dist;
+    ++M_diag_nearest_blocking_opponent_dist_samples;
+    M_diag_opponent_reach_cycle_diff_sum += cycle_diff;
+    ++M_diag_opponent_reach_cycle_diff_samples;
+
+    int bucket = static_cast< int >( ( target_y + 7.0 ) * 4.0 );
+    bucket = std::max( 0, std::min( 63, bucket ) );
+    M_diag_blocked_target_y_seen[ bucket ] = 1;
+}
+
+/*-------------------------------------------------------------------*/
+/*!
+
+ */
+void
+ShootGenerator::finalizeOpponentReachDiagnostics()
+{
+    if ( ! M_diag_opponent_reach_valid )
+    {
+        return;
+    }
+
+    int most_frequent_unum = 0;
+    int most_frequent_count = 0;
+    for ( int unum = 1; unum <= 11; ++unum )
+    {
+        if ( M_diag_block_count_by_unum[ unum ] > most_frequent_count )
+        {
+            most_frequent_count = M_diag_block_count_by_unum[ unum ];
+            most_frequent_unum = unum;
+        }
+    }
+    M_diag_most_frequent_blocking_opponent_unum = most_frequent_unum;
+
+    M_diag_blocked_target_count = 0;
+    for ( int i = 0; i < 64; ++i )
+    {
+        if ( M_diag_blocked_target_y_seen[ i ] )
+        {
+            ++M_diag_blocked_target_count;
+        }
+    }
+}
+
+/*-------------------------------------------------------------------*/
+/*!
+
+ */
+void
+ShootGenerator::recordGoaliePrecheckDiag( const WorldModel & wm,
+                                         const AbstractPlayerObject * goalie,
+                                         const AngleDeg & ball_move_angle )
+{
+    if ( ! goalie )
+    {
+        return;
+    }
+
+    const int pos_count = goalie->posCount();
+    const int dir_count = wm.dirCount( ball_move_angle );
+
+    if ( ! M_diag_goalie_precheck_diag_valid )
+    {
+        M_diag_goalie_pos_count_min = pos_count;
+        M_diag_goalie_pos_count_max = pos_count;
+        M_diag_dir_count_min = dir_count;
+        M_diag_dir_count_max = dir_count;
+        M_diag_goalie_precheck_diag_valid = true;
+    }
+    else
+    {
+        M_diag_goalie_pos_count_min = std::min( M_diag_goalie_pos_count_min, pos_count );
+        M_diag_goalie_pos_count_max = std::max( M_diag_goalie_pos_count_max, pos_count );
+        M_diag_dir_count_min = std::min( M_diag_dir_count_min, dir_count );
+        M_diag_dir_count_max = std::max( M_diag_dir_count_max, dir_count );
+    }
+
+    ++M_diag_goalie_precheck_events;
+
+    if ( FieldAnalyzer::isTheirGoalieOutOfGoal( wm ) )
+    {
+        ++M_diag_goalie_out_of_goal_true_count;
+    }
+}
+
+/*-------------------------------------------------------------------*/
+/*!
+
+ */
+void
+ShootGenerator::recordTargetFirstFail( const int first_fail_kind )
+{
+    switch ( first_fail_kind )
+    {
+    case TARGET_FIRST_FAIL_GOALIE_PRECHECK:
+        ++M_diag_targets_first_fail_goalie_precheck;
+        break;
+    case TARGET_FIRST_FAIL_OPPONENT_REACH:
+        ++M_diag_targets_first_fail_opponent_reach;
+        break;
+    case TARGET_FIRST_FAIL_SPEED_SEARCH_FAILED:
+        ++M_diag_targets_first_fail_speed_search_failed;
+        break;
+    case TARGET_FIRST_FAIL_PUSHED:
+        ++M_diag_targets_first_fail_pushed;
+        break;
+    default:
+        ++M_diag_targets_first_fail_unknown;
+        break;
+    }
+}
+
+/*-------------------------------------------------------------------*/
+/*!
+
+ */
+void
+ShootGenerator::maybeLogDiagnostics( const WorldModel & wm )
+{
+    if ( ! Setting::i()->mGameAnalysis
+         || ! Setting::i()->mGameAnalysis->mEnableGameAnalysisLog )
+    {
+        return;
+    }
+
+    finalizeOpponentReachDiagnostics();
+
+    ShootGeneratorSummaryDiag diag{};
+    diag.opp_dist_thr = M_diag_opp_dist_thr;
+    diag.target_points_tested = M_diag_target_points_tested;
+    diag.courses_pushed = M_diag_courses_pushed;
+    diag.rejected_goalie_precheck = M_diag_rejected_goalie_precheck;
+    diag.rejected_opponent_reach = M_diag_rejected_opponent_reach;
+    diag.rejected_inner_failed = M_diag_rejected_inner_failed;
+    diag.rejected_other = M_diag_rejected_other;
+    diag.early_exit = M_diag_early_exit;
+    diag.generate_ran = true;
+
+    diag.self_dist_to_goal = M_diag_self_dist_to_goal;
+    diag.ball_dist_to_goal = M_diag_ball_dist_to_goal;
+    diag.shootable_radius = SHOOTABLE_RADIUS;
+    diag.self_within_shoot_range
+        = ( M_diag_self_dist_to_goal <= SHOOTABLE_RADIUS + 1.0e-6 );
+    diag.ball_in_final_third = M_diag_ball_in_final_third;
+    diag.gate_failed = gateFailedString( M_diag_early_exit );
+
+    diag.targets_first_fail_goalie_precheck
+        = M_diag_targets_first_fail_goalie_precheck;
+    diag.targets_first_fail_opponent_reach
+        = M_diag_targets_first_fail_opponent_reach;
+    diag.targets_first_fail_speed_search_failed
+        = M_diag_targets_first_fail_speed_search_failed;
+    diag.targets_first_fail_pushed = M_diag_targets_first_fail_pushed;
+    diag.targets_first_fail_unknown = M_diag_targets_first_fail_unknown;
+
+    diag.goalie_precheck_events = M_diag_goalie_precheck_events;
+    diag.goalie_pos_count_min = M_diag_goalie_pos_count_min;
+    diag.goalie_pos_count_max = M_diag_goalie_pos_count_max;
+    diag.dir_count_min = M_diag_dir_count_min;
+    diag.dir_count_max = M_diag_dir_count_max;
+    diag.goalie_precheck_diag_valid = M_diag_goalie_precheck_diag_valid;
+    diag.goalie_out_of_goal_true_count = M_diag_goalie_out_of_goal_true_count;
+
+    diag.goal_range_logged = M_diag_goal_range_logged;
+    diag.goal_l_x = M_diag_goal_l_x;
+    diag.goal_l_y = M_diag_goal_l_y;
+    diag.goal_r_x = M_diag_goal_r_x;
+    diag.goal_r_y = M_diag_goal_r_y;
+    diag.goal_width_after_safe = M_diag_goal_width_after_safe;
+
+    diag.use_side_aware_shoot_goal = M_diag_use_side_aware_shoot_goal;
+    diag.attack_goal_x = M_diag_attack_goal_x;
+    diag.attack_goal_y = M_diag_attack_goal_y;
+    diag.dist_to_left_goal = M_diag_dist_to_left_goal;
+    diag.dist_to_right_goal = M_diag_dist_to_right_goal;
+
+    diag.opponent_reach_diag_valid = M_diag_opponent_reach_valid;
+    diag.opponent_reach_block_count = M_diag_opponent_reach_block_count;
+    diag.first_blocking_opponent_unum = M_diag_first_blocking_opponent_unum;
+    diag.most_frequent_blocking_opponent_unum = M_diag_most_frequent_blocking_opponent_unum;
+    diag.nearest_blocking_opponent_dist_min = M_diag_nearest_blocking_opponent_dist_min;
+    if ( M_diag_nearest_blocking_opponent_dist_samples > 0 )
+    {
+        diag.nearest_blocking_opponent_dist_avg
+            = M_diag_nearest_blocking_opponent_dist_sum
+              / static_cast< double >( M_diag_nearest_blocking_opponent_dist_samples );
+    }
+    else
+    {
+        diag.nearest_blocking_opponent_dist_avg = 0.0;
+    }
+    diag.opponent_reach_cycle_diff_min = M_diag_opponent_reach_cycle_diff_min;
+    if ( M_diag_opponent_reach_cycle_diff_samples > 0 )
+    {
+        diag.opponent_reach_cycle_diff_avg
+            = M_diag_opponent_reach_cycle_diff_sum
+              / M_diag_opponent_reach_cycle_diff_samples;
+    }
+    else
+    {
+        diag.opponent_reach_cycle_diff_avg = 0;
+    }
+    diag.blocked_target_y_min = M_diag_blocked_target_y_min;
+    diag.blocked_target_y_max = M_diag_blocked_target_y_max;
+    diag.blocked_target_count = M_diag_blocked_target_count;
+    diag.target_block_details.clear();
+    diag.target_block_details.reserve( M_diag_target_block_details.size() );
+    for ( std::vector< TargetBlockDiagEntry >::const_iterator it = M_diag_target_block_details.begin();
+          it != M_diag_target_block_details.end();
+          ++it )
+    {
+        ShootTargetBlockDetailDiag out;
+        out.target_index = it->target_index;
+        out.target_x = it->target_point.x;
+        out.target_y = it->target_point.y;
+        out.target_lane = it->target_lane;
+        out.first_fail_reason = it->first_fail_reason;
+        out.blocking_opponent_unum = it->blocking_opponent_unum;
+        out.blocking_opponent_x = it->blocking_opponent_pos.x;
+        out.blocking_opponent_y = it->blocking_opponent_pos.y;
+        out.blocking_opponent_pos_valid = it->blocking_opponent_pos.isValid();
+        out.blocking_opponent_dist_to_shot_path = it->blocking_opponent_dist_to_shot_path;
+        out.opponent_reach_cycle = it->opponent_reach_cycle;
+        out.ball_travel_cycle = it->ball_travel_cycle;
+        out.opponent_reach_margin = it->opponent_reach_margin;
+        out.blocker_is_goalie = it->blocker_is_goalie;
+        out.nearest_opponent_to_ball_unum = it->nearest_opponent_to_ball_unum;
+        out.nearest_opponent_to_ball_dist = it->nearest_opponent_to_ball_dist;
+        out.nearest_opponent_to_self_unum = it->nearest_opponent_to_self_unum;
+        out.nearest_opponent_to_self_dist = it->nearest_opponent_to_self_dist;
+        out.goalie_pos_valid = it->goalie_pos.isValid();
+        out.goalie_x = it->goalie_pos.x;
+        out.goalie_y = it->goalie_pos.y;
+        out.goalie_dist_to_target_line = it->goalie_dist_to_target_line;
+        diag.target_block_details.push_back( out );
+    }
+
+    GameAnalysisShootLog::logShootGeneratorSummary( wm, diag );
 }
 
 /*-------------------------------------------------------------------*/
@@ -108,10 +650,30 @@ ShootGenerator::generate( const WorldModel & wm , double opp_dist_thr)
     s_update_time = wm.time();
 
     clear();
+    M_diag_opp_dist_thr = opp_dist_thr;
+
+    const ServerParam & SP = ServerParam::i();
+    const bool use_side_aware_shoot_goal
+        = Setting::i()->mChainAction->mUseSideAwareShootGoal;
+    const Vector2D attack_goal_pos
+        = attackGoalPos( wm, SP, use_side_aware_shoot_goal );
+
+    recordAttackGoalDiagnostics( wm, SP, attack_goal_pos, use_side_aware_shoot_goal,
+                                 M_diag_self_dist_to_goal,
+                                 M_diag_ball_dist_to_goal,
+                                 M_diag_use_side_aware_shoot_goal,
+                                 M_diag_attack_goal_x,
+                                 M_diag_attack_goal_y,
+                                 M_diag_dist_to_left_goal,
+                                 M_diag_dist_to_right_goal );
+    M_diag_ball_in_final_third = gameAnalysisIsFinalThird( wm );
 
     if ( ! wm.self().isKickable()
          && wm.interceptTable().selfStep() > 2 )
     {
+        M_diag_early_exit = "not_kickable_intercept";
+        M_diag_courses_pushed = 0;
+        maybeLogDiagnostics( wm );
         return;
     }
 
@@ -120,19 +682,21 @@ ShootGenerator::generate( const WorldModel & wm , double opp_dist_thr)
          // || wm.gameMode().type() == GameMode::KickIn_
          || wm.gameMode().type() == GameMode::IndFreeKick_ )
     {
+        M_diag_early_exit = "game_mode";
+        M_diag_courses_pushed = 0;
+        maybeLogDiagnostics( wm );
         return;
     }
 
-    const ServerParam & SP = ServerParam::i();
-    Vector2D theirTeamGoalPos=SP.theirTeamGoalPos();
-    if(wm.gameMode().isPenaltyKickMode() && wm.ball().pos().x <0)
-        theirTeamGoalPos*=-1;
-    if ( wm.self().pos().dist2( theirTeamGoalPos ) > std::pow( 30.0, 2 ) )
+    if ( wm.self().pos().dist2( attack_goal_pos ) > std::pow( 30.0, 2 ) )
     {
 #ifdef DEBUG_PRINT
         dlog.addText( Logger::SHOOT,
                       __FILE__": over shootable distance" );
 #endif
+        M_diag_early_exit = "over_distance";
+        M_diag_courses_pushed = 0;
+        maybeLogDiagnostics( wm );
         return;
     }
 
@@ -144,9 +708,7 @@ ShootGenerator::generate( const WorldModel & wm , double opp_dist_thr)
 #ifdef DEBUG_PROFILE
     MSecTimer timer;
 #endif
-    double goal_x = SP.pitchHalfLength();
-    if(wm.gameMode().isPenaltyKickMode())
-        goal_x*=sign(wm.ball().pos().x);
+    const double goal_x = attackGoalLineX( wm, SP, use_side_aware_shoot_goal );
     Vector2D goal_l( goal_x, -SP.goalHalfWidth() );
     Vector2D goal_r( goal_x, +SP.goalHalfWidth() );
 
@@ -164,11 +726,19 @@ ShootGenerator::generate( const WorldModel & wm , double opp_dist_thr)
         }
     }
 
-    else if ( wm.self().pos().x > SP.pitchHalfLength() - 1.0
-         && wm.self().pos().absY() < SP.goalHalfWidth() )
+    else if ( goal_x > 0.0
+              && wm.self().pos().x > SP.pitchHalfLength() - 1.0
+              && wm.self().pos().absY() < SP.goalHalfWidth() )
     {
         goal_l.x = wm.self().pos().x + 1.5;
         goal_r.x = wm.self().pos().x + 1.5;
+    }
+    else if ( goal_x < 0.0
+              && wm.self().pos().x < -SP.pitchHalfLength() + 1.0
+              && wm.self().pos().absY() < SP.goalHalfWidth() )
+    {
+        goal_l.x = wm.self().pos().x - 1.5;
+        goal_r.x = wm.self().pos().x - 1.5;
     }
 
     if(ShootGenerator::shouldShootSafe(wm)||wm.gameMode().isPenaltyKickMode())
@@ -176,6 +746,13 @@ ShootGenerator::generate( const WorldModel & wm , double opp_dist_thr)
         goal_l.y += 0.3;
         goal_r.y -= 0.3;
     }
+
+    M_diag_goal_range_logged = true;
+    M_diag_goal_l_x = goal_l.x;
+    M_diag_goal_l_y = goal_l.y;
+    M_diag_goal_r_x = goal_r.x;
+    M_diag_goal_r_y = goal_r.y;
+    M_diag_goal_width_after_safe = std::fabs( goal_r.y - goal_l.y );
 
     const int DIST_DIVS = 25;
     const double dist_step = std::fabs( goal_l.y - goal_r.y ) / ( DIST_DIVS - 1 );
@@ -189,9 +766,11 @@ ShootGenerator::generate( const WorldModel & wm , double opp_dist_thr)
     for ( int i = 0; i < DIST_DIVS; ++i )
     {
         ++M_total_count;
+        ++M_diag_target_points_tested;
 
         Vector2D target_point = goal_l;
         target_point.y += dist_step * i;
+        setCurrentTargetContext( i, target_point );
 
 #ifdef DEBUG_PRINT
         dlog.addText( Logger::SHOOT,
@@ -199,12 +778,19 @@ ShootGenerator::generate( const WorldModel & wm , double opp_dist_thr)
                       M_total_count,
                       target_point.x, target_point.y );
 #endif
+        const std::size_t courses_before = M_courses.size();
         createShoot( wm, target_point,opp_dist_thr );
+        if ( M_courses.size() == courses_before )
+        {
+            ++M_diag_rejected_other;
+        }
     }
 
+    M_diag_courses_pushed = static_cast< int >( M_courses.size() );
 
     evaluateCourses( wm );
 
+    maybeLogDiagnostics( wm );
 
 #ifdef DEBUG_PROFILE
     dlog.addText( Logger::SHOOT,
@@ -242,8 +828,24 @@ ShootGenerator::createShoot( const WorldModel & wm,
                       M_total_count,
                       goalie->posCount() );
 #endif
+        recordGoaliePrecheckDiag( wm, goalie, ball_move_angle );
+        recordTargetBlockDetail( wm,
+                                 "goalie_precheck",
+                                 goalie,
+                                 goalie->pos(),
+                                 goalie->pos().isValid(),
+                                 -1.0,
+                                 -1,
+                                 -1,
+                                 0 );
+        ++M_diag_rejected_goalie_precheck;
+        recordTargetFirstFail( TARGET_FIRST_FAIL_GOALIE_PRECHECK );
         return;
     }
+
+    const std::size_t courses_at_start = M_courses.size();
+    int first_fail_kind = TARGET_FIRST_FAIL_UNKNOWN;
+    bool seen_opponent_fail = false;
 
     const ServerParam & SP = ServerParam::i();
 
@@ -268,6 +870,7 @@ ShootGenerator::createShoot( const WorldModel & wm,
                               1.5 ) );
 
     bool over_max = false;
+    bool speed_search_success = false;
 #ifdef DEBUG_PRINT_FAILED_COURSE
     bool success = false;
 #endif
@@ -287,6 +890,7 @@ ShootGenerator::createShoot( const WorldModel & wm,
                           opp_dist_thr) )
         {
             Course & course = M_courses.back();
+            speed_search_success = true;
 
             if ( first_ball_speed <= max_one_step_speed + 0.001 )
             {
@@ -317,6 +921,7 @@ ShootGenerator::createShoot( const WorldModel & wm,
             if ( course.goalie_never_reach_
                  && course.opponent_never_reach_ )
             {
+                recordTargetFirstFail( TARGET_FIRST_FAIL_PUSHED );
                 return;
             }
             ++M_total_count;
@@ -324,8 +929,36 @@ ShootGenerator::createShoot( const WorldModel & wm,
 //            return;
 #endif
         }
+        else if ( ! seen_opponent_fail )
+        {
+            seen_opponent_fail = true;
+            first_fail_kind = TARGET_FIRST_FAIL_OPPONENT_REACH;
+        }
 
         first_ball_speed += 0.3;
+    }
+
+    if ( speed_search_success
+         || M_courses.size() > courses_at_start )
+    {
+        recordTargetFirstFail( TARGET_FIRST_FAIL_PUSHED );
+    }
+    else if ( first_fail_kind == TARGET_FIRST_FAIL_OPPONENT_REACH )
+    {
+        recordTargetFirstFail( TARGET_FIRST_FAIL_OPPONENT_REACH );
+    }
+    else if ( first_fail_kind == TARGET_FIRST_FAIL_UNKNOWN )
+    {
+        recordTargetFirstFail( TARGET_FIRST_FAIL_SPEED_SEARCH_FAILED );
+    }
+    else
+    {
+        recordTargetFirstFail( TARGET_FIRST_FAIL_UNKNOWN );
+    }
+
+    if ( ! speed_search_success )
+    {
+        ++M_diag_rejected_inner_failed;
     }
 
 #ifdef DEBUG_PRINT_FAILED_COURSE
@@ -433,6 +1066,7 @@ ShootGenerator::createShoot( const WorldModel & wm,
                 dlog.addText( Logger::SHOOT,
                               "%d: maybe opponent", M_total_count );
 #endif
+            ++M_diag_rejected_opponent_reach;
             return false;
         }
     }
@@ -529,6 +1163,21 @@ ShootGenerator::opponentCanReach( const PlayerObject * opponent,
                           opponent->unum(),
                           inertia_pos.x, inertia_pos.y );
 #endif
+            recordTargetBlockDetail( wm,
+                                     "opponent_reach_no_dash",
+                                     opponent,
+                                     inertia_pos,
+                                     true,
+                                     target_dist,
+                                     cycle,
+                                     cycle,
+                                     0 );
+            recordOpponentReachBlock( opponent->unum(),
+                                      target_dist,
+                                      course.target_point_.y,
+                                      cycle,
+                                      cycle );
+            ++M_diag_rejected_opponent_reach;
             return true;
         }
 
@@ -567,6 +1216,22 @@ ShootGenerator::opponentCanReach( const PlayerObject * opponent,
                           ball_pos.x, ball_pos.y,
                           n_step, n_turn, n_dash, bonus_step );
 #endif
+            const int opp_reach_adj = opp_cycle - bonus_step - penalty_step;
+            recordTargetBlockDetail( wm,
+                                     "opponent_reach_cut_ball",
+                                     opponent,
+                                     inertia_pos,
+                                     true,
+                                     target_dist,
+                                     opp_reach_adj,
+                                     cycle,
+                                     cycle - opp_reach_adj );
+            recordOpponentReachBlock( opponent->unum(),
+                                      target_dist,
+                                      course.target_point_.y,
+                                      cycle,
+                                      opp_reach_adj );
+            ++M_diag_rejected_opponent_reach;
             return true;
         }
 

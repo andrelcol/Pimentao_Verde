@@ -53,7 +53,8 @@ Pass::Pass( const int passer,
 			const bool safe_with_noise,
 			const int tm_min_dif_cycle,
 			const int opp_min_dif_cycle,
-			const int pass_danget)
+			const int pass_danget,
+            const char * safe_with_noise_reason)
     : CooperativeAction( CooperativeAction::Pass,
                          passer,
                          receive_point,
@@ -66,6 +67,7 @@ Pass::Pass( const int passer,
 {
     setTargetPlayerUnum( receiver );
     setFirstBallSpeed( ball_speed );
+    setSafeWithNoiseReason( safe_with_noise_reason );
     setKickCount( kick_count );
     setFinalAction( final_action );
 }

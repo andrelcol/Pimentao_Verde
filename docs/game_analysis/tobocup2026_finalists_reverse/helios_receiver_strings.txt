@@ -1,0 +1,23 @@
+19Neck_TurnToReceiver
+21IntentionFindReceiver
+23Bhv_PassRequestMove2025
+23Bhv_PassRequestMove2026
+35Bhv_CenterForwardPassRequestMoveOld
+CF:PassRequest%.0f
+CF:PassRequest:WaitOffside:Move%.0f
+CF:PassRequest:WaitOffside:Turn
+IntentionFindReceiver%.0f
+PassRequestMove
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) adjust. x_move=%.3f required_speed=%.3f dash_power=%.1f
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) avoid offside
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) go to point. dash_power=%.1f
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) maybe teammate kickable
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) pos=(%.1f %.1f) self_move_step=%d offside_step=%d teammate_step=%d ball_move_step=%d
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) start
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) target point not found.
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) their ball?
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) too front
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) turn to
+sequence_planner+/bhv_pass.cpp: (IntentionFindReceiver::execute) facePoint=(%.1f %.1f) faceAngle=%.1f
+_ZN4rcsc24PassRequestMessageParserC1ESt10shared_ptrINS_11AudioMemoryEE
+_ZTVN4rcsc18PassRequestMessageE

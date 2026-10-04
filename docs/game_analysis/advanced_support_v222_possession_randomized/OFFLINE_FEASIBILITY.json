@@ -1,0 +1,1286 @@
+{
+  "archive": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_195509/acquire",
+  "definitions": {
+    "possession_ball_dist_m": 2.5,
+    "outcome_window_cycles": 15,
+    "default_washout_cycles": 15,
+    "eligibility": "P9 carrier + play_on + F15 selected_index>=0 (shadow or applied dump)",
+    "enrollment": "first eligible dump cycle inside P9 possession; lock until max(poss_end, elig+15)+washout",
+    "note": "Simulated enrollment only; historical T/C arms not used as causal contrast"
+  },
+  "by_washout": [
+    {
+      "washout_cycles": 10,
+      "n_matches": 10,
+      "total_possessions": 177,
+      "total_eligible": 20,
+      "total_enrolled": 19,
+      "total_observable": 19,
+      "per_match": [
+        {
+          "block": "block_1",
+          "source_arm": "control",
+          "match": "match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 15,
+          "eligible": 1,
+          "enrolled": 1,
+          "excluded": {
+            "possession_too_short": 10,
+            "no_f15_selectable_in_possession": 14
+          },
+          "observable": 1,
+          "runners": {
+            "11": 1
+          }
+        },
+        {
+          "block": "block_1",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 19,
+          "eligible": 0,
+          "enrolled": 0,
+          "excluded": {
+            "possession_too_short": 5,
+            "no_f15_selectable_in_possession": 19
+          },
+          "observable": 0,
+          "runners": {}
+        },
+        {
+          "block": "block_2",
+          "source_arm": "control",
+          "match": "match_1_match_20260927_233919_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 15,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 13,
+            "possession_too_short": 8
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_2",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260927_235222_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 25,
+          "eligible": 5,
+          "enrolled": 5,
+          "excluded": {
+            "possession_too_short": 8,
+            "no_f15_selectable_in_possession": 20
+          },
+          "observable": 5,
+          "runners": {
+            "11": 5
+          }
+        },
+        {
+          "block": "block_3",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_000524_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 21,
+          "eligible": 4,
+          "enrolled": 3,
+          "excluded": {
+            "possession_too_short": 6,
+            "no_f15_selectable_in_possession": 17,
+            "washout_or_active_window": 1
+          },
+          "observable": 3,
+          "runners": {
+            "11": 3
+          }
+        },
+        {
+          "block": "block_3",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_001828_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 14,
+          "eligible": 0,
+          "enrolled": 0,
+          "excluded": {
+            "possession_too_short": 6,
+            "no_f15_selectable_in_possession": 14
+          },
+          "observable": 0,
+          "runners": {}
+        },
+        {
+          "block": "block_4",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_003132_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 18,
+          "eligible": 1,
+          "enrolled": 1,
+          "excluded": {
+            "possession_too_short": 9,
+            "no_f15_selectable_in_possession": 17
+          },
+          "observable": 1,
+          "runners": {
+            "11": 1
+          }
+        },
+        {
+          "block": "block_4",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_004436_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 17,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 15,
+            "possession_too_short": 10
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_5",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_005737_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 17,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 15,
+            "possession_too_short": 5
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_5",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_011041_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 16,
+          "eligible": 3,
+          "enrolled": 3,
+          "excluded": {
+            "no_f15_selectable_in_possession": 13,
+            "possession_too_short": 16
+          },
+          "observable": 3,
+          "runners": {
+            "11": 2,
+            "10": 1
+          }
+        }
+      ],
+      "randomization_rehearsal": {
+        "method": "permuted_blocks_size_4",
+        "seed": 20260928,
+        "n_trials": 19,
+        "n_T": 10,
+        "n_C": 9
+      },
+      "exposure": {
+        "mean_enrolled_per_match": 1.9,
+        "matches_for_20_per_arm": 22,
+        "matches_for_30_per_arm": 32,
+        "matches_for_50_per_arm": 53,
+        "wall_seconds_per_match": 750,
+        "wall_hours_20_per_arm": 4.583333333333333,
+        "wall_hours_30_per_arm": 6.666666666666667,
+        "wall_hours_50_per_arm": 11.041666666666666
+      }
+    },
+    {
+      "washout_cycles": 15,
+      "n_matches": 10,
+      "total_possessions": 177,
+      "total_eligible": 20,
+      "total_enrolled": 19,
+      "total_observable": 19,
+      "per_match": [
+        {
+          "block": "block_1",
+          "source_arm": "control",
+          "match": "match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 15,
+          "eligible": 1,
+          "enrolled": 1,
+          "excluded": {
+            "possession_too_short": 10,
+            "no_f15_selectable_in_possession": 14
+          },
+          "observable": 1,
+          "runners": {
+            "11": 1
+          }
+        },
+        {
+          "block": "block_1",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 19,
+          "eligible": 0,
+          "enrolled": 0,
+          "excluded": {
+            "possession_too_short": 5,
+            "no_f15_selectable_in_possession": 19
+          },
+          "observable": 0,
+          "runners": {}
+        },
+        {
+          "block": "block_2",
+          "source_arm": "control",
+          "match": "match_1_match_20260927_233919_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 15,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 13,
+            "possession_too_short": 8
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_2",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260927_235222_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 25,
+          "eligible": 5,
+          "enrolled": 5,
+          "excluded": {
+            "possession_too_short": 8,
+            "no_f15_selectable_in_possession": 20
+          },
+          "observable": 5,
+          "runners": {
+            "11": 5
+          }
+        },
+        {
+          "block": "block_3",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_000524_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 21,
+          "eligible": 4,
+          "enrolled": 3,
+          "excluded": {
+            "possession_too_short": 6,
+            "no_f15_selectable_in_possession": 17,
+            "washout_or_active_window": 1
+          },
+          "observable": 3,
+          "runners": {
+            "11": 3
+          }
+        },
+        {
+          "block": "block_3",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_001828_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 14,
+          "eligible": 0,
+          "enrolled": 0,
+          "excluded": {
+            "possession_too_short": 6,
+            "no_f15_selectable_in_possession": 14
+          },
+          "observable": 0,
+          "runners": {}
+        },
+        {
+          "block": "block_4",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_003132_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 18,
+          "eligible": 1,
+          "enrolled": 1,
+          "excluded": {
+            "possession_too_short": 9,
+            "no_f15_selectable_in_possession": 17
+          },
+          "observable": 1,
+          "runners": {
+            "11": 1
+          }
+        },
+        {
+          "block": "block_4",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_004436_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 17,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 15,
+            "possession_too_short": 10
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_5",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_005737_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 17,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 15,
+            "possession_too_short": 5
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_5",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_011041_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 16,
+          "eligible": 3,
+          "enrolled": 3,
+          "excluded": {
+            "no_f15_selectable_in_possession": 13,
+            "possession_too_short": 16
+          },
+          "observable": 3,
+          "runners": {
+            "11": 2,
+            "10": 1
+          }
+        }
+      ],
+      "randomization_rehearsal": {
+        "method": "permuted_blocks_size_4",
+        "seed": 20260928,
+        "n_trials": 19,
+        "n_T": 10,
+        "n_C": 9
+      },
+      "exposure": {
+        "mean_enrolled_per_match": 1.9,
+        "matches_for_20_per_arm": 22,
+        "matches_for_30_per_arm": 32,
+        "matches_for_50_per_arm": 53,
+        "wall_seconds_per_match": 750,
+        "wall_hours_20_per_arm": 4.583333333333333,
+        "wall_hours_30_per_arm": 6.666666666666667,
+        "wall_hours_50_per_arm": 11.041666666666666
+      }
+    },
+    {
+      "washout_cycles": 20,
+      "n_matches": 10,
+      "total_possessions": 177,
+      "total_eligible": 20,
+      "total_enrolled": 19,
+      "total_observable": 19,
+      "per_match": [
+        {
+          "block": "block_1",
+          "source_arm": "control",
+          "match": "match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 15,
+          "eligible": 1,
+          "enrolled": 1,
+          "excluded": {
+            "possession_too_short": 10,
+            "no_f15_selectable_in_possession": 14
+          },
+          "observable": 1,
+          "runners": {
+            "11": 1
+          }
+        },
+        {
+          "block": "block_1",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 19,
+          "eligible": 0,
+          "enrolled": 0,
+          "excluded": {
+            "possession_too_short": 5,
+            "no_f15_selectable_in_possession": 19
+          },
+          "observable": 0,
+          "runners": {}
+        },
+        {
+          "block": "block_2",
+          "source_arm": "control",
+          "match": "match_1_match_20260927_233919_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 15,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 13,
+            "possession_too_short": 8
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_2",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260927_235222_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 25,
+          "eligible": 5,
+          "enrolled": 5,
+          "excluded": {
+            "possession_too_short": 8,
+            "no_f15_selectable_in_possession": 20
+          },
+          "observable": 5,
+          "runners": {
+            "11": 5
+          }
+        },
+        {
+          "block": "block_3",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_000524_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 21,
+          "eligible": 4,
+          "enrolled": 3,
+          "excluded": {
+            "possession_too_short": 6,
+            "no_f15_selectable_in_possession": 17,
+            "washout_or_active_window": 1
+          },
+          "observable": 3,
+          "runners": {
+            "11": 3
+          }
+        },
+        {
+          "block": "block_3",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_001828_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 14,
+          "eligible": 0,
+          "enrolled": 0,
+          "excluded": {
+            "possession_too_short": 6,
+            "no_f15_selectable_in_possession": 14
+          },
+          "observable": 0,
+          "runners": {}
+        },
+        {
+          "block": "block_4",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_003132_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 18,
+          "eligible": 1,
+          "enrolled": 1,
+          "excluded": {
+            "possession_too_short": 9,
+            "no_f15_selectable_in_possession": 17
+          },
+          "observable": 1,
+          "runners": {
+            "11": 1
+          }
+        },
+        {
+          "block": "block_4",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_004436_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 17,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 15,
+            "possession_too_short": 10
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_5",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_005737_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 17,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 15,
+            "possession_too_short": 5
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_5",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_011041_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 16,
+          "eligible": 3,
+          "enrolled": 3,
+          "excluded": {
+            "no_f15_selectable_in_possession": 13,
+            "possession_too_short": 16
+          },
+          "observable": 3,
+          "runners": {
+            "11": 2,
+            "10": 1
+          }
+        }
+      ],
+      "randomization_rehearsal": {
+        "method": "permuted_blocks_size_4",
+        "seed": 20260928,
+        "n_trials": 19,
+        "n_T": 10,
+        "n_C": 9
+      },
+      "exposure": {
+        "mean_enrolled_per_match": 1.9,
+        "matches_for_20_per_arm": 22,
+        "matches_for_30_per_arm": 32,
+        "matches_for_50_per_arm": 53,
+        "wall_seconds_per_match": 750,
+        "wall_hours_20_per_arm": 4.583333333333333,
+        "wall_hours_30_per_arm": 6.666666666666667,
+        "wall_hours_50_per_arm": 11.041666666666666
+      }
+    },
+    {
+      "washout_cycles": 30,
+      "n_matches": 10,
+      "total_possessions": 177,
+      "total_eligible": 20,
+      "total_enrolled": 19,
+      "total_observable": 19,
+      "per_match": [
+        {
+          "block": "block_1",
+          "source_arm": "control",
+          "match": "match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 15,
+          "eligible": 1,
+          "enrolled": 1,
+          "excluded": {
+            "possession_too_short": 10,
+            "no_f15_selectable_in_possession": 14
+          },
+          "observable": 1,
+          "runners": {
+            "11": 1
+          }
+        },
+        {
+          "block": "block_1",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 19,
+          "eligible": 0,
+          "enrolled": 0,
+          "excluded": {
+            "possession_too_short": 5,
+            "no_f15_selectable_in_possession": 19
+          },
+          "observable": 0,
+          "runners": {}
+        },
+        {
+          "block": "block_2",
+          "source_arm": "control",
+          "match": "match_1_match_20260927_233919_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 15,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 13,
+            "possession_too_short": 8
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_2",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260927_235222_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 25,
+          "eligible": 5,
+          "enrolled": 5,
+          "excluded": {
+            "possession_too_short": 8,
+            "no_f15_selectable_in_possession": 20
+          },
+          "observable": 5,
+          "runners": {
+            "11": 5
+          }
+        },
+        {
+          "block": "block_3",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_000524_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 21,
+          "eligible": 4,
+          "enrolled": 3,
+          "excluded": {
+            "possession_too_short": 6,
+            "no_f15_selectable_in_possession": 17,
+            "washout_or_active_window": 1
+          },
+          "observable": 3,
+          "runners": {
+            "11": 3
+          }
+        },
+        {
+          "block": "block_3",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_001828_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 14,
+          "eligible": 0,
+          "enrolled": 0,
+          "excluded": {
+            "possession_too_short": 6,
+            "no_f15_selectable_in_possession": 14
+          },
+          "observable": 0,
+          "runners": {}
+        },
+        {
+          "block": "block_4",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_003132_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 18,
+          "eligible": 1,
+          "enrolled": 1,
+          "excluded": {
+            "possession_too_short": 9,
+            "no_f15_selectable_in_possession": 17
+          },
+          "observable": 1,
+          "runners": {
+            "11": 1
+          }
+        },
+        {
+          "block": "block_4",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_004436_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 17,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 15,
+            "possession_too_short": 10
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_5",
+          "source_arm": "control",
+          "match": "match_1_match_20260928_005737_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 17,
+          "eligible": 2,
+          "enrolled": 2,
+          "excluded": {
+            "no_f15_selectable_in_possession": 15,
+            "possession_too_short": 5
+          },
+          "observable": 2,
+          "runners": {
+            "11": 2
+          }
+        },
+        {
+          "block": "block_5",
+          "source_arm": "experiment",
+          "match": "match_1_match_20260928_011041_Rinobot-Team_vs_unknown_right",
+          "posses_p9": 16,
+          "eligible": 3,
+          "enrolled": 3,
+          "excluded": {
+            "no_f15_selectable_in_possession": 13,
+            "possession_too_short": 16
+          },
+          "observable": 3,
+          "runners": {
+            "11": 2,
+            "10": 1
+          }
+        }
+      ],
+      "randomization_rehearsal": {
+        "method": "permuted_blocks_size_4",
+        "seed": 20260928,
+        "n_trials": 19,
+        "n_T": 10,
+        "n_C": 9
+      },
+      "exposure": {
+        "mean_enrolled_per_match": 1.9,
+        "matches_for_20_per_arm": 22,
+        "matches_for_30_per_arm": 32,
+        "matches_for_50_per_arm": 53,
+        "wall_seconds_per_match": 750,
+        "wall_hours_20_per_arm": 4.583333333333333,
+        "wall_hours_30_per_arm": 6.666666666666667,
+        "wall_hours_50_per_arm": 11.041666666666666
+      }
+    }
+  ],
+  "primary_washout_15": {
+    "washout_cycles": 15,
+    "n_matches": 10,
+    "total_possessions": 177,
+    "total_eligible": 20,
+    "total_enrolled": 19,
+    "total_observable": 19,
+    "per_match": [
+      {
+        "block": "block_1",
+        "source_arm": "control",
+        "match": "match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 15,
+        "eligible": 1,
+        "enrolled": 1,
+        "excluded": {
+          "possession_too_short": 10,
+          "no_f15_selectable_in_possession": 14
+        },
+        "observable": 1,
+        "runners": {
+          "11": 1
+        }
+      },
+      {
+        "block": "block_1",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 19,
+        "eligible": 0,
+        "enrolled": 0,
+        "excluded": {
+          "possession_too_short": 5,
+          "no_f15_selectable_in_possession": 19
+        },
+        "observable": 0,
+        "runners": {}
+      },
+      {
+        "block": "block_2",
+        "source_arm": "control",
+        "match": "match_1_match_20260927_233919_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 15,
+        "eligible": 2,
+        "enrolled": 2,
+        "excluded": {
+          "no_f15_selectable_in_possession": 13,
+          "possession_too_short": 8
+        },
+        "observable": 2,
+        "runners": {
+          "11": 2
+        }
+      },
+      {
+        "block": "block_2",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260927_235222_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 25,
+        "eligible": 5,
+        "enrolled": 5,
+        "excluded": {
+          "possession_too_short": 8,
+          "no_f15_selectable_in_possession": 20
+        },
+        "observable": 5,
+        "runners": {
+          "11": 5
+        }
+      },
+      {
+        "block": "block_3",
+        "source_arm": "control",
+        "match": "match_1_match_20260928_000524_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 21,
+        "eligible": 4,
+        "enrolled": 3,
+        "excluded": {
+          "possession_too_short": 6,
+          "no_f15_selectable_in_possession": 17,
+          "washout_or_active_window": 1
+        },
+        "observable": 3,
+        "runners": {
+          "11": 3
+        }
+      },
+      {
+        "block": "block_3",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260928_001828_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 14,
+        "eligible": 0,
+        "enrolled": 0,
+        "excluded": {
+          "possession_too_short": 6,
+          "no_f15_selectable_in_possession": 14
+        },
+        "observable": 0,
+        "runners": {}
+      },
+      {
+        "block": "block_4",
+        "source_arm": "control",
+        "match": "match_1_match_20260928_003132_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 18,
+        "eligible": 1,
+        "enrolled": 1,
+        "excluded": {
+          "possession_too_short": 9,
+          "no_f15_selectable_in_possession": 17
+        },
+        "observable": 1,
+        "runners": {
+          "11": 1
+        }
+      },
+      {
+        "block": "block_4",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260928_004436_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 17,
+        "eligible": 2,
+        "enrolled": 2,
+        "excluded": {
+          "no_f15_selectable_in_possession": 15,
+          "possession_too_short": 10
+        },
+        "observable": 2,
+        "runners": {
+          "11": 2
+        }
+      },
+      {
+        "block": "block_5",
+        "source_arm": "control",
+        "match": "match_1_match_20260928_005737_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 17,
+        "eligible": 2,
+        "enrolled": 2,
+        "excluded": {
+          "no_f15_selectable_in_possession": 15,
+          "possession_too_short": 5
+        },
+        "observable": 2,
+        "runners": {
+          "11": 2
+        }
+      },
+      {
+        "block": "block_5",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260928_011041_Rinobot-Team_vs_unknown_right",
+        "posses_p9": 16,
+        "eligible": 3,
+        "enrolled": 3,
+        "excluded": {
+          "no_f15_selectable_in_possession": 13,
+          "possession_too_short": 16
+        },
+        "observable": 3,
+        "runners": {
+          "11": 2,
+          "10": 1
+        }
+      }
+    ],
+    "randomization_rehearsal": {
+      "method": "permuted_blocks_size_4",
+      "seed": 20260928,
+      "n_trials": 19,
+      "n_T": 10,
+      "n_C": 9
+    },
+    "exposure": {
+      "mean_enrolled_per_match": 1.9,
+      "matches_for_20_per_arm": 22,
+      "matches_for_30_per_arm": 32,
+      "matches_for_50_per_arm": 53,
+      "wall_seconds_per_match": 750,
+      "wall_hours_20_per_arm": 4.583333333333333,
+      "wall_hours_30_per_arm": 6.666666666666667,
+      "wall_hours_50_per_arm": 11.041666666666666
+    }
+  },
+  "experiment_matches_only": {
+    "n_matches": 5,
+    "sum_enrolled": 10,
+    "mean_enrolled": 2.0,
+    "sum_eligible": 10,
+    "sum_possessions": 91,
+    "sum_observable": 10
+  },
+  "control_matches_only": {
+    "n_matches": 5,
+    "sum_enrolled": 9,
+    "mean_enrolled": 1.8,
+    "sum_eligible": 10,
+    "sum_possessions": 86,
+    "sum_observable": 9
+  },
+  "combined_all_matches": {
+    "n_matches": 10,
+    "sum_enrolled": 19,
+    "mean_enrolled": 1.9,
+    "sum_eligible": 20,
+    "sum_possessions": 177,
+    "sum_observable": 19
+  },
+  "n_trials_listed_washout_15": 19,
+  "runner_mix_enrolled_washout_15": {
+    "11": 18,
+    "10": 1
+  },
+  "block_table_washout_15": [
+    {
+      "block": "block_1",
+      "source_arm": "control",
+      "match": "match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 15,
+      "eligible": 1,
+      "enrolled": 1,
+      "excluded": {
+        "possession_too_short": 10,
+        "no_f15_selectable_in_possession": 14
+      },
+      "observable": 1,
+      "runners": {
+        "11": 1
+      }
+    },
+    {
+      "block": "block_1",
+      "source_arm": "experiment",
+      "match": "match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 19,
+      "eligible": 0,
+      "enrolled": 0,
+      "excluded": {
+        "possession_too_short": 5,
+        "no_f15_selectable_in_possession": 19
+      },
+      "observable": 0,
+      "runners": {}
+    },
+    {
+      "block": "block_2",
+      "source_arm": "control",
+      "match": "match_1_match_20260927_233919_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 15,
+      "eligible": 2,
+      "enrolled": 2,
+      "excluded": {
+        "no_f15_selectable_in_possession": 13,
+        "possession_too_short": 8
+      },
+      "observable": 2,
+      "runners": {
+        "11": 2
+      }
+    },
+    {
+      "block": "block_2",
+      "source_arm": "experiment",
+      "match": "match_1_match_20260927_235222_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 25,
+      "eligible": 5,
+      "enrolled": 5,
+      "excluded": {
+        "possession_too_short": 8,
+        "no_f15_selectable_in_possession": 20
+      },
+      "observable": 5,
+      "runners": {
+        "11": 5
+      }
+    },
+    {
+      "block": "block_3",
+      "source_arm": "control",
+      "match": "match_1_match_20260928_000524_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 21,
+      "eligible": 4,
+      "enrolled": 3,
+      "excluded": {
+        "possession_too_short": 6,
+        "no_f15_selectable_in_possession": 17,
+        "washout_or_active_window": 1
+      },
+      "observable": 3,
+      "runners": {
+        "11": 3
+      }
+    },
+    {
+      "block": "block_3",
+      "source_arm": "experiment",
+      "match": "match_1_match_20260928_001828_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 14,
+      "eligible": 0,
+      "enrolled": 0,
+      "excluded": {
+        "possession_too_short": 6,
+        "no_f15_selectable_in_possession": 14
+      },
+      "observable": 0,
+      "runners": {}
+    },
+    {
+      "block": "block_4",
+      "source_arm": "control",
+      "match": "match_1_match_20260928_003132_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 18,
+      "eligible": 1,
+      "enrolled": 1,
+      "excluded": {
+        "possession_too_short": 9,
+        "no_f15_selectable_in_possession": 17
+      },
+      "observable": 1,
+      "runners": {
+        "11": 1
+      }
+    },
+    {
+      "block": "block_4",
+      "source_arm": "experiment",
+      "match": "match_1_match_20260928_004436_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 17,
+      "eligible": 2,
+      "enrolled": 2,
+      "excluded": {
+        "no_f15_selectable_in_possession": 15,
+        "possession_too_short": 10
+      },
+      "observable": 2,
+      "runners": {
+        "11": 2
+      }
+    },
+    {
+      "block": "block_5",
+      "source_arm": "control",
+      "match": "match_1_match_20260928_005737_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 17,
+      "eligible": 2,
+      "enrolled": 2,
+      "excluded": {
+        "no_f15_selectable_in_possession": 15,
+        "possession_too_short": 5
+      },
+      "observable": 2,
+      "runners": {
+        "11": 2
+      }
+    },
+    {
+      "block": "block_5",
+      "source_arm": "experiment",
+      "match": "match_1_match_20260928_011041_Rinobot-Team_vs_unknown_right",
+      "posses_p9": 16,
+      "eligible": 3,
+      "enrolled": 3,
+      "excluded": {
+        "no_f15_selectable_in_possession": 13,
+        "possession_too_short": 16
+      },
+      "observable": 3,
+      "runners": {
+        "11": 2,
+        "10": 1
+      }
+    }
+  ],
+  "archive_fingerprint_prefix": "e26dacbd1b9f2bbb928d254485077a90799e1d3514cf3fd2492235cd33826560",
+  "dump_cluster_enrollment": {
+    "gap_cycles": 25,
+    "washout_cycles": 15,
+    "rationale": "Cluster eligible WM dumps separated by <=25 cycles as one possession episode; first dump is the randomization opportunity. Aligns with runtime first-eligible-per-possession.",
+    "per_match": [
+      {
+        "block": "block_1",
+        "source_arm": "control",
+        "match": "match_1_match_20260927_231311_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 3,
+        "clusters": 1,
+        "enrolled": 1,
+        "excluded": {},
+        "runners": {
+          "11": 1
+        }
+      },
+      {
+        "block": "block_1",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260927_232615_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 0,
+        "clusters": 0,
+        "enrolled": 0,
+        "excluded": {},
+        "runners": {}
+      },
+      {
+        "block": "block_2",
+        "source_arm": "control",
+        "match": "match_1_match_20260927_233919_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 9,
+        "clusters": 2,
+        "enrolled": 2,
+        "excluded": {},
+        "runners": {
+          "11": 2
+        }
+      },
+      {
+        "block": "block_2",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260927_235222_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 8,
+        "clusters": 5,
+        "enrolled": 5,
+        "excluded": {},
+        "runners": {
+          "11": 5
+        }
+      },
+      {
+        "block": "block_3",
+        "source_arm": "control",
+        "match": "match_1_match_20260928_000524_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 33,
+        "clusters": 3,
+        "enrolled": 3,
+        "excluded": {},
+        "runners": {
+          "11": 3
+        }
+      },
+      {
+        "block": "block_3",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260928_001828_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 0,
+        "clusters": 0,
+        "enrolled": 0,
+        "excluded": {},
+        "runners": {}
+      },
+      {
+        "block": "block_4",
+        "source_arm": "control",
+        "match": "match_1_match_20260928_003132_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 17,
+        "clusters": 1,
+        "enrolled": 1,
+        "excluded": {},
+        "runners": {
+          "11": 1
+        }
+      },
+      {
+        "block": "block_4",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260928_004436_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 5,
+        "clusters": 2,
+        "enrolled": 2,
+        "excluded": {},
+        "runners": {
+          "11": 2
+        }
+      },
+      {
+        "block": "block_5",
+        "source_arm": "control",
+        "match": "match_1_match_20260928_005737_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 2,
+        "clusters": 2,
+        "enrolled": 2,
+        "excluded": {},
+        "runners": {
+          "11": 2
+        }
+      },
+      {
+        "block": "block_5",
+        "source_arm": "experiment",
+        "match": "match_1_match_20260928_011041_Rinobot-Team_vs_unknown_right",
+        "eligible_dumps": 5,
+        "clusters": 3,
+        "enrolled": 3,
+        "excluded": {},
+        "runners": {
+          "11": 2,
+          "10": 1
+        }
+      }
+    ],
+    "experiment_matches": {
+      "n": 5,
+      "enrolled": 10,
+      "mean_enrolled": 2.0,
+      "eligible_dumps": 18
+    },
+    "control_matches": {
+      "n": 5,
+      "enrolled": 9,
+      "mean_enrolled": 1.8,
+      "eligible_dumps": 64
+    },
+    "runner_mix": {
+      "11": 18,
+      "10": 1
+    },
+    "prospective_expectation_note": "With V222 search always on (both arms), expect ~experiment mean (~2.0 enrolled/match).",
+    "duration_estimates_using_exp_mean": {
+      "mean_enrolled_per_match": 2.0,
+      "matches_for_20_per_arm": 20,
+      "matches_for_30_per_arm": 30,
+      "matches_for_50_per_arm": 50,
+      "wall_hours_20_per_arm": 4.166666666666667,
+      "wall_hours_30_per_arm": 6.25,
+      "wall_hours_50_per_arm": 10.416666666666666,
+      "worst_case_zero_exposure_matches": "Observed 2/5 experiment matches with 0 eligible (block_1, block_3); budget must tolerate ~40% dry matches or stop for DATA_INSUFFICIENT."
+    }
+  },
+  "recommended_unit": "possession_episode_first_eligible",
+  "comparison_to_between_match_mismatch": {
+    "prior_study_unmatched_treated": 15,
+    "prior_caliper": 1.5,
+    "how_new_design_helps": "Treatment/control share the same match trajectory until the randomization instant; post-randomization differences are caused by apply vs shadow, not between-match geometry mismatch."
+  },
+  "written_at_unix": 1790573298
+}

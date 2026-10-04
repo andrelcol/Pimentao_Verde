@@ -1,0 +1,184 @@
+{
+  "frozen_params": {
+    "version": "v2_2_2_region_aware_pocket",
+    "radials": [
+      0.95,
+      0.8,
+      0.65
+    ],
+    "angles_deg": [
+      0.0,
+      15.0,
+      -15.0,
+      30.0,
+      -30.0
+    ],
+    "max_candidates": 15,
+    "reach": 8.0
+  },
+  "design_choice": "F15_runner_centered_polar",
+  "train": {
+    "viable": 66,
+    "hit": 59,
+    "recall": 0.8939393939393939,
+    "mean_candidates": 15.0,
+    "max_candidates": 15,
+    "mean_first_valid_index": 2.389830508474576,
+    "mesh_dist_median": 0.7209911676851989,
+    "ideal_dist_median": 4.628589922847174,
+    "runner_dist_median": 7.6,
+    "by_runner_viable": {
+      "11": 66
+    },
+    "by_runner_hit": {
+      "11": 59
+    },
+    "by_slot_viable": {
+      "same_side_half_space_ahead": 66
+    },
+    "by_slot_hit": {
+      "same_side_half_space_ahead": 59
+    },
+    "fail_first": {
+      "opponent_too_close": 466,
+      "slot_semantics_violation": 31,
+      "other": 7,
+      "teammate_congestion": 199,
+      "NO_HIT": 7
+    },
+    "utility": {
+      "feasible_and_potentially_useful": 32,
+      "feasible_but_pass_lane_blocked": 13,
+      "feasible_but_not_forward_option": 14
+    },
+    "params": {
+      "version": "v2_2_2_region_aware_pocket",
+      "radials": [
+        0.95,
+        0.8,
+        0.65
+      ],
+      "angles_deg": [
+        0.0,
+        15.0,
+        -15.0,
+        30.0,
+        -30.0
+      ],
+      "max_candidates": 15,
+      "reach": 8.0
+    }
+  },
+  "validation": {
+    "viable": 99,
+    "hit": 96,
+    "recall": 0.9696969696969697,
+    "mean_candidates": 15.0,
+    "max_candidates": 15,
+    "mean_first_valid_index": 2.2395833333333335,
+    "mesh_dist_median": 0.7673989756972344,
+    "ideal_dist_median": 6.860809697863932,
+    "runner_dist_median": 7.6,
+    "by_runner_viable": {
+      "10": 13,
+      "11": 86
+    },
+    "by_runner_hit": {
+      "10": 11,
+      "11": 85
+    },
+    "by_slot_viable": {
+      "same_side_half_space_ahead": 99
+    },
+    "by_slot_hit": {
+      "same_side_half_space_ahead": 96
+    },
+    "fail_first": {
+      "other": 240,
+      "slot_semantics_violation": 202,
+      "teammate_congestion": 166,
+      "opponent_too_close": 303,
+      "NO_HIT": 3,
+      "runner_target_too_far": 1
+    },
+    "utility": {
+      "feasible_but_not_forward_option": 60,
+      "feasible_but_pass_lane_blocked": 13,
+      "feasible_and_potentially_useful": 23
+    },
+    "params": {
+      "version": "v2_2_2_region_aware_pocket",
+      "radials": [
+        0.95,
+        0.8,
+        0.65
+      ],
+      "angles_deg": [
+        0.0,
+        15.0,
+        -15.0,
+        30.0,
+        -30.0
+      ],
+      "max_candidates": 15,
+      "reach": 8.0
+    }
+  },
+  "total": {
+    "viable": 165,
+    "hit": 155,
+    "recall": 0.9393939393939394,
+    "mean_candidates": 15.0,
+    "max_candidates": 15,
+    "mean_first_valid_index": 2.296774193548387,
+    "mesh_dist_median": 0.7496973087280038,
+    "ideal_dist_median": 5.239806783666546,
+    "runner_dist_median": 7.6,
+    "by_runner_viable": {
+      "11": 152,
+      "10": 13
+    },
+    "by_runner_hit": {
+      "11": 144,
+      "10": 11
+    },
+    "by_slot_viable": {
+      "same_side_half_space_ahead": 165
+    },
+    "by_slot_hit": {
+      "same_side_half_space_ahead": 155
+    },
+    "fail_first": {
+      "opponent_too_close": 769,
+      "slot_semantics_violation": 233,
+      "other": 247,
+      "teammate_congestion": 365,
+      "NO_HIT": 10,
+      "runner_target_too_far": 1
+    },
+    "utility": {
+      "feasible_and_potentially_useful": 55,
+      "feasible_but_pass_lane_blocked": 26,
+      "feasible_but_not_forward_option": 74
+    },
+    "params": {
+      "version": "v2_2_2_region_aware_pocket",
+      "radials": [
+        0.95,
+        0.8,
+        0.65
+      ],
+      "angles_deg": [
+        0.0,
+        15.0,
+        -15.0,
+        30.0,
+        -30.0
+      ],
+      "max_candidates": 15,
+      "reach": 8.0
+    }
+  },
+  "offline_gate_pass": true,
+  "verdict": "OFFLINE_PASS"
+}

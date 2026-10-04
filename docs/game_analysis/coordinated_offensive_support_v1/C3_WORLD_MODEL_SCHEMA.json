@@ -1,0 +1,141 @@
+{
+  "document": "C3_WORLD_MODEL_SCHEMA",
+  "version": "c3_hybrid_shadow_v2",
+  "supersedes": "c3_hybrid_shadow_v1",
+  "log_type": "c3_hybrid_shadow",
+  "purpose": "Byte-for-byte offline replay of C3 shadow decision from perceived WorldModel only.",
+  "numeric_serialization": {
+    "format": "hex:<16 lowercase hex digits> IEEE754 binary64 bit pattern as JSON string",
+    "legacy_accepted": "%.17g number or plain numeric string via strtod",
+    "note": "Writer::RawNumber quotes in this RapidJSON build; hex bits guarantee exact reconstruct.",
+    "round_trip": "bit-identical double reconstruct",
+    "v1_limitation": "v1 dumps may truncate doubles; decision-replayable via C++ evaluator, target bit-identity not guaranteed"
+  },
+  "candidate_identity": {
+    "candidate_id": "string r{unum}_g{generation_index}",
+    "runner_unum": "int",
+    "generation_index": "int",
+    "generation_reason": "lattice|null",
+    "compare_by": "candidate_id + component fields (not rounded position alone)"
+  },
+  "record": {
+    "type": "c3_hybrid_shadow",
+    "schema_version": "c3_hybrid_shadow_v2",
+    "cycle": "int",
+    "stopped_cycle": "int",
+    "playmode": "string",
+    "self_unum": "int",
+    "side": "string",
+    "attack_direction": "double (+1 our attack +x after normalization)",
+    "possession_id": "string",
+    "evaluation_index_in_possession": "int (must be 0 for logged decision)",
+    "elapsed_usec": "int",
+    "budget_usec": 1200,
+    "budget_exhausted": "bool",
+    "decision": "OUTLET_AVAILABLE|NO_SUPPORT_REGION|NOT_ELIGIBLE",
+    "not_eligible_reason": "string|null",
+    "ball": {
+      "pos": ["x", "y"],
+      "vel": ["vx", "vy"],
+      "pos_count": "int",
+      "vel_count": "int",
+      "ghost": "bool"
+    },
+    "p9": {
+      "unum": 9,
+      "pos": ["x", "y"],
+      "vel": ["vx", "vy"],
+      "body_deg": "double",
+      "pos_count": "int",
+      "vel_count": "int",
+      "body_count": "int",
+      "ghost": "bool",
+      "kickable": "bool",
+      "is_carrier": "bool"
+    },
+    "offside_line_x": "double",
+    "perceived_opponents_complete": {
+      "required": true,
+      "items": [
+        {
+          "unum": "int|null",
+          "pos": ["x", "y"],
+          "vel": ["vx", "vy"],
+          "body_deg": "double|null",
+          "pos_count": "int",
+          "vel_count": "int",
+          "body_count": "int",
+          "ghost": "bool",
+          "valid": "bool",
+          "confidence": "double",
+          "age_cycles": "int",
+          "goalie": "bool"
+        }
+      ]
+    },
+    "perceived_teammates_complete": {
+      "required": true,
+      "items": [
+        {
+          "unum": "int",
+          "pos": ["x", "y"],
+          "vel": ["vx", "vy"],
+          "body_deg": "double|null",
+          "pos_count": "int",
+          "vel_count": "int",
+          "body_count": "int",
+          "ghost": "bool",
+          "valid": "bool",
+          "home_pos": ["x", "y"]
+        }
+      ]
+    },
+    "runners": {
+      "10": { "present": "bool", "pos": ["x", "y"], "vel": ["vx", "vy"] },
+      "11": { "present": "bool", "pos": ["x", "y"], "vel": ["vx", "vy"] }
+    },
+    "per_runner_funnel": {
+      "10": { "n_raw": "int", "n_after_utility": "int", "n_after_defensive_safety": "int", "empty_reason": "string|null" },
+      "11": { "n_raw": "int", "n_after_utility": "int", "n_after_defensive_safety": "int", "empty_reason": "string|null" }
+    },
+    "selected": {
+      "runner_unum": "int",
+      "target": ["x", "y"],
+      "candidate_id": "string",
+      "classification": "string",
+      "selection_reason": "string|null",
+      "utility": {
+        "race_margin": "double",
+        "clearance": "double",
+        "runner_eta": "double",
+        "gain_x": "double",
+        "onside_margin": "double"
+      },
+      "defensive_safety": {
+        "pass": "bool",
+        "open_central_corridor": "bool",
+        "home_displacement_m": "double",
+        "recovery_eta_s": "double",
+        "players_ahead_of_ball": "int",
+        "failed_gates": ["string"]
+      }
+    },
+    "no_support": {
+      "outlet_rejection_reasons": { "10": "string", "11": "string" },
+      "carrier_fallback_class": "string",
+      "fallback_executed": false
+    },
+    "purity_markers": {
+      "assignment_created": false,
+      "behavior_applied": false,
+      "commands_mutated": false,
+      "p9_decision_mutated": false,
+      "randomization_consumed": false
+    }
+  },
+  "replay": {
+    "executable": "build/src/c3_parity_replay",
+    "entry": "buildViewFromDumpJson → evaluateC3HybridDecision",
+    "accepts_legacy_string_numbers": true
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "document": "DISK_CLEANUP_AUDIT",
+  "actions": [
+    {
+      "path": "/tmp/pv_may20_match_rt",
+      "size_bytes": 801801831,
+      "reason": "redundant runtime copies; RCG/RCL already in prior archive match_*",
+      "proof_of_redundancy": [
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_1_MAY20_HELIOS2025_49700/logs/20261004104324-Rinobot-Team_0-vs-HELIOS2025_1.rcg",
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_2_CURRENT_HELIOS2025_49720/logs/20261004105430-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "..."
+      ],
+      "deleted": true
+    },
+    {
+      "path": "/tmp/pv_may20_match_logs",
+      "size_bytes": 288481508,
+      "reason": "redundant logs; archived in may20_candidate_isolated_screening_20261004_103500",
+      "proof_of_redundancy": [
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_1_MAY20_HELIOS2025_49700/logs/20261004104324-Rinobot-Team_0-vs-HELIOS2025_1.rcg",
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_2_CURRENT_HELIOS2025_49720/logs/20261004105430-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "..."
+      ],
+      "deleted": true
+    },
+    {
+      "path": "/tmp/pv_may20_smoke_rt",
+      "size_bytes": 400769846,
+      "reason": "smoke runtime redundant",
+      "proof_of_redundancy": [
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_1_MAY20_HELIOS2025_49700/logs/20261004104324-Rinobot-Team_0-vs-HELIOS2025_1.rcg",
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_2_CURRENT_HELIOS2025_49720/logs/20261004105430-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "..."
+      ],
+      "deleted": true
+    },
+    {
+      "path": "/tmp/pv_may20_smoke_logs",
+      "size_bytes": 15903540,
+      "reason": "smoke logs; smoke archive kept at /tmp/pv_may20_smoke_archive",
+      "proof_of_redundancy": [
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_1_MAY20_HELIOS2025_49700/logs/20261004104324-Rinobot-Team_0-vs-HELIOS2025_1.rcg",
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_2_CURRENT_HELIOS2025_49720/logs/20261004105430-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "..."
+      ],
+      "deleted": true
+    },
+    {
+      "path": "/tmp/pv_parallel_runtime",
+      "size_bytes": 36184997,
+      "reason": "inactive parallel runtime",
+      "proof_of_redundancy": [
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_1_MAY20_HELIOS2025_49700/logs/20261004104324-Rinobot-Team_0-vs-HELIOS2025_1.rcg",
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_2_CURRENT_HELIOS2025_49720/logs/20261004105430-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "..."
+      ],
+      "deleted": true
+    },
+    {
+      "path": "/tmp/pv_parallel_logs",
+      "size_bytes": 34782431,
+      "reason": "inactive parallel logs",
+      "proof_of_redundancy": [
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_1_MAY20_HELIOS2025_49700/logs/20261004104324-Rinobot-Team_0-vs-HELIOS2025_1.rcg",
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_2_CURRENT_HELIOS2025_49720/logs/20261004105430-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "..."
+      ],
+      "deleted": true
+    },
+    {
+      "path": "/tmp/pv_parallel_debug",
+      "size_bytes": 66843460,
+      "reason": "inactive parallel debug",
+      "proof_of_redundancy": [
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_1_MAY20_HELIOS2025_49700/logs/20261004104324-Rinobot-Team_0-vs-HELIOS2025_1.rcg",
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_2_CURRENT_HELIOS2025_49720/logs/20261004105430-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "..."
+      ],
+      "deleted": true
+    },
+    {
+      "path": "/tmp/pv_parallel_opponent",
+      "size_bytes": 139708497,
+      "reason": "inactive parallel opponent copies",
+      "proof_of_redundancy": [
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_1_MAY20_HELIOS2025_49700/logs/20261004104324-Rinobot-Team_0-vs-HELIOS2025_1.rcg",
+        "/home/andrelcol/Desktop/pv_debug_archives/may20_candidate_isolated_screening_20261004_103500/match_2_CURRENT_HELIOS2025_49720/logs/20261004105430-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "..."
+      ],
+      "deleted": true
+    }
+  ],
+  "never_deleted_ok": true
+}

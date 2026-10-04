@@ -1,0 +1,38 @@
+{
+  "document": "NECK_MECHANISM_ANALYSIS",
+  "archive_limitation": {
+    "current_neck_target": "NOT_OBSERVABLE",
+    "dnn_would_change_neck": "NOT_OBSERVABLE",
+    "true_receiver_posCount_at_t0": "NOT_OBSERVABLE",
+    "view_width_at_t0": "NOT_OBSERVABLE",
+    "ball_visibility_flag": "NOT_OBSERVABLE",
+    "actionability_definition": "COUNTERFACTUAL_GEOMETRIC_ACTIONABILITY vs logged current_neck_target; chain proxy is exploratory only and not gate-eligible",
+    "absent_fields_block_gate_actionability": true,
+    "new_matches_required_for_mechanism_gate": true,
+    "new_matches_required_for_predictive_verdict": false
+  },
+  "mechanism_counts_episode": {
+    "F_NO_PASS_WITHIN_HORIZON": 184,
+    "G_NOT_OBSERVABLE": 582,
+    "D_NECK_GEOMETRY_INFEASIBLE": 38,
+    "A_ALREADY_FRESH_NO_INCREMENT": 40,
+    "E_BALL_OR_CRITICAL_OBJECT_CONFLICT": 6
+  },
+  "mechanism_counts_event": {
+    "F_NO_PASS_WITHIN_HORIZON": 199,
+    "G_NOT_OBSERVABLE": 716,
+    "D_NECK_GEOMETRY_INFEASIBLE": 45,
+    "A_ALREADY_FRESH_NO_INCREMENT": 47,
+    "E_BALL_OR_CRITICAL_OBJECT_CONFLICT": 7
+  },
+  "exploratory_chain_proxy_counts_episode": {
+    "PROXY_B_VS_CHAIN": 31,
+    "PROXY_C_VS_CHAIN": 78
+  },
+  "P9_mechanism": {
+    "G_NOT_OBSERVABLE": 91,
+    "A_ALREADY_FRESH_NO_INCREMENT": 5,
+    "D_NECK_GEOMETRY_INFEASIBLE": 2,
+    "F_NO_PASS_WITHIN_HORIZON": 22
+  }
+}

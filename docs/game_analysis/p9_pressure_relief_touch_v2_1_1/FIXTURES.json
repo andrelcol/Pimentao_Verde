@@ -1,0 +1,422 @@
+{
+  "document": "FIXTURES",
+  "FIXTURES_OK": true,
+  "n": 39,
+  "fails": [],
+  "results": [
+    {
+      "fixture_id": "far_accept",
+      "pass": true,
+      "detail": {
+        "runtime_us": 94.88999785389751,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 99.00249999999993,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "inside_LplusW_reject",
+      "pass": true,
+      "detail": {
+        "runtime_us": 12.144009815528989,
+        "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 3.802499999999998,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "exact_threshold_reject",
+      "pass": true,
+      "detail": {
+        "runtime_us": 7.295995601452887,
+        "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 10.562500000006505,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "ulp_below_reject",
+      "pass": true,
+      "detail": {
+        "runtime_us": 8.973991498351097,
+        "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 10.562500000006503,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "ulp_above_accept_or_reject_documented",
+      "pass": true,
+      "detail": {
+        "runtime_us": 5.453999619930983,
+        "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 10.562500000006509,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "clearly_above_accept",
+      "pass": true,
+      "detail": {
+        "runtime_us": 4.6000059228390455,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 10.896601000006607,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "diagonal_outside_superellipse_inside_envelope_reject",
+      "pass": true,
+      "detail": {
+        "runtime_us": 4.841989721171558,
+        "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 5.242499999999997,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "lateral_inside_envelope_reject",
+      "pass": true,
+      "detail": {
+        "runtime_us": 4.715999239124358,
+        "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 1.322499999999999,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "back0_Lmax",
+      "pass": true,
+      "detail": 2.0000000000000004
+    },
+    {
+      "fixture_id": "back_gt0_Lmax",
+      "pass": true,
+      "detail": 2.0000000000000004
+    },
+    {
+      "fixture_id": "back_gt_front_Lmax",
+      "pass": true,
+      "detail": 3.0000000000000004
+    },
+    {
+      "fixture_id": "exponent_1.0_far_accept",
+      "pass": true,
+      "detail": {
+        "runtime_us": 4.463989171199501,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 99.00249999999993,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "exponent_1.0_R_same",
+      "pass": true,
+      "detail": 3.250000000000001
+    },
+    {
+      "fixture_id": "exponent_2.0_far_accept",
+      "pass": true,
+      "detail": {
+        "runtime_us": 4.7570065362378955,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 99.00249999999993,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "exponent_2.0_R_same",
+      "pass": true,
+      "detail": 3.250000000000001
+    },
+    {
+      "fixture_id": "exponent_6.0_far_accept",
+      "pass": true,
+      "detail": {
+        "runtime_us": 5.192996468394995,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 99.00249999999993,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "exponent_6.0_R_same",
+      "pass": true,
+      "detail": 3.250000000000001
+    },
+    {
+      "fixture_id": "exponent_12.0_far_accept",
+      "pass": true,
+      "detail": {
+        "runtime_us": 5.659007001668215,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "R_conservative": 3.250000000000001,
+        "pos_radius": 0.05000000000000001,
+        "threshold": 3.3000000000010017,
+        "lower_d2": 99.00249999999993,
+        "upper_threshold_d2": 10.890000000006612,
+        "Lmax": 2.0000000000000004
+      }
+    },
+    {
+      "fixture_id": "exponent_12.0_R_same",
+      "pass": true,
+      "detail": 3.250000000000001
+    },
+    {
+      "fixture_id": "posCount_0",
+      "pass": true,
+      "detail": {
+        "r": 0.05000000000000001,
+        "expect": 0.05000000000000001
+      }
+    },
+    {
+      "fixture_id": "posCount_1",
+      "pass": true,
+      "detail": {
+        "r": 0.15000000000000005,
+        "expect": 0.15000000000000005
+      }
+    },
+    {
+      "fixture_id": "posCount_8",
+      "pass": true,
+      "detail": {
+        "r": 0.8500000000000002,
+        "expect": 0.8500000000000002
+      }
+    },
+    {
+      "fixture_id": "posCount_20",
+      "pass": true,
+      "detail": {
+        "r": 2.0500000000000003,
+        "expect": 2.0500000000000003
+      }
+    },
+    {
+      "fixture_id": "posCount_25",
+      "pass": true,
+      "detail": {
+        "r": 2.0500000000000003,
+        "expect": 2.0500000000000003
+      }
+    },
+    {
+      "fixture_id": "ghost_doubles",
+      "pass": true,
+      "detail": 0.10000000000000002
+    },
+    {
+      "fixture_id": "nan_param",
+      "pass": true,
+      "detail": {
+        "runtime_us": 1.0600051609799266,
+        "decision": "INVALID_SERVER_PARAMS",
+        "R_conservative": null,
+        "pos_radius": null,
+        "threshold": null,
+        "lower_d2": null,
+        "upper_threshold_d2": null
+      }
+    },
+    {
+      "fixture_id": "nan_opp",
+      "pass": true,
+      "detail": {
+        "runtime_us": 1.9470026018097997,
+        "decision": "INVALID_OPPONENT_STATE",
+        "R_conservative": null,
+        "pos_radius": null,
+        "threshold": null,
+        "lower_d2": null,
+        "upper_threshold_d2": null
+      }
+    },
+    {
+      "fixture_id": "inf_ball",
+      "pass": true,
+      "detail": {
+        "runtime_us": 1.7330021364614367,
+        "decision": "INVALID_OPPONENT_STATE",
+        "R_conservative": null,
+        "pos_radius": null,
+        "threshold": null,
+        "lower_d2": null,
+        "upper_threshold_d2": null
+      }
+    },
+    {
+      "fixture_id": "left_right_both_accept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "multi_opp_reject_if_any_close",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "threats": [
+          {
+            "runtime_us": 6.153000867925584,
+            "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 99.00249999999993,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 1
+          },
+          {
+            "runtime_us": 5.515001248568296,
+            "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 0.20249999999999765,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 2
+          }
+        ],
+        "worst": {
+          "runtime_us": 5.515001248568296,
+          "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+          "R_conservative": 3.250000000000001,
+          "pos_radius": 0.05000000000000001,
+          "threshold": 3.3000000000010017,
+          "lower_d2": 0.20249999999999765,
+          "upper_threshold_d2": 10.890000000006612,
+          "Lmax": 2.0000000000000004,
+          "unum": 2
+        }
+      }
+    },
+    {
+      "fixture_id": "event_1218_wm_reject",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "decision": "REJECT",
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "threats": [
+          {
+            "runtime_us": 8.914998034015298,
+            "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+            "R_conservative": 3.250000000000001,
+            "pos_radius": 0.05000000000000001,
+            "threshold": 3.3000000000010017,
+            "lower_d2": 1.035131716761968,
+            "upper_threshold_d2": 10.890000000006612,
+            "Lmax": 2.0000000000000004,
+            "unum": 5
+          }
+        ],
+        "worst": {
+          "runtime_us": 8.914998034015298,
+          "decision": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+          "R_conservative": 3.250000000000001,
+          "pos_radius": 0.05000000000000001,
+          "threshold": 3.3000000000010017,
+          "lower_d2": 1.035131716761968,
+          "upper_threshold_d2": 10.890000000006612,
+          "Lmax": 2.0000000000000004,
+          "unum": 5
+        }
+      }
+    },
+    {
+      "fixture_id": "determinism",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "invalid_skipped_vacuous_safe",
+      "pass": true,
+      "detail": {
+        "reject": false,
+        "decision": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "threats": []
+      }
+    },
+    {
+      "fixture_id": "no_math.sin_in_certify",
+      "pass": true,
+      "detail": "math.sin"
+    },
+    {
+      "fixture_id": "no_math.cos_in_certify",
+      "pass": true,
+      "detail": "math.cos"
+    },
+    {
+      "fixture_id": "no_math.pow_in_certify",
+      "pass": true,
+      "detail": "math.pow"
+    },
+    {
+      "fixture_id": "no_math.hypot_in_certify",
+      "pass": true,
+      "detail": "math.hypot"
+    },
+    {
+      "fixture_id": "no_math.sqrt_in_certify",
+      "pass": true,
+      "detail": "math.sqrt"
+    },
+    {
+      "fixture_id": "no_mpmath_in_certify",
+      "pass": true,
+      "detail": "mpmath"
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "divergent": {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "cycle": 1218,
+    "execute_return_logged_as_applied": true,
+    "force_mode": false,
+    "plan_target": [
+      49.20940201569766,
+      -23.849869720247302
+    ],
+    "plan_first_speed": 0.7015730938355593,
+    "queued_body_command": "kick",
+    "logged_kick_power": 100.0,
+    "logged_kick_dir": 1.2527815323529836,
+    "rcl_our_kick": [
+      {
+        "power": 100.0,
+        "dir": 1.25278
+      }
+    ],
+    "rcl_all_kicks_cycle": [
+      {
+        "team": "Rinobot-Team",
+        "unum": 9,
+        "power": 100.0,
+        "dir": 1.25278
+      }
+    ],
+    "rcl_opp_tackles_cycle": [
+      {
+        "team": "HELIOS2025",
+        "unum": 5,
+        "dir": 0.0,
+        "raw": "(tackle 0)(turn_neck -39)(attentionto our 10)"
+      }
+    ],
+    "intention_after": false,
+    "intention_created_by_k0": false,
+    "bit_match_rcl_vs_log": true
+  },
+  "all": {
+    "k0touch-k0poss-live-521-521-dir-90_r5.0_k0": {
+      "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+      "cycle": 521,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        -17.632610183191144,
+        -17.261793260261477
+      ],
+      "plan_first_speed": 1.3535563536488535,
+      "queued_body_command": "kick",
+      "logged_kick_power": 45.785000000000004,
+      "logged_kick_dir": 70.04001902886546,
+      "rcl_our_kick": [
+        {
+          "power": 45.785,
+          "dir": 70.04
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 45.785,
+          "dir": 70.04
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-858-875-dir-90_r3.5_k0": {
+      "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+      "cycle": 875,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        6.586900048128782,
+        -28.737956864356775
+      ],
+      "plan_first_speed": 0.3151908451502996,
+      "queued_body_command": "kick",
+      "logged_kick_power": 80.376,
+      "logged_kick_dir": -132.75519002191268,
+      "rcl_our_kick": [
+        {
+          "power": 80.376,
+          "dir": -132.755
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 80.376,
+          "dir": -132.755
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-904-904-dir-90_r2.0_k0": {
+      "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+      "cycle": 904,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        17.694143128076718,
+        -30.322252468042127
+      ],
+      "plan_first_speed": 0.8373298645019531,
+      "queued_body_command": "kick",
+      "logged_kick_power": 23.75,
+      "logged_kick_dir": 103.97800574832685,
+      "rcl_our_kick": [
+        {
+          "power": 23.75,
+          "dir": 103.978
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 23.75,
+          "dir": 103.978
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-698-698-dir-90_r2.0_k0": {
+      "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+      "cycle": 698,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        10.352274909545852,
+        -30.46896309970873
+      ],
+      "plan_first_speed": 0.5947700003079051,
+      "queued_body_command": "kick",
+      "logged_kick_power": 28.616,
+      "logged_kick_dir": -28.416704834397507,
+      "rcl_our_kick": [
+        {
+          "power": 28.616,
+          "dir": -28.4167
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 28.616,
+          "dir": -28.4167
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-976-976-dir-60_r5.0_k0": {
+      "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+      "cycle": 976,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        19.902304806646104,
+        -28.361250966109907
+      ],
+      "plan_first_speed": 0.7614247058380756,
+      "queued_body_command": "kick",
+      "logged_kick_power": 20.52,
+      "logged_kick_dir": -95.90284597040716,
+      "rcl_our_kick": [
+        {
+          "power": 20.52,
+          "dir": -95.9028
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 20.52,
+          "dir": -95.9028
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-992-992-dir90_r2.0_k0": {
+      "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+      "cycle": 992,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        -9.956863672822012,
+        -30.528369647572998
+      ],
+      "plan_first_speed": 0.3361766165182127,
+      "queued_body_command": "kick",
+      "logged_kick_power": 89.66,
+      "logged_kick_dir": -18.907190795281252,
+      "rcl_our_kick": [
+        {
+          "power": 89.66,
+          "dir": -18.9072
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 89.66,
+          "dir": -18.9072
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-383-387-dir-90_r2.0_k0": {
+      "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+      "cycle": 387,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        10.138486525786343,
+        -30.265545432807432
+      ],
+      "plan_first_speed": 0.18372510754604726,
+      "queued_body_command": "kick",
+      "logged_kick_power": 21.528,
+      "logged_kick_dir": 168.0716176023887,
+      "rcl_our_kick": [
+        {
+          "power": 21.528,
+          "dir": 168.072
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 21.528,
+          "dir": 168.072
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-901-901-dir-30_r5.0_k0": {
+      "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+      "cycle": 901,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        17.491032044792686,
+        -29.358328667881718
+      ],
+      "plan_first_speed": 0.75,
+      "queued_body_command": "kick",
+      "logged_kick_power": 24.688,
+      "logged_kick_dir": 173.81952673039535,
+      "rcl_our_kick": [
+        {
+          "power": 24.688,
+          "dir": 173.82
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 24.688,
+          "dir": 173.82
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0": {
+      "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+      "cycle": 1414,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        1.202082831759506,
+        -27.41109592338015
+      ],
+      "plan_first_speed": 1.3029191884327647,
+      "queued_body_command": "kick",
+      "logged_kick_power": 59.332,
+      "logged_kick_dir": -30.514073681591242,
+      "rcl_our_kick": [
+        {
+          "power": 59.332,
+          "dir": -30.5141
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 59.332,
+          "dir": -30.5141
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0": {
+      "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+      "cycle": 1084,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        29.01886990049788,
+        -26.16840588623812
+      ],
+      "plan_first_speed": 0.75,
+      "queued_body_command": "kick",
+      "logged_kick_power": 5.636,
+      "logged_kick_dir": -57.63277453429674,
+      "rcl_our_kick": [
+        {
+          "power": 5.636,
+          "dir": -57.6328
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 5.636,
+          "dir": -57.6328
+        }
+      ],
+      "rcl_opp_tackles_cycle": [],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    },
+    "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0": {
+      "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+      "cycle": 1218,
+      "execute_return_logged_as_applied": true,
+      "force_mode": false,
+      "plan_target": [
+        49.20940201569766,
+        -23.849869720247302
+      ],
+      "plan_first_speed": 0.7015730938355593,
+      "queued_body_command": "kick",
+      "logged_kick_power": 100.0,
+      "logged_kick_dir": 1.2527815323529836,
+      "rcl_our_kick": [
+        {
+          "power": 100.0,
+          "dir": 1.25278
+        }
+      ],
+      "rcl_all_kicks_cycle": [
+        {
+          "team": "Rinobot-Team",
+          "unum": 9,
+          "power": 100.0,
+          "dir": 1.25278
+        }
+      ],
+      "rcl_opp_tackles_cycle": [
+        {
+          "team": "HELIOS2025",
+          "unum": 5,
+          "dir": 0.0,
+          "raw": "(tackle 0)(turn_neck -39)(attentionto our 10)"
+        }
+      ],
+      "intention_after": false,
+      "intention_created_by_k0": false,
+      "bit_match_rcl_vs_log": true
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "document": "CURSOR_HISTORY_INVENTORY",
+  "mode": "sqlite_readonly",
+  "workspaceStorage": {
+    "id": "b26c1a543420e4e03a8cc0b2693b25c3",
+    "path": "/home/andrelcol/.config/Cursor/User/workspaceStorage/b26c1a543420e4e03a8cc0b2693b25c3",
+    "workspace_folder": "/home/andrelcol/Desktop/pimentaoVerde",
+    "composerHeaders_count": 0,
+    "secrets_omitted": true
+  },
+  "history_root": "/home/andrelcol/.config/Cursor/User/History",
+  "pimentaoVerde_history_folders": 42,
+  "may_2026_entries_total": 6,
+  "may_2026_files": [
+    {
+      "history_id": "6c8c3c70",
+      "original_path": "/home/andrelcol/Desktop/pimentaoVerde/src/data/settings/pimentao_verde.json",
+      "origin": "Cursor/VS Code local history",
+      "may_snapshots": [
+        {"id": "NLW0.json", "localtime": "2026-05-19T13:33:10", "sha256": null, "UseShootSafe": true, "UseSmartShoot": false, "EnableGameAnalysisLog": true},
+        {"id": "UMcZ.json", "localtime": "2026-05-19T14:03:41"},
+        {"id": "jy5O.json", "localtime": "2026-05-19T14:04:01"},
+        {"id": "VD18.json", "localtime": "2026-05-19T14:05:09", "sha256": "35822587425d3d418babab5de09b7a915a1ddf82f69b4a7ef9cee098cdf8cf36", "UseShootSafe": true, "UseSmartShoot": true},
+        {"id": "HR0f.json", "localtime": "2026-05-19T15:54:43", "sha256": "525a7ef9e6993a5b9386c1c9e5fbbe0b8a3ec98463303581e08f57a11e6fa237", "UseShootSafe": false, "UseSmartShoot": true},
+        {"id": "StC7.json", "localtime": "2026-05-19T18:00:07", "sha256": "cad306bef02a105234173caca8d23eccd0ae41b53066ef6ae4da61cd4d991d44", "UseShootSafe": false, "UseSmartShoot": true, "UseSideAwareShootGoal": true, "EnableGameAnalysisLog": true}
+      ],
+      "later_unrelated": [
+        {"id": "SQZk.json", "localtime": "2026-07-04T02:49:48", "source": "Undo Accept Diff"},
+        {"id": "d7bJ.json", "source": "Undo Create Diff"}
+      ]
+    }
+  ],
+  "cpp_src_may_snapshots": [],
+  "formations_may_snapshots": [],
+  "cmake_may_snapshots": [],
+  "reconstruction_note": "Cursor only froze pimentao_verde.json in May, not src/ C++. C++ reconstruction depends on Git 2a7d845."
+}

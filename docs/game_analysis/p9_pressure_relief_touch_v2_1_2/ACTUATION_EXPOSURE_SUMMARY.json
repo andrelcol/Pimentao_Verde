@@ -1,0 +1,15 @@
+{
+  "events": 86,
+  "unique_possession_ids": 29,
+  "first_events_per_possession": 29,
+  "first_events_SAFE": 29,
+  "future_latch_exposure_estimate_if_existing_latch_reused": {
+    "match_1": 7,
+    "match_2": 13,
+    "match_3": 9,
+    "note": "Estimate only. Does NOT authorize actuation."
+  },
+  "latch_contract_future": "Latch must be marked only after Body_KickOneStep.execute() returns success. Not implemented in this diagnostic repair.",
+  "actuation_authorized": false,
+  "K0_V212_APPLIED": 0
+}

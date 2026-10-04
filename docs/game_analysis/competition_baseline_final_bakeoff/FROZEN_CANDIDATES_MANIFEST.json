@@ -1,0 +1,128 @@
+{
+  "document": "FROZEN_CANDIDATES_MANIFEST",
+  "archive": "/home/andrelcol/Desktop/pv_debug_archives/competition_baseline_final_bakeoff_20261004_122200",
+  "PARETO_APPLIED": 0,
+  "OPPONENT_VERSION_NOT_EXACTLY_PROVEN": true,
+  "MAY20": {
+    "arm": "MAY20",
+    "git": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+    "worktree": "/tmp/pv_may20_candidate_20261004_102943",
+    "detached": true,
+    "stc7_sha256": "cad306bef02a105234173caca8d23eccd0ae41b53066ef6ae4da61cd4d991d44",
+    "overlay_applied_to": "src/data/settings/pimentao_verde.json",
+    "elf_sha256": "eb29ecd61b41e3faf605a2c22ecd443974880efa87717917ebe8bb528fbc8c0a",
+    "coach_sha256": "624a6b261bd5f8e1b450fdb24045fb51784028c0b07d5b6c86f646178549d97e",
+    "build_id": "714d56e18237a6f2a49e96e93716013e9a3de347",
+    "settings_sha256": "cad306bef02a105234173caca8d23eccd0ae41b53066ef6ae4da61cd4d991d44",
+    "compiler": "g++ 13.3.0",
+    "cmake": "Release TEAM_DIR_LIB=worktree/pimentao_verde_lib",
+    "build_commands": [
+      "cmake -S lib -B lib/build_iso -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=<wt>/pimentao_verde_lib",
+      "cmake --build lib/build_iso -j && cmake --install lib/build_iso",
+      "cmake -S . -B build_iso -DCMAKE_BUILD_TYPE=Release -DTEAM_DIR_LIB=<wt>/pimentao_verde_lib -DLIBRCSC_INSTALL_DIR=<wt>/pimentao_verde_lib",
+      "cmake --build build_iso -j"
+    ],
+    "runtime_hashes": {
+      "build_iso/src/sample_player": {
+        "sha256": "eb29ecd61b41e3faf605a2c22ecd443974880efa87717917ebe8bb528fbc8c0a",
+        "size": 2818272
+      },
+      "build_iso/src/sample_coach": {
+        "sha256": "624a6b261bd5f8e1b450fdb24045fb51784028c0b07d5b6c86f646178549d97e",
+        "size": 89216
+      },
+      "build_iso/src/start.sh": {
+        "sha256": "e2c1a5a5edf68be62c91250877fbec0c89eb63fd7497681e01cf2f4ee1e6e954",
+        "size": 11865
+      },
+      "build_iso/src/player.conf": {
+        "sha256": "1723e3be68d34ab89bb7a7b71fc1819b2093b836b31fdfc5b30ff175898f0451",
+        "size": 740
+      },
+      "build_iso/src/coach.conf": {
+        "sha256": "2ebaae75df9c1a17cee2907701c690291d5850d3d8e874bc594e08eef18954b3",
+        "size": 609
+      },
+      "build_iso/src/team_logo.xpm": {
+        "sha256": "3b0c3c5e865e3ddb3e1b4681a7acd19f173ce3623ea800d1bcad5deeefce00c8",
+        "size": 16066
+      },
+      "build_iso/src/data/settings/pimentao_verde.json": {
+        "sha256": "cad306bef02a105234173caca8d23eccd0ae41b53066ef6ae4da61cd4d991d44",
+        "size": 1142
+      },
+      "build_iso/src/data/settings/teams.conf": {
+        "sha256": "d83fef5f5068beda7bc262345153edf077028940b2d4517fd6a33a0e9bc01a8e",
+        "size": 555
+      },
+      "pimentao_verde_lib/lib/librcsc.so.18": {
+        "sha256": "db4bf4e9294a1eb7848f4402129a44f5a38d3c5a35484532d8590b0a853c5544",
+        "size": 3486344
+      },
+      "formations-dt_count": 41
+    },
+    "reconstruction": "git worktree add --detach <path> 2a7d845; copy StC7 over src/data/settings/pimentao_verde.json; build lib then team; do not import current worktree C++"
+  },
+  "CURRENT": {
+    "arm": "CURRENT",
+    "head": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+    "dirty": true,
+    "status_porcelain_sha256": "5482172bb532e6052dd6efcc20ffa13cbcc2a354917f10e55076f7555d9de9b1",
+    "diff_binary_sha256": "ee514b9966db150183aeb29eb33589656acdaa4a87c537ef7aae078b70a88b5f",
+    "source_snapshot_tar_sha256": "63b91c8233de76a21c6dbde7b967c222a1b703278d156b22886141790441cd0f",
+    "elf_sha256": "86eaf80c2c743474e936bb96f39200b7edd04a38b4424ed84165cb6e025afece",
+    "coach_sha256": "8e2b7066d047ddaa06281ba85e8dd35bc3573e8fdeeacbc50b1d69507f024dbb",
+    "trainer_sha256": "0abe2c3a9dbc5e17019b157e48ce7bb4767fc974aea163e1532ed18d08ba789c",
+    "build_id": "1ea58d5c163f20a1c0ade15e9a299a43963c447b",
+    "settings_sha256": "aa6b70a1722e77f9368c339ee8b8cc22da449b8109e8f121c86dd251c403f5e3",
+    "settings_in_build_sha256": "aa6b70a1722e77f9368c339ee8b8cc22da449b8109e8f121c86dd251c403f5e3",
+    "compiler": "g++ 13.3.0",
+    "cmake": "Release isolated /tmp/pv_may20_current_20261004_102943",
+    "build_commands": [
+      "cmake -S lib -B <iso>/lib_build -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=<iso>/lib_install",
+      "cmake --build <iso>/lib_build -j && cmake --install <iso>/lib_build",
+      "cmake -S . -B <iso>/build -DCMAKE_BUILD_TYPE=Release -DTEAM_DIR_LIB=<iso>/lib_install -DLIBRCSC_INSTALL_DIR=<iso>/lib_install",
+      "cmake --build <iso>/build -j --target sample_player sample_coach sample_trainer"
+    ],
+    "runtime_hashes": {
+      "build/src/sample_player": {
+        "sha256": "86eaf80c2c743474e936bb96f39200b7edd04a38b4424ed84165cb6e025afece",
+        "size": 5693824
+      },
+      "build/src/sample_coach": {
+        "sha256": "8e2b7066d047ddaa06281ba85e8dd35bc3573e8fdeeacbc50b1d69507f024dbb",
+        "size": 89216
+      },
+      "build/src/sample_trainer": {
+        "sha256": "0abe2c3a9dbc5e17019b157e48ce7bb4767fc974aea163e1532ed18d08ba789c",
+        "size": 78904
+      },
+      "build/src/start.sh": {
+        "sha256": "85ea1f83a8eab0faffbce86985dd70dc1fe54ebb5254f0abc09fbd389a430c0c",
+        "size": 12152
+      },
+      "build/src/player.conf": {
+        "sha256": "1723e3be68d34ab89bb7a7b71fc1819b2093b836b31fdfc5b30ff175898f0451",
+        "size": 740
+      },
+      "build/src/data/settings/pimentao_verde.json": {
+        "sha256": "aa6b70a1722e77f9368c339ee8b8cc22da449b8109e8f121c86dd251c403f5e3",
+        "size": 20900
+      },
+      "lib_install/lib/librcsc.so.18": {
+        "sha256": "74f034d2514e9af8c93eaf1e5b32a16e6c45dc67528e543bc51ef1de3e7794cb",
+        "size": 3482480
+      }
+    },
+    "no_commit": true
+  },
+  "identity_checks": {
+    "may20_elf_expected": "eb29ecd61b41e3faf605a2c22ecd443974880efa87717917ebe8bb528fbc8c0a",
+    "may20_elf_actual": "eb29ecd61b41e3faf605a2c22ecd443974880efa87717917ebe8bb528fbc8c0a",
+    "may20_ok": true,
+    "current_elf_expected": "86eaf80c2c743474e936bb96f39200b7edd04a38b4424ed84165cb6e025afece",
+    "current_elf_actual": "86eaf80c2c743474e936bb96f39200b7edd04a38b4424ed84165cb6e025afece",
+    "current_ok": true,
+    "stc7_ok": true
+  }
+}

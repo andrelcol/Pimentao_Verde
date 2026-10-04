@@ -1,0 +1,25 @@
+{
+  "document": "PRIMARY_ANALYSIS",
+  "itt": true,
+  "enrolled_t": 63,
+  "enrolled_c": 62,
+  "observable_t": 63,
+  "observable_c": 62,
+  "success_t": 22,
+  "success_c": 26,
+  "failure_t": 41,
+  "failure_c": 36,
+  "not_obs_t": 0,
+  "not_obs_c": 0,
+  "missing_t": 0,
+  "missing_c": 0,
+  "rate_t": 0.3492063492063492,
+  "rate_c": 0.41935483870967744,
+  "rd": -0.07014848950332825,
+  "rd_ci95": [
+    -0.3000881886579966,
+    0.16771373416716495
+  ],
+  "permutation_p": 0.8185907046476761,
+  "stopping_met": true
+}

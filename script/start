@@ -1,4 +1,6 @@
 #!/bin/sh
+# Launcher usado pela organizacao da competicao: ./start <host> <basedir> <unum>
+# unum=12 inicia o coach (com logo se team_logo.xpm / logo.xpm existir no basedir).
 
 HOST=$1
 BASEDIR=$2
@@ -30,14 +32,30 @@ opt="${opt} -h ${HOST} -t ${teamname} -p ${port}"
 coachopt="--coach-config ${coach_config}"
 coachopt="${coachopt} -h ${HOST} -t ${teamname} -P ${Port}"
 
-cd $BASEDIR
+cd "${BASEDIR}" || exit 1
+BASEDIR_ABS="$(pwd)"
+
+LOGO_ABS=""
+team_graphic="--use_team_graphic off"
+if [ -f "${BASEDIR_ABS}/team_logo.xpm" ]; then
+  LOGO_ABS="${BASEDIR_ABS}/team_logo.xpm"
+  team_graphic="--use_team_graphic on"
+elif [ -f "${BASEDIR_ABS}/logo.xpm" ]; then
+  LOGO_ABS="${BASEDIR_ABS}/logo.xpm"
+  team_graphic="--use_team_graphic on"
+fi
+coachopt="${coachopt} ${team_graphic}"
 
 case $NUM in
     1)
         $player $opt -g
         ;;
     12)
-        $coach $coachopt
+        if [ -n "${LOGO_ABS}" ]; then
+          $coach $coachopt --team_graphic_file "${LOGO_ABS}"
+        else
+          $coach $coachopt
+        fi
         ;;
     *)
         $player $opt

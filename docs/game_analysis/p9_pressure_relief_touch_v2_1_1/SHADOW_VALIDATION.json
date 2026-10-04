@@ -1,0 +1,14 @@
+{
+  "document": "SHADOW_VALIDATION",
+  "verdict": "K0_V2_1_1_NO_VALID_OPPONENT_CONTRACT_UNRESOLVED",
+  "stage_stopped": 0,
+  "player_integration_started": false,
+  "smoke_run": false,
+  "actuation": false,
+  "flags_added": false,
+  "reason": "V1-eligible path can reach the tackle gate with zero valid opponents; offline protocol vacuous-accepts that case; changing semantics requires V2.1.2 offline re-eval",
+  "evidence": "OPPONENT_CONTRACT_AUDIT.md",
+  "historical_v1_29_min_usable_opponents": 11,
+  "historical_v1_29_zero_usable_count": 0,
+  "code_guarantee_ge1_valid": false
+}

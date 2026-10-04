@@ -1,0 +1,27 @@
+{
+  "document": "HISTORICAL_FINGERPRINT_COMPARISON",
+  "canonical": "v1_first_move_plus_sorted_team_graphic",
+  "BEHAVIORAL_FINGERPRINT_DISTANCE": {
+    "weights": "equal",
+    "metrics": [
+      "kicks_proxy",
+      "passes_est_proxy",
+      "dribble_seq_proxy",
+      "p9_kicks_proxy",
+      "final_third_entries_proxy"
+    ],
+    "distances": {
+      "MAY20": {
+        "HELIOS2025": 0.3825,
+        "TitasDaRobotica": 0.2037
+      },
+      "CURRENT": {
+        "HELIOS2025": 0.3088,
+        "TitasDaRobotica": 0.1532
+      }
+    },
+    "mean_MAY20": 0.2931,
+    "mean_CURRENT": 0.231
+  },
+  "startup_hashes_match_historical": true
+}

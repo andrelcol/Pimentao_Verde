@@ -1,0 +1,74 @@
+{
+  "document": "PRE_EXPERIMENT_MANIFEST",
+  "version": "v1_draft_not_implemented",
+  "status": "DRAFT_NOT_READY_FOR_RCT",
+  "status_note": "Preserved original draft. NOT a confirmatory frozen RCT manifesto. Blockers: joint generator not yet specified/proven, exposure not demonstrated, runtime budget not validated, full perceived opponents not logged, runtime/offline parity cannot be computed from historical dumps (RCG proxy only).",
+  "depends_on_offline_verdict": "EXISTING_F15_CANDIDATES_INSUFFICIENT",
+  "do_not_implement_in_this_task": true,
+  "superseded_design_track": "docs/game_analysis/advanced_support_joint_generator_v1/",
+  "experiment_intent": "Prospective possession-randomized evaluation of a NEW candidate generator that produces targets jointly satisfying onside, pass-lane, defender-race, and non-regressive progression — not a post-hoc filter on historical F15 alone.",
+  "identity": {
+    "proposed_run_id_pattern": "target_gen_v1_poss_rand_acquire_YYYYMMDD_HHMMSS",
+    "proposed_seed": 20260929,
+    "requires_new_RANDOMIZATION_PLAN": true,
+    "requires_new_archive": true,
+    "must_not_reuse_v222_run_id_or_ledger": true
+  },
+  "arms": {
+    "TREATMENT_APPLY": "New generator selects target; assignment applied via existing runner actuation/hold/release.",
+    "CONTROL_SHADOW": "Same new-generator target computed in shadow; zero assignment / no command mutation.",
+    "note": "Absolute benefit of the new selector; not a retrospective contrast to V222 historical targets."
+  },
+  "frozen_from_prior_line": {
+    "f15_code_path": "may be replaced or wrapped only by explicit new generator design — not silently patched",
+    "runner_actuation_hold_release": "reuse unless separately redesigned",
+    "washout_cycles": 15,
+    "outcome_window_cycles": 15,
+    "primary": "REAL_OPTION_PERSISTED_GE_2",
+    "missing_rules": "same as V222 possession PRE_EXPERIMENT_MANIFEST",
+    "itt": true
+  },
+  "utility_constraints_in_generator": {
+    "reference": "OFFLINE_EVALUATION_MANIFEST.json utility_hard_gates (amended speed proxy)",
+    "must_jointly_satisfy": [
+      "ONSIDE",
+      "PASS_LANE",
+      "RUNNER_REACHABILITY",
+      "DEFENDER_RACE",
+      "PROGRESSION",
+      "PASSABILITY",
+      "TEAM_SHAPE"
+    ],
+    "forbidden": "Relax constraints solely to raise historical accept rate on the V222 archive."
+  },
+  "analysis": {
+    "min_episodes_per_arm": 30,
+    "min_matches_with_both_arms": 10,
+    "max_matches": 60,
+    "max_wall_hours": 14,
+    "mde_absolute": 0.15,
+    "stopping_rule": "Stop at first of: (both arms >=30 observable primaries AND >=10 matches with both arms) OR max_matches OR referee abort"
+  },
+  "safety_monitors": [
+    "enrollment_starvation",
+    "offside_among_applied",
+    "turnovers_in_outcome_window",
+    "pressure_on_p9",
+    "defensive_shape_deformation"
+  ],
+  "logging_required_before_acquire": [
+    "Full perceived opponents list with pos/vel/confidence/age at enrollment",
+    "Full F15/new-generator candidate dump (index, pos, validity, utility components)",
+    "Gate/generator decision enum + rejection reasons"
+  ],
+  "cost_estimate": {
+    "basis": "prior acquire ~51 matches to stopping with ~1.35 enrollments/match raw",
+    "if_new_gen_matches_prior_density": "similar wall ~10–14h / <=60 matches",
+    "if_density_halved": "may hit max_matches before 30 observable/arm — abort/starvation monitor required",
+    "disk": "plan >=17.4 GiB free on same FS for tmp+persist (from ENOSPC recovery)"
+  },
+  "dataset_reuse_policy": {
+    "v222_archive": "diagnostic only",
+    "threshold_confirmation_on_v222_archive": false
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "document": "OFFLINE_EVALUATION_MANIFEST",
+  "version": "v1",
+  "written_before_variant_comparison": true,
+  "written_at_note": "Thresholds and exposure bars frozen before replay/compare. Not tuned on REAL_OPTION_PERSISTED_GE_2.",
+  "architecture": {
+    "f15_unchanged": true,
+    "candidate_generation_unchanged": true,
+    "runner_actuation_unchanged": true,
+    "new_targets_outside_f15_forbidden_in_v1": true,
+    "gate_actions": [
+      "ACCEPT_PRIMARY",
+      "SELECT_EXISTING_ALTERNATIVE",
+      "REJECT_NO_USEFUL_TARGET"
+    ]
+  },
+  "variants_frozen": {
+    "G0_FILTER_ONLY": "Accept F15 primary iff utility hard-pass; else reject (no assignment).",
+    "G1_FILTER_THEN_FIRST_USEFUL": "Scan F15 valid candidates in original order; first hard-pass wins.",
+    "G2_UTILITY_RANK_EXISTING": "Among F15 valid candidates, max utility_score; tie-break original index."
+  },
+  "utility_hard_gates": {
+    "ONSIDE": {
+      "min_margin_m": 1.0,
+      "note": "target.x <= offside_line_x - min_margin_m (attack +x convention)"
+    },
+    "PASS_LANE": {
+      "min_clearance_m": 2.0,
+      "source": "frozen geometric_lane_min_clearance_m from P9 ANALYSIS_MANIFEST"
+    },
+    "RUNNER_REACHABILITY": {
+      "max_dist_m": 8.5,
+      "max_eta_s": 1.5,
+      "player_speed_proxy_mps": 7.0,
+      "cycle_dt_s": 0.1,
+      "rule": "pass if dist<=max_dist_m AND eta<=max_eta_s",
+      "amendment_1": "player_speed_proxy_mps raised from 1.0 to 7.0 before accepting any variant comparison: 1.0 m/s made every F15 reach=8m candidate fail ETA vs 1.5s window (physics inconsistency, not primary tuning)."
+    },
+    "DEFENDER_RACE": {
+      "min_eta_margin_s": 0.20,
+      "rule": "defender_eta - runner_eta >= min_eta_margin_s (nearest opponent to target)",
+      "amendment_1": "min_eta_margin_s 0.30->0.20 paired with corrected speed proxy; still requires opponent farther than runner in time."
+    },
+    "PROGRESSION": {
+      "min_gain_x_m": -1.0,
+      "lateral_abs_dy_min_m": 1.0,
+      "lateral_min_gain_x_m": -3.0,
+      "rule": "gain_x>=min_gain_x_m OR (abs(dy)>=lateral_abs_dy_min_m AND gain_x>=lateral_min_gain_x_m)"
+    },
+    "PASSABILITY": {
+      "min_pass_dist_m": 3.0,
+      "max_pass_dist_m": 28.0
+    },
+    "TEAM_SHAPE": {
+      "min_teammate_separation_m": 2.5
+    }
+  },
+  "utility_score_g2": {
+    "weights": {
+      "onside": 1.0,
+      "pass_lane": 1.2,
+      "reachability": 1.0,
+      "defender_race": 1.0,
+      "progression": 0.8,
+      "passability": 0.6,
+      "team_shape": 0.5
+    },
+    "soft_components": "Each hard-pass contributes its weight; soft progression bonus = clip(gain_x/10, -0.2, 0.5)*weights.progression; lane soft = clip((clearance-2)/3,0,1)*weights.pass_lane extra 0..0.3",
+    "tie_break": "lower F15 candidate index"
+  },
+  "exposure_bars_pre_registered": {
+    "min_accept_rate_among_historical_enrollments": 0.35,
+    "min_geometric_useful_fraction_among_accepted": 0.50,
+    "min_mean_accepts_per_match_with_enrollment": 0.50,
+    "max_dry_match_fraction_among_matches_with_historical_enrollment": 0.50,
+    "runner_10_11_balance_max_share": 0.75,
+    "max_single_match_share_of_accepts": 0.20,
+    "reference_historical_useful_rate_treated": 0.15625,
+    "note": "G0 that merely keeps ~15.6% accepts is classified starvation/inviable even if precision is high."
+  },
+  "parity_bars": {
+    "target_runtime_offline_decision_parity": 1.0,
+    "wm_vs_rcg_decision_parity_warn_below": 0.85,
+    "zero_offside_violations_among_accepted": true,
+    "zero_candidates_outside_f15_set": true
+  },
+  "robustness": {
+    "opponent_pos_jitter_m": 0.35,
+    "runner_pos_jitter_m": 0.25,
+    "offside_jitter_m": 0.50,
+    "target_jitter_m": 0.25,
+    "n_perturbations_per_trial": 8,
+    "max_accept_reject_flip_rate": 0.25,
+    "seed": 20260928
+  },
+  "world_model_policy": {
+    "runtime_inputs": "perceived WM only",
+    "forbidden": [
+      "RCG ground truth as runtime input",
+      "future cycles",
+      "observed outcomes",
+      "A-H labels",
+      "future possession duration",
+      "arm assignment"
+    ],
+    "archive_limitation": "Historical dumps lack full opponent WM sets; offline replay may use RCG opponents only as labeled offline_proxy for lane/ETA dimensions, with mandatory logging recommendation for prospective RCT."
+  },
+  "selection_rule": "Choose among G0/G1/G2 using exposure_bars + geometric useful fraction + robustness + parity only. Historical primary outcomes are EXPLORATORY audit after freeze, never for re-selection.",
+  "primary_outcome_unchanged": "REAL_OPTION_PERSISTED_GE_2",
+  "washout_cycles": 15,
+  "outcome_window_cycles": 15
+}

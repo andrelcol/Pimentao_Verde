@@ -1,0 +1,108 @@
+{
+  "document": "PRIMARY_OUTCOME_PROTOCOL_V1",
+  "version": "V1",
+  "status": "FROZEN_BEFORE_COUNTING",
+  "immutable_after_first_real_count": true,
+  "prior_unresolved_verdict_preserved": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "carry_contract_inheritance": false,
+  "primary_id": "K0_TOUCH_RETAINED_POSSESSION_WITH_NONNEGATIVE_BALL_PROGRESS_AT_10",
+  "human_alias": "RETAINED_POSSESSION_WITH_NONNEGATIVE_PROGRESS",
+  "unit": {
+    "definition": "first_K0_V2_1_2_SAFE_event_of_a_P9_possession_episode",
+    "treatment_realized_as": "K0_V212_APPLIED",
+    "shadow_realized_as": "first_shadow_SAFE_per_possession_episode"
+  },
+  "time": {
+    "t0": "RCG show snapshot immediately before body command of enrollment cycle",
+    "window_server_cycles": "t+1 through t+10 inclusive",
+    "missing_frames_policy": "do_not_extend_window",
+    "index_policy": "server_cycle_not_logger_snapshot_index"
+  },
+  "spatial_reference": {
+    "x0": "attack_normalized_ball_x at start of t0",
+    "subject": "ball_only",
+    "forbidden_subjects": ["p9_position", "other_carrier_position"]
+  },
+  "coordinate_frame": {
+    "attack_direction": "+x for Rinobot/Pimentao-Verde",
+    "right_side_transform": "(x,y,vx,vy)->(-x,-y,-vx,-vy)",
+    "applies_to": ["ball", "players", "velocities", "targets", "other_directional_fields"]
+  },
+  "control_states": {
+    "TEAM_CONTROL": "our kickable exists AND no opponent kickable",
+    "OPPONENT_CONTROL": [
+      "opponent exclusively kickable",
+      "opponent kick/catch that affects ball",
+      "successful opponent tackle that affects ball",
+      "opponent-awarded restart controlling continuation"
+    ],
+    "CONTESTED": "at least one our and one opponent kickable without exclusive resolution",
+    "LOOSE": "no kickable player",
+    "intermediate_loose_or_contested": "not automatic loss",
+    "opponent_control_is_definitive_loss": true,
+    "recovery_after_opponent_control_cannot_become_success": true,
+    "loose_or_contested_at_t10": "FAILURE_not_NOT_OBSERVABLE"
+  },
+  "primary_success_requires_all": [
+    "no_OPPONENT_CONTROL_in_t1_through_t10",
+    "TEAM_CONTROL_at_t10",
+    "delta_x = ball_x_at_t10 - ball_x_at_t0 >= -1e-6"
+  ],
+  "numeric_epsilon_m": 1e-6,
+  "epsilon_is_not_tactical_tolerance": true,
+  "explicitly_not_primary": {
+    "min_displacement_m": null,
+    "anti_gaming_abs_delta_x_lt_0_5": false,
+    "tolerated_regression_minus_1_5_m": false,
+    "carrier_progress": false
+  },
+  "terminal_events": {
+    "goal_ours": "SUCCESS",
+    "goal_opponent": "FAILURE",
+    "restart_opponent": "FAILURE",
+    "restart_ours": {
+      "SUCCESS_iff": [
+        "restart unequivocally ours",
+        "no prior OPPONENT_CONTROL",
+        "last_in_play_ball_x - x0 >= -1e-6"
+      ],
+      "otherwise": "FAILURE"
+    },
+    "neutral_or_lifecycle_interrupted": "NOT_OBSERVABLE"
+  },
+  "not_observable_only_when": [
+    "required_frame_missing",
+    "rcl_rcg_cycle_unalignable",
+    "side_unidentifiable",
+    "match_interrupted_before_t10_without_classifiable_terminal",
+    "kickable_or_player_type_unavailable",
+    "ambiguous_tackle_or_ball_alteration",
+    "unresolvable_duplicate_episode_key"
+  ],
+  "not_observable_forbidden_for": [
+    "loose_at_t10",
+    "contested_at_t10",
+    "regression",
+    "loss_then_recovery",
+    "failed_pass",
+    "zero_displacement",
+    "sportingly_bad_result_with_complete_data"
+  ],
+  "sensitivities_exploratory_only": {
+    "S1_MEANINGFUL_PROGRESS": "delta_x >= 0.5",
+    "S2_NONCATASTROPHIC_REGRESSION": "delta_x >= -1.5",
+    "S3_RETENTION_ONLY": "no OPPONENT_CONTROL and TEAM_CONTROL at t+10",
+    "S4_BALL_OR_CARRIER": "max(ball_progress, terminal_carrier_progress)"
+  },
+  "kickable_definition": {
+    "source": "RCG player pose + player_type kickable_area",
+    "formula": "hypot(player_x-ball_x, player_y-ball_y) <= player_size + kickable_margin + 0",
+    "area_from": "player_type(id) in same RCG"
+  },
+  "analyzer_requirements": {
+    "arm_independent": true,
+    "same_function_treatment_and_control": true,
+    "dual_independent_runs_identical": true,
+    "no_generic_exception_swallow": true
+  }
+}

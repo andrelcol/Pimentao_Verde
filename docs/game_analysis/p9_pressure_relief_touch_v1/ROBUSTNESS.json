@@ -1,0 +1,39 @@
+{
+  "n_trials": 799,
+  "n_eligible_classification_flips": 59,
+  "eligible_flip_rate": 0.07384230287859825,
+  "direction_flip_rate_noise_trials": 0.0425531914893617,
+  "control_margin_flips": {
+    "0.16275": 0,
+    "0.217": 1,
+    "0.27125": 4
+  },
+  "opponent_advance_flips": 22,
+  "side_flip_flips": 0,
+  "bars": {
+    "perturb_m": 0.12,
+    "perturb_vel": 0.05,
+    "kick_rate_scale": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "player_type_kickable_area": [
+      1.0,
+      1.085,
+      1.15
+    ],
+    "control_margin_variants_m": [
+      0.16275,
+      0.217,
+      0.27125
+    ],
+    "opponent_advance_one_cycle": true,
+    "side_flip": true,
+    "n_trials_per_event": 6,
+    "max_eligible_flip_rate": 0.35,
+    "max_direction_flip_rate_among_stable_eligible": 0.4
+  },
+  "pass": true,
+  "note": "control_margin variants are robustness-only; primary margin remains CM_PROP_KICKABLE_15"
+}

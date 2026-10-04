@@ -1,0 +1,46 @@
+{
+  "document": "RCSSSERVER_19_BUILD_MANIFEST",
+  "built_at_local": "2026-09-29T00:54:47",
+  "source": {
+    "upstream": "https://github.com/rcsoccersim/rcssserver",
+    "tag": "rcssserver-19.0.0",
+    "commit": "ce870013f2c6",
+    "tarball_url": "https://github.com/rcsoccersim/rcssserver/archive/refs/tags/rcssserver-19.0.0.tar.gz",
+    "tarball_sha256": "fc7056a2f76cd68480f494442caa6ee678bad1df809ba41d4ba5895926cafa1e",
+    "extract_path": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0"
+  },
+  "build": {
+    "generator": "CMake",
+    "build_dir": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-build",
+    "install_prefix": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited",
+    "cmake_args": [
+      "-DCMAKE_INSTALL_PREFIX=/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited",
+      "-DCMAKE_BUILD_TYPE=Release"
+    ],
+    "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "cmake_version": "cmake version 3.28.3",
+    "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+    "patches": [],
+    "patch_diff": "empty",
+    "global_make_install": false,
+    "system_binary_overwritten": false
+  },
+  "binary": {
+    "path": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited/bin/rcssserver",
+    "sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+    "version_stdout_first_line": "rcssserver-19.0.0",
+    "env_hint": "PV_RCSSSERVER_BIN=/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited/bin/rcssserver"
+  },
+  "system_binary_untouched": {
+    "path": "/usr/local/bin/rcssserver",
+    "sha256": "640ecb363670c4c8b143e6d1beccd79fcc0d69ce443b290a73440ba8913ac903",
+    "note": "Must remain distinct from audited isolated binary unless intentionally replaced in a future ops task."
+  },
+  "defaults_from_source": {
+    "tackle_dist": 2.0,
+    "tackle_back_dist": 0.0,
+    "tackle_width": 1.25,
+    "tackle_exponent": 6.0
+  },
+  "provenance_verdict": "K0_V2_1_SERVER_PROVENANCE_RESOLVED"
+}

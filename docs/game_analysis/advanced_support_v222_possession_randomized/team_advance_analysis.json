@@ -1,0 +1,622 @@
+{
+  "label": "EXPLORATORY_descriptive_not_causal",
+  "n_success_natural": 151,
+  "n_lost": 13,
+  "mean_ahead_success": 0.5607992877551189,
+  "mean_ahead_lost": 1.5073131168796803,
+  "mean_pressure_success": 6.566040065578622,
+  "mean_pressure_lost": 2.3437560522879606,
+  "rows_sample": [
+    {
+      "block_id": "acquire_block_1",
+      "start_cycle": 446,
+      "duration": 27,
+      "ball_dx": 15.9779,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 7.21266545901242,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_1",
+      "start_cycle": 485,
+      "duration": 8,
+      "ball_dx": -0.2731999999999992,
+      "mean_teammates_ahead": 0.125,
+      "mean_pressure": 4.8878492469190125,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_1",
+      "start_cycle": 1100,
+      "duration": 6,
+      "ball_dx": -0.10919999999999952,
+      "mean_teammates_ahead": 1.8333333333333333,
+      "mean_pressure": 1.9459184431174068,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_1",
+      "start_cycle": 3024,
+      "duration": 68,
+      "ball_dx": -1.1938,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 10.356085055476173,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_1",
+      "start_cycle": 3277,
+      "duration": 5,
+      "ball_dx": 1.3084000000000002,
+      "mean_teammates_ahead": 2.2,
+      "mean_pressure": 4.714525965399318,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_1",
+      "start_cycle": 4257,
+      "duration": 23,
+      "ball_dx": 12.039000000000001,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 3.2659959032314876,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 179,
+      "duration": 8,
+      "ball_dx": -0.4985999999999997,
+      "mean_teammates_ahead": 2.0,
+      "mean_pressure": 4.086039394169107,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 301,
+      "duration": 16,
+      "ball_dx": 4.687899999999999,
+      "mean_teammates_ahead": 2.0,
+      "mean_pressure": 1.1037149722359598,
+      "lost": true,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 550,
+      "duration": 11,
+      "ball_dx": 3.1297000000000006,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 5.160199178381077,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 605,
+      "duration": 10,
+      "ball_dx": 6.0978,
+      "mean_teammates_ahead": 0.2,
+      "mean_pressure": 5.912494274301348,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 996,
+      "duration": 5,
+      "ball_dx": 0.8306000000000002,
+      "mean_teammates_ahead": 2.2,
+      "mean_pressure": 1.9257513228223921,
+      "lost": true,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 1054,
+      "duration": 21,
+      "ball_dx": 9.620099999999997,
+      "mean_teammates_ahead": 1.0,
+      "mean_pressure": 2.9457023356093495,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 2720,
+      "duration": 31,
+      "ball_dx": 17.3123,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 8.52108466368187,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 3022,
+      "duration": 70,
+      "ball_dx": -1.2178,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 10.089048264213169,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 3522,
+      "duration": 28,
+      "ball_dx": 14.8171,
+      "mean_teammates_ahead": 0.07142857142857142,
+      "mean_pressure": 6.66035526093917,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 3745,
+      "duration": 15,
+      "ball_dx": 6.7056000000000004,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 9.32322970777059,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 4065,
+      "duration": 12,
+      "ball_dx": 6.1507000000000005,
+      "mean_teammates_ahead": 1.0,
+      "mean_pressure": 9.51615307096345,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 4101,
+      "duration": 9,
+      "ball_dx": 2.5854,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 2.3794207955957103,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 4294,
+      "duration": 7,
+      "ball_dx": 3.9520999999999997,
+      "mean_teammates_ahead": 2.0,
+      "mean_pressure": 7.719187029128706,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 4769,
+      "duration": 9,
+      "ball_dx": 3.9429,
+      "mean_teammates_ahead": 1.8888888888888888,
+      "mean_pressure": 2.735632665138505,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 5004,
+      "duration": 9,
+      "ball_dx": 2.4128,
+      "mean_teammates_ahead": 2.0,
+      "mean_pressure": 8.19500098865369,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 5207,
+      "duration": 69,
+      "ball_dx": -1.0196,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 10.117761824932856,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_6",
+      "start_cycle": 5527,
+      "duration": 5,
+      "ball_dx": 1.1191000000000013,
+      "mean_teammates_ahead": 1.4,
+      "mean_pressure": 7.147766577564944,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 450,
+      "duration": 9,
+      "ball_dx": 3.561300000000001,
+      "mean_teammates_ahead": 1.1111111111111112,
+      "mean_pressure": 7.585586672081926,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 469,
+      "duration": 5,
+      "ball_dx": -0.9301999999999992,
+      "mean_teammates_ahead": 1.2,
+      "mean_pressure": 6.34472995698209,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 1140,
+      "duration": 70,
+      "ball_dx": -1.08,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 10.188397894287423,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 1212,
+      "duration": 7,
+      "ball_dx": 0.8741000000000001,
+      "mean_teammates_ahead": 0.5714285714285714,
+      "mean_pressure": 6.7163231095548,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 1464,
+      "duration": 9,
+      "ball_dx": 6.6583000000000006,
+      "mean_teammates_ahead": 2.0,
+      "mean_pressure": 8.438513246639637,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 1484,
+      "duration": 8,
+      "ball_dx": 3.9894,
+      "mean_teammates_ahead": 1.0,
+      "mean_pressure": 5.171735716041897,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 1883,
+      "duration": 27,
+      "ball_dx": 10.941400000000002,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 6.778158285194231,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 2201,
+      "duration": 107,
+      "ball_dx": 39.144999999999996,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 8.127253856273084,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 2338,
+      "duration": 23,
+      "ball_dx": 5.9435,
+      "mean_teammates_ahead": 0.2608695652173913,
+      "mean_pressure": 5.177305630319875,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 3022,
+      "duration": 70,
+      "ball_dx": -1.0446,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 10.337764728938101,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 3094,
+      "duration": 5,
+      "ball_dx": -0.18479999999999985,
+      "mean_teammates_ahead": 2.0,
+      "mean_pressure": 7.862928172437028,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 3653,
+      "duration": 84,
+      "ball_dx": 26.7758,
+      "mean_teammates_ahead": 0.13095238095238096,
+      "mean_pressure": 7.349222235056263,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 4153,
+      "duration": 17,
+      "ball_dx": 7.323500000000001,
+      "mean_teammates_ahead": 1.0,
+      "mean_pressure": 4.994387752788455,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 4526,
+      "duration": 39,
+      "ball_dx": 16.136400000000002,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 4.90374835358748,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 4881,
+      "duration": 38,
+      "ball_dx": 14.6812,
+      "mean_teammates_ahead": 0.21052631578947367,
+      "mean_pressure": 9.235720063686136,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 4930,
+      "duration": 30,
+      "ball_dx": 10.247700000000002,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 7.248335242063137,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 5108,
+      "duration": 19,
+      "ball_dx": 4.5,
+      "mean_teammates_ahead": 2.0,
+      "mean_pressure": 3.41714953477439,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 5201,
+      "duration": 17,
+      "ball_dx": 6.9665,
+      "mean_teammates_ahead": 0.11764705882352941,
+      "mean_pressure": 5.037027872638153,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 5228,
+      "duration": 16,
+      "ball_dx": 2.1557999999999993,
+      "mean_teammates_ahead": 0.375,
+      "mean_pressure": 3.305700811501175,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_7",
+      "start_cycle": 5663,
+      "duration": 24,
+      "ball_dx": 11.03,
+      "mean_teammates_ahead": 0.3333333333333333,
+      "mean_pressure": 10.164874190134379,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 1010,
+      "duration": 76,
+      "ball_dx": 29.049500000000002,
+      "mean_teammates_ahead": 0.13157894736842105,
+      "mean_pressure": 8.056590910100761,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 1103,
+      "duration": 22,
+      "ball_dx": 10.852800000000002,
+      "mean_teammates_ahead": 0.045454545454545456,
+      "mean_pressure": 2.8988735666640486,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 1229,
+      "duration": 24,
+      "ball_dx": -3.8980999999999995,
+      "mean_teammates_ahead": 0.041666666666666664,
+      "mean_pressure": 3.4616313837815755,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 1848,
+      "duration": 7,
+      "ball_dx": 4.5458,
+      "mean_teammates_ahead": 1.5714285714285714,
+      "mean_pressure": 8.625844634032228,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 1861,
+      "duration": 8,
+      "ball_dx": 3.1758999999999995,
+      "mean_teammates_ahead": 0.25,
+      "mean_pressure": 6.40348374240047,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 2050,
+      "duration": 70,
+      "ball_dx": -1.1531,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 10.120147871509388,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 2130,
+      "duration": 8,
+      "ball_dx": 0.25250000000000006,
+      "mean_teammates_ahead": 2.0,
+      "mean_pressure": 2.284521018674804,
+      "lost": true,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 2357,
+      "duration": 18,
+      "ball_dx": 2.6734999999999998,
+      "mean_teammates_ahead": 1.4444444444444444,
+      "mean_pressure": 5.7160063808589845,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 3021,
+      "duration": 71,
+      "ball_dx": -1.1646,
+      "mean_teammates_ahead": 0.014084507042253521,
+      "mean_pressure": 9.993495136804288,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 3165,
+      "duration": 18,
+      "ball_dx": 11.354000000000001,
+      "mean_teammates_ahead": 0.7222222222222222,
+      "mean_pressure": 3.5684739774004504,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 3287,
+      "duration": 7,
+      "ball_dx": 3.0573999999999977,
+      "mean_teammates_ahead": 0.42857142857142855,
+      "mean_pressure": 0.8292917894345394,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 3411,
+      "duration": 34,
+      "ball_dx": 15.302300000000002,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 4.998394025786749,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 3941,
+      "duration": 6,
+      "ball_dx": 2.3477,
+      "mean_teammates_ahead": 3.0,
+      "mean_pressure": 4.614076239303737,
+      "lost": false,
+      "success_natural": false
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 4590,
+      "duration": 6,
+      "ball_dx": 4.0512000000000015,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 10.178283476388453,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 4609,
+      "duration": 33,
+      "ball_dx": 14.583000000000006,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 5.8928342324298395,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 4775,
+      "duration": 15,
+      "ball_dx": 5.632800000000003,
+      "mean_teammates_ahead": 0.0,
+      "mean_pressure": 5.333599134368097,
+      "lost": false,
+      "success_natural": true
+    },
+    {
+      "block_id": "acquire_block_11",
+      "start_cycle": 5059,
+      "duration": 19,
+      "ball_dx": 8.3742,
+      "mean_teammates_ahead": 0.3684210526315789,
+      "mean_pressure": 4.838363121482324,
+      "lost": false,
+      "success_natural": true
+    }
+  ],
+  "errata": {
+    "written_after_mechanism_report": true,
+    "incorrect_claim_removed_from_MECHANISM_ANALYSIS_md": "successes had higher teammates-ahead and lower pressure",
+    "correct_reading": {
+      "mean_ahead_success_lt_mean_ahead_lost": true,
+      "pressure_is_nearest_opponent_distance_m": true,
+      "larger_pressure_means_less_crowding": true,
+      "mean_pressure_success_gt_mean_pressure_lost": true
+    },
+    "does_not_change_TARGET_GEOMETRY_BOTTLENECK": true
+  }
+}

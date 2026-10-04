@@ -1,0 +1,8 @@
+{
+  "document": "PRECOUNT_PROTOCOL_HASHES",
+  "note": "Hashed BEFORE offline recount / fixtures / property / replay",
+  "sha256": {
+    "OPPONENT_CONTRACT_PROTOCOL_V2_1_2.json": "cb5f0b06e6c80633f50418cfc2cbd9fe94a7b14b364c3721938fb9d8729d42fa",
+    "OFFLINE_DESIGN_MANIFEST.json": "354fbc905b88ddb94e987ea0f674df4f6f281422e242b0dbf9981eca5b997f55"
+  }
+}

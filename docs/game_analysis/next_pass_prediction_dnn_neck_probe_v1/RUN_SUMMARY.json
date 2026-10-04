@@ -1,0 +1,80 @@
+{
+  "run_id": "next_pass_dnn_neck_probe_20261004_021513",
+  "archive": "/home/andrelcol/Desktop/pv_debug_archives/next_pass_dnn_neck_probe_20261004_021513",
+  "protocol_sha256": "68951eaf17b568ac2fbaafa784f9efcba14fda585aeaadfc87f5453cd3511697",
+  "smoke": [
+    {
+      "index": 1,
+      "port": 49080,
+      "label": "smoke_A",
+      "probe_on": false,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 1,
+      "probe_events": 0,
+      "disk_min_gib": 11.874984741210938,
+      "match_dir": "/tmp/pv_debug/batch_runs/next_pass_dnn_neck_probe_20261004_021513/smoke_A/match_1_match_20261003_231526_Rinobot-Team_vs_unknown_right",
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/next_pass_dnn_neck_probe_20261004_021513/valid_smoke_A",
+      "runner_rc": 0
+    },
+    {
+      "index": 2,
+      "port": 49090,
+      "label": "smoke_C",
+      "probe_on": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 0,
+      "probe_events": 409,
+      "disk_min_gib": 11.364871978759766,
+      "match_dir": "/tmp/pv_debug/batch_runs/next_pass_dnn_neck_probe_20261004_021513/smoke_C/match_2_match_20261003_232646_Rinobot-Team_vs_unknown_right",
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/next_pass_dnn_neck_probe_20261004_021513/valid_smoke_C",
+      "runner_rc": 0
+    }
+  ],
+  "acquisition": [
+    {
+      "index": 1,
+      "port": 49100,
+      "label": "acq_match_1",
+      "probe_on": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 3,
+      "probe_events": 472,
+      "disk_min_gib": 10.923046112060547,
+      "match_dir": "/tmp/pv_debug/batch_runs/next_pass_dnn_neck_probe_20261004_021513/acq_1/match_1_match_20261003_233826_Rinobot-Team_vs_unknown_right",
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/next_pass_dnn_neck_probe_20261004_021513/valid_acq_match_1",
+      "runner_rc": 0
+    },
+    {
+      "index": 2,
+      "port": 49120,
+      "label": "acq_match_2",
+      "probe_on": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 0,
+      "probe_events": 431,
+      "disk_min_gib": 10.483623504638672,
+      "match_dir": "/tmp/pv_debug/batch_runs/next_pass_dnn_neck_probe_20261004_021513/acq_2/match_2_match_20261003_234947_Rinobot-Team_vs_unknown_right",
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/next_pass_dnn_neck_probe_20261004_021513/valid_acq_match_2",
+      "runner_rc": 0
+    },
+    {
+      "index": 3,
+      "port": 49140,
+      "label": "acq_match_3",
+      "probe_on": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 2,
+      "probe_events": 432,
+      "disk_min_gib": 10.037635803222656,
+      "match_dir": "/tmp/pv_debug/batch_runs/next_pass_dnn_neck_probe_20261004_021513/acq_3/match_3_match_20261004_000107_Rinobot-Team_vs_unknown_right",
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/next_pass_dnn_neck_probe_20261004_021513/valid_acq_match_3",
+      "runner_rc": 0
+    }
+  ],
+  "smoke_ok": true
+}

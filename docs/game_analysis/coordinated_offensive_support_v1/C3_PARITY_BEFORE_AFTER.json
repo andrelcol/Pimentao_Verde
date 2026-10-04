@@ -1,0 +1,93 @@
+{
+  "document": "C3_PARITY_BEFORE_AFTER",
+  "label": "PARITY_REPAIR_NOT_RCT",
+  "before": {
+    "archive": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_191835",
+    "persist": "/home/andrelcol/Desktop/pv_debug_archives/c3_hybrid_shadow_smoke_20260928_191835",
+    "parity_engine": "python_c3_hybrid_shadow_reimplementation",
+    "parity": 0.9988459319099827,
+    "matched": 1731,
+    "total": 1733,
+    "mismatches": 2,
+    "mismatch_ids": ["MM1_cycle_298", "MM2_cycle_967"],
+    "eligible": 32,
+    "OUTLET_AVAILABLE": 5,
+    "NO_SUPPORT_REGION": 27,
+    "utility_pass_safety_fail": 19,
+    "runtime_us_p99": 225,
+    "schema_version": "c3_hybrid_shadow_v1",
+    "verdict": "RUNTIME_OFFLINE_PARITY_FAILED",
+    "artifacts_preserved": [
+      "C3_SHADOW_RESULTS.json",
+      "C3_RUNTIME_PARITY.json",
+      "C3_SHADOW_IMPLEMENTATION_REPORT.md",
+      "parity_mismatch_events/*"
+    ]
+  },
+  "hashes_before_repair": {
+    "C3_SHADOW_RESULTS.json": {
+      "sha256_16": "85463356ab5a6108"
+    },
+    "C3_RUNTIME_PARITY.json": {
+      "sha256_16": "ac73f3aaaea38f76"
+    },
+    "script/c3_hybrid_shadow.py": {
+      "sha256_16": "5754bb5e58068cb9",
+      "note": "retained for offline design tooling; not used as parity oracle"
+    }
+  },
+  "after_reprocess_old_dumps_unchanged": {
+    "parity_engine": "c3_parity_replay_cpp → evaluateC3HybridDecision",
+    "decision_parity": 1.0,
+    "matched": 1733,
+    "total": 1733,
+    "decision_mismatches": 0,
+    "target_exact_parity_note": "v1 dumps remain lossy for continuous fields; decision-perfect via C++ replay",
+    "OUTLET_AVAILABLE": 5,
+    "NO_SUPPORT_REGION": 27,
+    "eligible": 32,
+    "utility_pass_safety_fail": 19,
+    "outlet_nosupport_changed": false,
+    "verdict_old_archive": "LOG_PRECISION_PREVENTS_OLD_REPLAY"
+  },
+  "root_cause_categories": {
+    "MM1_cycle_298": "CPP_PYTHON_OPERATION_ORDER",
+    "MM2_cycle_967": "CPP_PYTHON_OPERATION_ORDER",
+    "old_v1_target_bits": "LOG_PRECISION_LOSS"
+  },
+  "prospective_smoke": {
+    "status": "COMPLETE",
+    "archive": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614",
+    "persist": "/home/andrelcol/Desktop/pv_debug_archives/c3_hybrid_shadow_smoke_20260928_203614",
+    "schema_version": "c3_hybrid_shadow_v2",
+    "serialization": "hex: IEEE754 binary64 bit-pattern strings",
+    "candidate_id": "r{unum}_g{generation_index}",
+    "shared_eval_lib": "c3_hybrid_shadow_eval_lib (-O3 -ffp-contract=off)",
+    "n_events": 4996,
+    "decision_parity": 1.0,
+    "target_exact_parity": 1.0,
+    "candidate_identity_parity": 1.0,
+    "component_parity": 1.0,
+    "eligible": 51,
+    "OUTLET_AVAILABLE": 4,
+    "NO_SUPPORT_REGION": 47,
+    "utility_pass_safety_pass": 4,
+    "utility_pass_safety_fail": 20,
+    "utility_empty": 27,
+    "runtime_us_p99": 269,
+    "purity_ok": true,
+    "apply_outlet": false,
+    "apply_carrier_fallback": false,
+    "f15_v222": false,
+    "rct": false,
+    "verdict": "C3_SHADOW_VALIDATED"
+  },
+  "hashes_after_repair": {
+    "src/debug/c3_hybrid_shadow_eval.cpp": "e77c5aedab474465",
+    "src/debug/c3_hybrid_shadow.cpp": "1a6e33650819cff8",
+    "src/debug/c3_parity_replay_main.cpp": "f3d74200c6e69b37",
+    "script/analyze_c3_runtime_parity.py": "d032c178d706f7f5",
+    "C3_SHADOW_RESULTS_V2.json": "ba4d2a3de825b4ed",
+    "C3_RUNTIME_PARITY_V2.json": "9b83b69eb97d2755"
+  }
+}

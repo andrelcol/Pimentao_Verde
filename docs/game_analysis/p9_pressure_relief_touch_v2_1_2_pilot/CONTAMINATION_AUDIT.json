@@ -1,0 +1,8 @@
+{
+  "document": "CONTAMINATION_AUDIT",
+  "n_contaminations": 0,
+  "control_events": 29,
+  "control_K0_V212_APPLIED_true": 0,
+  "zero_control_contamination": true,
+  "rows": []
+}

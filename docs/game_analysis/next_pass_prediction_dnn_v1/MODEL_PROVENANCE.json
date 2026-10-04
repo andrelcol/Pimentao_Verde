@@ -1,0 +1,41 @@
+{
+  "document": "MODEL_PROVENANCE",
+  "active_model_path": "src/data/deep/pass_prediction_yushan_w_fw.txt",
+  "active_model_relpath_runtime": "data/deep/pass_prediction_yushan_w_fw.txt",
+  "sha256_expected": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2",
+  "sha256_observed": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2",
+  "hash_match": true,
+  "alternate_model_path": "src/data/deep/pass_prediction_yushan_w_w.txt",
+  "alternate_sha256_expected": "35aeb9d696ca99c3ddea2ed9b16b273e1c301eda77e0db7908724a84237300ac",
+  "alternate_sha256_observed": "35aeb9d696ca99c3ddea2ed9b16b273e1c301eda77e0db7908724a84237300ac",
+  "alternate_used_in_this_task": false,
+  "architecture_from_file": {
+    "n_layers": 4,
+    "layers": [
+      {"index": 0, "activation": "relu", "out": 128, "in": 463},
+      {"index": 1, "activation": "relu", "out": 64, "in": 128},
+      {"index": 2, "activation": "relu", "out": 32, "in": 64},
+      {"index": 3, "activation": "softmax", "out": 12, "in": 32}
+    ]
+  },
+  "yushan_config": {
+    "settings_file": "src/data/settings/yush.json",
+    "Neck.PredictionDNNPath": "data/deep/pass_prediction_yushan_w_fw.txt",
+    "Neck.UsePredictionDNN": true,
+    "OffensiveMove.UseUnmarkPassPredictionDNN": false
+  },
+  "rinobot_pimentao_verde": {
+    "Neck.UsePredictionDNN_default": false,
+    "Neck.PredictionDNNPath_default": "",
+    "model_file_present_in_tree": true,
+    "distributed_with_repo": true,
+    "git_first_commit_touching_file": "3937d16 Pimentao_Verde: equipa, librcsc e build reproduzível."
+  },
+  "license_documentation": {
+    "dedicated_model_license_file": null,
+    "status": "NO_DEDICATED_MODEL_LICENSE_DOC_FOUND",
+    "notes": "Weights ship under src/data/deep from the initial team import; treat as third-party YuShan-derived artifact pending legal review before redistribution claims."
+  },
+  "byte_identical_note": "User-stated YuShan/Rinobot package copies were byte-identical; local src and build copies match expected SHA256.",
+  "immutable_policy": "Do not overwrite model file; do not retrain; do not use _w_w in this task."
+}

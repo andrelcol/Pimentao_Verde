@@ -1,0 +1,76 @@
+15Neck_TurnToBall
+16Neck_TurnToPoint
+19Neck_TurnToReceiver
+19Neck_TurnToRelative
+21Neck_TurnToBallOrScan
+23Neck_TurnToGoalieOrScan
+23Neck_TurnToPlayerOrScan
+24Neck_TurnToBallAndPlayer
+26Neck_TurnToLowConfTeammate
+CalculateOffensiveOpponents: opponent %d is observed
+IntentionTurnToReceiver%.0f
+MainUnmarkPassPredictionDNN
+PredictionDNNPath
+St15_Sp_counted_ptrIP23Neck_TurnToGoalieOrScanLN9__gnu_cxx12_Lock_policyE2EE
+UsePredictionDNN
+UseUnmarkPassPredictionDNN
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) angle_buf=%.0f  left_rel=%.0f right_rel=%.0f left_sum=%d  right_sum=%d
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) ball is near.
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) ball_next=(%.2f, %.2f) ball_angle=%.1f rel_angle=%.1f, next_view=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) ball_rel=%.0f view_half=%.0f left_rel=%.0f right_rel=%.0f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) could not find the player in the next view range
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) never look. scan field
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) opponent intercept. check ball. moment=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) target_angle=%.1f moment=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) view_half=%.1f min_neck=%.1f max_neck=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) visible distance
+src/basic_actions/basic_actions.cpp: Neck_TurnToBall
+src/basic_actions/basic_actions.cpp: Neck_TurnToPoint
+src/basic_actions/basic_actions.cpp: Neck_TurnToPoint (%.1f %.1f) rel_angle = %.1f
+src/basic_actions/basic_actions.cpp: Neck_TurnToPoint. cannot turn neck to target points. scan
+src/basic_actions/basic_actions.cpp: Neck_TurnToRelative
+src/basic_actions/neck_turn_to_ball_and_player.cpp: Neck_TurnToBallAndPlayer
+src/basic_actions/neck_turn_to_ball_and_player.cpp: ball_angle = %.1f  player_angle = %.1f  my_next_body = %.1f
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to ball
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to ball and player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot look both ball and player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_ball_and_player.cpp: face to ball and player %d (%.1f %.1f), face_dir = %.1f 
+src/basic_actions/neck_turn_to_ball_and_player.cpp: no target player
+src/basic_actions/neck_turn_to_ball_and_player.cpp: player %d is ghost
+src/basic_actions/neck_turn_to_ball_and_player.cpp: player %d.is already known
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: ball_count < count_thr, ScanField
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: ball_count(%d) count_thr(%d)
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: in visible distance.
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: never face to ball
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: turn neck to ball
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: Neck_TurnToGoalieOrScan
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: detect ghost goalie
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: goalie not found, or already valid
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie and goal. angle=%.0f
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie and other area. angle=%.0f
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie. pos=(%.1f %.1f)
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: never face to goalie. next_width_half=%.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to left max. player_angle=%.0f -> %.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to max player count. player_angle=%.0f -> %.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to right max. player_angle=%.0f -> %.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: look teammate %d (%.1f, %.1f). pos_count=%d
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: no candidate. pos_count=%d
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: no teammate
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: player_angle=%.0f  left_angle=%.0f  right_angle=%.0f
+src/basic_actions/neck_turn_to_player_or_scan.cpp: Neck_TurnToPlayerOrScan
+src/basic_actions/neck_turn_to_player_or_scan.cpp: face to player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_player_or_scan.cpp: never face to player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_player_or_scan.cpp: target player is ghost
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver (executeImpl)
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. look ball
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. next kickable. attack or side area. scan field
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. next kickable. look low conf teammate
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. self pass.
+src/chain_action/neck_turn_to_receiver.cpp: facePoint=(%.1f %.1f) faceAngle=%.1f
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) NULL receiver
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) not a pass type action
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) receiver[%d] face_point=(%.2f %.2f)
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) receiver[%d] pos_count=%d already seen
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) self reach cycle >= 2 
+src/neck/neck_default_intercept_neck.cpp: (duTurnToReceiver) receiver[%d] cannot face to face_point=(%.2f %.2f)

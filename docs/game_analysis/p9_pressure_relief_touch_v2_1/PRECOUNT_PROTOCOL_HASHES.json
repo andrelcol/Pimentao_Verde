@@ -1,0 +1,11 @@
+{
+  "document": "PRECOUNT_PROTOCOL_HASHES",
+  "note": "Hashed BEFORE offline counting / fixture evaluation of datasets",
+  "sha256": {
+    "COLLISION_GATE_PROTOCOL_V2_1.json": "2adc0757d29b590db2fb869a2dab3bc74a7edec1a92aa0a38c5234d45a437bf3",
+    "OFFLINE_DESIGN_MANIFEST.json": "7e32899ea9a7edf75db1b4dff848154b48d5bf8869ea4cb7e8023afe5520f357",
+    "RCSSSERVER_19_SOURCE_AUDIT.md": "6e1ddf95adcd05ca79416e21f298b154d4d39d1da75f6fa7c660cf84f7f902f7",
+    "RCSSSERVER_19_BUILD_MANIFEST.json": "4d6bb9642e3bfdc1bdbec5dc04bce8039b026b994334205f8cd1ee3aa5d9e1c3",
+    "RCSSSERVER_18_19_TACKLE_DIFF.md": "fb52b7cc8a5ca677a4437c782349e9cbdffc9a16c192afd2b8f83a5bb29094f7"
+  }
+}

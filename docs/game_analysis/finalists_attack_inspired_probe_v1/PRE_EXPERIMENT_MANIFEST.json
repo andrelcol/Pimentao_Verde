@@ -1,0 +1,34 @@
+{
+  "document": "PRE_EXPERIMENT_MANIFEST",
+  "probe_id": "finalists_attack_inspired_probe_v1",
+  "created_utc_context": "2026-10-04",
+  "entry_state": {
+    "dnn_decision": "NEXT_PASS_DNN_NECK_NO_GO_FOR_ENABLE",
+    "dnn_audit": "FRESHNESS_NOT_USED_BY_CHAIN",
+    "all_dnn_k0_flags": false,
+    "no_new_behavior_enabled": true,
+    "no_commit": true
+  },
+  "frozen_files": [
+    "PROBE_PROTOCOL.json",
+    "DEFENSIVE_SHAPE_CLASSIFIER_V1.json",
+    "ROUTE_DEFINITIONS.json",
+    "PRE_EXPERIMENT_MANIFEST.json"
+  ],
+  "prior_hashes_to_register": {
+    "dnn_pilot_protocol_sha256": "bd0c060e00a4caa5ddd22f647de5f9d0fba284049a6b898497584972a4c308cc",
+    "dnn_randomization_plan_sha256": "aea2b1ff6e1d35b54d3d93964ac940709078934a90a7fff0041d14da92d1cf64",
+    "dnn_model_sha256": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2",
+    "dnn_decision_record_path": "docs/game_analysis/next_pass_dnn_neck_randomized_pilot_v1/DECISION_RECORD.md",
+    "dnn_decision_record_sha256": "4d696856bab99ef4fe0853752d65c458e35023f9f3678a63f82b0b6ebe6e1288",
+    "dnn_transfer_audit_path": "docs/game_analysis/next_pass_dnn_neck_transfer_audit_v1/FINAL_REPORT.md",
+    "dnn_transfer_audit_final_report_sha256": "36b73284bff1c9525cccd741ea6d09ef2d555baa1f1f2ef6479789f6752ce5ac"
+  },
+  "server": {
+    "binary": "tools/rcssserver-19-audited/bin/rcssserver",
+    "expected_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9"
+  },
+  "opponent": "helios2025",
+  "ports": [49500, 49520, 49540, 49560, 49580],
+  "immutability_rule": "After first prospective acquisition match, the four frozen JSON files above must remain byte-identical."
+}

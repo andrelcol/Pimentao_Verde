@@ -53,6 +53,7 @@
 #include "basic_actions/neck_turn_to_player_or_scan.h"
 #include "basic_actions/view_synch.h"
 #include "basic_actions/kick_table.h"
+#include "../debug/game_analysis_p9_u10_pass_execution_audit.h"
 #include <rcsc/player/player_agent.h>
 #include <rcsc/player/abstract_player_object.h>
 #include <rcsc/player/soccer_intention.h>
@@ -335,7 +336,7 @@ Bhv_PassKickFindReceiver::execute( PlayerAgent * agent )
 
 	if ( wm.gameMode().type() != GameMode::PlayOn )
 	{
-		doPassKick( agent, pass );
+		doPassKick( agent, pass, "setplay_direct_kick" );
 		return true;
 	}
 
@@ -354,7 +355,7 @@ Bhv_PassKickFindReceiver::execute( PlayerAgent * agent )
 	{
 		dlog.addText( Logger::TEAM,
 				__FILE__": 1 step kick." );
-		doPassKick( agent, pass );
+		doPassKick( agent, pass, "one_step_fast_path" );
 		return true;
 	}
 
@@ -381,6 +382,8 @@ Bhv_PassKickFindReceiver::execute( PlayerAgent * agent )
 			dlog.addText( Logger::TEAM,
 					__FILE__": (execute) hold ball." );
 
+			gameAnalysisLogP9U10PassExecutionAuditDeferred( agent, pass, M_chain_graph,
+			                                              "hold_ball_receiver_not_visible" );
 			Body_HoldBall( true,
 					pass.targetPoint(),
 					pass.targetPoint() ).execute( agent );
@@ -394,7 +397,7 @@ Bhv_PassKickFindReceiver::execute( PlayerAgent * agent )
 	// pass kick
 	//
 
-	doPassKick( agent, pass );
+	doPassKick( agent, pass, "standard_pass_kick" );
 
 	return true;
 }
@@ -405,7 +408,8 @@ Bhv_PassKickFindReceiver::execute( PlayerAgent * agent )
  */
 bool
 Bhv_PassKickFindReceiver::doPassKick( PlayerAgent * agent,
-		const CooperativeAction & pass )
+		const CooperativeAction & pass,
+        const char * executor_path )
 {
 	agent->debugClient().setTarget( pass.targetPlayerUnum() );
 	agent->debugClient().setTarget( pass.targetPoint() );
@@ -416,22 +420,41 @@ Bhv_PassKickFindReceiver::doPassKick( PlayerAgent * agent,
 			pass.targetPoint().x, pass.targetPoint().y,
 			pass.firstBallSpeed() );
 
+    P9U10PassExecutionAuditKickResult kick_result;
+    kick_result.executor_path = executor_path ? executor_path : "unknown";
+    kick_result.smart_kick_path = "multi_step";
+    kick_result.smart_kick_max_steps = 3;
+
     bool say_pass = false;
 	if ( pass.kickCount() == 1
 			|| agent->world().gameMode().type() != GameMode::PlayOn )
 	{
-        if(!Body_SmartKick( pass.targetPoint(),
-                pass.firstBallSpeed(),
-                pass.firstBallSpeed() * 0.96,
-                1 ).execute( agent )){
-            if(agent->world().gameMode().type() != GameMode::PlayOn)
-                Body_SmartKick( pass.targetPoint(),
-                                pass.firstBallSpeed(),
-                                pass.firstBallSpeed() * 0.96,
-                                2 ).execute( agent );
-        }else{
+        kick_result.smart_kick_path = "one_step";
+        kick_result.smart_kick_max_steps = 1;
+        kick_result.smart_kick_success
+            = Body_SmartKick( pass.targetPoint(),
+                              pass.firstBallSpeed(),
+                              pass.firstBallSpeed() * 0.96,
+                              1 ).execute( agent );
+        if ( ! kick_result.smart_kick_success
+             && agent->world().gameMode().type() != GameMode::PlayOn )
+        {
+            kick_result.used_setplay_retry = true;
+            kick_result.smart_kick_max_steps = 2;
+            kick_result.smart_kick_success
+                = Body_SmartKick( pass.targetPoint(),
+                                  pass.firstBallSpeed(),
+                                  pass.firstBallSpeed() * 0.96,
+                                  2 ).execute( agent );
+        }
+        if ( kick_result.smart_kick_success )
+        {
             doSayPass( agent, pass );
             say_pass = true;
+        }
+        else
+        {
+            kick_result.smart_kick_hold_fallback = true;
         }
 //		Body_KickOneStep( pass.targetPoint(),
 //				pass.firstBallSpeed() ).execute( agent );
@@ -439,11 +462,19 @@ Bhv_PassKickFindReceiver::doPassKick( PlayerAgent * agent,
 	}
 	else
 	{
-		Body_SmartKick( pass.targetPoint(),
-				pass.firstBallSpeed(),
-				pass.firstBallSpeed() * 0.96,
-				3 ).execute( agent );
+        kick_result.smart_kick_success
+            = Body_SmartKick( pass.targetPoint(),
+                              pass.firstBallSpeed(),
+                              pass.firstBallSpeed() * 0.96,
+                              3 ).execute( agent );
+        if ( ! kick_result.smart_kick_success )
+        {
+            kick_result.smart_kick_hold_fallback = true;
+        }
 	}
+
+    gameAnalysisLogP9U10PassExecutionAudit( agent, pass, M_chain_graph, kick_result );
+
     NeckDecisionWithBall().setNeck(agent, NeckDecisionType::passing);
     if(!say_pass){
         if(pass.kickCount() == 1)

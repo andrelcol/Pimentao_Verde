@@ -1,0 +1,1274 @@
+{
+  "manifest_frozen_before_replay": true,
+  "manifest_path": "/home/andrelcol/Desktop/pimentaoVerde/docs/game_analysis/p9_pressure_relief_touch_v1/OFFLINE_DESIGN_MANIFEST.json",
+  "archive": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614",
+  "primitive_gate": "PASS_Body_KickOneStep_stateless",
+  "n_NO_SUPPORT": 47,
+  "n_prior_D0_eligible_reference": 35,
+  "verdict": "K0_ONE_CYCLE_TOUCH_FEASIBLE",
+  "bar_failures": [],
+  "summary": {
+    "n_NO_SUPPORT": 47,
+    "n_eligible": 29,
+    "eligible_rate": 0.6170212765957447,
+    "funnel": {
+      "n_NO_SUPPORT": 47,
+      "after_shot_pass_backpass_filter": 41,
+      "direction_available": 47,
+      "kick_physically_possible_path": 47,
+      "control_t1": 46,
+      "opp_advantage": 42,
+      "K0_eligible": 29
+    },
+    "dry_among_structural": 12,
+    "dry_rate_structural": 0.2926829268292683,
+    "n_structural_prefilter": 41,
+    "kind_share": {
+      "LATERAL_ESCAPE": 0.41379310344827586,
+      "CONTROLLED_DRIBBLE": 0.5862068965517241
+    },
+    "direction_share": {
+      "-90": 0.1724137931034483,
+      "-30": 0.27586206896551724,
+      "-15": 0.1724137931034483,
+      "0": 0.13793103448275862,
+      "-60": 0.06896551724137931,
+      "90": 0.10344827586206896,
+      "60": 0.06896551724137931
+    },
+    "max_direction_share": 0.27586206896551724,
+    "max_match_share": 0.4827586206896552,
+    "n_matches_with_eligible": 3,
+    "eligible_per_match": {
+      "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right": 14,
+      "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right": 5,
+      "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right": 10
+    },
+    "fallback_among_eligible": {
+      "LATERAL_ESCAPE": 13,
+      "CONTROLLED_DRIBBLE": 16
+    },
+    "median_self_ball_dist_t1": 0.8779660415510013,
+    "median_kickable_margin_t1": 0.044283958448998684,
+    "median_min_opp_t0": 5.071542740821235,
+    "median_min_opp_t1": 5.417075057907793,
+    "median_progress_x": 0.3437462292528082,
+    "median_press_delta": 0.15892978633275945,
+    "median_first_speed": 0.5168172218089724,
+    "median_kick_power": 22.67891355258606,
+    "field_exit_accepts": 0,
+    "exclusion_counts": {
+      "NO_SAFE_ACTION": 3,
+      "FIELD_BOUNDARY_UNSAFE": 2,
+      "OPPONENT_RACE_UNSAFE": 5,
+      "NEXT_CYCLE_NOT_KICKABLE": 1,
+      "SAFE_BACK_PASS": 4,
+      "PRESSURE_INCREASE": 1,
+      "PRIORITY_PASS": 2
+    },
+    "runtime_us_p50": 286,
+    "runtime_us_p90": 286,
+    "runtime_us_p99": 286
+  },
+  "events": [
+    {
+      "cycle": 437,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-90_r5.0_k0",
+        "dir_deg": -90,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.9375,
+        "kick_power": 58.65600958603017,
+        "touch_target": [
+          -10.789857483544196,
+          -26.313437858723397
+        ],
+        "self_t1": [
+          -10.099458952153594,
+          -25.760571485337262
+        ],
+        "self_ball_dist_t1": 0.88448366800492,
+        "kickable_margin_t1": 0.03776633199508006,
+        "min_opp_dist_t0": 14.936652525027732,
+        "min_opp_dist_t1": 15.299047716338622,
+        "press_delta": 0.36239519131089004,
+        "progress_x": 0.0,
+        "max_speed_along_dir": 3.0,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 447,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-30_r5.0_k0",
+        "dir_deg": -30,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.5466715177390186,
+        "kick_power": 5.779050051386739,
+        "touch_target": [
+          -4.533394889414405,
+          -29.280140472550883
+        ],
+        "self_t1": [
+          -5.40246433842357,
+          -29.021747625396827
+        ],
+        "self_ball_dist_t1": 0.9066689421511437,
+        "kickable_margin_t1": 0.015581057848856328,
+        "min_opp_dist_t0": 10.90378555255742,
+        "min_opp_dist_t1": 11.100204132339305,
+        "press_delta": 0.19641857978188604,
+        "progress_x": 0.4734314218873852,
+        "max_speed_along_dir": 2.5735046500459866,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 453,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-30_r5.0_k0",
+        "dir_deg": -30,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.4932097725051794,
+        "kick_power": 17.676064608972943,
+        "touch_target": [
+          0.27016536372756034,
+          -29.51460933600686
+        ],
+        "self_t1": [
+          -0.590016642682168,
+          -29.729204410831773
+        ],
+        "self_ball_dist_t1": 0.8865461805739033,
+        "kickable_margin_t1": 0.03570381942609668,
+        "min_opp_dist_t0": 7.508051705225057,
+        "min_opp_dist_t1": 7.601770827134559,
+        "press_delta": 0.09371912190950216,
+        "progress_x": 0.4271321923842291,
+        "max_speed_along_dir": 2.254650448613051,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 459,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-15_r5.0_k0",
+        "dir_deg": -15,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.5625,
+        "kick_power": 8.633167826857953,
+        "touch_target": [
+          5.411611255022148,
+          -30.446850123605756
+        ],
+        "self_t1": [
+          4.5883824386784315,
+          -30.61616599772866
+        ],
+        "self_ball_dist_t1": 0.8404603198775537,
+        "kickable_margin_t1": 0.08178968012244636,
+        "min_opp_dist_t0": 6.231246877433705,
+        "min_opp_dist_t1": 6.428238308580646,
+        "press_delta": 0.19699143114694095,
+        "progress_x": 0.5433332772876014,
+        "max_speed_along_dir": 2.4804731904014363,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 467,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir0_r5.0_k0",
+        "dir_deg": 0,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.5625,
+        "kick_power": 8.226082336405689,
+        "touch_target": [
+          12.652222778624695,
+          -31.44318782525094
+        ],
+        "self_t1": [
+          11.755235667297264,
+          -31.590046854895693
+        ],
+        "self_ball_dist_t1": 0.908929839138164,
+        "kickable_margin_t1": 0.013320160861835961,
+        "min_opp_dist_t0": 7.1048456873173205,
+        "min_opp_dist_t1": 7.21862521512396,
+        "press_delta": 0.11377952780663936,
+        "progress_x": 0.5625,
+        "max_speed_along_dir": 2.5003414432654063,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 475,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "NO_SAFE_ACTION"
+      ],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 480,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir0_r5.0_k0",
+        "dir_deg": 0,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.49281635203498597,
+        "kick_power": 18.629061042487663,
+        "touch_target": [
+          23.060746176534362,
+          -30.8265212192281
+        ],
+        "self_t1": [
+          22.65521030665642,
+          -31.57353431699271
+        ],
+        "self_ball_dist_t1": 0.849992888199389,
+        "kickable_margin_t1": 0.072257111800611,
+        "min_opp_dist_t0": 5.30417564542188,
+        "min_opp_dist_t1": 5.484637507071449,
+        "press_delta": 0.1804618616495688,
+        "progress_x": 0.4928163520349855,
+        "max_speed_along_dir": 2.254309658487763,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 483,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir-30_r2.0_k0",
+        "dir_deg": -30,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 2.0,
+        "first_speed": 0.4879098386662085,
+        "kick_power": 24.479881561043808,
+        "touch_target": [
+          25.291869967602693,
+          -30.764946477265482
+        ],
+        "self_t1": [
+          24.453040531385717,
+          -30.76303971905174
+        ],
+        "self_ball_dist_t1": 0.838831603357298,
+        "kickable_margin_t1": 0.08341839664270201,
+        "min_opp_dist_t0": 4.84543218594641,
+        "min_opp_dist_t1": 4.975430716910829,
+        "press_delta": 0.1299985309644187,
+        "progress_x": 0.422542315041305,
+        "max_speed_along_dir": 2.2194375284547987,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 492,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir-15_r5.0_k0",
+        "dir_deg": -15,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.3558722832512149,
+        "kick_power": 19.17105309562043,
+        "touch_target": [
+          32.87178988412735,
+          -30.75927501953204
+        ],
+        "self_t1": [
+          32.13387922898509,
+          -30.429153396314334
+        ],
+        "self_ball_dist_t1": 0.8083887809020983,
+        "kickable_margin_t1": 0.1138612190979017,
+        "min_opp_dist_t0": 4.392787159636477,
+        "min_opp_dist_t1": 4.4828516343300215,
+        "press_delta": 0.09006447469354484,
+        "progress_x": 0.3437462292528082,
+        "max_speed_along_dir": 2.2975441090032014,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 495,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir-15_r5.0_k0",
+        "dir_deg": -15,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.167079559804148,
+        "kick_power": 28.866800081611515,
+        "touch_target": [
+          34.83188275857789,
+          -30.662459976829833
+        ],
+        "self_t1": [
+          34.246023865469766,
+          -30.069674336799014
+        ],
+        "self_ball_dist_t1": 0.8334419341865539,
+        "kickable_margin_t1": 0.08880806581344614,
+        "min_opp_dist_t0": 3.6173089023127463,
+        "min_opp_dist_t1": 3.6229082848373153,
+        "press_delta": 0.005599382524569041,
+        "progress_x": 0.16138646185983418,
+        "max_speed_along_dir": 2.0854615279718245,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 498,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir-15_r5.0_k0",
+        "dir_deg": -15,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.2804522940160528,
+        "kick_power": 13.649150238205806,
+        "touch_target": [
+          35.42063751902625,
+          -31.51618859623842
+        ],
+        "self_t1": [
+          34.853366628931795,
+          -30.846093000544656
+        ],
+        "self_ball_dist_t1": 0.8779660415510013,
+        "kickable_margin_t1": 0.044283958448998684,
+        "min_opp_dist_t0": 3.8556029149586917,
+        "min_opp_dist_t1": 3.958666955024394,
+        "press_delta": 0.10306404006570213,
+        "progress_x": 0.27089611383212286,
+        "max_speed_along_dir": 1.9517751331550832,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 500,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir0_r5.0_k0",
+        "dir_deg": 0,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.3735439272090011,
+        "kick_power": 14.805926187942992,
+        "touch_target": [
+          36.19102414823252,
+          -31.980948826977823
+        ],
+        "self_t1": [
+          35.307866461373855,
+          -31.715324244858316
+        ],
+        "self_ball_dist_t1": 0.9222385366507482,
+        "kickable_margin_t1": 1.1463349251839006e-05,
+        "min_opp_dist_t0": 4.515620228839687,
+        "min_opp_dist_t1": 4.6771667773911885,
+        "press_delta": 0.16154654855150152,
+        "progress_x": 0.3735439272089991,
+        "max_speed_along_dir": 2.0688563176020205,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 502,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "FIELD_BOUNDARY_UNSAFE"
+      ],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 505,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "OPPONENT_RACE_UNSAFE"
+      ],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 508,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "OPPONENT_RACE_UNSAFE"
+      ],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 597,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-60_r5.0_k0",
+        "dir_deg": -60,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.8692219216541985,
+        "kick_power": 59.06343732005487,
+        "touch_target": [
+          47.1681247835998,
+          -28.490697472043788
+        ],
+        "self_t1": [
+          47.64226707031705,
+          -27.722215382252905
+        ],
+        "self_ball_dist_t1": 0.9029815227250343,
+        "kickable_margin_t1": 0.019268477274965723,
+        "min_opp_dist_t0": 6.223217674027834,
+        "min_opp_dist_t1": 6.86137793721976,
+        "press_delta": 0.6381602631919252,
+        "progress_x": 0.4346109608271007,
+        "max_speed_along_dir": 2.0560218949539486,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1023,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-90_r3.5_k0",
+        "dir_deg": -90,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 3.5,
+        "first_speed": 0.8725303649902343,
+        "kick_power": 54.233747122081525,
+        "touch_target": [
+          -5.673233252629218,
+          -29.102331502750943
+        ],
+        "self_t1": [
+          -5.471177074727385,
+          -28.202497937919958
+        ],
+        "self_ball_dist_t1": 0.9222402850801602,
+        "kickable_margin_t1": 9.714919839809433e-06,
+        "min_opp_dist_t0": 12.109096702415087,
+        "min_opp_dist_t1": 12.265577802017297,
+        "press_delta": 0.15648109960221035,
+        "progress_x": 0.0,
+        "max_speed_along_dir": 3.0,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1027,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-90_r3.5_k0",
+        "dir_deg": -90,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 3.5,
+        "first_speed": 0.6217796879452389,
+        "kick_power": 33.492399753883035,
+        "touch_target": [
+          -3.378701250687687,
+          -29.7180609467096
+        ],
+        "self_t1": [
+          -3.660832240714559,
+          -28.840055526592923
+        ],
+        "self_ball_dist_t1": 0.9222209134951359,
+        "kickable_margin_t1": 2.9086504864106466e-05,
+        "min_opp_dist_t0": 10.473465141515828,
+        "min_opp_dist_t1": 10.632394927848587,
+        "press_delta": 0.15892978633275945,
+        "progress_x": 0.0,
+        "max_speed_along_dir": 2.057536945965307,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 806,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "NEXT_CYCLE_NOT_KICKABLE"
+      ],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 841,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir-30_r5.0_k0",
+        "dir_deg": -30,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.3618465246874237,
+        "kick_power": 16.338471990114385,
+        "touch_target": [
+          7.300000022642184,
+          -29.78115820217246
+        ],
+        "self_t1": [
+          6.9293660116616795,
+          -29.1121523668257
+        ],
+        "self_ball_dist_t1": 0.7648126423010486,
+        "kickable_margin_t1": 0.1574373576989514,
+        "min_opp_dist_t0": 2.5333598556859327,
+        "min_opp_dist_t1": 2.6516795838807865,
+        "press_delta": 0.11831972819485381,
+        "progress_x": 0.3133682826504218,
+        "max_speed_along_dir": 2.352944668329464,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 851,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "SAFE_BACK_PASS"
+      ],
+      "fallback_class": "SAFE_BACK_PASS",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 860,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir-15_r2.0_k0",
+        "dir_deg": -15,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 2.0,
+        "first_speed": 0.3551892868197427,
+        "kick_power": 22.67891355258606,
+        "touch_target": [
+          24.875365629001845,
+          -32.01040962660189
+        ],
+        "self_t1": [
+          24.059483032603705,
+          -31.777370076431204
+        ],
+        "self_ball_dist_t1": 0.8485115456192253,
+        "kickable_margin_t1": 0.07373845438077475,
+        "min_opp_dist_t0": 3.645827055184094,
+        "min_opp_dist_t1": 3.653833139438434,
+        "press_delta": 0.008006084254339907,
+        "progress_x": 0.343086505360386,
+        "max_speed_along_dir": 2.2459426849198483,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 865,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "FIELD_BOUNDARY_UNSAFE"
+      ],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1000,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-90_r2.0_k0",
+        "dir_deg": -90,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 2.0,
+        "first_speed": 1.3179832458496092,
+        "kick_power": 43.96711332279128,
+        "touch_target": [
+          13.638665104238001,
+          -30.834133025046654
+        ],
+        "self_t1": [
+          13.56507471419784,
+          -29.914846981754085
+        ],
+        "self_ball_dist_t1": 0.9222268565265113,
+        "kickable_margin_t1": 2.3143473488751454e-05,
+        "min_opp_dist_t0": 6.240060797076717,
+        "min_opp_dist_t1": 6.910127652382694,
+        "press_delta": 0.6700668553059765,
+        "progress_x": 0.0,
+        "max_speed_along_dir": 2.92519302595875,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1115,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir90_r2.0_k0",
+        "dir_deg": 90,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 2.0,
+        "first_speed": 1.1287003730441523,
+        "kick_power": 99.99972768640872,
+        "touch_target": [
+          18.854035171018026,
+          -6.062470928789137
+        ],
+        "self_t1": [
+          18.57931239408691,
+          -6.809711628665011
+        ],
+        "self_ball_dist_t1": 0.7961414872469149,
+        "kickable_margin_t1": 0.1261085127530851,
+        "min_opp_dist_t0": 5.820624162042455,
+        "min_opp_dist_t1": 6.900261280015511,
+        "press_delta": 1.0796371179730562,
+        "progress_x": 0.0,
+        "max_speed_along_dir": 1.1287068681627856,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1118,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-90_r5.0_k0",
+        "dir_deg": -90,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.4346516934922162,
+        "kick_power": 56.577090387280684,
+        "touch_target": [
+          20.205140179122477,
+          -6.314634999209113
+        ],
+        "self_t1": [
+          19.44349016608305,
+          -5.9868650320049275
+        ],
+        "self_ball_dist_t1": 0.829182666101984,
+        "kickable_margin_t1": 0.09306733389801602,
+        "min_opp_dist_t0": 6.648811380151856,
+        "min_opp_dist_t1": 6.648822509220571,
+        "press_delta": 1.1129068714588186e-05,
+        "progress_x": 0.0,
+        "max_speed_along_dir": 1.1253724143453165,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1121,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "SAFE_BACK_PASS"
+      ],
+      "fallback_class": "SAFE_BACK_PASS",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1124,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "NO_SAFE_ACTION"
+      ],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 364,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir90_r5.0_k0",
+        "dir_deg": 90,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.5168172218089724,
+        "kick_power": 3.357413010649176,
+        "touch_target": [
+          -0.8826034885901621,
+          2.7117018692755472
+        ],
+        "self_t1": [
+          -0.9740797646209342,
+          1.890169606492972
+        ],
+        "self_ball_dist_t1": 0.8266094409508739,
+        "kickable_margin_t1": 0.09564055904912616,
+        "min_opp_dist_t0": 2.4647462795068145,
+        "min_opp_dist_t1": 2.6090750942569323,
+        "press_delta": 0.14432881475011783,
+        "progress_x": 0.0,
+        "max_speed_along_dir": 2.749783329816366,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 366,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir90_r5.0_k0",
+        "dir_deg": 90,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.3374628601933751,
+        "kick_power": 14.692657139502167,
+        "touch_target": [
+          -0.8175767233467586,
+          3.8657521068739444
+        ],
+        "self_t1": [
+          -0.9129925976439764,
+          2.9496638581883348
+        ],
+        "self_ball_dist_t1": 0.9210439014768894,
+        "kickable_margin_t1": 0.0012060985231105992,
+        "min_opp_dist_t0": 2.4093768090555603,
+        "min_opp_dist_t1": 2.4441387705734186,
+        "press_delta": 0.034761961517858264,
+        "progress_x": 0.0,
+        "max_speed_along_dir": 2.2011874394422604,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 512,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir0_r5.0_k0",
+        "dir_deg": 0,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.19224243164062502,
+        "kick_power": 76.95700967756738,
+        "touch_target": [
+          14.834775451086232,
+          -31.501985170992445
+        ],
+        "self_t1": [
+          14.588013583828594,
+          -32.10310228012549
+        ],
+        "self_ball_dist_t1": 0.6497947353010383,
+        "kickable_margin_t1": 0.27245526469896175,
+        "min_opp_dist_t0": 3.9649146568565876,
+        "min_opp_dist_t1": 3.964931112685894,
+        "press_delta": 1.6455829306316616e-05,
+        "progress_x": 0.1922424316406257,
+        "max_speed_along_dir": 3.0,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 532,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "PRESSURE_INCREASE"
+      ],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 551,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "OPPONENT_RACE_UNSAFE"
+      ],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 579,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-60_r2.0_k0",
+        "dir_deg": -60,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 2.0,
+        "first_speed": 1.0271514892578124,
+        "kick_power": 48.705108148618734,
+        "touch_target": [
+          11.875385379872183,
+          -31.37293653615502
+        ],
+        "self_t1": [
+          11.97950034555076,
+          -30.45658498470917
+        ],
+        "self_ball_dist_t1": 0.922247305182003,
+        "kickable_margin_t1": 2.694817996973242e-06,
+        "min_opp_dist_t0": 5.071542740821235,
+        "min_opp_dist_t1": 5.491613257533407,
+        "press_delta": 0.42007051671217255,
+        "progress_x": 0.5135757446289055,
+        "max_speed_along_dir": 3.0,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 585,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir-30_r5.0_k0",
+        "dir_deg": -30,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.5314079294616973,
+        "kick_power": 34.335063967835275,
+        "touch_target": [
+          14.130254411486629,
+          -29.526411447522264
+        ],
+        "self_t1": [
+          13.321608714335314,
+          -29.30873902942554
+        ],
+        "self_ball_dist_t1": 0.8374300837212689,
+        "kickable_margin_t1": 0.08481991627873109,
+        "min_opp_dist_t0": 2.329587890898684,
+        "min_opp_dist_t1": 2.5396345699826264,
+        "press_delta": 0.2100466790839426,
+        "progress_x": 0.4602127666863183,
+        "max_speed_along_dir": 1.9579540862050127,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 623,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "OPPONENT_RACE_UNSAFE"
+      ],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 669,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-30_r5.0_k0",
+        "dir_deg": -30,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.75,
+        "kick_power": 60.912521660270166,
+        "touch_target": [
+          35.23567316378909,
+          -28.79876439129228
+        ],
+        "self_t1": [
+          34.44961717075534,
+          -29.128560054440868
+        ],
+        "self_ball_dist_t1": 0.8524372138849227,
+        "kickable_margin_t1": 0.06981278611507735,
+        "min_opp_dist_t0": 5.283654608407768,
+        "min_opp_dist_t1": 5.417075057907793,
+        "press_delta": 0.13342044950002485,
+        "progress_x": 0.649519052838329,
+        "max_speed_along_dir": 3.0000000000000004,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 673,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": {
+        "candidate_id": "dir-30_r5.0_k0",
+        "dir_deg": -30,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.550481454010078,
+        "kick_power": 8.79132942961951,
+        "touch_target": [
+          38.05104102358655,
+          -29.652551852798016
+        ],
+        "self_t1": [
+          37.320080556701626,
+          -29.205267942357125
+        ],
+        "self_ball_dist_t1": 0.8569516326420763,
+        "kickable_margin_t1": 0.06529836735792371,
+        "min_opp_dist_t0": 5.889183477248698,
+        "min_opp_dist_t1": 6.182688455134027,
+        "press_delta": 0.2935049778853287,
+        "progress_x": 0.4767309234849222,
+        "max_speed_along_dir": 2.4549579323888056,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 675,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "SAFE_BACK_PASS"
+      ],
+      "fallback_class": "SAFE_BACK_PASS",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 678,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "SAFE_BACK_PASS"
+      ],
+      "fallback_class": "SAFE_BACK_PASS",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 681,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir-30_r5.0_k0",
+        "dir_deg": -30,
+        "kind": "CONTROLLED_DRIBBLE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.5139468856675184,
+        "kick_power": 18.69871779635669,
+        "touch_target": [
+          43.21706874368737,
+          -30.09841116453121
+        ],
+        "self_t1": [
+          42.333091641851794,
+          -29.883635857169875
+        ],
+        "self_ball_dist_t1": 0.9096944262892793,
+        "kickable_margin_t1": 0.012555573710720691,
+        "min_opp_dist_t0": 3.864919054975677,
+        "min_opp_dist_t1": 4.10478714324276,
+        "press_delta": 0.23986808826708295,
+        "progress_x": 0.44509105918396585,
+        "max_speed_along_dir": 2.3433834560690237,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 686,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "NO_SAFE_ACTION"
+      ],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 729,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "OPPONENT_RACE_UNSAFE"
+      ],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1542,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir60_r5.0_k0",
+        "dir_deg": 60,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 1.436837637281817,
+        "kick_power": 60.10214771443459,
+        "touch_target": [
+          7.681029526989582,
+          -31.473584638140476
+        ],
+        "self_t1": [
+          7.388652922264003,
+          -32.346683892342185
+        ],
+        "self_ball_dist_t1": 0.9207531627306185,
+        "kickable_margin_t1": 0.0014968372693815457,
+        "min_opp_dist_t0": 2.8254475745103558,
+        "min_opp_dist_t1": 4.080233955830758,
+        "press_delta": 1.2547863813204025,
+        "progress_x": 0.7184188186409086,
+        "max_speed_along_dir": 2.441510801542988,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1553,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "PRIORITY_PASS"
+      ],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1556,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "exclusions": [
+        "PRIORITY_PASS"
+      ],
+      "fallback_class": "LATERAL_ESCAPE",
+      "selected": null,
+      "runtime_usec": 286
+    },
+    {
+      "cycle": 1559,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "exclusions": [],
+      "fallback_class": "CONTROLLED_DRIBBLE",
+      "selected": {
+        "candidate_id": "dir60_r5.0_k0",
+        "dir_deg": 60,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.5072478494150685,
+        "kick_power": 8.01087944067026,
+        "touch_target": [
+          16.475135857037408,
+          -28.633931546527027
+        ],
+        "self_t1": [
+          16.043137132625215,
+          -29.44059923085845
+        ],
+        "self_ball_dist_t1": 0.9150604629413192,
+        "kickable_margin_t1": 0.007189537058680862,
+        "min_opp_dist_t0": 2.4117225428925293,
+        "min_opp_dist_t1": 2.605661211243537,
+        "press_delta": 0.1939386683510076,
+        "progress_x": 0.2536239247075329,
+        "max_speed_along_dir": 2.6245149664458483,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      },
+      "runtime_usec": 286
+    }
+  ],
+  "fixtures_all_pass": true,
+  "fixtures_zero_unsafe_accepts": true,
+  "figures": [
+    "docs/game_analysis/p9_pressure_relief_touch_v1/figures/k0_funnel.png",
+    "docs/game_analysis/p9_pressure_relief_touch_v1/figures/k0_touch_targets.png"
+  ],
+  "evidence_separation": {
+    "physical_projections": true,
+    "geometric_classifications": true,
+    "observed_behavioral_outcomes": false,
+    "no_counterfactual_possession_claims_from_replay": true
+  },
+  "d0_preserved": true,
+  "c3_apply": false,
+  "f15_v222": false
+}

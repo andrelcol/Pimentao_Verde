@@ -1,0 +1,536 @@
+{
+  "n_no_support": 25,
+  "rate": 0.36764705882352944,
+  "class_counts": {
+    "CONTROLLED_DRIBBLE": 9,
+    "SAFE_BACK_PASS": 4,
+    "LATERAL_ESCAPE": 5,
+    "SHIELD_AND_WAIT": 6,
+    "NO_SAFE_ACTION": 1
+  },
+  "safe_escape_rate": 0.96,
+  "states": [
+    {
+      "trial_index": 4,
+      "match_id": "acquire_match_5_20260928_063627",
+      "fallback": {
+        "class": "CONTROLLED_DRIBBLE",
+        "pressure_m": 1.5339527239574804,
+        "n_free_dirs": 1,
+        "free_dirs_deg": [
+          180
+        ],
+        "sideline_dist_m": 2.2431873381893723,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 5,
+      "match_id": "acquire_match_6_20260928_063627",
+      "fallback": {
+        "class": "SAFE_BACK_PASS",
+        "pressure_m": 4.230297785460516,
+        "n_free_dirs": 4,
+        "free_dirs_deg": [
+          0,
+          90,
+          135,
+          180
+        ],
+        "sideline_dist_m": 4.00831016879167,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": true
+      },
+      "historical_exploratory": {
+        "class": "H_NOT_OBSERVABLE",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 8,
+      "match_id": "acquire_match_7_20260928_063627",
+      "fallback": {
+        "class": "CONTROLLED_DRIBBLE",
+        "pressure_m": 1.5452232011065645,
+        "n_free_dirs": 2,
+        "free_dirs_deg": [
+          135,
+          180
+        ],
+        "sideline_dist_m": 2.1679670279715495,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 11,
+      "match_id": "acquire_match_10_20260928_063627",
+      "fallback": {
+        "class": "SAFE_BACK_PASS",
+        "pressure_m": 3.22102265934503,
+        "n_free_dirs": 3,
+        "free_dirs_deg": [
+          0,
+          135,
+          180
+        ],
+        "sideline_dist_m": 2.631619685850602,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": true
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": true,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 22,
+      "match_id": "acquire_match_22_20260928_063627",
+      "fallback": {
+        "class": "SAFE_BACK_PASS",
+        "pressure_m": 2.825194746934842,
+        "n_free_dirs": 3,
+        "free_dirs_deg": [
+          0,
+          135,
+          180
+        ],
+        "sideline_dist_m": 2.69325056135515,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": true
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": true,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 24,
+      "match_id": "acquire_match_24_20260928_063627",
+      "fallback": {
+        "class": "CONTROLLED_DRIBBLE",
+        "pressure_m": 4.653936793641943,
+        "n_free_dirs": 3,
+        "free_dirs_deg": [
+          0,
+          135,
+          180
+        ],
+        "sideline_dist_m": 0.746526293297805,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 29,
+      "match_id": "acquire_match_26_20260928_063627",
+      "fallback": {
+        "class": "CONTROLLED_DRIBBLE",
+        "pressure_m": 2.3932718204592223,
+        "n_free_dirs": 5,
+        "free_dirs_deg": [
+          0,
+          180,
+          225,
+          270,
+          315
+        ],
+        "sideline_dist_m": 9.444705386338946,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 32,
+      "match_id": "acquire_match_28_20260928_063627",
+      "fallback": {
+        "class": "SAFE_BACK_PASS",
+        "pressure_m": 2.7721248474794318,
+        "n_free_dirs": 3,
+        "free_dirs_deg": [
+          0,
+          135,
+          180
+        ],
+        "sideline_dist_m": 3.294162213690967,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": true
+      },
+      "historical_exploratory": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 35,
+      "match_id": "acquire_match_29_20260928_063627",
+      "fallback": {
+        "class": "CONTROLLED_DRIBBLE",
+        "pressure_m": 7.608344090662736,
+        "n_free_dirs": 4,
+        "free_dirs_deg": [
+          0,
+          90,
+          135,
+          180
+        ],
+        "sideline_dist_m": 1.7463265425653347,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": true
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 36,
+      "match_id": "acquire_match_30_20260928_063627",
+      "fallback": {
+        "class": "LATERAL_ESCAPE",
+        "pressure_m": 4.8794542983821305,
+        "n_free_dirs": 4,
+        "free_dirs_deg": [
+          0,
+          90,
+          135,
+          180
+        ],
+        "sideline_dist_m": 3.7799999999999727,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": true,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 39,
+      "match_id": "acquire_match_31_20260928_063627",
+      "fallback": {
+        "class": "SHIELD_AND_WAIT",
+        "pressure_m": Infinity,
+        "n_free_dirs": 0,
+        "free_dirs_deg": [],
+        "sideline_dist_m": -1.7976931348623157e+308,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": true,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 42,
+      "match_id": "acquire_match_32_20260928_063627",
+      "fallback": {
+        "class": "CONTROLLED_DRIBBLE",
+        "pressure_m": 2.817695534591627,
+        "n_free_dirs": 3,
+        "free_dirs_deg": [
+          0,
+          45,
+          90
+        ],
+        "sideline_dist_m": 3.6056407196369484,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 45,
+      "match_id": "acquire_match_34_20260928_063627",
+      "fallback": {
+        "class": "LATERAL_ESCAPE",
+        "pressure_m": 4.7812237563406175,
+        "n_free_dirs": 5,
+        "free_dirs_deg": [
+          0,
+          90,
+          180,
+          225,
+          315
+        ],
+        "sideline_dist_m": 5.19849807859044,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": true
+      },
+      "historical_exploratory": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 50,
+      "match_id": "acquire_match_37_20260928_063627",
+      "fallback": {
+        "class": "NO_SAFE_ACTION",
+        "pressure_m": 1.7615249234368604,
+        "n_free_dirs": 0,
+        "free_dirs_deg": [],
+        "sideline_dist_m": 3.001707547151348,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 51,
+      "match_id": "acquire_match_37_20260928_063627",
+      "fallback": {
+        "class": "SHIELD_AND_WAIT",
+        "pressure_m": Infinity,
+        "n_free_dirs": 0,
+        "free_dirs_deg": [],
+        "sideline_dist_m": -1.7976931348623157e+308,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "H_NOT_OBSERVABLE",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 55,
+      "match_id": "acquire_match_41_20260928_063627",
+      "fallback": {
+        "class": "CONTROLLED_DRIBBLE",
+        "pressure_m": 1.626071556022015,
+        "n_free_dirs": 2,
+        "free_dirs_deg": [
+          0,
+          180
+        ],
+        "sideline_dist_m": 1.9342267197842133,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 57,
+      "match_id": "acquire_match_43_20260928_063627",
+      "fallback": {
+        "class": "CONTROLLED_DRIBBLE",
+        "pressure_m": 2.056530378383478,
+        "n_free_dirs": 1,
+        "free_dirs_deg": [
+          45
+        ],
+        "sideline_dist_m": 3.1468111520147772,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 59,
+      "match_id": "acquire_match_45_20260928_063627",
+      "fallback": {
+        "class": "SHIELD_AND_WAIT",
+        "pressure_m": Infinity,
+        "n_free_dirs": 0,
+        "free_dirs_deg": [],
+        "sideline_dist_m": -1.7976931348623157e+308,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": true,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 60,
+      "match_id": "acquire_match_46_20260928_063627",
+      "fallback": {
+        "class": "LATERAL_ESCAPE",
+        "pressure_m": 4.9643505987607135,
+        "n_free_dirs": 4,
+        "free_dirs_deg": [
+          0,
+          90,
+          135,
+          180
+        ],
+        "sideline_dist_m": 3.2693742520437006,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": true
+      },
+      "historical_exploratory": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 61,
+      "match_id": "acquire_match_47_20260928_063627",
+      "fallback": {
+        "class": "SHIELD_AND_WAIT",
+        "pressure_m": Infinity,
+        "n_free_dirs": 0,
+        "free_dirs_deg": [],
+        "sideline_dist_m": -1.7976931348623157e+308,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 64,
+      "match_id": "acquire_match_49_20260928_063627",
+      "fallback": {
+        "class": "LATERAL_ESCAPE",
+        "pressure_m": 4.517165026878284,
+        "n_free_dirs": 3,
+        "free_dirs_deg": [
+          0,
+          90,
+          180
+        ],
+        "sideline_dist_m": 3.1499999999953836,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "C_OPTION_TOO_SHORT",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 65,
+      "match_id": "acquire_match_50_20260928_063627",
+      "fallback": {
+        "class": "CONTROLLED_DRIBBLE",
+        "pressure_m": 1.498943831139908,
+        "n_free_dirs": 2,
+        "free_dirs_deg": [
+          0,
+          180
+        ],
+        "sideline_dist_m": 1.5500023192450882,
+        "frontal_opponents": 1,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 66,
+      "match_id": "acquire_match_50_20260928_063627",
+      "fallback": {
+        "class": "SHIELD_AND_WAIT",
+        "pressure_m": Infinity,
+        "n_free_dirs": 0,
+        "free_dirs_deg": [],
+        "sideline_dist_m": -1.7976931348623157e+308,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": true,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 67,
+      "match_id": "acquire_match_51_20260928_063627",
+      "fallback": {
+        "class": "SHIELD_AND_WAIT",
+        "pressure_m": Infinity,
+        "n_free_dirs": 0,
+        "free_dirs_deg": [],
+        "sideline_dist_m": -1.7976931348623157e+308,
+        "frontal_opponents": 0,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    },
+    {
+      "trial_index": 68,
+      "match_id": "acquire_match_51_20260928_063627",
+      "fallback": {
+        "class": "LATERAL_ESCAPE",
+        "pressure_m": 1.2556904065267804,
+        "n_free_dirs": 1,
+        "free_dirs_deg": [
+          180
+        ],
+        "sideline_dist_m": 1.7027125725214773,
+        "frontal_opponents": 2,
+        "safe_back_pass_available": false
+      },
+      "historical_exploratory": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "primary_success": false,
+        "label": "EXPLORATORY_outcome_not_for_selection"
+      }
+    }
+  ],
+  "note": "Shadow classification only; P9 not altered; outcomes exploratory."
+}

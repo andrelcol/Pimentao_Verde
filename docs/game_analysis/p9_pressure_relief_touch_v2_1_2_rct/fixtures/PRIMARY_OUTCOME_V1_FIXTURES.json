@@ -1,0 +1,244 @@
+{
+  "document": "PRIMARY_OUTCOME_V1_FIXTURES",
+  "FIXTURES_OK": true,
+  "n_cases": 26,
+  "dual_run_identical": true,
+  "player_order_permutation_ok": true,
+  "rows": [
+    {
+      "name": "01_retain_delta0",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "02_retain_delta_pos",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "03_retain_regress_0_1",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "negative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "04_within_epsilon",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "05_outside_epsilon",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "negative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "06_ball_stopped_control",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "07_abs_delta_lt_0_5",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "08_regress_lt_1_5",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "negative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "09_loss_and_recovery",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "opponent_control_in_window",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "10_loose_mid_control_t10",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "11_contested_mid_control_t10",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "12_loose_t10",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "not_team_control_at_t10_LOOSE",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "13_contested_t10",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "not_team_control_at_t10_CONTESTED",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "14_pass_carrier_change",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "15_ball_carrier_disagree",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "negative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "16_tackle_affects_ball",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "opponent_control_in_window",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "17_tackle_no_effect",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "18_restart_ours",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "restart_ours_retained_nonnegative",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "19_restart_opponent",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "restart_opponent",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "20_goal_ours",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "goal_ours",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "21_goal_opponent",
+      "expected": "FAILURE",
+      "run1": "FAILURE",
+      "run2": "FAILURE",
+      "reason": "goal_opponent",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "22_truncated",
+      "expected": "NOT_OBSERVABLE",
+      "run1": "NOT_OBSERVABLE",
+      "run2": "NOT_OBSERVABLE",
+      "reason": "match_interrupted_before_t10_without_classifiable_terminal",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "23_right_side_normalized",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "24_duplicate_key",
+      "expected": "NOT_OBSERVABLE",
+      "run1": "NOT_OBSERVABLE",
+      "run2": "NOT_OBSERVABLE",
+      "reason": "unresolvable_duplicate_episode_key",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "25a_player_order_a",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    },
+    {
+      "name": "25b_player_order_b",
+      "expected": "SUCCESS",
+      "run1": "SUCCESS",
+      "run2": "SUCCESS",
+      "reason": "retained_nonnegative_ball_progress",
+      "identical": true,
+      "matches_expected": true
+    }
+  ],
+  "protocol_sha256": "77e532ef146ffe2d40026c1ef9cee3bd09b6737a2d731e354d732edf9d4da662"
+}

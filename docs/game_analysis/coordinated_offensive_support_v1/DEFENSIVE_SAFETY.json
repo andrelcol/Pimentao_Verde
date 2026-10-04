@@ -1,0 +1,62 @@
+{
+  "bars": {
+    "method": "Simulate instantaneous turnover at carrier; evaluate post-move positions of assigned players vs pre-move",
+    "max_mean_players_ahead_of_ball_after_turnover": 2.5,
+    "max_fraction_open_central_corridor": 0.35,
+    "max_mean_home_displacement_m": 10.0,
+    "max_mean_recovery_eta_s": 2.5,
+    "zero_offside_among_selected_structures": true
+  },
+  "by_variant": {
+    "J0": {
+      "mean_players_ahead": 0.64,
+      "open_corridor_fraction": 0.92,
+      "mean_home_disp": 2.419513276511725,
+      "mean_recovery_eta": 0.21174173417196598,
+      "offside_violations": 0,
+      "fail": [
+        "open_corridor"
+      ]
+    },
+    "C0": {
+      "mean_players_ahead": 0.37209302325581395,
+      "open_corridor_fraction": 0.9302325581395349,
+      "mean_home_disp": 2.5272249553813566,
+      "mean_recovery_eta": 0.08034245350435495,
+      "offside_violations": 0,
+      "fail": [
+        "open_corridor"
+      ]
+    },
+    "C1": {
+      "mean_players_ahead": 0.37209302325581395,
+      "open_corridor_fraction": 0.9302325581395349,
+      "mean_home_disp": 2.310289451753914,
+      "mean_recovery_eta": 0.07123958966201266,
+      "offside_violations": 0,
+      "fail": [
+        "open_corridor"
+      ]
+    },
+    "C2": {
+      "mean_players_ahead": 0.6829268292682927,
+      "open_corridor_fraction": 0.8780487804878049,
+      "mean_home_disp": 4.374140931265036,
+      "mean_recovery_eta": 0.34593073317999756,
+      "offside_violations": 0,
+      "fail": [
+        "open_corridor"
+      ]
+    },
+    "C3": {
+      "mean_players_ahead": 0.6744186046511628,
+      "open_corridor_fraction": 0.8837209302325582,
+      "mean_home_disp": 4.274024888906316,
+      "mean_recovery_eta": 0.3298409316367419,
+      "offside_violations": 0,
+      "fail": [
+        "open_corridor"
+      ]
+    }
+  }
+}

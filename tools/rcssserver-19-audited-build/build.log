@@ -1,0 +1,199 @@
+[  0%] [BISON][coach_lang_parser] Building parser with bison 3.8.2
+[  1%] [FLEX][coach_lang_tokenizer] Building scanner with flex 2.6.4
+[  2%] Building CXX object rcss/conf/CMakeFiles/RCSSConfParser.dir/parser.cpp.o
+[  3%] Building CXX object rcss/net/CMakeFiles/RCSSNet.dir/addr.cpp.o
+[  3%] Building CXX object rcss/conf/CMakeFiles/RCSSConfParser.dir/statushandler.cpp.o
+[  5%] Building CXX object rcss/gzip/CMakeFiles/RCSSGZ.dir/gzstream.cpp.o
+[  5%] Building CXX object rcss/net/CMakeFiles/RCSSNet.dir/socketstreambuf.cpp.o
+[  6%] Building CXX object rcss/conf/CMakeFiles/RCSSConfParser.dir/builder.cpp.o
+[  7%] Building CXX object rcss/gzip/CMakeFiles/RCSSGZ.dir/gzfstream.cpp.o
+[  8%] Building CXX object rcss/conf/CMakeFiles/RCSSConfParser.dir/streamstatushandler.cpp.o
+[  9%] Building CXX object rcss/net/CMakeFiles/RCSSNet.dir/socket.cpp.o
+[ 10%] Building CXX object rcss/net/CMakeFiles/RCSSNet.dir/tcpsocket.cpp.o
+[ 10%] Building CXX object rcss/net/CMakeFiles/RCSSNet.dir/udpsocket.cpp.o
+[ 11%] Generating coach_lang_tok.cpp
+[ 12%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangbuilder.cpp.o
+[ 13%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangmsgbuilder.cpp.o
+[ 14%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangparser.cpp.o
+[ 15%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangmsg.cpp.o
+[ 16%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangmetamsg.cpp.o
+[ 17%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangfreeformmsg.cpp.o
+[ 18%] Linking CXX shared library librcssnet.so
+[ 19%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangunsuppmsg.cpp.o
+[ 19%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangrulemsg.cpp.o
+[ 20%] Linking CXX shared library librcssgz.so
+[ 21%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangdelmsg.cpp.o
+[ 21%] Built target RCSSNet
+[ 22%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clanginfomsg.cpp.o
+[ 23%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangadvicemsg.cpp.o
+[ 23%] Built target RCSSGZ
+[ 24%] Building CXX object src/CMakeFiles/RCSSClient.dir/client.cpp.o
+[ 25%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangdefmsg.cpp.o
+[ 26%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangaction.cpp.o
+[ 27%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/clangutil.cpp.o
+[ 28%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/coach_lang_comp.cpp.o
+[ 29%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/arithop.cpp.o
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/rcss/clang/clangutil.cpp: In member function ‘bool rcss::clang::BallMove::isMember(const rcss::clang::BallMoveToken&) const’:
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/rcss/clang/clangutil.cpp:88:25: warning: left shift of negative value [-Wshift-negative-value]
+   88 |         return (~(((~0) << ((int)TOKEN_MAX)) | M_entries)) == 0;
+      |                    ~~~~~^~~~~~~~~~~~~~~~~~~
+[ 30%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/cond.cpp.o
+[ 30%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/compop.cpp.o
+[ 31%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/region.cpp.o
+[ 32%] Linking CXX executable ../rcssclient
+[ 33%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/rule.cpp.o
+[ 34%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/coach_lang_parser.cpp.o
+[ 35%] Building CXX object rcss/clang/CMakeFiles/RCSSCLangParser.dir/coach_lang_tok.cpp.o
+[ 35%] Built target RCSSClient
+[ 36%] Linking CXX shared library librcssconfparser.so
+[ 36%] Built target RCSSConfParser
+[ 37%] Linking CXX shared library librcssclangparser.so
+[ 37%] Built target RCSSCLangParser
+[ 39%] [BISON][player_command_parser] Building parser with bison 3.8.2
+[ 39%] [FLEX][player_command_tokenizer] Building scanner with flex 2.6.4
+[ 40%] Generating player_command_tok.cpp
+[ 41%] Building CXX object src/CMakeFiles/RCSSServer.dir/bodysender.cpp.o
+[ 42%] Building CXX object src/CMakeFiles/RCSSServer.dir/coach.cpp.o
+[ 42%] Building CXX object src/CMakeFiles/RCSSServer.dir/field.cpp.o
+[ 43%] Building CXX object src/CMakeFiles/RCSSServer.dir/dispsender.cpp.o
+[ 45%] Building CXX object src/CMakeFiles/RCSSServer.dir/audio.cpp.o
+[ 45%] Building CXX object src/CMakeFiles/RCSSServer.dir/initsenderlogger.cpp.o
+[ 46%] Building CXX object src/CMakeFiles/RCSSServer.dir/heteroplayer.cpp.o
+[ 47%] Building CXX object src/CMakeFiles/RCSSServer.dir/csvsaver.cpp.o
+[ 48%] Building CXX object src/CMakeFiles/RCSSServer.dir/initsendermonitor.cpp.o
+[ 49%] Building CXX object src/CMakeFiles/RCSSServer.dir/initsender.cpp.o
+[ 50%] Building CXX object src/CMakeFiles/RCSSServer.dir/fullstatesender.cpp.o
+[ 51%] Building CXX object src/CMakeFiles/RCSSServer.dir/initsendercoach.cpp.o
+[ 52%] Building CXX object src/CMakeFiles/RCSSServer.dir/initsenderonlinecoach.cpp.o
+[ 53%] Building CXX object src/CMakeFiles/RCSSServer.dir/initsenderplayer.cpp.o
+[ 54%] Building CXX object src/CMakeFiles/RCSSServer.dir/landmarkreader.cpp.o
+[ 54%] Building CXX object src/CMakeFiles/RCSSServer.dir/leg.cpp.o
+[ 55%] Building CXX object src/CMakeFiles/RCSSServer.dir/logger.cpp.o
+[ 56%] Building CXX object src/CMakeFiles/RCSSServer.dir/main.cpp.o
+[ 57%] Building CXX object src/CMakeFiles/RCSSServer.dir/monitor.cpp.o
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/dispsender.cpp: In member function ‘virtual void rcss::DispSenderLoggerV1::sendMsg(BoardType, const char*)’:
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/dispsender.cpp:754:17: warning: ‘char* __builtin_strncpy(char*, const char*, long unsigned int)’ specified bound depends on the length of the source argument [-Wstringop-truncation]
+  754 |     std::strncpy( disp.body.msg.message,
+      |                 ^
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/dispsender.cpp:757:40: note: length computed here
+  757 |                             std::strlen( msg ) ) );
+      |                             ~~~~~~~~~~~^~~~~~~
+[ 58%] Building CXX object src/CMakeFiles/RCSSServer.dir/pcombuilder.cpp.o
+[ 59%] Building CXX object src/CMakeFiles/RCSSServer.dir/pcomparser.cpp.o
+[ 60%] Building CXX object src/CMakeFiles/RCSSServer.dir/player.cpp.o
+[ 61%] Building CXX object src/CMakeFiles/RCSSServer.dir/playerparam.cpp.o
+[ 62%] Building CXX object src/CMakeFiles/RCSSServer.dir/object.cpp.o
+In file included from /home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:25,
+                 from /home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/logger.cpp:42:
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:79:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, const std::string&) const’ was hidden [-Woverloaded-virtual=]
+   79 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:75:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, const double&) const’ was hidden [-Woverloaded-virtual=]
+   75 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:71:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, bool) const’ was hidden [-Woverloaded-virtual=]
+   71 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:67:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, unsigned int) const’ was hidden [-Woverloaded-virtual=]
+   67 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:63:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, int) const’ was hidden [-Woverloaded-virtual=]
+   63 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+[ 63%] Building CXX object src/CMakeFiles/RCSSServer.dir/referee.cpp.o
+[ 63%] Building CXX object src/CMakeFiles/RCSSServer.dir/remoteclient.cpp.o
+[ 64%] Building CXX object src/CMakeFiles/RCSSServer.dir/resultsaver.cpp.o
+[ 65%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializer.cpp.o
+[ 66%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializercoachstdv1.cpp.o
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/logger.cpp: In member function ‘void Logger::writeTextLog(const Stadium&, const char*, TextLogFlag)’:
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/logger.cpp:1257:21: warning: ‘char* __builtin___strncpy_chk(char*, const char*, long unsigned int, long unsigned int)’ specified bound depends on the length of the source argument [-Wstringop-truncation]
+ 1257 |         std::strncpy( buf, message, std::min( max_message_length_for_display,
+      |                     ^
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/logger.cpp:1258:63: note: length computed here
+ 1258 |                                               (int)std::strlen( message ) ) );
+      |                                                    ~~~~~~~~~~~^~~~~~~~~~~
+[ 67%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializercoachstdv7.cpp.o
+[ 68%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializercoachstdv8.cpp.o
+[ 69%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializercoachstdv13.cpp.o
+[ 70%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializercoachstdv14.cpp.o
+[ 71%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializercommonstdv1.cpp.o
+[ 72%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializercommonstdv7.cpp.o
+[ 72%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializercommonstdv8.cpp.o
+[ 73%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializercommonjson.cpp.o
+[ 74%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializermonitor.cpp.o
+[ 75%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializeronlinecoachstdv1.cpp.o
+In file included from /home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:25,
+                 from /home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.cpp:26:
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:79:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, const std::string&) const’ was hidden [-Woverloaded-virtual=]
+   79 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:75:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, const double&) const’ was hidden [-Woverloaded-virtual=]
+   75 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:71:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, bool) const’ was hidden [-Woverloaded-virtual=]
+   71 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:67:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, unsigned int) const’ was hidden [-Woverloaded-virtual=]
+   67 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv7.h:63:10: warning: ‘virtual void rcss::SerializerCommonStdv7::serializeParam(std::ostream&, int) const’ was hidden [-Woverloaded-virtual=]
+   63 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited-src/rcssserver-rcssserver-19.0.0/src/serializercommonstdv8.h:69:10: note:   by ‘rcss::SerializerCommonStdv8::serializeParam’
+   69 |     void serializeParam( std::ostream & strm,
+      |          ^~~~~~~~~~~~~~
+[ 76%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializeronlinecoachstdv6.cpp.o
+[ 77%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializeronlinecoachstdv7.cpp.o
+[ 78%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializeronlinecoachstdv8.cpp.o
+[ 79%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializeronlinecoachstdv13.cpp.o
+[ 80%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializeronlinecoachstdv14.cpp.o
+[ 81%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializerplayerstdv1.cpp.o
+[ 81%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializerplayerstdv5.cpp.o
+[ 82%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializerplayerstdv7.cpp.o
+[ 83%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializerplayerstdv8.cpp.o
+[ 84%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializerplayerstdv13.cpp.o
+[ 85%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializerplayerstdv14.cpp.o
+[ 86%] Building CXX object src/CMakeFiles/RCSSServer.dir/serializerplayerstdv18.cpp.o
+[ 87%] Building CXX object src/CMakeFiles/RCSSServer.dir/serverparam.cpp.o
+[ 88%] Building CXX object src/CMakeFiles/RCSSServer.dir/stadium.cpp.o
+[ 89%] Building CXX object src/CMakeFiles/RCSSServer.dir/stdoutsaver.cpp.o
+[ 90%] Building CXX object src/CMakeFiles/RCSSServer.dir/stdtimer.cpp.o
+[ 90%] Building CXX object src/CMakeFiles/RCSSServer.dir/synctimer.cpp.o
+[ 91%] Building CXX object src/CMakeFiles/RCSSServer.dir/team.cpp.o
+[ 92%] Building CXX object src/CMakeFiles/RCSSServer.dir/utility.cpp.o
+[ 93%] Building CXX object src/CMakeFiles/RCSSServer.dir/visualsendercoach.cpp.o
+[ 94%] Building CXX object src/CMakeFiles/RCSSServer.dir/visualsenderplayer.cpp.o
+[ 95%] Building CXX object src/CMakeFiles/RCSSServer.dir/weather.cpp.o
+[ 96%] Building CXX object src/CMakeFiles/RCSSServer.dir/xmlreader.cpp.o
+[ 97%] Building CXX object src/CMakeFiles/RCSSServer.dir/xpmholder.cpp.o
+[ 98%] Building CXX object src/CMakeFiles/RCSSServer.dir/player_command_parser.cpp.o
+[ 99%] Building CXX object src/CMakeFiles/RCSSServer.dir/player_command_tok.cpp.o
+[100%] Linking CXX executable ../rcssserver
+[100%] Built target RCSSServer

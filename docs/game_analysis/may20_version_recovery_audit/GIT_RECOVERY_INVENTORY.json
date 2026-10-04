@@ -1,0 +1,96 @@
+{
+  "document": "GIT_RECOVERY_INVENTORY",
+  "read_only_commands": [
+    "git log --all --decorate --date=iso --stat",
+    "git log --all --reflog --date=iso",
+    "git reflog --all --date=iso",
+    "git stash list",
+    "git fsck --full --no-reflogs --unreachable"
+  ],
+  "no_refs_created_for_dangling": true,
+  "stash": [],
+  "HEAD": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+  "head_date": "2026-05-19 13:30:04 -0300",
+  "head_message": "Adicionando sistema de log",
+  "reachable_may_2026": [
+    {
+      "sha": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+      "date": "2026-05-19 13:30:04 -0300",
+      "message": "Adicionando sistema de log",
+      "parents": ["a7bf807"],
+      "reachable": true,
+      "proximity": "day before Game1 (01:07) and Game2 (14:22)"
+    },
+    {
+      "sha": "86afe15",
+      "date": "2026-05-19 13:16:20 -0300",
+      "message": "Merge pull request #1 from andrelcol/feature/smart-shoot-migration",
+      "reachable": true
+    },
+    {
+      "sha": "a7bf807",
+      "date": "2026-05-19 13:13:09 -0300",
+      "message": "Ajuste repositorio antigo",
+      "reachable": true
+    },
+    {
+      "sha": "a43cd43",
+      "date": "2026-05-19 11:58:16 -0300",
+      "message": "Update team settings",
+      "reachable": true
+    },
+    {
+      "sha": "6a16170 / b9a4e8e",
+      "date": "2026-05-17 17:18:20 -0300",
+      "message": "Remove duplicate build_all.sh (filter-branch rewrite pair)",
+      "reachable": true
+    },
+    {
+      "sha": "cb56176 / 3937d16",
+      "date": "2026-05-17 17:08:56 -0300",
+      "message": "Pimentao_Verde: equipa, librcsc e build reproduzível (amend pair)",
+      "reachable": true
+    }
+  ],
+  "fsck_unreachable": {
+    "commits": 2,
+    "trees": 1,
+    "blobs": 16
+  },
+  "unreachable_commits": [
+    {
+      "sha": "3897b8862910c5920ca4fc0d4a405665f9455682",
+      "author": "André Luiz Cunha de Oliveira",
+      "date": "2026-05-17 16:13:37 -0300",
+      "message": "Initial commit",
+      "stat": "README.md +1",
+      "reachable": false,
+      "relevance": "UNRELATED to May20 player"
+    },
+    {
+      "sha": "9f93f37929ab1584c4261b2e2d8d16fff177590e",
+      "author": "Andre Oliveira",
+      "date": "2026-05-17 17:08:56 -0300",
+      "message": "test",
+      "reachable": false,
+      "note": "pre-amend initial commit leftover from filter-branch/amend"
+    }
+  ],
+  "sampled_unreachable_blobs": [
+    {"sha": "e0c168bbbeeb558e3684e2ead6167ac540c55efe", "type": "blob", "size": 16, "preview": "# Pimentao_Verde"},
+    {"sha": "e772f498eb73d58c7509191140f2dc3e263c6319", "type": "blob", "size": 6821, "preview": "bash CenterInsideSelectionPreference sanity (later experiment, not May20)"},
+    {"sha": "67a3097acd90d3b25900fdd6c575a2ae58c0b565", "type": "blob", "size": 8668, "preview": "CMakeLists sample_player sources"}
+  ],
+  "critical_files_at_2a7d845": {
+    "src/player.conf_version": 18,
+    "src/setplay/bhv_custom_before_kick_off.cpp": "R-shape BKO matches both logs",
+    "src/data/settings/pimentao_verde.json": {
+      "Formation": "523",
+      "UseShootSafe": true,
+      "UseSmartShoot": false,
+      "EnableGameAnalysisLog": false
+    },
+    "src/team_logo.xpm_sha256": "1828b831b3294ee95d09947c357a5bcaa781a39be176eb51a266ffa87a23abe8"
+  },
+  "note": "HEAD has not moved since 2026-05-19. All later work is uncommitted in the dirty tree. No May 20 commits exist."
+}

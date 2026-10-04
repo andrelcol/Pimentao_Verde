@@ -1,0 +1,352 @@
+{
+  "runtime": "/tmp/pv_debug/batch_runs/k0_v212_actuation_sanity_20261003_185413",
+  "persist": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_actuation_sanity_20261003_185413",
+  "results": [
+    {
+      "index": 1,
+      "port": 47000,
+      "pid": 18542,
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_actuation_sanity_20261003_185413/match_slot_1/match_1_match_20261003_185428_Rinobot-Team_vs_unknown_right",
+      "k0_applied": 9,
+      "classes": {
+        "CONTROLLED_DRIBBLE": 1,
+        "LATERAL_ESCAPE": 8
+      },
+      "lifecycle": "INVALID",
+      "score": {
+        "rinobot": 0,
+        "helios": 0
+      },
+      "lifecycle_detail": {
+        "score": {
+          "rinobot": 0,
+          "helios": 0
+        },
+        "lifecycle": "INVALID",
+        "time_over": true,
+        "starts": 0,
+        "force_play_on": false
+      },
+      "runner_rc": 0,
+      "abort": null
+    },
+    {
+      "index": 2,
+      "port": 47020,
+      "pid": 24757,
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_actuation_sanity_20261003_185413/match_slot_2/match_2_match_20261003_190736_Rinobot-Team_vs_unknown_right",
+      "k0_applied": 11,
+      "classes": {
+        "CONTROLLED_DRIBBLE": 3,
+        "LATERAL_ESCAPE": 8
+      },
+      "lifecycle": "INVALID",
+      "score": {
+        "rinobot": 0,
+        "helios": 1
+      },
+      "lifecycle_detail": {
+        "score": {
+          "rinobot": 0,
+          "helios": 1
+        },
+        "lifecycle": "INVALID",
+        "time_over": true,
+        "starts": 0,
+        "force_play_on": false
+      },
+      "runner_rc": 0,
+      "abort": null
+    },
+    {
+      "index": 3,
+      "port": 47040,
+      "pid": 27036,
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_actuation_sanity_20261003_185413/match_slot_3/match_3_match_20261003_192038_Rinobot-Team_vs_unknown_right",
+      "k0_applied": 5,
+      "classes": {
+        "CONTROLLED_DRIBBLE": 3,
+        "LATERAL_ESCAPE": 2
+      },
+      "lifecycle": "INVALID",
+      "score": {
+        "rinobot": 0,
+        "helios": 1
+      },
+      "lifecycle_detail": {
+        "score": {
+          "rinobot": 0,
+          "helios": 1
+        },
+        "lifecycle": "INVALID",
+        "time_over": true,
+        "starts": 0,
+        "force_play_on": false
+      },
+      "runner_rc": 0,
+      "abort": null
+    }
+  ],
+  "total_applied": 25,
+  "total_CONTROLLED_DRIBBLE": 7,
+  "total_LATERAL_ESCAPE": 18,
+  "disk_trace": [
+    {
+      "phase": "start",
+      "free_gib": 12.650028228759766,
+      "ts": "2026-10-03T21:54:13Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 15.09896469116211,
+      "cycle": "?",
+      "ts": "2026-10-03T21:55:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.896717071533203,
+      "cycle": "?",
+      "ts": "2026-10-03T21:56:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.846916198730469,
+      "cycle": "?",
+      "ts": "2026-10-03T21:57:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.827346801757812,
+      "cycle": "?",
+      "ts": "2026-10-03T21:58:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.806396484375,
+      "cycle": "?",
+      "ts": "2026-10-03T21:59:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.791179656982422,
+      "cycle": "?",
+      "ts": "2026-10-03T22:00:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.779293060302734,
+      "cycle": "?",
+      "ts": "2026-10-03T22:01:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.766193389892578,
+      "cycle": "?",
+      "ts": "2026-10-03T22:02:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.754951477050781,
+      "cycle": "?",
+      "ts": "2026-10-03T22:03:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.74441909790039,
+      "cycle": "?",
+      "ts": "2026-10-03T22:04:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.733142852783203,
+      "cycle": "?",
+      "ts": "2026-10-03T22:05:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.730865478515625,
+      "cycle": "?",
+      "ts": "2026-10-03T22:06:14Z"
+    },
+    {
+      "phase": "hb_m1",
+      "free_gib": 14.730457305908203,
+      "cycle": "?",
+      "ts": "2026-10-03T22:07:14Z"
+    },
+    {
+      "phase": "after_m1",
+      "free_gib": 14.576339721679688,
+      "ts": "2026-10-03T22:07:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.47592544555664,
+      "cycle": "?",
+      "ts": "2026-10-03T22:08:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.454322814941406,
+      "cycle": "?",
+      "ts": "2026-10-03T22:09:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.437088012695312,
+      "cycle": "?",
+      "ts": "2026-10-03T22:10:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.42120361328125,
+      "cycle": "?",
+      "ts": "2026-10-03T22:11:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.412544250488281,
+      "cycle": "?",
+      "ts": "2026-10-03T22:12:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.393157958984375,
+      "cycle": "?",
+      "ts": "2026-10-03T22:13:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.383419036865234,
+      "cycle": "?",
+      "ts": "2026-10-03T22:14:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.373611450195312,
+      "cycle": "?",
+      "ts": "2026-10-03T22:15:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.3648681640625,
+      "cycle": "?",
+      "ts": "2026-10-03T22:16:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.351959228515625,
+      "cycle": "?",
+      "ts": "2026-10-03T22:17:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.33367919921875,
+      "cycle": "?",
+      "ts": "2026-10-03T22:18:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.33053207397461,
+      "cycle": "?",
+      "ts": "2026-10-03T22:19:21Z"
+    },
+    {
+      "phase": "hb_m2",
+      "free_gib": 14.330268859863281,
+      "cycle": "?",
+      "ts": "2026-10-03T22:20:21Z"
+    },
+    {
+      "phase": "after_m2",
+      "free_gib": 14.15301513671875,
+      "ts": "2026-10-03T22:20:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 14.050209045410156,
+      "cycle": "?",
+      "ts": "2026-10-03T22:21:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 14.040306091308594,
+      "cycle": "?",
+      "ts": "2026-10-03T22:22:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 14.030696868896484,
+      "cycle": "?",
+      "ts": "2026-10-03T22:23:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 14.022327423095703,
+      "cycle": "?",
+      "ts": "2026-10-03T22:24:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 14.013847351074219,
+      "cycle": "?",
+      "ts": "2026-10-03T22:25:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 14.003646850585938,
+      "cycle": "?",
+      "ts": "2026-10-03T22:26:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 13.99435043334961,
+      "cycle": "?",
+      "ts": "2026-10-03T22:27:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 13.9796142578125,
+      "cycle": "?",
+      "ts": "2026-10-03T22:28:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 13.969593048095703,
+      "cycle": "?",
+      "ts": "2026-10-03T22:29:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 13.95950698852539,
+      "cycle": "?",
+      "ts": "2026-10-03T22:30:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 13.95041275024414,
+      "cycle": "?",
+      "ts": "2026-10-03T22:31:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 13.948688507080078,
+      "cycle": "?",
+      "ts": "2026-10-03T22:32:25Z"
+    },
+    {
+      "phase": "hb_m3",
+      "free_gib": 13.948280334472656,
+      "cycle": "?",
+      "ts": "2026-10-03T22:33:25Z"
+    },
+    {
+      "phase": "after_m3",
+      "free_gib": 13.808975219726562,
+      "ts": "2026-10-03T22:33:29Z"
+    }
+  ],
+  "min_free_gib": 12.545352935791016,
+  "final_free_gib": 13.338226318359375,
+  "protocol_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa"
+}

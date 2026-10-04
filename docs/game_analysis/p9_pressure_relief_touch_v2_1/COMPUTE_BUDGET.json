@@ -1,0 +1,46 @@
+{
+  "document": "COMPUTE_BUDGET",
+  "implementation": "python_offline_interval_bnb",
+  "runtime_comparable": false,
+  "note": "Python interval BnB is NOT a C++ runtime surrogate; do not declare production compute approval.",
+  "budget_usec_p99_frozen": 400,
+  "paths": {
+    "fast_outer": {
+      "n": 30,
+      "p50_us": 5.107998731546104,
+      "p90_us": 7.664304575882852,
+      "p99_us": 26.331616536481327,
+      "max_us": 33.31800689920783
+    },
+    "interval_near": {
+      "n": 20,
+      "p50_us": 4.133500624448061,
+      "p90_us": 5.771602445747704,
+      "p99_us": 6.590599514311179,
+      "max_us": 6.7159999161958694
+    },
+    "full_sweep": {
+      "n": 10,
+      "p50_us": 6.806505552958697,
+      "p90_us": 7.5795993325300515,
+      "p99_us": 8.13525271951221,
+      "max_us": 8.196991984732449
+    },
+    "unresolved_budget": {
+      "n": 5,
+      "p50_us": 4.146000719629228,
+      "p90_us": 8.589410572312772,
+      "p99_us": 9.14525124244392,
+      "max_us": 9.207011316902936
+    },
+    "total_gate": {
+      "n": 47,
+      "p50_us": 132.01299589127302,
+      "p90_us": 192.50520272180438,
+      "p99_us": 569.895761145744,
+      "max_us": 830.8050018968061
+    }
+  },
+  "verdict": "K0_V2_1_COMPUTE_NOT_RUNTIME_COMPARABLE",
+  "pending_label": "CERTIFIED_OFFLINE_RUNTIME_BUDGET_PENDING"
+}

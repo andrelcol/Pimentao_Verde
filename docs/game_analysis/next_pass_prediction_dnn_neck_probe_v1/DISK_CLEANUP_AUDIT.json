@@ -1,0 +1,30 @@
+{
+  "document": "DISK_CLEANUP_AUDIT",
+  "utc": "2026-10-04T02:14:21.548363+00:00",
+  "free_gib_before": 8.477462768554688,
+  "free_gib_after": 12.100994110107422,
+  "removed": [
+    "/tmp/pv_parallel_opponent",
+    "/tmp/pv_parallel_runtime",
+    "/tmp/pv_parallel_logs",
+    "/tmp/pv_debug",
+    "/tmp/pv_parallel_debug/match_6_port_48100",
+    "/tmp/pv_parallel_debug/match_7_port_48120",
+    "/tmp/pv_parallel_debug/match_4_port_48060",
+    "/tmp/pv_parallel_debug/match_2_port_48020",
+    "/tmp/pv_parallel_debug/match_3_port_49040",
+    "/tmp/pv_parallel_debug/match_2_port_49020",
+    "/tmp/pv_parallel_debug/match_1_port_49000",
+    "/tmp/pv_parallel_debug/match_3_port_48040",
+    "/tmp/pv_parallel_debug/match_5_port_48080",
+    "/tmp/pv_parallel_debug/match_1_port_47000",
+    "/tmp/pv_parallel_debug/match_3_port_47040",
+    "/tmp/pv_parallel_debug/match_8_port_48140",
+    "/tmp/pv_parallel_debug/match_2_port_47020"
+  ],
+  "kept_unsafe_unique_jsonl": [
+    "/tmp/pv_parallel_debug/match_1_port_48000"
+  ],
+  "errors": [],
+  "never_removed_canonical_archives": true
+}

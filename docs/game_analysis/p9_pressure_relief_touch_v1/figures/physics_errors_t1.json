@@ -1,0 +1,79 @@
+[
+  {
+    "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+    "ball_err": 0.007934945942510917,
+    "dist_err": 0.005817701394314034,
+    "spd_err": 0.009408264414028311,
+    "kickable": true
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+    "ball_err": 0.041442289380519685,
+    "dist_err": 0.006917385045057789,
+    "spd_err": 0.004680466173889758,
+    "kickable": true
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+    "ball_err": 0.15043683078883993,
+    "dist_err": 0.05006148184026726,
+    "spd_err": 0.07002681197828653,
+    "kickable": true
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+    "ball_err": 0.022785429907875337,
+    "dist_err": 0.006932996675071745,
+    "spd_err": 0.013125205754358937,
+    "kickable": true
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+    "ball_err": 0.06038802965362368,
+    "dist_err": 0.10145193732361679,
+    "spd_err": 0.09445479985240901,
+    "kickable": true
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+    "ball_err": 0.041968635764181215,
+    "dist_err": 0.02091880063855378,
+    "spd_err": 0.015807721214085524,
+    "kickable": true
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+    "ball_err": 0.08851396336512776,
+    "dist_err": 0.06529302023731409,
+    "spd_err": 0.058994092053692104,
+    "kickable": true
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+    "ball_err": 0.07452823680301358,
+    "dist_err": 0.009609861779750206,
+    "spd_err": 0.006555527126900884,
+    "kickable": true
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "ball_err": 0.8833660225689063,
+    "dist_err": 0.841300788315401,
+    "spd_err": 0.7086731556606998,
+    "kickable": false
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+    "ball_err": 0.014028020835227752,
+    "dist_err": 0.04675816201279537,
+    "spd_err": 0.027031203672304494,
+    "kickable": true
+  },
+  {
+    "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+    "ball_err": 0.03964594750429132,
+    "dist_err": 0.08231651972406073,
+    "spd_err": 0.0054468018814913255,
+    "kickable": true
+  }
+]

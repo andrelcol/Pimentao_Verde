@@ -12,6 +12,10 @@ echo "******************************************************************"
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
 
+# Players load Setting::ReadJson() from ./data/settings/ (e.g. teams.conf, pimentao_verde.json)
+# relative to this directory — typically build/src/data/settings/, synced from src/data/settings/
+# on each build (CMake target copy_team_settings). Edit JSON under src/data/settings/ and rebuild.
+
 # dash aborta o script se "." falhar num ficheiro inexistente — testar antes de source
 if [ -f "${DIR}/../../script/setup_libpath.sh" ]; then
   . "${DIR}/../../script/setup_libpath.sh"

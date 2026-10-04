@@ -1,0 +1,255 @@
+{
+  "document": "ACTIONABLE_DIVERGENCES",
+  "n_actionable_gate_eligible": 0,
+  "n_actionable": 0,
+  "by_match": {},
+  "B_correct": 0,
+  "C_wrong": 0,
+  "exploratory_chain_proxy_n": 109,
+  "exploratory_chain_proxy_by_match": {
+    "match_1": 34,
+    "match_2": 44,
+    "match_3": 31
+  },
+  "note": "Gate-eligible B/C require current_neck_target logged. Archive has null \u2192 n_actionable=0. exploratory_* counts are vs chain only.",
+  "chain_divergences_episode": 290,
+  "dnn_correct_on_chain_divergence": 92,
+  "chain_correct_on_chain_divergence": 50,
+  "examples": {
+    "dnn_correct_chain_wrong": [
+      {
+        "episode_key": "match_1|orphan-8-190|8|190",
+        "cycle": 190,
+        "pred": 11,
+        "chain": 8,
+        "label": 11,
+        "horizon": 3
+      },
+      {
+        "episode_key": "match_1|orphan-3-820|3|820",
+        "cycle": 820,
+        "pred": 9,
+        "chain": 3,
+        "label": 9,
+        "horizon": 1
+      },
+      {
+        "episode_key": "match_1|poss-7-849|7|849",
+        "cycle": 849,
+        "pred": 9,
+        "chain": 7,
+        "label": 9,
+        "horizon": 2
+      },
+      {
+        "episode_key": "match_1|orphan-2-983|2|983",
+        "cycle": 983,
+        "pred": 5,
+        "chain": 2,
+        "label": 5,
+        "horizon": 4
+      },
+      {
+        "episode_key": "match_1|orphan-3-995|3|995",
+        "cycle": 995,
+        "pred": 7,
+        "chain": 3,
+        "label": 7,
+        "horizon": 3
+      }
+    ],
+    "dnn_wrong_chain_correct": [
+      {
+        "episode_key": "match_1|orphan-8-323|8|323",
+        "cycle": 323,
+        "pred": 5,
+        "chain": 6,
+        "label": 6
+      },
+      {
+        "episode_key": "match_1|orphan-9-826|9|826",
+        "cycle": 826,
+        "pred": 11,
+        "chain": 5,
+        "label": 5
+      },
+      {
+        "episode_key": "match_1|poss-3-837|3|840",
+        "cycle": 840,
+        "pred": 9,
+        "chain": 7,
+        "label": 7
+      },
+      {
+        "episode_key": "match_1|orphan-5-964|5|964",
+        "cycle": 964,
+        "pred": 7,
+        "chain": 6,
+        "label": 6
+      },
+      {
+        "episode_key": "match_1|orphan-3-1084|3|1084",
+        "cycle": 1084,
+        "pred": 7,
+        "chain": 9,
+        "label": 9
+      }
+    ],
+    "dnn_correct_already_fresh_proxy": [
+      {
+        "episode_key": "match_1|orphan-6-327|6|327",
+        "cycle": 327,
+        "pred": 5,
+        "recv_pos_count": 1,
+        "mechanism": "A_ALREADY_FRESH_NO_INCREMENT"
+      },
+      {
+        "episode_key": "match_1|orphan-9-841|9|841",
+        "cycle": 841,
+        "pred": 7,
+        "recv_pos_count": 0,
+        "mechanism": "A_ALREADY_FRESH_NO_INCREMENT"
+      },
+      {
+        "episode_key": "match_1|poss-5-1026|5|1029",
+        "cycle": 1029,
+        "pred": 9,
+        "recv_pos_count": 0,
+        "mechanism": "A_ALREADY_FRESH_NO_INCREMENT"
+      },
+      {
+        "episode_key": "match_1|orphan-3-1170|3|1170",
+        "cycle": 1170,
+        "pred": 5,
+        "recv_pos_count": 0,
+        "mechanism": "A_ALREADY_FRESH_NO_INCREMENT"
+      },
+      {
+        "episode_key": "match_1|orphan-7-1803|7|1803",
+        "cycle": 1803,
+        "pred": 9,
+        "recv_pos_count": 1,
+        "mechanism": "A_ALREADY_FRESH_NO_INCREMENT"
+      }
+    ],
+    "geom_conflict": [
+      {
+        "episode_key": "match_1|orphan-11-195|11|195",
+        "cycle": 195,
+        "geom_diff_deg": 114.51037979752824,
+        "mechanism": "D_NECK_GEOMETRY_INFEASIBLE"
+      },
+      {
+        "episode_key": "match_1|orphan-3-1783|3|1783",
+        "cycle": 1783,
+        "geom_diff_deg": 101.40135698190514,
+        "mechanism": "D_NECK_GEOMETRY_INFEASIBLE"
+      },
+      {
+        "episode_key": "match_1|orphan-7-1790|7|1790",
+        "cycle": 1790,
+        "geom_diff_deg": 91.77079638495516,
+        "mechanism": "E_BALL_OR_CRITICAL_OBJECT_CONFLICT"
+      },
+      {
+        "episode_key": "match_1|poss-11-1799|11|1801",
+        "cycle": 1801,
+        "geom_diff_deg": 117.4494989546798,
+        "mechanism": "D_NECK_GEOMETRY_INFEASIBLE"
+      },
+      {
+        "episode_key": "match_1|poss-9-1812|9|1817",
+        "cycle": 1817,
+        "geom_diff_deg": 165.61881825725607,
+        "mechanism": "D_NECK_GEOMETRY_INFEASIBLE"
+      }
+    ],
+    "P9_cases": [
+      {
+        "episode_key": "match_1|orphan-9-826|9|826",
+        "cycle": 826,
+        "pred": 11,
+        "chain": 5,
+        "label": 5,
+        "mechanism": "G_NOT_OBSERVABLE",
+        "hit": false
+      },
+      {
+        "episode_key": "match_1|orphan-9-841|9|841",
+        "cycle": 841,
+        "pred": 7,
+        "chain": 7,
+        "label": 7,
+        "mechanism": "A_ALREADY_FRESH_NO_INCREMENT",
+        "hit": true
+      },
+      {
+        "episode_key": "match_1|poss-9-1200|9|1206",
+        "cycle": 1206,
+        "pred": 11,
+        "chain": 11,
+        "label": 9,
+        "mechanism": "G_NOT_OBSERVABLE",
+        "hit": false
+      },
+      {
+        "episode_key": "match_1|poss-9-1739|9|1739",
+        "cycle": 1739,
+        "pred": 8,
+        "chain": 10,
+        "label": 10,
+        "mechanism": "G_NOT_OBSERVABLE",
+        "hit": false
+      },
+      {
+        "episode_key": "match_1|poss-9-1748|9|1755",
+        "cycle": 1755,
+        "pred": 8,
+        "chain": 9,
+        "label": 4,
+        "mechanism": "G_NOT_OBSERVABLE",
+        "hit": false
+      },
+      {
+        "episode_key": "match_1|orphan-9-1797|9|1797",
+        "cycle": 1797,
+        "pred": 7,
+        "chain": 9,
+        "label": 7,
+        "mechanism": "G_NOT_OBSERVABLE",
+        "hit": true
+      },
+      {
+        "episode_key": "match_1|poss-9-1812|9|1817",
+        "cycle": 1817,
+        "pred": 11,
+        "chain": 9,
+        "label": 11,
+        "mechanism": "D_NECK_GEOMETRY_INFEASIBLE",
+        "hit": true
+      },
+      {
+        "episode_key": "match_1|poss-9-5412|9|5418",
+        "cycle": 5418,
+        "pred": 11,
+        "chain": 11,
+        "label": 11,
+        "mechanism": "A_ALREADY_FRESH_NO_INCREMENT",
+        "hit": true
+      }
+    ]
+  },
+  "gate_checks": {
+    "temporal_integrity_ok": true,
+    "mapping_parity": true,
+    "n_unique_labeled_episodes>=100": true,
+    "n_actionable_divergences>=30": false,
+    "actionable_in_>=3_matches": false,
+    "top1_lift_pp>=5": true,
+    "top3_not_below_strongest_baseline": true,
+    "dnn_wins_on_chain_divergences": true,
+    "zero_accepted_critical_conflicts": true,
+    "not_single_class_player_match": true
+  },
+  "verdict": "DNN_PREDICTIVE_BUT_NOT_ACTIONABLE"
+}

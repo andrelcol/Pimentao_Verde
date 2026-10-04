@@ -1,0 +1,94 @@
+{
+  "document": "CPP_COMPUTE_BUDGET",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "optimization": "-O3 -ffp-contract=off",
+  "cpu": "x86_64",
+  "platform": "Linux-7.0.0-31-generic-x86_64-with-glibc2.39",
+  "governor": "powersave",
+  "budget_us_p99": 400,
+  "combined_p99_us": 48.312,
+  "profiles": [
+    {
+      "name": "historical_outer_fast",
+      "n": 2000,
+      "p50_us": 0.595,
+      "p90_us": 0.602,
+      "p99_us": 0.65202,
+      "max_us": 27.218,
+      "last_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+      "false_accept_guard_fail": false
+    },
+    {
+      "name": "nominal_threat",
+      "n": 2000,
+      "p50_us": 0.571,
+      "p90_us": 0.58,
+      "p99_us": 0.63804,
+      "max_us": 10.195,
+      "last_cert": "NOMINAL_TACKLE_THREAT",
+      "false_accept_guard_fail": false
+    },
+    {
+      "name": "certified_interval_safe",
+      "n": 1000,
+      "p50_us": 2.8925,
+      "p90_us": 2.935,
+      "p99_us": 3.10913,
+      "max_us": 42.619,
+      "last_cert": "CERTIFIED_SAFE_INTERVAL",
+      "false_accept_guard_fail": false
+    },
+    {
+      "name": "uncertainty_threat",
+      "n": 400,
+      "p50_us": 38.659,
+      "p90_us": 43.1484,
+      "p99_us": 48.312,
+      "max_us": 80.3,
+      "last_cert": "UNCERTAINTY_TACKLE_THREAT",
+      "false_accept_guard_fail": false
+    },
+    {
+      "name": "full_body_sweep",
+      "n": 400,
+      "p50_us": 0.172,
+      "p90_us": 0.174,
+      "p99_us": 0.188,
+      "max_us": 0.194,
+      "last_cert": "CERTIFIED_SAFE_OUTER_RADIUS",
+      "false_accept_guard_fail": false
+    },
+    {
+      "name": "near_boundary",
+      "n": 800,
+      "p50_us": 0.174,
+      "p90_us": 0.177,
+      "p99_us": 0.24306,
+      "max_us": 10.408,
+      "last_cert": "NOMINAL_TACKLE_THREAT",
+      "false_accept_guard_fail": false
+    },
+    {
+      "name": "node_limit_worst",
+      "n": 200,
+      "p50_us": 5.383,
+      "p90_us": 5.407,
+      "p99_us": 5.5858,
+      "max_us": 9.969,
+      "last_cert": "TACKLE_BOUND_UNRESOLVED",
+      "false_accept_guard_fail": false
+    },
+    {
+      "name": "invalid_params",
+      "n": 1000,
+      "p50_us": 0.064,
+      "p90_us": 0.065,
+      "p99_us": 0.065,
+      "max_us": 0.086,
+      "last_cert": "INVALID_SERVER_PARAMS",
+      "false_accept_guard_fail": false
+    }
+  ],
+  "pass": true,
+  "verdict": "COMPUTE_BUDGET_OK"
+}

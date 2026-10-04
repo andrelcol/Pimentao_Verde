@@ -1,0 +1,195 @@
+{
+  "experiment_name": "advanced_support_v222_possession_randomized",
+  "manifest_revision": "V1_DESIGN_ONLY",
+  "implementation_status": "NOT_IMPLEMENTED",
+  "written_before_first_match": true,
+  "written_at_unix": 1790573314,
+  "timestamp": "20260928_022834",
+  "verdict_of_feasibility_study": "POSSESSION_RANDOMIZATION_FEASIBLE",
+  "prior_study": {
+    "archive": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_195509",
+    "recovery_report": "docs/game_analysis/advanced_support_v222_worldmodel_shadow_clean_recovery.md",
+    "verdict": "ANALYZER_RECOVERED_NO_COMMON_SUPPORT",
+    "matched_pairs": 3,
+    "unmatched_treated": 15,
+    "note": "Prior between-match A/B remains valid as descriptive/historical; not reinterpreted. New design supersedes it for causal claims."
+  },
+  "hypothesis": {
+    "primary": "Among P9 possession episodes that are F15-selectable under frozen V2.2.2, applying the assignment (vs shadow-only) increases the probability that a real passing option persists for >=2 cycles within the POST15 window.",
+    "null": "No difference in that probability under ITT.",
+    "practical_mde_absolute": 0.15,
+    "practical_mide_note": "15 percentage-point absolute increase in real-option persistence rate is the minimum of practical interest; smaller effects may be statistically detectable but are not decision-relevant for enabling V222 by default."
+  },
+  "unit_of_randomization": {
+    "chosen": "possession_episode",
+    "operationalization": "First F15-selectable event (selected_index>=0, carrier=9, play_on) within a P9 possession episode; arm fixed for the rest of that possession.",
+    "rejected_alternatives": [
+      "individual_selectable_event",
+      "half",
+      "full_match"
+    ],
+    "feasibility_basis": "docs/game_analysis/advanced_support_v222_possession_randomized/OFFLINE_FEASIBILITY.json"
+  },
+  "eligibility": {
+    "carrier_unum": 9,
+    "playmode": "play_on",
+    "f15_selectable": "frozen V2.2.2 first-valid candidate exists (selected_index>=0)",
+    "first_only_in_possession": true,
+    "not_during_referee_restart": true,
+    "not_during_active_assignment": true,
+    "not_during_outcome_window_or_washout": true
+  },
+  "possession_definitions": {
+    "source": "Reuse ANALYSIS_MANIFEST likely_possession_ball_dist_m=2.5 and simulate_episode opponent-possession censor",
+    "start": "PlayOn and ball within 2.5m of P9",
+    "maintain": "contiguous cycles with possession gate true (gaps<=2 cycles tolerated in offline recon)",
+    "end": "ball>4m from P9 and nearer opponent, or leave PlayOn, or carrier changes, or goal/out/referee stop",
+    "ambiguous": "If gate flickers, do not re-randomize; only first eligible of the merged episode",
+    "halftime_time_over": "Censor open windows; no new enrollment across half boundary"
+  },
+  "arms": {
+    "TREATMENT_APPLY": "Run frozen V2.2.2 apply path exactly as current experiment_applied (assignment created/hold/owner)",
+    "CONTROL_SHADOW": "Compute and log the same F15 selection as virtual; do NOT create assignment, do NOT alter dash/turn/kick commands or persistent support state"
+  },
+  "washout_cycles": 15,
+  "washout_definition": "After max(possession_end, eligible_cycle+15), wait 15 cycles before next enrollment",
+  "outcome_window_cycles": 15,
+  "f15_frozen": {
+    "version": "v2_2_2_region_aware_pocket",
+    "design": "F15_runner_centered_polar",
+    "chosen_on": "TREINO_acquire_only",
+    "holdout": "ab_control+ab_experiment_must_not_retune",
+    "radials": [
+      0.95,
+      0.8,
+      0.65
+    ],
+    "angles_deg": [
+      0.0,
+      15.0,
+      -15.0,
+      30.0,
+      -30.0
+    ],
+    "max_candidates": 15,
+    "reach_m": 8.0,
+    "generation": "runner_pos + polar(reach*radial, atan2(ideal-runner)+angle)",
+    "selection": "first_valid_in_generation_order",
+    "not_used": "primary_pocket_orbit",
+    "design_rationale_train": {
+      "radial_frac_median_approx": 0.97,
+      "abs_ang_vs_ideal_median_deg_approx": 7.5,
+      "abs_ang_vs_ideal_p90_deg_approx": 23.0,
+      "notes": "Lead with 0.95 then 0.80/0.65 to cover nearer lobe; 0/±15/±30 covers observed angular spread vs runner→ideal."
+    },
+    "offline_gate": {
+      "train_recall_min": 0.75,
+      "val_recall_min": 0.7,
+      "observed_train_recall": 0.8939,
+      "observed_val_recall": 0.9697
+    }
+  },
+  "primary_outcome": {
+    "name": "REAL_OPTION_PERSISTED_GE_2",
+    "definition": "ANY_REAL_PASS_OPTION_CREATED with OPTION_LIFETIME >= option_persist_min_cycles (2) within POST15, using existing geometric_pass_lane definitions",
+    "denominator": "All enrolled randomized possession episodes (ITT), including those that end early",
+    "censoring": "Halftime/time_over/missing RCG => missing primary; analyzed under pre-registered missing rules"
+  },
+  "secondary_outcomes": [
+    "approached (min runner-target dist <= approach_radius_m=5; NOT a tactical success)",
+    "RUNNER_REACHED_USEFUL_REGION",
+    "ANY_REAL_PASS_OPTION_CREATED (lifetime may be <2)",
+    "passed_to_runner",
+    "POSSESSION_PROGRESSION",
+    "F_OPTION_USED_AND_PROGRESSED",
+    "G_POSSESSION_ENDED_BEFORE_EFFECT",
+    "A_TARGET_NOT_USEFUL",
+    "min_runner_target_dist",
+    "first_option_cycle_offset"
+  ],
+  "analysis": {
+    "principle": "intention_to_treat",
+    "estimator": "absolute risk difference (primary rate_T - rate_C)",
+    "ci": "Wilson or Newcombe for RD; plus randomization/permutation test over pre-frozen sequence",
+    "clustering": "Cluster-robust or block-bootstrap by match",
+    "no_propensity_matching": true,
+    "missing_primary": "Primary analysis: complete-case among episodes with observable POST window; sensitivity: treat H_NOT_OBSERVABLE as failure (conservative) and as excluded",
+    "min_episodes_per_arm": 30,
+    "min_matches_with_both_arms": 10,
+    "max_matches": 60,
+    "max_wall_hours": 14,
+    "stopping_rule": "Stop at first of: (both arms >=30 observable primaries AND >=10 matches with both arms) OR max_matches OR referee abort",
+    "data_insufficient_if": "Observable primaries <20 per arm OR <8 matches with both arms OR primary missingness >30%",
+    "positive_effect_if": "ITT RD >= +0.15 and permutation two-sided p<=0.05 and CI excludes 0",
+    "null_effect_if": "ITT RD within [-0.05,+0.05] with CI entirely inside [-0.10,+0.10] at planned N",
+    "inconclusive_otherwise": true
+  },
+  "randomization": {
+    "plan_file": "docs/game_analysis/advanced_support_v222_possession_randomized/RANDOMIZATION_PLAN.json",
+    "plan_sha256": "492595f35f598929206bd9ad565f6e2095f51e4f3130ad1049fa7a6d49e2f437",
+    "method": "permuted_blocks_size_4",
+    "seed": 20260928,
+    "ratio": "1:1",
+    "independent_of_server_random_seed": true,
+    "sequence_sha256": "8292eb4fae3bc8bab9eec53bc23a653a2083821165a845e1368b1101236b88f8",
+    "n_treatment": 64,
+    "n_control": 64
+  },
+  "referee_lifecycle_gates": {
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "expected_start_command_count": 2,
+    "forbid_force_play_on": true,
+    "require_valid_complete_match": true,
+    "time_extended_abort": true
+  },
+  "safety": {
+    "control_shadow_must_not_emit_commands": true,
+    "control_shadow_must_not_create_persistent_assignment_state": true,
+    "treatment_uses_frozen_f15_only": true,
+    "versioned_flags_default_false": true,
+    "no_randomization_during_restart": true,
+    "no_duplicate_trial_same_possession": true
+  },
+  "hashes": {
+    "p9_analysis_manifest_sha256": "deecb00117c1d00043fd2514ab1b313f7556c90156f88062681365f7dca5b831",
+    "v222_frozen_params_sha256": "71ba9ee39b6a4871404fdb12ff0d3453f049afea6ebc3f661fd961b0ff6b130e",
+    "recovered_behavior_summary_sha256": "c5494a31a9e36053d97f7bc2c5ad241e7df3faed60d5be206e832bb6a02b3831",
+    "feasibility_sha256": "dd71d0f6ce390fec225eddaa33abb6700b86c1a802186cf487e0f41747cbba45",
+    "randomization_plan_sha256": "492595f35f598929206bd9ad565f6e2095f51e4f3130ad1049fa7a6d49e2f437"
+  },
+  "budget": {
+    "duration_s_per_match": 750,
+    "target_episodes_per_arm": 30,
+    "expected_matches": 30,
+    "expected_wall_hours": 6.25,
+    "max_matches": 60
+  },
+  "implementation_next_steps_not_in_this_task": [
+    "Wire possession-episode gate + arm latch in trainer/player support path",
+    "Emit trial audit log schema",
+    "Ensure CONTROL_SHADOW dump-only path shares selection code but skips apply",
+    "Add fixtures for latch/washout/restart",
+    "Run short smoke then long acquire under this manifesto"
+  ],
+  "exclusions": {
+    "not_first_eligible_in_possession": true,
+    "during_referee_restart": true,
+    "during_active_assignment_or_hold": true,
+    "during_open_outcome_window": true,
+    "during_washout": true,
+    "across_halftime_or_time_over_boundary": true,
+    "ambiguous_possession_flicker_after_first_draw": "merged into same episode; no re-randomization",
+    "logs_incomplete_precluding_eligibility_audit": "exclude from enrollment if selection dump missing"
+  },
+  "missing_rules": {
+    "primary_complete_case": "Episodes with observable POST15 window enter primary rate denominator",
+    "H_NOT_OBSERVABLE": "Sensitivity: (a) exclude; (b) count as primary failure",
+    "censor_halftime_time_over": "Open windows at half/end => missing primary under complete-case",
+    "noncompliance_treatment_not_applied": "Remain ITT TREATMENT; log actual_action and reason; PP secondary",
+    "multiple_runners": "First eligible runner in episode defines the trial target",
+    "indirect_passes": "Do not count as passed_to_runner (reuse p9_behavior semantics)"
+  },
+  "stopping_rule": "Stop at first of: (both arms >=30 observable primaries AND >=10 matches with both arms) OR max_matches OR referee abort"
+}

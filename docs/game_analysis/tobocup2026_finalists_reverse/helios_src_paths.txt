@@ -1,0 +1,679 @@
+basic_actions/basic_actions.cpp: Bhv_BodyNeckToBall
+basic_actions/basic_actions.cpp: Bhv_BodyNeckToPoint
+basic_actions/basic_actions.cpp: Bhv_NeckBodyToBall
+basic_actions/basic_actions.cpp: Bhv_NeckBodyToPoint.(%.1f, %.1f) angle_buf=%.1f
+basic_actions/basic_actions.cpp: Bhv_NeckBodyToPoint: can face only turn
+basic_actions/basic_actions.cpp: Bhv_NeckBodyToPoin: turn & turn_neck
+basic_actions/basic_actions.cpp: Neck_TurnToBall
+basic_actions/basic_actions.cpp: (Neck_TurnToBall) visible distance
+basic_actions/basic_actions.cpp: Neck_TurnToPoint
+basic_actions/basic_actions.cpp: Neck_TurnToPoint (%.1f %.1f) rel_angle = %.1f
+basic_actions/basic_actions.cpp: Neck_TurnToPoint. cannot turn neck to target points. scan
+basic_actions/basic_actions.cpp: Neck_TurnToRelative
+basic_actions/bhv_receive_heard_pass.cpp:(intention) intercept
+basic_actions/body_dribble2008.cpp: doKickDashes() register intention. dash_count=%d
+basic_actions/body_pass.cpp: execute() failed to pass kick.
+basic_actions/body_pass.cpp: execute() one step kick
+basic_actions/body_pass.cpp: execute() set pass communication.
+basic_actions/intention_dribble2008.cpp: doDash() collision may occur. ball_dist = %f
+basic_actions/intention_dribble2008.cpp: doDash() dash. but run over. ball_dist=%f
+basic_actions/intention_dribble2008.cpp: doDash() last dash. but not kickable at next. ball_dist=%f
+basic_actions/intention_dribble2008.cpp: doDash() next Y difference is over. y_diff = %f
+basic_actions/intention_dribble2008.cpp: doDash() power=%.1f  accel_mag=%.2f
+basic_actions/intention_dribble2008.cpp: doTurn.  but already facing. diff = %.1f  margin=%.1f
+basic_actions/intention_dribble2008.cpp: doTurn. turn to (%.2f, %.2f)
+basic_actions/intention_dribble2008.cpp: execute(). ball will be out of pitch. stop intention.
+basic_actions/intention_dribble2008.cpp: execute(). but exist interfere opponent. cancel intention.
+basic_actions/intention_dribble2008.cpp: execute(). done
+basic_actions/intention_dribble2008.cpp: execute. empty queue.
+basic_actions/intention_dribble2008.cpp: execute() failed to. dash.  clear intention
+basic_actions/intention_dribble2008.cpp: execute(). No command queue
+basic_actions/intention_dribble2008.cpp: existOppnent(). No opponent
+basic_actions/intention_dribble2008.cpp: existOpponent(). but exist kickable opp
+basic_actions/intention_dribble2008.cpp: existOpponent(). but exist near opponent goalie
+basic_actions/intention_dribble2008.cpp: existOpponent(). but opp may reachable(1).
+basic_actions/intention_dribble2008.cpp: existOpponent(). but opp may reachable(2).
+basic_actions/intention_dribble2008.cpp: existOpponent(). exist near opp. but avoidable?
+basic_actions/intention_dribble2008.cpp: existOpponent(). opp angle is known. opp may not be reached.
+basic_actions/intention_dribble2008.cpp: existOpponent(). opp never reach.
+basic_actions/intention_dribble2008.cpp: exuecute() failed to. turn. clear intention
+basic_actions/intention_dribble2008.cpp: finished() check finished. empty queue
+basic_actions/intention_dribble2008.cpp: finished(). heard pass request.
+basic_actions/intention_dribble2008.cpp: finished(). last execute time is not match
+basic_actions/intention_dribble2008.cpp: finished(). not finished yet.
+basic_actions/intention_dribble2008.cpp: finished(). reached target point
+basic_actions/neck_chase_ball.cpp: can_see_next_cycle_narrow = %s
+basic_actions/neck_chase_ball.cpp: can_see_next_cycle = %s
+basic_actions/neck_chase_ball.cpp: may be kicked, set view to synch
+basic_actions/neck_chase_ball.cpp: Neck_ChaseBall
+basic_actions/neck_chase_ball.cpp: predict_step = %d, tackle = [%s]
+basic_actions/neck_chase_ball.cpp: ScanField
+basic_actions/neck_chase_ball.cpp: see_cycles = %d
+basic_actions/neck_chase_ball.cpp: set view to narrow
+basic_actions/neck_chase_ball.cpp: set view to normal
+basic_actions/neck_chase_ball.cpp: set view to synch
+basic_actions/neck_chase_ball.cpp: set view to wide
+basic_actions/neck_chase_ball.cpp: target_angle = %.0f angle_diff = %.0f
+basic_actions/neck_chase_ball.cpp: view untouched
+basic_actions/neck_chase_ball.cpp: will_be_in_visible_area = %s
+basic_actions/neck_scan_field.cpp: (execute) cached angle=%.1f
+basic_actions/neck_scan_field.cpp: (execute) scan players. target_angle=%.1f
+basic_actions/neck_scan_field.cpp: (execute) target_angle=%.1f
+basic_actions/neck_scan_field.cpp: (execute) wide mode scan 
+basic_actions/neck_scan_field.cpp: (existGhostPlayer) detect ghost player %c %d
+basic_actions/neck_scan_players.cpp: (execute) envalid angle
+basic_actions/neck_scan_players.cpp: (execute) target_angle=%.1f cached_value=%.1f
+basic_actions/neck_turn_to_ball_and_player.cpp: ball_angle = %.1f  player_angle = %.1f  my_next_body = %.1f
+basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to ball
+basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to ball and player %d (%.1f %.1f)
+basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to player %d (%.1f %.1f)
+basic_actions/neck_turn_to_ball_and_player.cpp: cannot look both ball and player(2). face to ball
+basic_actions/neck_turn_to_ball_and_player.cpp: cannot look both ball and player %d (%.1f %.1f)
+basic_actions/neck_turn_to_ball_and_player.cpp: face to ball and player %d (%.1f %.1f), face_dir = %.1f 
+basic_actions/neck_turn_to_ball_and_player.cpp: Neck_TurnToBallAndPlayer
+basic_actions/neck_turn_to_ball_and_player.cpp: no target player
+basic_actions/neck_turn_to_ball_and_player.cpp: player %d.is already known
+basic_actions/neck_turn_to_ball_and_player.cpp: player %d is ghost
+basic_actions/neck_turn_to_ball_and_point.cpp: ball_angle = %.1f, point_angle = %.1f, my_next_body = %.1f, neck_width = %.2f
+basic_actions/neck_turn_to_ball_and_point.cpp: ball=NG point(%.1f %.1f)=NG
+basic_actions/neck_turn_to_ball_and_point.cpp: ball=NG point(%.1f %.1f)=OK
+basic_actions/neck_turn_to_ball_and_point.cpp: ball=OK point(%.1f %.1f)=NG
+basic_actions/neck_turn_to_ball_and_point.cpp: cannot look both ball and point (%.1f %.1f)
+basic_actions/neck_turn_to_ball_and_point.cpp: cannot look both ball and point(2). face to ball
+basic_actions/neck_turn_to_ball_and_point.cpp: (execute)
+basic_actions/neck_turn_to_ball_and_point.cpp: face to ball and point (%.1f %.1f), face_dir=%.1f neck_moment=%.1f
+basic_actions/neck_turn_to_ball_and_point.cpp: no target point
+basic_actions/neck_turn_to_ball_or_scan.cpp: ball_count < count_thr, ScanField
+basic_actions/neck_turn_to_ball_or_scan.cpp: ball_count(%d) count_thr(%d)
+basic_actions/neck_turn_to_ball_or_scan.cpp: in visible distance.
+basic_actions/neck_turn_to_ball_or_scan.cpp: never face to ball
+basic_actions/neck_turn_to_ball_or_scan.cpp: turn neck to ball
+basic_actions/neck_turn_to_goalie_or_scan.cpp: detect ghost goalie
+basic_actions/neck_turn_to_goalie_or_scan.cpp:(execute) count_thr=%d
+basic_actions/neck_turn_to_goalie_or_scan.cpp: goalie not found or valid. ball or scan
+basic_actions/neck_turn_to_goalie_or_scan.cpp: goalie not found or valid. face to goal
+basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie and goal. angle=%.0f
+basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie and other area. angle=%.0f
+basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie. pos=(%.1f %.1f)
+basic_actions/neck_turn_to_goalie_or_scan.cpp: never face to goalie. next_width_half=%.0f
+basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to left max. player_angle=%.0f -> %.0f
+basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to max player count. player_angle=%.0f -> %.0f
+basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to right max. player_angle=%.0f -> %.0f
+basic_actions/neck_turn_to_low_conf_teammate.cpp: look teammate %d (%.1f, %.1f). pos_count=%d
+basic_actions/neck_turn_to_low_conf_teammate.cpp: no candidate. pos_count=%d
+basic_actions/neck_turn_to_low_conf_teammate.cpp: no teammate
+basic_actions/neck_turn_to_low_conf_teammate.cpp: player_angle=%.0f  left_angle=%.0f  right_angle=%.0f
+basic_actions/neck_turn_to_player_or_scan.cpp: face to player %d (%.1f %.1f)
+basic_actions/neck_turn_to_player_or_scan.cpp: Neck_TurnToPlayerOrScan
+basic_actions/neck_turn_to_player_or_scan.cpp: never face to player %d (%.1f %.1f)
+basic_actions/neck_turn_to_player_or_scan.cpp: target player is ghost
+default_communication.cpp: (sayPlanCancel) depth%d receiver_unum% plan_receiver_unum%d self_unum%d
+default_communication.cpp: (sayPlanCancel) is not current receiver
+default_communication.cpp: (sayPlan) illegal size of receiver information container
+default_communication.cpp: (sayPlan) is not current receiver
+field_analyzer.cpp:(updateOpponentPassLineMarker) check pass: home=(%.2f %.2f) ball_step=%d first_speed=%.3f
+field_analyzer.cpp:(updateOpponentPassLineMarker) detect_count=%d
+field_analyzer.cpp:(updateOpponentPassLineMarker) detect pass line marker %d step=%d
+field_analyzer.cpp:(updateOpponentPassLineMarker) exist pass line marker %d
+field_analyzer.cpp:(updateOpponentPassLineMarker) no pass line marker
+helios_player.cpp: (doHeardPassReceive) already kickable
+helios_player.cpp: (doHeardPassReceive) avoid offside adjust dash power %.1f
+helios_player.cpp: (doHeardPassReceive) ball will be released. max power
+helios_player.cpp:  (doHeardPassReceive) heard_pos(%.2f %.2f)
+helios_player.cpp: (doHeardPassReceive) intercept cycle=%d. go to receive point
+helios_player.cpp: (doHeardPassReceive) intercept cycle=%d. intercept
+helios_player.cpp: (doHeardPassReceive) still kicking
+helios_player.cpp: do queued intention
+penalty_shootouts/bhv_savior.cpp:(doKickIfPossible) self pos = [%.1f, %.1f], pass target = [%.1f, %.1f]
+penalty_shootouts/bhv_savior.cpp:(doKickIfPossible) self pos y %.2f is grater than %.2f,pass target pos y = %.2f, clear ball
+penalty_shootouts/bhv_savior.cpp:(setDefaultNeckAndViewAction) ball far, neck scan field
+penalty_shootouts/bhv_savior.cpp:(setDefaultNeckAndViewAction) ball seen_pos_count=0, predict_step=%d
+penalty_shootouts/bhv_savior.cpp:(setDefaultNeckAndViewAction) defaule neck chase ball
+penalty_shootouts/bhv_savior.cpp:(setDefaultNeckAndViewAction) neck chase ball
+penalty_shootouts/bhv_savior.cpp:(setDefaultNeckAndViewAction) neck scan field
+penalty_shootouts/bhv_savior.cpp:(setDefaultNeckAndViewAction) neck turn to ball
+penalty_shootouts/bhv_savior.cpp:(setDefaultNeckAndViewAction) penalty kick mode, neck chase ball
+penalty_shootouts/bhv_savior_penalty_kick.cpp: doKick() self pos = [%f, %f], pass target = [%f, %f]
+penalty_shootouts/bhv_savior_penalty_kick.cpp: doKick() self pos y %f is grater than %f,pass target pos y = %f, clear ball
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: Bhv_SelfPassPenaltyKick
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: doKickTurnDashes target=(%.2f %.2f)
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: finished() ball is back. rel=(%.2f %.2f)
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: finished() empty queue
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: finished() exist kickable player
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: finished() kickable
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: intention. go to (%.1f %1.f) 
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: intention. intercept (%.1f %1.f) 
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp:  not kickable
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: self_pass_elapsed(3)=%.3f [ms]
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: self_pass_elapsed(4)=%.3f [ms]
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: self_pass_penalty_kick_elapsed(1)=%.3f [ms]
+penalty_shootouts/bhv_self_pass_penalty_kick.cpp: self_pass_penalty_kick_elapsed(2)=%.3f [ms]
+role_actions/bhv_attacker_offensive_move.cpp: execute. neck ball or scan. min_step=%d  see_cycle=%d  count_thr=%d
+role_actions/bhv_attacker_offensive_move.cpp: (execute) turn neck to our ball holder.
+role_actions/bhv_attacker_offensive_move.cpp: finished(). heard pass message.
+role_actions/bhv_attacker_offensive_move.cpp: intention breakaway
+role_actions/bhv_attacker_offensive_move.cpp: intention execute. ball or scan
+role_actions/bhv_attacker_offensive_move.cpp: intention execute. go_to=(%.2f, %.2f) actual_target=(%.2f %.2f) left_step=%d
+role_actions/bhv_attacker_offensive_move.cpp: intention execute. intercept
+role_actions/bhv_attacker_offensive_move.cpp: intention execute. scan field
+role_actions/bhv_center_forward_cross_move.cpp: (is_intercept_situation) false(1) not a receiver
+role_actions/bhv_center_forward_free_move.cpp: (intention::execute) target=(%.1f %.1f) power=%.1f
+role_actions/bhv_center_forward_free_move.cpp:(IntentionFreeMove::finished) exist marker.
+role_actions/bhv_center_forward_free_move.cpp:(IntentionFreeMove::finished) hear pass message
+role_actions/bhv_center_forward_free_move.cpp:(IntentionFreeMove::finished) home pos x >> target x.
+role_actions/bhv_center_forward_free_move.cpp:(IntentionFreeMove::finished) my ball
+role_actions/bhv_center_forward_free_move.cpp:(IntentionFreeMove::finished) no remained step
+role_actions/bhv_center_forward_free_move.cpp:(IntentionFreeMove::finished) over offside line count
+role_actions/bhv_center_forward_free_move.cpp:(IntentionFreeMove::finished) their ball count = %d
+role_actions/bhv_center_forward_free_move.cpp:(IntentionFreeMove::finished) time mismatch
+role_actions/bhv_center_forward_move.cpp: (set_turn_neck) ball or scan. count_thr=%d
+role_actions/bhv_center_forward_move.cpp:(set_turn_neck) ball or scan. opponent_step=%d see_cycle=%d count_thr=%d
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) adjust. x_move=%.3f required_speed=%.3f dash_power=%.1f
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) avoid offside
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) go to point. dash_power=%.1f
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) maybe teammate kickable
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) pos=(%.1f %.1f) self_move_step=%d offside_step=%d teammate_step=%d ball_move_step=%d
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) start
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) target point not found.
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) their ball?
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) too front
+role_actions/bhv_center_forward_pass_request_move.cpp: (doPassRequestMove) turn to
+role_actions/bhv_center_forward_pass_request_move.cpp:(getReceivePos) target=(%.1f %.1f) self_step=%d offside_step=%d ball_step=%d
+role_actions/bhv_defender_block_move2022.cpp:(doNeckOpponentCheck) ball and opponent %d count_thr=%d
+role_actions/bhv_defender_block_move2022.cpp:(doNeckOpponentCheck) ghost . ball or scan
+role_actions/bhv_defender_block_move2022.cpp:(doNeckOpponentCheck) no player. ball or scan
+role_actions/bhv_defender_block_move2022.cpp:(doNeckOpponentCheck) opponent %d (%.1f %.1f) or scan
+role_actions/bhv_defender_block_move2026.cpp:(doNeckOpponentCheck) ball and opponent %d count_thr=%d
+role_actions/bhv_defender_block_move2026.cpp:(doNeckOpponentCheck) ghost . ball or scan
+role_actions/bhv_defender_block_move2026.cpp:(doNeckOpponentCheck) no player. ball or scan
+role_actions/bhv_defender_block_move2026.cpp:(doNeckOpponentCheck) opponent %d (%.1f %.1f) or scan
+role_actions/bhv_defensive_half_avoid_mark_move.cpp:(intention::finished) false
+role_actions/bhv_defensive_half_avoid_mark_move.cpp:(intention::finished) true: illegal ball status
+role_actions/bhv_defensive_half_avoid_mark_move.cpp:(intention::finished) true: illegal time
+role_actions/bhv_defensive_half_avoid_mark_move.cpp:(intention::finished) true: over count %d
+role_actions/bhv_defensive_half_avoid_mark_move.cpp:(intention::finished) true: over stay
+role_actions/bhv_defensive_half_avoid_mark_move.cpp:(intention::finished) true: receive pass message
+role_actions/bhv_defensive_half_cross_block_move.cpp: (doIntercept) default turn_neck
+role_actions/bhv_defensive_half_cross_block_move.cpp: (doIntercept) offensive turn_neck
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDefensiveHalfWallBreakMove::finished) change target point (%.2f %.2f)
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDefensiveHalfWallBreakMove::finished) hear pass message
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDefensiveHalfWallBreakMove::finished) my ball
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDefensiveHalfWallBreakMove::finished) over offside count
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDefensiveHalfWallBreakMove::finished) reach target(1)
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDefensiveHalfWallBreakMove::finished) reach target(2)
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDefensiveHalfWallBreakMove::finished) their ball count = %d
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDefensiveHalfWallBreakMove::finished) time mismatch
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDefensiveHalfWallBreakMove::finished) wait count : %d
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDHWallBreakMove::finished) reach target(3)
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDHWallBreakMove::finished) situation is not attack
+role_actions/bhv_defensive_half_wall_break_move.cpp:(IntentionDHWallBreakMove::finished)target point (%.2f %.2f) : my_pos (%.2f %.2f)
+role_actions/bhv_defensive_half_wall_break_move.cpp: (intention::execute) target=(%.1f %.1f) power=%.1f
+role_actions/bhv_go_to_cross_point.cpp: (doCheckCrossPoint) Neck to oppsite pole
+role_actions/bhv_go_to_cross_point.cpp: (finished). heard pass message.
+role_actions/bhv_go_to_cross_point.cpp: intentional go to space
+role_actions/bhv_go_to_cross_point.cpp: intention execute. check ball or scan field
+role_actions/bhv_go_to_cross_point.cpp: intention execute. check goalie or scan field
+role_actions/bhv_go_to_cross_point.cpp: intention execute. intercept
+role_actions/bhv_go_to_cross_point.cpp: intention execute. target=(%.2f, %.2f) actual=(%.2f %.2f)
+role_actions/bhv_offensive_half_wall_break_move.cpp: (intention::execute) target=(%.1f %.1f) power=%.1f
+role_actions/bhv_offensive_half_wall_break_move.cpp:(IntentionOffensiveHalfWallBreakMove::finished) hear pass message
+role_actions/bhv_offensive_half_wall_break_move.cpp:(IntentionOffensiveHalfWallBreakMove::finished) my ball
+role_actions/bhv_offensive_half_wall_break_move.cpp:(IntentionOffensiveHalfWallBreakMove::finished) no remained step
+role_actions/bhv_offensive_half_wall_break_move.cpp:(IntentionOffensiveHalfWallBreakMove::finished) over offside line count
+role_actions/bhv_offensive_half_wall_break_move.cpp:(IntentionOffensiveHalfWallBreakMove::finished) situation is not attack
+role_actions/bhv_offensive_half_wall_break_move.cpp:(IntentionOffensiveHalfWallBreakMove::finished) their ball count = %d
+role_actions/bhv_offensive_half_wall_break_move.cpp:(IntentionOffensiveHalfWallBreakMove::finished) time mismatch
+role_actions/bhv_pass_request_move2025.cpp: (doDashAdjust) need turn
+role_actions/bhv_pass_request_move2025.cpp: (doGoToPoint) moving to (%.1f %.1f) target_angle=%.1f body=%.1f
+role_actions/bhv_pass_request_move2025.cpp: (doGoToPoint) turn to %.1f
+role_actions/bhv_pass_request_move2025.cpp: (doOffsideWait) back to offside line
+role_actions/bhv_pass_request_move2025.cpp: (doOffsideWait) check back move. accel_dir=%.1f step=%d
+role_actions/bhv_pass_request_move2025.cpp: (doOffsideWait) need turn
+role_actions/bhv_pass_request_move2025.cpp: (doOffsideWait) offside_dist=%.3f dash_step=%d
+role_actions/bhv_pass_request_move2025.cpp: (doOffsideWait) offside_x=%.2f->%.2f xdiff=%.2f
+role_actions/bhv_pass_request_move2025.cpp: (doOffsideWait) [true] wait offside
+role_actions/bhv_pass_request_move2025.cpp: (doPassWait) never reach?
+role_actions/bhv_pass_request_move2025.cpp: (doPassWait) wait turn(1)
+role_actions/bhv_pass_request_move2025.cpp: (doPassWait) wait turn(2)
+role_actions/bhv_pass_request_move2025.cpp: (doTurnTo) already there
+role_actions/bhv_pass_request_move2025.cpp: (doTurnTo) no turn needed
+role_actions/bhv_pass_request_move2025.cpp: (doYMove) [false] new target not found
+role_actions/bhv_pass_request_move2025.cpp: (doYMove) [false] no enough stamina
+role_actions/bhv_pass_request_move2025.cpp: (doYMove) new_target=(%.1f %.1f) dash_power=%.1f dash_dir=%.1f
+role_actions/bhv_pass_request_move2025.cpp: (doYMove) [true] register dash command
+role_actions/bhv_pass_request_move2025.cpp:(getTeamamteReachStep) maybe kickable %d
+role_actions/bhv_pass_request_move2025.cpp: (getYMoveTargetPoint) adjust to original y
+role_actions/bhv_pass_request_move2025.cpp: (getYMoveTargetPoint) best distance pos (%.1f %.1f)
+role_actions/bhv_pass_request_move2025.cpp: (getYMoveTargetPoint) home_y_diff > self_y_diff
+role_actions/bhv_pass_request_move2025.cpp: (getYMoveTargetPoint) no intersection
+role_actions/bhv_pass_request_move2025.cpp: (getYMoveTargetPoint) original=(%.1f %.1f) result=(%.1f %.1f)
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) check back move. dist=%.2f move_step=%d teammate_step=%d
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) [false] in offside area
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) [false] in offside area. no back move time
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) [false] in offside area. teammate kickable
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) [false] insufficient stamina
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) [false] near offside count over
+role_actions/bhv_pass_request_move2025.cpp: (isMoveSituation) [false] their ball? t_step=%d o_step=%d
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) [false] too front
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) far offside line: x_dist=%.1f move_step=%d stamina=%.1f
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) near offside count %d
+role_actions/bhv_pass_request_move2025.cpp: (isMoveSituation) [true] maybe teammate kickable
+role_actions/bhv_pass_request_move2025.cpp:(isMoveSituation) [true] our ball? t_step=%d o_step=%d
+role_actions/bhv_pass_request_move2025.cpp:(isYMoveSituation) [false]
+role_actions/bhv_pass_request_move2025.cpp:(isYMoveSituation) [false] teammate kickable.
+role_actions/bhv_pass_request_move2025.cpp:(isYMoveSituation) [true] exist opponent.
+role_actions/bhv_pass_request_move2026.cpp: (doDashAdjust) need turn
+role_actions/bhv_pass_request_move2026.cpp: (doGoToPoint) moving to (%.1f %.1f) target_angle=%.1f body=%.1f
+role_actions/bhv_pass_request_move2026.cpp: (doGoToPoint) turn to %.1f
+role_actions/bhv_pass_request_move2026.cpp: (doOffsideWait) back to offside line
+role_actions/bhv_pass_request_move2026.cpp: (doOffsideWait) check back move. accel_dir=%.1f step=%d
+role_actions/bhv_pass_request_move2026.cpp: (doOffsideWait) need turn
+role_actions/bhv_pass_request_move2026.cpp: (doOffsideWait) offside_dist=%.3f dash_step=%d
+role_actions/bhv_pass_request_move2026.cpp: (doOffsideWait) offside_x=%.2f->%.2f xdiff=%.2f
+role_actions/bhv_pass_request_move2026.cpp: (doOffsideWait) [true] wait offside
+role_actions/bhv_pass_request_move2026.cpp: (doPassWait) never reach?
+role_actions/bhv_pass_request_move2026.cpp: (doPassWait) wait turn(1)
+role_actions/bhv_pass_request_move2026.cpp: (doPassWait) wait turn(2)
+role_actions/bhv_pass_request_move2026.cpp: (doTurnTo) already there
+role_actions/bhv_pass_request_move2026.cpp: (doTurnTo) no turn needed
+role_actions/bhv_pass_request_move2026.cpp: (doYMove) [false] new target not found
+role_actions/bhv_pass_request_move2026.cpp: (doYMove) [false] no enough stamina
+role_actions/bhv_pass_request_move2026.cpp: (doYMove) new_target=(%.1f %.1f) dash_power=%.1f dash_dir=%.1f
+role_actions/bhv_pass_request_move2026.cpp: (doYMove) [true] register dash command
+role_actions/bhv_pass_request_move2026.cpp:(getTeamamteReachStep) maybe kickable %d
+role_actions/bhv_pass_request_move2026.cpp: (getYMoveTargetPoint) adjust to original y
+role_actions/bhv_pass_request_move2026.cpp: (getYMoveTargetPoint) best distance pos (%.1f %.1f)
+role_actions/bhv_pass_request_move2026.cpp: (getYMoveTargetPoint) home_y_diff > self_y_diff
+role_actions/bhv_pass_request_move2026.cpp: (getYMoveTargetPoint) no intersection
+role_actions/bhv_pass_request_move2026.cpp: (getYMoveTargetPoint) original=(%.1f %.1f) result=(%.1f %.1f)
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) check back move. dist=%.2f move_step=%d teammate_step=%d
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) [false] in offside area
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) [false] in offside area. no back move time
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) [false] in offside area. teammate kickable
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) [false] insufficient stamina
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) [false] near offside count over
+role_actions/bhv_pass_request_move2026.cpp: (isMoveSituation) [false] their ball? t_step=%d o_step=%d
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) [false] too front
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) far offside line: x_dist=%.1f move_step=%d stamina=%.1f
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) near offside count %d
+role_actions/bhv_pass_request_move2026.cpp: (isMoveSituation) [true] maybe teammate kickable
+role_actions/bhv_pass_request_move2026.cpp:(isMoveSituation) [true] our ball? t_step=%d o_step=%d
+role_actions/bhv_pass_request_move2026.cpp:(isYMoveSituation) [false]
+role_actions/bhv_pass_request_move2026.cpp:(isYMoveSituation) [false] teammate kickable.
+role_actions/bhv_pass_request_move2026.cpp:(isYMoveSituation) [true] exist opponent.
+role_actions/bhv_run_into_space.cpp: (execute) [false] intention not executed
+role_actions/bhv_run_into_space.cpp: (execute) [true] register intention
+role_actions/bhv_run_into_space.cpp: (finished) [true] heard pass message.
+role_actions/bhv_run_into_space.cpp: intention execute. intercept
+role_actions/bhv_shoot_support_move.cpp:(Intention::execute) step=%d
+role_actions/bhv_shoot_support_move.cpp:(Intention::finished) [false] not yet finished
+role_actions/bhv_shoot_support_move.cpp:(Intention::finished) [true] exist opponent
+role_actions/bhv_shoot_support_move.cpp:(Intention::finished) [true] hear pass message
+role_actions/bhv_shoot_support_move.cpp:(Intention::finished) [true] my ball
+role_actions/bhv_shoot_support_move.cpp:(Intention::finished) [true] no teammate
+role_actions/bhv_shoot_support_move.cpp:(Intention::finished) [true] our kicker changed
+role_actions/bhv_shoot_support_move.cpp:(Intention::finished) [true] reached
+role_actions/bhv_shoot_support_move.cpp:(Intention::finished) [true] step over
+role_actions/bhv_shoot_support_move.cpp:(Intention::finished) [true] their ball
+role_actions/bhv_side_forward_attack_move.cpp: doShootAreaMove. Neck to Ball or Scan
+role_actions/bhv_side_forward_attack_move.cpp: doShootAreaMove. Neck to Goalie or Scan
+role_actions/bhv_side_half_attack_move.cpp: doShootAreaMove. Neck to Ball or Scan
+role_actions/bhv_side_half_attack_move.cpp: doShootAreaMove. Neck to Goalie or Scan
+role_actions/bhv_side_half_avoid_mark_move.cpp:(intention::finished) false: continue
+role_actions/bhv_side_half_avoid_mark_move.cpp:(intention:finished) true: ball status NG
+role_actions/bhv_side_half_avoid_mark_move.cpp:(intention::finished) true: illegal time
+role_actions/bhv_side_half_avoid_mark_move.cpp:(intention::finished) true: over count %d
+role_actions/bhv_side_half_avoid_mark_move.cpp:(intention::finished) true: over stay
+role_actions/bhv_side_half_avoid_mark_move.cpp:(intention::finished) true: receive pass message
+role_actions/bhv_side_half_cross_move2025.cpp: (finished). heard pass message.
+role_actions/bhv_side_half_cross_move2025.cpp: intention execute. check ball or scan field
+role_actions/bhv_side_half_cross_move2025.cpp: intention execute. check goalie or scan field
+role_actions/bhv_side_half_cross_move2025.cpp: intention execute. intercept
+role_actions/bhv_side_half_cross_move2025.cpp: intention execute. target=(%.2f, %.2f) actual=(%.2f %.2f)
+role_actions/bhv_side_half_cross_move2026.cpp: (finished). heard pass message.
+role_actions/bhv_side_half_cross_move2026.cpp: intention execute. check ball or scan field
+role_actions/bhv_side_half_cross_move2026.cpp: intention execute. check goalie or scan field
+role_actions/bhv_side_half_cross_move2026.cpp: intention execute. intercept
+role_actions/bhv_side_half_cross_move2026.cpp: intention execute. target=(%.2f, %.2f) actual=(%.2f %.2f)
+role_actions/bhv_side_half_offensive_move.cpp: (doCrossMove) NULL passer
+role_actions/bhv_side_half_offensive_move.cpp: (IntentionSideHalfMove::execute) target=(%.1f %.1f) power=%.1f
+role_actions/bhv_side_half_offensive_move.cpp:(IntentionSideHalfMove::finished) exist marker.
+role_actions/bhv_side_half_offensive_move.cpp:(IntentionSideHalfMove::finished) hear pass message
+role_actions/bhv_side_half_offensive_move.cpp:(IntentionSideHalfMove::finished) home pos x >> target x.
+role_actions/bhv_side_half_offensive_move.cpp:(IntentionSideHalfMove::finished) my ball
+role_actions/bhv_side_half_offensive_move.cpp:(IntentionSideHalfMove::finished) no remained step
+role_actions/bhv_side_half_offensive_move.cpp:(IntentionSideHalfMove::finished) over offside line count
+role_actions/bhv_side_half_offensive_move.cpp:(IntentionSideHalfMove::finished) their ball count = %d
+role_actions/bhv_side_half_offensive_move.cpp:(IntentionSideHalfMove::finished) time mismatch
+role_actions/bhv_side_half_offensive_move.cpp: (set_turn_neck) ball or scan. opponent_step=%d see_cycle=%d count_thr=%d
+role_actions/bhv_side_half_offensive_move.cpp: (set_turn_neck) turn neck to our ball holder.
+role_actions/bhv_tactical_intercept.cpp: cross neck. turn neck to goalie or scan
+role_actions/bhv_tactical_intercept.cpp: (doTurnNeckToCrossPoint) enough accuracy. angle %.1f
+role_actions/bhv_tactical_intercept.cpp: (doTurnNeckToCrossPoint) goalie should be checked
+role_actions/bhv_tactical_intercept.cpp: (doTurnNeckToCrossPoint) Neck to oppsite pole
+role_actions/bhv_tactical_intercept.cpp: (doTurnNeckToCrossPoint) over view range. angle_diff=%.1f
+role_actions/bhv_tactical_intercept.cpp: (isIntercetSituation) false : not a pass receiver
+role_actions/bhv_tactical_intercept.cpp: normal turn neck. default
+role_actions/bhv_tactical_intercept.cpp: normal turn neck. offensive
+role_actions/bhv_tactical_intercept.cpp: offensive neck
+role_actions/bhv_tactical_intercept.cpp: shoot neck. check goalie
+role_actions/bhv_tactical_intercept.cpp: shoot neck. turn neck to goalie or scan
+role_actions/defense_system.cpp:(mark_neck_find_mark_target) angle_diff=%.1f
+role_actions/defense_system.cpp:(mark_neck_find_mark_target) check ghost mark target
+role_actions/defense_system.cpp:(mark_neck_find_mark_target) mark_target=(%.2f %.2f)
+role_actions/defense_system.cpp:(mark_neck_find_mark_target) mark_target_angle=%.1f
+role_actions/defense_system.cpp:(mark_neck_find_mark_target) next_body=%.1f
+role_actions/defense_system.cpp:(mark_neck_find_mark_target) view narrow
+role_actions/defense_system.cpp:(mark_neck_find_mark_target) view normal
+role_actions/defense_system.cpp:(mark_neck_find_mark_target) view wide
+role_actions/defense_system.cpp:(mark_turn_neck) check ball
+role_actions/defense_system.cpp:(mark_turn_neck) check ball(2)
+role_actions/defense_system.cpp:(mark_turn_neck) check ball force
+role_actions/defense_system.cpp:(mark_turn_neck) check mark target(1), posCount=%d
+role_actions/defense_system.cpp:(mark_turn_neck) check mark target(2), unumCount=%d
+role_actions/defense_system.cpp:(mark_turn_neck) check mark target(3), unumCount=%d
+role_actions/defense_system.cpp:(mark_turn_neck) check mark target, ghostCount>0
+role_actions/defense_system.cpp:(mark_turn_neck) check mark target, ghostCount>=2
+role_actions/defense_system.cpp:(mark_turn_neck) check mark target, normal
+role_actions/defense_system.cpp: turn neck to ball
+role_actions/neck_check_ball_owner.cpp: ball=(%.1f %.1f)%.0f player=(%.1f %.1f)%.0f my_body=%.0f
+role_actions/neck_check_ball_owner.cpp: ball is in shootable area. force synch view
+role_actions/neck_check_ball_owner.cpp: ball or scan
+role_actions/neck_check_ball_owner.cpp: change view width(1) to %d
+role_actions/neck_check_ball_owner.cpp: change view width(2) to %d
+role_actions/neck_check_ball_owner.cpp: (doChangeView) no first_player player.
+role_actions/neck_check_ball_owner.cpp: Neck_CheckBallOwner
+role_actions/neck_check_ball_owner.cpp: no player. ball or scan
+role_actions/neck_check_ball_owner.cpp: player %d (%.1f %.1f) or scan
+role_actions/neck_default_intercept_neck.cpp: default ball_or_scan. ball_count_thr=%d
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] no receiver
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] out of neck range. target_neck_angle = %.1f
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] self reach cycle >= 2 
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [false] target not found
+role_actions/neck_default_intercept_neck.cpp: (doTurnToReceiver) [true] receiver=%d face_angle=%.1f
+role_actions/neck_default_intercept_neck.cpp:(execute) default action
+role_actions/neck_offensive_intercept_neck.cpp: ball and player
+role_actions/neck_offensive_intercept_neck.cpp: default neck: ball or scan
+role_actions/neck_offensive_intercept_neck.cpp: default neck: goalie or scan. count_thr=%d
+role_actions/neck_offensive_intercept_neck.cpp: default neck: scan field
+role_actions/neck_offensive_intercept_neck.cpp:(doTurNeckToShootPoint) already seen. width=%.1f, diff=%.1f. shoot point(%.2f %.2f)
+role_actions/neck_offensive_intercept_neck.cpp:(doTurNeckToShootPoint) cannot look the shoot point(%.2f %.2f)
+role_actions/neck_offensive_intercept_neck.cpp:(doTurNeckToShootPoint) no 1 step trap
+role_actions/neck_offensive_intercept_neck.cpp:(doTurNeckToShootPoint) no best shoot?
+role_actions/neck_offensive_intercept_neck.cpp:(doTurNeckToShootPoint) shoot target (%.2f %.2f)
+role_actions/neck_offensive_intercept_neck.cpp:(doTurNeckToShootPoint) turn_neck to the shoot point(%.2f %.2f)
+role_actions/neck_offensive_intercept_neck.cpp: look ball
+role_actions/neck_offensive_intercept_neck.cpp: self_step = %d, ball_angle_from_body=%.1f angle_diff = %.1f
+role_actions/neck_offensive_intercept_neck.cpp: set max width step=2. trap_ball_speed=%.3f
+role_actions/neck_offensive_intercept_neck.cpp: set max width step=3. trap_ball_speed=%.3f
+role_actions/neck_offensive_intercept_neck.cpp: set normal (2)
+role_actions/neck_offensive_intercept_neck.cpp: set normal for ball check
+role_actions/neck_offensive_intercept_neck.cpp: set synch
+role_actions/neck_offensive_intercept_neck.cpp: set wide (2)
+role_actions/neck_offensive_intercept_neck.cpp: set wide for ball check
+role_actions/neck_scan_opponent.cpp: (execute) no target opponent. scan field.
+role_actions/neck_scan_opponent.cpp: (execute) opponent ball owner.
+role_actions/neck_scan_opponent.cpp: (execute) try to find target opponent %d (%.2f %.2f).
+role_goalie.cpp:(doKickIfPossible) cancel pass. clear
+role_goalie.cpp:(doKickIfPossible) try pass. target = (%.2f, %.2f)
+role_goalie.cpp:(setDefaultNeckAndViewAction) ball far, neck scan field
+role_goalie.cpp:(setDefaultNeckAndViewAction) ball seen_pos_count=0, predict_step=%d
+role_goalie.cpp:(setDefaultNeckAndViewAction) defaule neck chase ball
+role_goalie.cpp:(setDefaultNeckAndViewAction) neck chase ball
+role_goalie.cpp:(setDefaultNeckAndViewAction) neck scan field
+role_goalie.cpp:(setDefaultNeckAndViewAction) penalty kick mode, neck chase ball
+sequence_planner+/bhv_hold_ball.cpp: (intention) target_point=(%.1f %.1f)
+sequence_planner+/bhv_keep_dribble.cpp: (execute) view synch, neck scan field, set intention
+sequence_planner+/bhv_keep_dribble.cpp:(Intentinon::setTurnNeckCheckOpponent) scan field
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doDashes) count=%d dash_power=%.1f dash_dir=%.1f
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doDashes) no dash only keep dribble candidate.
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doDashes) no dash only keep dribble candidate. try adjust dash
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doDashes) no kickable. ball_dist=%.3f kickable=%.3f
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doDashes) no turn step
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) action not generated
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) kick=%d. KEEP_COLLIDE_TURN_KICK_DASHES does not support multi kicks.
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) kick=%d turn=%d dash=%d
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) kick index=%d kick_count=%d
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) no ball collision
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doKeepCollideTurnKickDashes) target_body_angle=%.1f moment=%.1f
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) turn=%d. KEEP_COLLIDE_TURN_KICK_DASHES does not support multi turns.
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepDashes) dash=%d
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepDashes) ERROR. kick=%d turn=%d
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepKickDashes) dash=%d
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepKickDashes) kick=%d.
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepKickDashes) kick=%d. KEEP_KICK_DASHES does not support multi kicks.
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepKickDashes) turn=%d. KEEP_KICKDASHES does not support turn action.
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepKickTurnDashes) kick=%d. KEEP_KICK_TURN_DASHES does not support multi kicks.
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepKickTurnDashes) kick=%d. KEEP_KICK_TURN_DASHES does not support multi turns.
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepKickTurnDashes) turn=%d dash=%d
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepTurnKickDashes) kick=%d dash=%d
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKeepTurnKickDashes) kick=%d. KEEP_TURN_KICK_DASHES does not support multi kicks.
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKick) action not generated
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKick) index=%d kick=%d turn=%d dash=%d
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKick) multi kick. keep_relative_angle=%.1f
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doKick) no kick step
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKick) overwrite kick count %d
+sequence_planner+/bhv_keep_dribble.cpp:(intention:doKick) result_vel=(%.2f %.2f) next_ball_pos=(%.2f %.2f)
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doTurnDashes) adjusted_target=(%.2f %.2f)
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doTurnDashes) target_ball_rel=(%.2f %.2f)
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doTurnDashes) target_self_pos=(%.2f %.2f)
+sequence_planner+/bhv_keep_dribble.cpp: (intention:doTurnDashes) turn_step=%d target_body_angle=%.1f moment=%.1f
+sequence_planner+/bhv_keep_dribble.cpp: (intention:execute) default turn_neck scan field
+sequence_planner+/bhv_keep_dribble.cpp: (intention:execute) default view max width
+sequence_planner+/bhv_keep_dribble.cpp: (intention:execute) default view synch
+sequence_planner+/bhv_keep_dribble.cpp: (intention:execute) default view wide
+sequence_planner+/bhv_keep_dribble.cpp: (intention:execute) done body action
+sequence_planner+/bhv_keep_dribble.cpp: (intention:execute) empty queue.
+sequence_planner+/bhv_keep_dribble.cpp: (intention:execute) failed
+sequence_planner+/bhv_keep_dribble.cpp: (intention:execute) kick=%d turn=%d dash=%d
+sequence_planner+/bhv_keep_dribble.cpp: (intention:execute) unsupported mode %d
+sequence_planner+/bhv_keep_dribble.cpp: (intention) nokickable_count=%d dash=%d ball_rel=(%.3f %.3f) kickable=%.3f
+sequence_planner+/bhv_keep_dribble.cpp: (intention) xxx over nokickable count thrheshold
+sequence_planner+/bhv_keep_dribble.cpp:(setFirstTurnNeck) check player %c %d
+sequence_planner+/bhv_keep_dribble.cpp:(setFirstTurnNeck) detect opponent %d
+sequence_planner+/bhv_keep_dribble.cpp:(setFirstTurnNeck) detect teammate %d
+sequence_planner+/bhv_keep_dribble.cpp:(setFirstTurnNeck) scan field
+sequence_planner+/bhv_keep_dribble.cpp:(setTurnNeckCheckOpponent) check player %c %d
+sequence_planner+/bhv_normal_dribble.cpp: (execute) neck scan field
+sequence_planner+/bhv_normal_dribble.cpp: (execute) registered neck
+sequence_planner+/bhv_normal_dribble.cpp: (finished) ball will be out of pitch. stop intention.
+sequence_planner+/bhv_normal_dribble.cpp: (finished). heard pass request.
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) cancel. select other action.
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) check other plan. first_action=%d
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) default turn_neck
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) default view max width
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) default view synch
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) default view wide
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute). done
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) empty queue.
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute). exist opponent. cancel intention.
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) failed to dash.  clear intention
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) kick=%d turn=%d dash=%d dash_dir=%.1f
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute). No command queue
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) PK. check goalie
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) registered turn_neck
+sequence_planner+/bhv_normal_dribble.cpp: (intention:execute) registered view
+sequence_planner+/bhv_normal_dribble.cpp: (intention:exuecute) failed to kick. clear intention
+sequence_planner+/bhv_normal_dribble.cpp: (intention:exuecute) failed to turn. clear intention
+sequence_planner+/bhv_pass.cpp: 1 step kick.
+sequence_planner+/bhv_pass.cpp: 1 step kick, but receiver may be moving.
+sequence_planner+/bhv_pass.cpp: action(%d) is not a pass type.
+sequence_planner+/bhv_pass.cpp: Bhv_Pass
+sequence_planner+/bhv_pass.cpp: (can_check_receiver) found opponent (2)
+sequence_planner+/bhv_pass.cpp: (doCheckReceiver) can see receiver[%d](%.2f %.2f) angleDiff=%.1f view_max%.1f
+sequence_planner+/bhv_pass.cpp: (doCheckReceiver) Could not stop the ball???
+sequence_planner+/bhv_pass.cpp: (doCheckReceiver) hold ball.
+sequence_planner+/bhv_pass.cpp: (doCheckReceiver) need turn. angle_diff=%.1f view_max=%.1f
+sequence_planner+/bhv_pass.cpp: (doCheckReceiver) next_ball_dist=%.3f noised_kickable=%.3f(kickable=%.3f)
+sequence_planner+/bhv_pass.cpp: (doCheckReceiver) no receiver.
+sequence_planner+/bhv_pass.cpp: (doCheckReceiver) receiver already seen.
+sequence_planner+/bhv_pass.cpp: (doCheckReceiver) stop the ball
+sequence_planner+/bhv_pass.cpp: (doKeepBall)  ballVel=(%.2f %.2f) kickPower=%.1f kickAngle=%.1f
+sequence_planner+/bhv_pass.cpp: (doKeepBall) collision kick. kick_power=%.1f
+sequence_planner+/bhv_pass.cpp: (doKeepBall) no candidate.
+sequence_planner+/bhv_pass.cpp: (doKeepBall) over kick power
+sequence_planner+/bhv_pass.cpp: (doKeepBall) register intention
+sequence_planner+/bhv_pass.cpp: (doSayPass) null receiver or over offside line.
+sequence_planner+/bhv_pass.cpp: (doSayPass) set pass communication.
+sequence_planner+/bhv_pass.cpp: (doTurnBodyNeckToReceiver) receiver=%d receivePos=(%.2f %.2f) turnTo=(%.2f %.2f)
+sequence_planner+/bhv_pass.cpp: (finished) already seen
+sequence_planner+/bhv_pass.cpp: (finished) exist kickable opponent
+sequence_planner+/bhv_pass.cpp: (finished) no kickable
+sequence_planner+/bhv_pass.cpp: (finished) NULL receiver
+sequence_planner+/bhv_pass.cpp: (finished) opponent may be kickable
+sequence_planner+/bhv_pass.cpp: (finished) receiver is self
+sequence_planner+/bhv_pass.cpp: (finished) step=%d
+sequence_planner+/bhv_pass.cpp: (finished) time over
+sequence_planner+/bhv_pass.cpp: (finished) unkickable at next cycle
+sequence_planner+/bhv_pass.cpp: (hasTimeToCheckReceiver) found opponent (1)
+sequence_planner+/bhv_pass.cpp: (IntentionFindReceiver::execute) facePoint=(%.1f %.1f) faceAngle=%.1f
+sequence_planner+/bhv_pass.cpp: (IntentionPass::finished) ball is not kickable
+sequence_planner+/bhv_pass.cpp: (IntentionPass::finished) count over
+sequence_planner+/bhv_pass.cpp: (IntentionPass::finished) exist other kickable player
+sequence_planner+/bhv_pass.cpp: (IntentionPass::finished) no receiver unum
+sequence_planner+/bhv_pass.cpp: (IntentionPass::finished) not finished yet
+sequence_planner+/bhv_pass.cpp: no kickable
+sequence_planner+/bhv_pass.cpp: NULL receiver.
+sequence_planner+/bhv_pass.cpp: pass receiver unum=%d (%.1f %.1f)
+sequence_planner+/bhv_pass.cpp: receiver is my self.
+sequence_planner+/bhv_planned_action.cpp: (doTurnToFoward) register intention
+sequence_planner+/bhv_planned_action.cpp: (intention) facePoint=(%.1f %.1f)
+sequence_planner+/bhv_preplanned_move.cpp: (calcWaitCycle) last receiver: wait_cycle %d, dash_to_faint_cycle %d, dash_to_target_cycle %d
+sequence_planner+/bhv_preplanned_move.cpp: (calcWaitCycle) next_receiver:  heard cycle %d, past_cycle %d, estimated cycle %d
+sequence_planner+/bhv_preplanned_move.cpp: (doMove) current receiver is planner
+sequence_planner+/bhv_preplanned_move.cpp: (doMove) self is the receiver
+sequence_planner+/bhv_preplanned_move.cpp: (getHeardCandidate) next_receiver's target_pos=(%.2f %.2f)
+sequence_planner+/bhv_preplanned_move.cpp: (IntentionPreplannedMove::execute) target=(%.1f %.1f) power=%.1f
+sequence_planner+/bhv_preplanned_move.cpp: (IntentionPreplannedMove::finished) is not during plan
+sequence_planner+/bhv_preplanned_move.cpp: (IntentionPreplannedMove::finished) is not preplanned-action situation
+sequence_planner+/bhv_preplanned_move.cpp: (IntentionPreplannedMove::finished) my ball
+sequence_planner+/bhv_preplanned_move.cpp: (IntentionPreplannedMove::finished) reach to the target point
+sequence_planner+/bhv_preplanned_move.cpp: (IntentionPreplannedMove::finished) time mismatch
+sequence_planner+/bhv_preplanned_move.cpp: (IntentionPreplannedMove::finished) total count is over
+sequence_planner+/bhv_shoot.cpp:(doHoldTurn) false. only turn neck
+sequence_planner+/bhv_shoot.cpp: (doSafeDribble) found self pass. id=%d
+sequence_planner+/generator_preplanned_pass.cpp: (can_check_receiver) opponent found(1)
+sequence_planner+/generator_preplanned_pass.cpp: (can_check_receiver) opponent found(2)
+sequence_planner+/generator_preplanned_pass.cpp: (updatePasser) passer is out of field.
+sequence_planner+/neck_turn_to_receiver.cpp: (doTurnToReceiver) target not found
+sequence_planner+/neck_turn_to_receiver.cpp:(execute) check other teammate
+sequence_planner+/neck_turn_to_receiver.cpp: (executeImpl) out of neck range. target_neck_angle = %.1f
+sequence_planner+/neck_turn_to_receiver.cpp:(execute) look ball
+sequence_planner+/neck_turn_to_receiver.cpp:(execute) scan 
+sequence_planner+/neck_turn_to_receiver.cpp: face_angle=%.1f neck_angle=%.1f
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) best_angle=%.1f
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) not found.
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) null receiver
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) pass angle=%.1f dist=%.1f cone_len=%.1f
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) pass receiver=%d(%.1f %.1f) pos=(%.1f %.1f) angle=%.0f
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) self pass.
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) set receiver angle. direct.
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) set receiver angle over max.
+sequence_planner+/neck_turn_to_receiver.cpp:(get_target_face_angle) set receiver angle. under min.
+sequence_planner+/preplanned_action.cpp: (cancelPlan) current receiver is not related to the plan
+sequence_planner+/preplanned_action.cpp: (generate) set preplanned action. planner=%d from_pos=(%f,%f) receiver_unum=(f:%d,s:%d,l:%d) receive_point_id=(f:%d,s:%d,l:%d) receive_cycle=(f:%d,s:%d,l:%d)
+sequence_planner+/preplanned_action.cpp: (getFirstReceiverCandidateFromID) candidates container is empty
+sequence_planner+/preplanned_action.cpp: (getFirstReceiverCandidateFromID) candidates id is unknown
+sequence_planner+/preplanned_action.cpp: (getFirstReceiverCandidateFromID) unum is unknown
+sequence_planner+/preplanned_action.cpp: (getIDFromFirstReceiverCandidate) candidate id is unknown
+sequence_planner+/preplanned_action.cpp: (getIDFromFirstReceiverCandidate) candidates container is empty
+sequence_planner+/preplanned_action.cpp: (getSecondReceiverCandidates) unum is unknown
+sequence_planner+/preplanned_action.cpp: (updateCurrentReceiveInfoID) is first receiver
+sequence_planner+/preplanned_action.cpp: (updateReceiverUnmatchCount) receiver_unmatch_count = %d
+set_play/bhv_goalie_free_kick.cpp:(doKick) self pos = [%.1f, %.1f], pass target = [%.1f, %.1f]
+set_play/bhv_goalie_free_kick.cpp:(doKick) self pos y %.2f is grater than %.2f,pass target pos y = %.2f, clear ball
+set_play/bhv_planned_setplay.cpp: (doPlanKick) say pass info.
+set_play/bhv_planned_setplay.cpp:(doPlanMove) I am First Receiver in Coach Plan [%d](%.1f, %.1f)=>(%.1f, %.1f) [Move in %d cycles]
+set_play/bhv_planned_setplay.cpp:(getTimeUntil2ndReceiverStartsAvoidOffside) move or not [%d <=> (%d, %d)]
+set_play/bhv_planned_setplay.cpp:(getTimeUntil2ndReceiverStartsAvoidOffside) receive_ball_step=%d, setplay_count(move=[%d+%d] = [%d+%d]first_pass)
+set_play/bhv_planned_setplay.cpp: I am Backup Second Receiver in Coach Plan [%d](%.1f, %.1f)=>(%.1f, %.1f) [Move in %d cycles]
+set_play/bhv_planned_setplay.cpp: I am Second Receiver in Coach Plan [%d](%.1f, %.1f)=>(%.1f, %.1f) [Move in %d cycles]
+set_play/bhv_set_play_avoid_mark_move.cpp: exist other receiver
+set_play/bhv_set_play_avoid_mark_move.cpp:(existOtherReceiver) exist other teammate in the pass sector
+set_play/bhv_set_play_free_kick.cpp:  force pass. check target=%d (%.1f %.1f)
+set_play/bhv_set_play_indirect_free_kick.cpp: (doKicToShooter) check angle=%.0f receiver may kick the ball
+set_play/bhv_set_play_indirect_free_kick.cpp: (doKicToShooter) check receiver
+set_play/bhv_set_play_indirect_free_kick.cpp: (doKicToShooter) receiver_ball_line_dist=%.2f
+set_play/bhv_set_play_indirect_free_kick.cpp: (doKicToShooter) receiver %d pos=(%.2f %.2f)
+set_play/bhv_set_play_indirect_free_kick.cpp: (intention::execute) body target_angle=%.0f
+set_play/bhv_set_play_indirect_free_kick.cpp: (intention::finished) false
+set_play/bhv_set_play_indirect_free_kick.cpp: (intention::finished) true: my ball
+set_play/bhv_set_play_indirect_free_kick.cpp: (intention::finished) true: no shoot chance
+set_play/bhv_set_play_indirect_free_kick.cpp: (intention::finished) true: over step count
+set_play/bhv_set_play_indirect_free_kick.cpp: (intention::finished) true: their ball
+set_play/bhv_set_play_indirect_free_kick.cpp:  pass to nearest teammate (%.1f %.1f) ball_speed=%.2f reach_step=%d
+set_play/bhv_set_play_indirect_free_kick.cpp:  pass to nearest teammate (%.1f %.1f) speed=%.2f
+set_play/bhv_set_play_our_corner_kick.cpp:(doKickerNearestPass) no candidate teammate
+set_play/intention_avoid_offside_move.cpp:(finished) false
+set_play/intention_avoid_offside_move.cpp:(finished) true: count over %d
+set_play/intention_avoid_offside_move.cpp:(finished) true: illegal time
+set_play/intention_avoid_offside_move.cpp:(finished) true: safe
+set_play/intention_avoid_offside_move.cpp:(Intention::execute) update target point (%.2f %.2f)
+set_play/intention_avoid_offside_move.cpp:(intention::finished) true: receive pass message
+set_play/intention_avoid_offside_move.cpp:(intention::finished) true: their ball
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 1st receiver: arrived and turn
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 1st receiver: attentionto 2nd
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 1st receiver: attentionto kicker
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 1st receiver: intercept
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 1st receiver: wait turn
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 2nd receiver: arrive and turn
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 2nd receiver: attentionto 1st
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 2nd receiver: attentionto kicker
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 2nd receiver: avoid offside. power=%.1f dir=%.1f
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 2nd receiver: dash or cannnot arrive (dash_power = %.2f)
+set_play/intention_planned_setplay_move.cpp:(doReceiverAct) 2nd receiver: intercept(%d, %d)step
+set_play/intention_planned_setplay_move.cpp:(doStepAct) ball lost (%d, %d)step
+set_play/intention_planned_setplay_move.cpp:(doStepAct) [%dstep] set neck action in offensive_intercept
+set_play/intention_planned_setplay_move.cpp:(doStepAct) [%dstep] set neck action to ball_and_backup_second_point(%.2f, %.2f)
+set_play/intention_planned_setplay_move.cpp:(doStepAct) [%dstep] set neck action to ball_and_second_point(%.2f, %.2f)
+set_play/intention_planned_setplay_move.cpp:(execute) dash power = %.2f
+set_play/intention_planned_setplay_move.cpp:(execute) [%dstep] first_kick_time=(%ld, %ld), second_kick_time=(%ld, %ld)
+set_play/intention_planned_setplay_move.cpp:(execute) time over
+set_play/intention_planned_setplay_move.cpp:(finished) first receiver select other pass in second pass.
+set_play/intention_planned_setplay_move.cpp:(finished) I am not a participant in this plan.
+set_play/intention_planned_setplay_move.cpp:(finished) kickable
+set_play/intention_planned_setplay_move.cpp:(finished) kicker select other pass in first pass.
+set_play/intention_planned_setplay_move.cpp:(finished) no plan.
+set_play/intention_planned_setplay_move.cpp:(finished) opponent ball.
+set_play/intention_planned_setplay_move.cpp:(finished) other player ball.
+set_play/intention_planned_setplay_move.cpp:(finished) strange time.
+set_play/intention_planned_setplay_move.cpp:(finished) time over
+set_play/intention_planned_setplay_move.cpp:(getDashPowerToAvoidOffside) (%.2f, %.2f) => (%.2f, %.2f)
+set_play/intention_planned_setplay_move.cpp:(getDashPowerToAvoidOffside) enough time. slow dawn %.2f => %.2f
+set_play/intention_planned_setplay_move.cpp:(getDashPowerToAvoidOffside): intersection is NULL
+set_play/intention_planned_setplay_move.cpp:(getDashPowerToAvoidOffside) my_step=%d until_kick=%d
+set_play/intention_planned_setplay_move.cpp: M_done_plan_first_kick false => true
+set_play/intention_planned_setplay_move.cpp: M_done_plan_second_kick false => true
+set_play/intention_planned_setplay_move.cpp:(resetTargetPoint) change first target point (%.1f, %.1f) => (%.1f, %.1f)
+set_play/intention_planned_setplay_move.cpp:(resetTargetPoint) change second target point (%.1f, %.1f) => (%.1f, %.1f)
+set_play/intention_setplay_move.cpp:(execute) already there. turn to ball.
+set_play/intention_setplay_move.cpp: (execute) dash_power=%.1f
+set_play/intention_setplay_move.cpp:(execute) over offside line
+set_play/intention_setplay_move.cpp:(execute) save dash power to avoid offside
+set_play/intention_setplay_move.cpp:(execute) time over
+set_play/intention_setplay_move.cpp:(execute) time till kick = %d
+set_play/intention_setplay_move.cpp:(finished) do planned setplay
+set_play/intention_setplay_move.cpp:(finished) kickable
+set_play/intention_setplay_move.cpp:(finished) playon
+set_play/intention_setplay_move.cpp:(finished) strange time.
+set_play/intention_setplay_move.cpp:(finished) time over
+set_play/intention_wait_after_set_play_kick.cpp: (execute) wait after set play kick
+set_play/intention_wait_after_set_play_kick.cpp: finished. exist kickable opponent
+set_play/intention_wait_after_set_play_kick.cpp: finished. no kickable
+set_play/setplay_kicker.cpp: (do_wait) turn_neck check receiver
+set_play/setplay_kicker.cpp: (do_wait) turn_neck scan
+set_play/setplay_kicker.cpp:  force pass. target=(%.1f %.1f) speed=%.2f reach_step=%d
+set_play/setplay_receiver.cpp: (do_1st_move) target=(%.2f %.2f) dash_power=%.1f dist_thr=%.2f
+set_play/setplay_receiver.cpp: (do_2nd_move) target=(%.2f %.2f) dash_power=%.1f dist_thr=%.2f
+set_play/setplay_receiver.cpp: (do_default_move) adjust position (%.1f %.1f) -> (%.1f %.1f)
+set_play/setplay_receiver.cpp: (do_default_move) home_pos=(%.1f %.1f)
+set_play/setplay_receiver.cpp: (get1stMovePoint) no formation
+set_play/setplay_receiver.cpp: (get1stMovePoint) no tactics
+set_play/setplay_receiver.cpp: (get_2nd_move_point) 2nd formation is same as 1st formation.
+set_play/setplay_receiver.cpp: (get_2nd_move_point) no 2nd formation. change to 1st.
+set_play/setplay_receiver.cpp: (get_2nd_move_point) no formation
+set_play/setplay_receiver.cpp: (get_2nd_move_point) no tactics
+set_play/setplay_receiver.cpp:(is_2nd_move_period) not start dash cycle
+set_play/setplay_receiver.cpp:(is_2nd_move_period) [now cycle = %d]: %d(kick cycle) + %d(ball move)  = %d(start dash cycle) + %d(player move)
+set_play/setplay_receiver.cpp:(is_2nd_move_period) [now cycle = %d]: %d(kick cycle) = %d(start dash cycle) + %d(player move)
+set_play/setplay_receiver.cpp:(is_2nd_move_period) start dash cycle (move_step = %d)

@@ -1,0 +1,15 @@
+{
+  "document": "PROPERTY_TEST_RESULTS",
+  "seed": 42,
+  "n": 2000,
+  "accepts": 526,
+  "rejects": 1474,
+  "empty_cases_generated": 265,
+  "only_invalid_generated": 180,
+  "only_ghost_generated": 239,
+  "false_accepts": 0,
+  "empty_set_safe_accepts": 0,
+  "permutation_decision_mismatches": 0,
+  "certified_safe_meaning": "Geometric and numeric certification conditioned on the frozen WorldModel uncertainty model.",
+  "pass": true
+}

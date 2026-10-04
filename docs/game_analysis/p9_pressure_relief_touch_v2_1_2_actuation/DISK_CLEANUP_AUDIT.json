@@ -1,0 +1,111 @@
+{
+  "protocol_sha256_verified": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+  "cleanup_root": "/tmp/pv_debug/batch_runs",
+  "started_at": "2026-09-29T06:55:48.773054+00:00",
+  "free_gib_before": 4.2712554931640625,
+  "free_gib_after": 4.850898742675781,
+  "bytes_freed_reported": 623423514,
+  "gib_freed_reported": 0.5806083921343088,
+  "removals": [
+    {
+      "removed_path": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614",
+      "bytes_freed": 134512824,
+      "gib_freed": 0.12527482956647873,
+      "archive": "/home/andrelcol/Desktop/pv_debug_archives/c3_hybrid_shadow_smoke_20260928_203614",
+      "archive_readable": true,
+      "archive_essentials_sample": [
+        "C3_SHADOW_RESULTS_V2.json"
+      ],
+      "active_server_count_at_removal": 0,
+      "validations": [
+        "absolute_resolved_individual_path",
+        "under_/tmp/pv_debug/batch_runs",
+        "canonical_archive_exists",
+        "archive_readable",
+        "essentials_or_nontrivial_size",
+        "no_lsof_holders",
+        "not_active_run"
+      ]
+    },
+    {
+      "removed_path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "bytes_freed": 488910690,
+      "gib_freed": 0.4553335625678301,
+      "archive": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+      "archive_readable": true,
+      "archive_essentials_sample": [
+        "RESULTS.json",
+        "REPORT.md",
+        "valid_match_1/support_analysis.jsonl"
+      ],
+      "active_server_count_at_removal": 0,
+      "validations": [
+        "absolute_resolved_individual_path",
+        "under_/tmp/pv_debug/batch_runs",
+        "canonical_archive_exists",
+        "archive_readable",
+        "essentials_or_nontrivial_size",
+        "no_lsof_holders",
+        "not_active_run"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "path": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_195956",
+      "reason": "archive_essentials_missing",
+      "archive": "/home/andrelcol/Desktop/pv_debug_archives/c3_hybrid_shadow_smoke_20260928_195956",
+      "found": []
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_202131",
+      "reason": "archive_essentials_missing",
+      "archive": "/home/andrelcol/Desktop/pv_debug_archives/c3_hybrid_shadow_smoke_20260928_202131",
+      "found": []
+    }
+  ],
+  "required_free_gib": 8.0,
+  "sufficient_after_cleanup": false,
+  "active_rcssserver_count": 0,
+  "pv_parallel_recovery": {
+    "before_gib": 4.744579315185547,
+    "removed_gib": 9.027293171733618,
+    "after_gib": 13.898262023925781,
+    "removals": [
+      {
+        "removed_path": "/tmp/pv_parallel_opponent",
+        "bytes": 5150514108,
+        "gib": 4.796790059655905,
+        "classification": "SAFE_TRANSIENT_INACTIVE",
+        "justification": "inactive owned parallel opponent/runtime workspace; no RCG/RCL; rebuildable; no live holders",
+        "removed_at": "2026-09-29T10:07:54.472814+00:00",
+        "free_gib_after": 9.573280334472656,
+        "status": "REMOVED",
+        "sync": true
+      },
+      {
+        "removed_path": "/tmp/pv_parallel_runtime",
+        "bytes": 2280724193,
+        "gib": 2.1240899274125695,
+        "classification": "SAFE_TRANSIENT_INACTIVE",
+        "justification": "inactive owned parallel opponent/runtime workspace; no RCG/RCL; rebuildable; no live holders",
+        "removed_at": "2026-09-29T10:07:56.038298+00:00",
+        "free_gib_after": 11.785324096679688,
+        "status": "REMOVED",
+        "sync": true
+      },
+      {
+        "removed_path": "/tmp/pv_parallel_debug",
+        "bytes": 2261743935,
+        "gib": 2.1064131846651435,
+        "classification": "SAFE_TRANSIENT_INACTIVE",
+        "justification": "inactive debug jsonl workspace; no RCG/RCL; no live holders; prior match debug dumps",
+        "removed_at": "2026-09-29T10:07:57.121832+00:00",
+        "free_gib_after": 13.898262023925781,
+        "status": "REMOVED",
+        "sync": true
+      }
+    ],
+    "protocol_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa"
+  }
+}

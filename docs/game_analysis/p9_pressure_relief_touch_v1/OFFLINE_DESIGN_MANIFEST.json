@@ -1,0 +1,244 @@
+{
+  "document": "OFFLINE_DESIGN_MANIFEST",
+  "version": "v1",
+  "label": "K0_ONE_CYCLE_CONTROLLED_TOUCH_SPEC_NOT_RCT",
+  "written_before_replay": true,
+  "frozen_at": "2026-09-28T21:20:00-03:00",
+  "lineage": {
+    "predecessor_rejected": "D0_ONE_ACTION_CARRY",
+    "predecessor_verdict": "D0_ACTUATION_SEMANTICS_CONFLICT",
+    "predecessor_package": "docs/game_analysis/p9_pressure_relief_carry_v1/",
+    "d0_not_modified": true,
+    "independent_line": "K0_ONE_CYCLE_CONTROLLED_TOUCH",
+    "intention_dribble_accepted": false
+  },
+  "prerequisite": {
+    "c3_shadow_verdict": "C3_SHADOW_VALIDATED",
+    "prospective_archive": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614",
+    "n_NO_SUPPORT_REGION": 47,
+    "n_prior_D0_eligible_reference": 35,
+    "do_not_relax_after_replay": true
+  },
+  "treatment_id": "PRESSURE_RELIEF_TOUCH",
+  "hypothesis": "When P9 is NO_SUPPORT_REGION without priority shoot/pass, apply exactly one controlled kick (no SoccerIntention); next cycle full normal tree re-evaluates shoot/pass/dribble/loss.",
+  "scope": {
+    "implement_cpp": false,
+    "flags": false,
+    "shadow": false,
+    "actuation": false,
+    "matches": false,
+    "pre_experiment_confirmatory": false,
+    "rct": false,
+    "c3_apply": false,
+    "f15_v222": false,
+    "commit": false
+  },
+  "primitive": {
+    "candidate": "Body_KickOneStep",
+    "force_mode": false,
+    "installs_soccer_intention": false,
+    "body_commands_per_cycle": 1,
+    "reserves_future_cycles": false,
+    "fallback_paths_treated_as": "KICK_NOT_FEASIBLE",
+    "alternatives_considered": ["Body_KickToRelative", "Body_SmartKick", "Body_HoldBall2008", "Body_StopBall"],
+    "new_primitive_forbidden": true,
+    "gate_if_none_stateless": "STATELESS_TOUCH_PRIMITIVE_NOT_AVAILABLE",
+    "gate_result": "PASS_Body_KickOneStep_stateless"
+  },
+  "server_defaults_frozen": {
+    "player_size": 0.3,
+    "player_decay": 0.4,
+    "ball_size": 0.085,
+    "ball_decay": 0.94,
+    "ball_speed_max": 3.0,
+    "ball_accel_max": 2.7,
+    "kickable_margin": 0.7,
+    "kick_power_rate": 0.027,
+    "max_power": 100.0,
+    "kickable_area": 1.085,
+    "pitch_half_length": 52.5,
+    "pitch_half_width": 34.0
+  },
+  "control_margin": {
+    "id": "CM_PROP_KICKABLE_15",
+    "formula": "0.15 * kickable_area",
+    "value_m": 0.16275,
+    "derivation": "predefined proportion of kickable area capturing residual physical/perceptual slack; NOT chosen to maximize historical eligibility",
+    "absolute_floor_m": 0.12,
+    "effective_m": 0.16275,
+    "robustness_only_variants_m": [0.16275, 0.217, 0.27125],
+    "forbidden": "post-hoc selection of winning margin from outcomes"
+  },
+  "eligibility": {
+    "all_required": [
+      "p9_kickable",
+      "playmode_play_on",
+      "c3_decision_NO_SUPPORT_REGION",
+      "no_priority_shoot",
+      "no_priority_safe_pass_any_teammate",
+      "not_SAFE_BACK_PASS",
+      "valid_relief_direction",
+      "kick_physically_realizable_one_step",
+      "ball_remains_in_field_t1",
+      "predicted_self_kickable_t1_with_margin",
+      "no_opponent_kickable_at_or_before_t1",
+      "touch_does_not_increase_pressure",
+      "no_excessive_offensive_regression"
+    ],
+    "exclusion_reasons": [
+      "PRIORITY_SHOT",
+      "PRIORITY_PASS",
+      "SAFE_BACK_PASS",
+      "NO_RELIEF_DIRECTION",
+      "KICK_NOT_FEASIBLE",
+      "NEXT_CYCLE_NOT_KICKABLE",
+      "OPPONENT_RACE_UNSAFE",
+      "FIELD_BOUNDARY_UNSAFE",
+      "EXCESSIVE_REGRESSION",
+      "NO_SAFE_ACTION",
+      "PRESSURE_INCREASE",
+      "NOT_KICKABLE",
+      "PLAYMODE",
+      "NOT_NO_SUPPORT"
+    ],
+    "mutually_auditable": true
+  },
+  "geometry": {
+    "source": "frozen PRESSURE_RELIEF_CARRY geometry; angles not retuned on outcomes",
+    "attack_frame": "+x",
+    "directions_deg_rel_attack": [-90, -60, -30, -15, 0, 15, 30, 60, 90],
+    "radii_m_for_direction_ranking_only": [2.0, 3.5, 5.0],
+    "max_raw_direction_candidates": 27,
+    "touch_target_is": "predicted_ball_position_t1_after_one_kick",
+    "not_multi_cycle_dribble_destination": true,
+    "pipeline": [
+      "geometric_relief_direction",
+      "maximum_safe_first_speed",
+      "predicted_ball_position_t1",
+      "final_touch_target"
+    ],
+    "determinism": {
+      "same_input_same_bits": true,
+      "fixed_candidate_order": true,
+      "left_right_symmetry": true,
+      "stable_candidate_id": "dir{deg}_r{radius}_k0"
+    }
+  },
+  "hard_safety_gates": {
+    "sideline_margin_m_min": 1.5,
+    "endline_margin_m_min": 1.0,
+    "max_regression_x_m": 3.0,
+    "pressure_close_m": 2.5,
+    "max_turn_deg_under_pressure": 90.0,
+    "opponent_kickable_area_m": 1.085,
+    "opponent_race_margin_m": 0.15,
+    "min_pressure_delta_m": 0.0,
+    "score_never_overrides_hard_fail": true
+  },
+  "utility_direction_ranking": {
+    "note": "Ranks geometric directions only; first_speed derived from max safe dynamics, not from D0 power≈0.6",
+    "weights": {
+      "pressure_relief": 3.0,
+      "dangerous_opp_dist_gain": 2.5,
+      "free_space": 1.5,
+      "sideline_margin": 1.2,
+      "turn_cost": -1.0,
+      "progression_x": 1.0,
+      "next_pass_option": 1.5
+    },
+    "tie_break": ["higher_pressure_relief", "higher_sideline_margin", "lower_abs_y", "lower_direction_index"]
+  },
+  "dynamics": {
+    "self_t1": "pos + vel; vel *= player_decay (kick-only cycle; no dash)",
+    "ball_t1_pos": "ball_pos + first_vel",
+    "ball_t1_vel": "first_vel * ball_decay",
+    "control_constraint": "predicted_self_ball_distance(t+1) <= kickable_area - control_margin",
+    "first_speed_policy": "maximum speed along geometric direction that satisfies all hard physical gates",
+    "speed_scan": {
+      "method": "binary_search_maximum_safe",
+      "n_steps": 16,
+      "min_first_speed": 0.05,
+      "use_kick_table_cap": true
+    },
+    "forbidden_auto_power": "0.6 * maxDashPower from D0"
+  },
+  "primary_outcome_candidate_preserved": {
+    "id": "RETAINED_POSSESSION_WITH_NONNEGATIVE_PROGRESS",
+    "window_cycles": 10,
+    "frozen_in_this_task": false,
+    "review_doc": "OUTCOME_DEFINITION_REVIEW.md",
+    "pre_experiment_frozen": false
+  },
+  "exposure_bars": {
+    "min_NO_SUPPORT_events": 30,
+    "min_K0_eligible": 12,
+    "min_physically_feasible_direction_events": 10,
+    "max_dry_rate_among_structural_prefilter": 0.60,
+    "max_direction_share": 0.55,
+    "max_match_share_among_eligible": 0.65,
+    "min_distinct_matches": 2,
+    "min_fallback_classes_among_eligible": 1
+  },
+  "safety_bars": {
+    "zero_unsafe_accepts_on_deterministic_fixtures": true,
+    "max_median_regression_x_m": 1.5,
+    "min_median_kickable_margin_t1_m": 0.0,
+    "max_opp_kickable_accepts": 0,
+    "max_field_exit_accepts": 0
+  },
+  "runtime_bars": {
+    "budget_usec": 400,
+    "p99_usec_le": 400,
+    "note": "K0 offline estimate only; compatible with prior C3/D0 compute envelope"
+  },
+  "robustness_bars": {
+    "perturb_m": 0.12,
+    "perturb_vel": 0.05,
+    "kick_rate_scale": [0.9, 1.0, 1.1],
+    "player_type_kickable_area": [1.00, 1.085, 1.15],
+    "control_margin_variants_m": [0.16275, 0.217, 0.27125],
+    "opponent_advance_one_cycle": true,
+    "side_flip": true,
+    "n_trials_per_event": 6,
+    "max_eligible_flip_rate": 0.35,
+    "max_direction_flip_rate_among_stable_eligible": 0.40
+  },
+  "feasibility_pre_registered": {
+    "verdict_id_if_pass": "K0_ONE_CYCLE_TOUCH_FEASIBLE",
+    "requires_all": [
+      "zero_persistent_intention_primitive",
+      "action_limited_to_one_kick",
+      "predicted_control_t1_with_margin",
+      "zero_unsafe_accepts_deterministic_fixtures",
+      "exposure_bars_pass",
+      "dry_rate_acceptable",
+      "robustness_bars_pass",
+      "runtime_compatible"
+    ],
+    "do_not_relax_gates_for_exposure": true,
+    "allowed_verdicts": [
+      "K0_ONE_CYCLE_TOUCH_FEASIBLE",
+      "K0_EXPOSURE_TOO_LOW",
+      "K0_NEXT_CYCLE_CONTROL_UNSAFE",
+      "K0_OPPONENT_RACE_UNSAFE",
+      "K0_ROBUSTNESS_FAILED",
+      "STATELESS_TOUCH_PRIMITIVE_NOT_AVAILABLE"
+    ]
+  },
+  "next_cycle_pass_exploration": {
+    "primary": false,
+    "must_not_retune_geometry": true,
+    "labels": [
+      "NO_PASS_TO_SAFE_PASS",
+      "NO_PASS_TO_LEAD_PASS_CANDIDATE",
+      "STILL_NO_PASS",
+      "PROJECTION_UNRELIABLE"
+    ]
+  },
+  "separation_of_evidence": {
+    "physical_projections": true,
+    "geometric_classifications": true,
+    "observed_behavioral_outcomes": false,
+    "no_counterfactual_possession_claims_from_replay": true
+  }
+}

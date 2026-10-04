@@ -1,0 +1,89 @@
+{
+  "schema_version": "v222_historical_validity_v1",
+  "classification": "INVALID_REFEREE_FOR_BEHAVIOR",
+  "reason": "coach_without_referee + forced_play_on",
+  "detail": "server::coach=1 without coach_w_referee clears Stadium referees; force_play_on injected play_on via change_mode; OOB never produced kick_in/corner/goal_kick.",
+  "raw_archives_preserved": true,
+  "exclude_from": [
+    "matched_controls",
+    "shadow_controls",
+    "p9_outcomes",
+    "pass_to_runner",
+    "progression",
+    "possession_ended",
+    "reached_useful",
+    "any_tactical_conclusion"
+  ],
+  "evidence_layers": {
+    "mechanics_offline_survives": [
+      "F15 implementation",
+      "deterministic unit tests",
+      "geometric reconstruction",
+      "candidate generation and validation"
+    ],
+    "runtime_observed_under_invalid_distribution": {
+      "status": "contaminated",
+      "note": "searches/selections/assignments/logger parity may be internally consistent but state distribution lacked referee restarts; do not treat as behavioral evidence",
+      "examples": [
+        "pocket searches",
+        "selections",
+        "assignments",
+        "worldmodel shadow logger parity"
+      ]
+    },
+    "behavioral_evidence": {
+      "status": "invalidated_not_reusable"
+    }
+  },
+  "batches": [
+    {
+      "experiment": "advanced_support_v22p_actuation_20260926_222642",
+      "force_play_on_used": true,
+      "oob_stuck": true,
+      "restarts_observed": false,
+      "validity": "INVALID_REFEREE_FOR_BEHAVIOR"
+    },
+    {
+      "experiment": "advanced_support_v22p_acquire_20260926_223748",
+      "force_play_on_used": true,
+      "oob_stuck": true,
+      "restarts_observed": false,
+      "validity": "INVALID_REFEREE_FOR_BEHAVIOR"
+    },
+    {
+      "experiment": "advanced_support_v221_pocket_search_ab_20260926_235229",
+      "force_play_on_used": true,
+      "oob_stuck": true,
+      "restarts_observed": false,
+      "validity": "INVALID_REFEREE_FOR_BEHAVIOR"
+    },
+    {
+      "experiment": "advanced_support_v222_region_pocket_ab_20260927_013852",
+      "force_play_on_used": true,
+      "oob_stuck": true,
+      "restarts_observed": false,
+      "validity": "INVALID_REFEREE_FOR_BEHAVIOR"
+    },
+    {
+      "experiment": "advanced_support_v222_confirmatory_ab_20260927_070917",
+      "force_play_on_used": true,
+      "oob_stuck": true,
+      "restarts_observed": false,
+      "validity": "INVALID_REFEREE_FOR_BEHAVIOR"
+    },
+    {
+      "experiment": "advanced_support_v222_extension_20260927_103311",
+      "force_play_on_used": true,
+      "oob_stuck": true,
+      "restarts_observed": false,
+      "validity": "INVALID_REFEREE_FOR_BEHAVIOR"
+    },
+    {
+      "experiment": "advanced_support_v222_worldmodel_shadow_20260927_133727",
+      "force_play_on_used": true,
+      "oob_stuck": true,
+      "restarts_observed": false,
+      "validity": "INVALID_REFEREE_FOR_BEHAVIOR"
+    }
+  ]
+}

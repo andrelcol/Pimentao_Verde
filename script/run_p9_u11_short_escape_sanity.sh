@@ -1,0 +1,145 @@
+#!/usr/bin/env bash
+# P9 u11 short escape positional sanity — dx=+3/in=8, no preference/scoring.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+STAMP="$(date +%Y%m%d_%H%M%S)"
+SANITY_ROOT="/tmp/pv_debug/batch_runs/p9_u11_short_escape_sanity_${STAMP}"
+PRIOR_COMPANION="/tmp/pv_debug/batch_runs/p9_presupport_u10_intermediate_slot_sanity_20260629_114757"
+mkdir -p "${SANITY_ROOT}"
+
+export PV_OPPONENT=helios2025
+export HELIOS_DIR="${HELIOS_DIR:-/home/andrelcol/Downloads/HELIOS2025}"
+export PV_BATCH_REQUIRE_VALID=1
+export PV_BATCH_REMOVE_INVALID=1
+export PV_BATCH_MAX_ATTEMPTS=40
+export PV_PORT_BASE=10200
+export PV_PORT_STEP=100
+export PV_ARCHIVE_DIR="${SANITY_ROOT}"
+
+export_experiment_flags_off() {
+  export PV_PASS_TO_9_TRAP_RISK_PENALTY=false
+  export PV_BLOCKED_WING_INSIDE_PREFERENCE=false
+  export PV_GOAL_TERMINAL_RESCORE=false
+  export PV_CHAIN_PLANNED_SECOND_STEP_SHOOT=false
+  export PV_PROGRESSIVE_PASS_TIER_BONUS_ENABLE=false
+  export PV_LINE_BREAK_PASS_PREFERENCE_ENABLE=false
+  export PV_ADVANCED_OFFENSIVE_SUPPORT_ENABLE=false
+  export PV_ADVANCED_OFFENSIVE_SUPPORT_V2_ENABLE=false
+  export PV_ADVANCED_OFFENSIVE_SUPPORT_V22_ENABLE=false
+  export PV_USE_CENTRALIZING_CHAIN_DRIBBLE=false
+  export PV_CENTRALITY_REWARD_ENABLE=false
+  export PV_APPROACH_CENTRAL_REWARD_ENABLE=false
+  export PV_TIEBREAK_ENABLE=false
+  export PV_SIDE_AWARE_SHOOT_GOAL=false
+  export PV_FINAL_APPROACH_CUTIN_DRIBBLE=false
+  export PV_P9_HALF_SPACE_SUPPORT=false
+  export PV_P9_PRESUPPORT_U10=false
+  export PV_P9_U10_WING_ESCAPE_PREFERENCE=false
+}
+
+export_u11_short_escape() {
+  export PV_P9_U11_SHORT_ESCAPE=true
+  export PV_P9_U11_SHORT_ESCAPE_DX=3.0
+  export PV_P9_U11_SHORT_ESCAPE_INWARD=8.0
+  export PV_P9_U11_SHORT_ESCAPE_HOLD_CYCLES=8
+  export PV_P9_U11_SHORT_ESCAPE_EXTEND_ON_CARRIER=true
+  export PV_P9_U11_SHORT_ESCAPE_EXTEND_CYCLES=3
+  export PV_P9_U11_SHORT_ESCAPE_RELAX_TARGET_MARKED=true
+  export PV_P9_U11_SHORT_ESCAPE_HEAVY_MARK_DIST=3.0
+  export PV_P9_U11_SHORT_ESCAPE_MIN_P9X=35.0
+  export PV_P9_U11_SHORT_ESCAPE_MAX_P9X=60.0
+}
+
+TARGET_MATCHES=5
+MAX_MATCHES=9
+MIN_SAFE_EVENTS=5
+DURATION=120
+
+echo "Building sample_player..."
+BUILD_LOG="${SANITY_ROOT}/build.log"
+if ! (cd "${ROOT}/build" && cmake --build . --target sample_player -j"$(nproc)" >"${BUILD_LOG}" 2>&1); then
+  echo "Build FAILED — see ${BUILD_LOG}"
+  tail -40 "${BUILD_LOG}"
+  exit 1
+fi
+echo "Build OK"
+
+count_safe() {
+  python3 - <<PY "${SANITY_ROOT}"
+import glob, json, os, sys
+root = sys.argv[1]
+safe = gen = 0
+for md in glob.glob(os.path.join(root, "match_*")):
+    for f in glob.glob(os.path.join(md, "**", "*.jsonl"), recursive=True):
+        with open(f, encoding="utf-8", errors="replace") as fh:
+            for line in fh:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    r = json.loads(line)
+                except json.JSONDecodeError:
+                    continue
+                if r.get("type") != "p9_u11_short_escape_chain_followup":
+                    continue
+                if r.get("pass_generated"):
+                    gen += 1
+                if r.get("pass_safe"):
+                    safe += 1
+print(gen)
+print(safe)
+PY
+}
+
+export_experiment_flags_off
+export_u11_short_escape
+
+cat >"${SANITY_ROOT}/arm_meta.json" <<EOF
+{
+  "experiment": "p9_u11_short_escape_sanity",
+  "slot_dx": 3.0,
+  "slot_inward": 8.0,
+  "use_preference": false,
+  "use_scoring_bonus": false,
+  "prior_companion_batch": "${PRIOR_COMPANION}"
+}
+EOF
+
+echo ""
+echo "========== u11 short escape: ${TARGET_MATCHES}×${DURATION}s vs HELIOS =========="
+"${ROOT}/script/run_real_match_batch.sh" "${TARGET_MATCHES}" "${DURATION}"
+
+read -r GEN SAFE < <(count_safe)
+echo "chain_followup pass_generated=${GEN} pass_safe=${SAFE}"
+
+if [[ "${SAFE}" -lt "${MIN_SAFE_EVENTS}" && "${TARGET_MATCHES}" -lt "${MAX_MATCHES}" ]]; then
+  EXTRA=$((MAX_MATCHES - TARGET_MATCHES))
+  echo "Extending batch by ${EXTRA} matches (safe=${SAFE} < ${MIN_SAFE_EVENTS})"
+  "${ROOT}/script/run_real_match_batch.sh" "${EXTRA}" "${DURATION}"
+  read -r GEN SAFE < <(count_safe)
+fi
+
+python3 "${ROOT}/script/analyze_p9_u11_short_escape_sanity.py" \
+  "${SANITY_ROOT}" \
+  --prior-companion "${PRIOR_COMPANION}" \
+  | tee "${SANITY_ROOT}/analysis_report.txt"
+
+echo ""
+echo "Sanity root: ${SANITY_ROOT}"
+echo "Restoring default JSON flags (UseP9U11ShortEscapeSupport=false)..."
+python3 - <<'PY'
+import json
+path = "/home/andrelcol/Desktop/pimentaoVerde/src/data/settings/pimentao_verde.json"
+with open(path, encoding="utf-8") as f:
+    data = json.load(f)
+off = data.setdefault("OffensiveMove", {})
+off["UseP9U11ShortEscapeSupport"] = False
+off["UseP9HalfSpaceSupportPreSupportU10"] = False
+off["UseP9U10WingEscapePreference"] = False
+off["UseP9HalfSpaceSupport"] = False
+with open(path, "w", encoding="utf-8") as f:
+    json.dump(data, f, indent=4)
+    f.write("\n")
+print("JSON restored")
+PY

@@ -1,0 +1,20 @@
+{
+  "document": "INTEGRATED_COMPUTE_BUDGET",
+  "shared_lib_decision_only": {
+    "empty_p99_us": 0.163,
+    "one_p99_us": 0.50101,
+    "eleven_p99_us": 3.35226,
+    "combined_p99_us": 3.35226,
+    "budget_us": 400,
+    "pass": true,
+    "note": "shared_lib_decision_only"
+  },
+  "budget_us_p99": 400,
+  "pass": true,
+  "note": "Prospective hook totals measured after smoke from logged gate_runtime_us",
+  "logged_gate_runtime_us_from_shadow": {
+    "n": 8,
+    "max": 28.0,
+    "p99_est": 21.254
+  }
+}

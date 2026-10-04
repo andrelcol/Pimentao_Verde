@@ -1,0 +1,61 @@
+{
+  "archive": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_195509/acquire",
+  "parity": {
+    "n_events": 153,
+    "generation_parity": 1.0,
+    "validation_parity": 1.0,
+    "selection_parity": 1.0,
+    "target_parity": 1.0,
+    "overall_parity": 1.0,
+    "pass": true,
+    "by_mode": {
+      "control_shadow": {
+        "n": 103,
+        "ok": 103
+      },
+      "experiment_applied": {
+        "n": 50,
+        "ok": 50
+      }
+    },
+    "selected_count": 105,
+    "no_valid_count": 48,
+    "p9_selectable_count": 85
+  },
+  "n_treated_p9": 18,
+  "n_control_p9": 67,
+  "matching_with_replacement": {
+    "n_matched": 3,
+    "n_treated": 18,
+    "n_control": 67,
+    "unmatched_treated": 15,
+    "replacement": true,
+    "balance": {
+      "note": "SMD on normalized matching features; descriptive",
+      "mean_pair_distance": 1.3429204305157023
+    }
+  },
+  "funnel": {
+    "SELECTED": 18,
+    "TARGET_USEFUL": 6,
+    "REAL_OPTION_CREATED": 2,
+    "OPTION_PERSISTED": 2,
+    "PASS_TO_RUNNER": 1,
+    "POSSESSION_PROGRESSED": 11,
+    "OPTION_USED_AND_PROGRESSED": 0,
+    "APPROACHED": 12,
+    "REACHED": 1
+  },
+  "class_counts": {
+    "A_TARGET_NOT_USEFUL": 7,
+    "G_POSSESSION_ENDED_BEFORE_EFFECT": 7,
+    "H_NOT_OBSERVABLE": 4
+  },
+  "bottleneck": "MIXED",
+  "evidence_label": "BEHAVIORAL_DATA_INSUFFICIENT",
+  "v222_default_false": true,
+  "blocks_not_causally_paired": true,
+  "n_analysis_errors": 0,
+  "n_observable_treated": 14
+}
+MATCHED 3 EVIDENCE BEHAVIORAL_DATA_INSUFFICIENT BOTTLENECK MIXED

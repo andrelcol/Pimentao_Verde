@@ -1,0 +1,28 @@
+{
+  "n_matched": 3,
+  "n_treated": 18,
+  "n_control": 67,
+  "unmatched_treated": 15,
+  "pairs": [
+    {
+      "treated_idx": 0,
+      "control_idx": 8,
+      "distance": 1.4102244337117096
+    },
+    {
+      "treated_idx": 2,
+      "control_idx": 13,
+      "distance": 1.4208359854893318
+    },
+    {
+      "treated_idx": 4,
+      "control_idx": 45,
+      "distance": 1.1977008723460656
+    }
+  ],
+  "replacement": false,
+  "balance": {
+    "note": "SMD on normalized matching features; descriptive",
+    "mean_pair_distance": 1.3429204305157023
+  }
+}

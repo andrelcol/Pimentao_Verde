@@ -24,6 +24,7 @@
 #include <rcsc/common/audio_memory.h>
 #include <rcsc/common/say_message_parser.h>
 #include "../neck/neck_decision.h"
+#include "../debug/game_analysis_context.h"
 #include "bhv_scape_voronoi.h"
 #include "../setting.h"
 using namespace std;
@@ -32,7 +33,7 @@ using namespace rcsc;
 #include <rcsc/player/soccer_intention.h>
 
 
-bool go_to_target(PlayerAgent * agent, Vector2D target){
+bool go_to_target(PlayerAgent * agent, Vector2D target, const char * reason){
     const WorldModel & wm = agent->world();
     int mate_min = wm.interceptTable().teammateStep();
     int opp_min = wm.interceptTable().opponentStep();
@@ -53,6 +54,7 @@ bool go_to_target(PlayerAgent * agent, Vector2D target){
     agent->debugClient().addMessage("voro scape");
     agent->debugClient().setTarget(target);
     NeckDecisionWithBall().setNeck(agent, NeckDecisionType::unmarking);
+    gameAnalysisNoteMovementDecision( wm, "scape", target, reason );
 //    agent->doPointto(target.x,target.y);
     return true;
 
@@ -99,7 +101,7 @@ bool IntentionScape::execute( rcsc::PlayerAgent * agent ){
     M_step --;
     agent->debugClient().addMessage("voronoi inten");
 
-    go_to_target(agent, M_target_point);
+    go_to_target(agent, M_target_point, "voronoi_intention");
     //        if(Body_GoToPoint(M_target_point,0.5,100).execute(agent)){
     //            agent->debugClient().setTarget(M_target_point);
     //            Bhv_BasicMove().offense_set_neck_action(agent);
@@ -169,7 +171,7 @@ bool bhv_scape_voronoi::execute(PlayerAgent *agent) {
             now_passer = wm.interceptTable().firstTeammate()->unum();
         agent->setIntention(new IntentionScape(best,5,wm.time().cycle(),now_passer,wm.ball().inertiaPoint(wm.interceptTable().teammateStep())));
         agent->debugClient().addMessage("voronoi");
-        go_to_target(agent,best);
+        go_to_target(agent,best, "voronoi_scape");
         return true;
     } else
         dlog.addText(Logger::MARK, "not valid point");

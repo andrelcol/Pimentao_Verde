@@ -1,0 +1,511 @@
+=== YUSHAN ===
+/home/andrelcol/Downloads/bins_final_20260705_0821/bins/yushan2026/bin/YuShan2026_Player: ELF 64-bit LSB pie executable, x86-64, version 1 (GNU/Linux), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=b38ddd99617eb9bbf220edd61e938b33a64102e6, for GNU/Linux 3.2.0, stripped
+10View_Synch
+11PassChecker
+11View_Normal
+13Bhv_ScanField
+13View_Tactical
+14Neck_ScanField
+?15ActGen_SelfPass
+15Body_TurnToBall
+15Neck_TurnToBall
+16Body_TurnToAngle
+16Body_TurnToPoint
+16Neck_ScanPlayers
+16Neck_TurnToPoint
+16View_ChangeWidth
+17ActGen_DirectPass
+17Body_TurnToTackle
+17PlayerPredictions
+17SimplePassChecker
+18Bhv_BodyNeckToBall
+18Bhv_NeckBodyToBall
+19Bhv_BodyNeckToPoint
+19Bhv_NeckBodyToPoint
+19Neck_GoalieTurnNeck
+19Neck_TurnToReceiver
+19Neck_TurnToRelative
+19PredictPlayerObject
+21Neck_TurnToBallOrScan
+22ActGen_StrictCheckPass
+22PlayerPredictedObjArea
+23Neck_TurnToGoalieOrScan
+23Neck_TurnToPlayerOrScan
+24Bhv_PassKickFindReceiver
+24Neck_TurnToBallAndPlayer
+25Neck_DefaultInterceptNeck
+25PlayerPredictionsByAction
+26Neck_TurnToLowConfTeammate
+27Neck_OffensiveInterceptNeck
+29IntentionPassKickFindReceiver
+9Body_Pass
+9View_Wide
+#### add invalid data for open angle pass
+###### add opp angle pass first
+###### add opp angle pass first invalid
+###### add opp angle pass second
+###### add opp angle pass second invalid
+###### add opp pass dist first
+###### add opp pass dist first invalid
+CalculateOffensiveOpponents: opponent %d is observed
+-------Can not receive pass
+cant say pass
+%d: matched with receiver velocity. angle=%.1f
+%d: matched with requested pass. angle=%.1f
+%d: ok SelfPass step=%d(t:%d,d:%d) pos=(%.1f %.1f) speed=%.3f
+__ %d: pass (%s[%d]) t=%d from[%d](%.2f %.2f)-to[%d](%.2f %.2f)
+%d: receiver step. one step penalty
+%d: (through) receiver=%d pass requested
+%d: xxx (lead) unum=%d otherReceiver=%d pos=(%.2f %.2f)
+%d: xxx SelfPass (canKick) opponent may be kickable(1) dist=%.3f < control=%.3f + 0.1
+%d xxx SelfPass (canKick) opponent may be kickable(2) dist=%.3f < control=%.3f
+%d: xxx SelfPass (checkOpponent) step=%d(t:%d,d=%d) pos=(%.1f %.1f) opponent %d(%.1f %.1f) is already at receive point
+%d: xxx SelfPass step=%d(t:%d,d=%d) cannot kick by 1 step. first_speed=%.2f > max_speed=%.2f
+%d: xxx SelfPass step=%d(t:%d,d=%d) maybe collision. next_dist=%.3f first_speed=%.2f
+%d: xxx SelfPass step=%d(t:%d,d:%d) pos=(%.1f %.1f) near our goal
+%d: xxx SelfPass step=%d(t:%d,d:%d) pos=(%.1f %.1f) opponent %d(%.1f %.1f) can reach. oppStep=%d(turn=%d,bonus=%d)
+%d: xxx (through) unum=%d otherReceiver=%d pos=(%.2f %.2f)
+ ***ERROR*** PreCrossMessage.  receiver
+ ***ERROR*** PrePassMessage. length
+ ***ERROR*** PrePassMessage.  receiver
+-----eval direct:%.1f, tmpass:%.1f, hompos:%.1f, freepos:%.1f = evals:%.1f
+(eval) __ penalty for dangerous pass %f
+(eval) __ penalty for maybe dangerous pass %f
+(eval) __ penalty for multikick pass %f (%f)
+ExecutePass
+Find Best Neck, next neck %.1f
+------first eval: direct:%.1f,tmpass:%.1f, tmhpos:%.1f,opp:%.1f,hpos:%.1f, tmpos:%.1f
+FreeKick:Clear:TurnToBall
+FreeKick:ForcePass%.3f
+ (generate) no receiver.
+ (generate) passer not found.
+ (generate) PROFILE passer=self size=%d/%d D=%d L=%d T=%d elapsed %f [ms]
+get_pass_count: invalid ball holder
+G@##### Neck Pass from %d to %d : %.6f NOK(0)
+GoalKick:TurnToBall
+/home/nader/workspace/robo/cyrus./data/deep/yushan_pass_predicti
+IgnoreChainPass
+IgnoreChainPassByDist
+ Illegal pass pass message [
+IN:BallOrScan
+IN:DefaultNeck
+IN:DefaultView
+IndKick:ForcePass%.3f
+IndKick:TurnTo
+(IntentionKeepDribble::finished) heard pass request.
+ IntentionTimeLimitAction. no neck action 
+IntentionTurnToReceiver%.0f
+InterceptNeck
+InterceptNeck:toReceiver%d
+----is good for pass
+----is not good for pass
+__isoc99_fscanf
+__isoc99_sscanf
+KeepDribbleNeckScan
+KickIn:Advance:TurnToBall
+KickIn:ForcePass%.3f
+kick waiting check = %d / --- / can shoot pass = %d / --- / waiting_cycle = %d / --- / recieved message time = %d
+--- left_power=%.3f right_power=%.3f new_pos=(%.2f %.2f) new_body=%.2f dist_to_target=%.3f body_diff_angle=%.3f does_action_pass_target=%d
+MainUnmarkPassPredictionDNN
+N4rcsc10NeckActionE
+N4rcsc10ViewActionE
+N4rcsc14PrePassMessageE
+N4rcsc20PrePassMessageParserE
+N4rcsc4PassE
+NECK1
+NECK2
+NECK3  
+NeckBall
+NeckBall:Left
+NeckBall:Opponent
+NeckBall:Right
+NeckBall:Scan
+NeckBall:ScanPl%.0f
+##### Neck Pass from %d to %d : %.6f NOK(ignored)
+##### Neck Pass from %d to %d : %.6f OKKKK
+NeckReceiver
+NeckRegistered
+NeckScan:Pl
+NeckScanPl
+NeckScan:Wide
+neck to %d
+NeckToReceiver%.0f
+OffenseNeck:Ball
+OffenseNeck:ForceBall
+OffenseNeck:Goalie
+OffenseNeck:Shoot
+OffenseNeck:Teammate
+OffKickPass(1)
+OffKickPass(2)
+OffKickPass(3)
+OnlyTurnNeck
+_pass_angle,
+PassBlock
+_pass_dist,
+passer:%d
+ passer is %
+passer unum = %d
+-------Pass Eval %.1f
+Pass:FindHold2
+##### Pass from %d to %d : %.6f NOK(0)
+##### Pass from %d to %d : %.6f NOK(ignored)
+##### Pass from %d to %d : %.6f OKKKK
+|  pass is danger for kick count and opp near
+PassKickFind:KeepBall
+PassKickFind:StopBall
+PassKickFind:Turn
+|  pass_number(=%d) >= max_pass_number(=%d) break...
+_pass_opp1_dist,
+_pass_opp1_dist_diffbody,
+_pass_opp1_dist_proj_to_kicker,
+_pass_opp1_dist_proj_to_opp,
+_pass_opp1_open_angle,
+_pass_opp2_dist,
+_pass_opp2_dist_diffbody,
+_pass_opp2_dist_proj_to_kicker,
+_pass_opp2_dist_proj_to_opp,
+_pass_opp2_open_angle,
+pass_predictor_neck
+[PCPass:
+[PPass:
+PreCrossMessage. error! receiver=%d pos=(%.1f %.1f)
+PreCrossMessage. success! receiver=%d recv_pos=(%.1f %.1f)  -> [%s]
+PredictionDNNPath
+PrePassMessage. error! illegal message length = %d [%s] 
+PrePassMessage. error! receiver=%d pos=(%.1f %.1f)
+PrePassMessage. over the message size : buf = %d, this = %d
+PrePassMessageParser Failed to decode Pass Info [%s]
+PrePassMessageParser: Failed to decode Pass Info [%s]
+PrePassMessageParser::parse()
+PrePassMessageParser::parse() success! receiver %d recv_pos(%.1f %.1f)
+PrePassMessage. success! receiver=%d recv_pos=(%.1f %.1f)  -> [%s]
+-----received pass from %d = %.1f
+|   receiver=%d receivePos=(%.1f %.1f) dist=%.2f dash=%.2f penalty=%.2f turn=%d dash=%d
+==== receiver=%d receivePos=(%.2f %.2f) loop=%d angle=%.1f
+Say_HeyPass
+Say:pass
+Say:Prepass
+%s:%d: best pass (%.2f, %.2f). speed=%.2f. receiver=%d
+%s:%d: Body_Pass. execute()
+%s:%d: doTimerSynchView
+%s:%d: error. no neck action 
+%s:%d: get_best_pass() size=%d. target=(%.1f %.1f) speed=%.3f  receiver=%d
+%s:%d: View_Synch. change to Normal, High. msec_diff=%ld
+%s:%d: View_Synch. enforce narrow
+%s:%d: View_Synch. keep narrow. msec_diff=%ld
+%s:%d: View_Synch. no current see
+%s:%d: View_Synch. no sense_body
+###selected best pass: %d to %d, %.5f
+SelfPass
+===== SelfPass angle=%.1f turn=%d dash=%d =====
+Shoot:NeckToTarget
+SlowPass
+src/basic_actions/basic_actions.cpp: Bhv_BodyNeckToBall
+src/basic_actions/basic_actions.cpp: Bhv_BodyNeckToPoint
+src/basic_actions/basic_actions.cpp: Bhv_NeckBodyToBall
+src/basic_actions/basic_actions.cpp: Bhv_NeckBodyToPoint.(%.1f, %.1f) angle_buf=%.1f
+src/basic_actions/basic_actions.cpp: Bhv_NeckBodyToPoint: can face only turn
+src/basic_actions/basic_actions.cpp: Bhv_NeckBodyToPoin: turn & turn_neck
+src/basic_actions/basic_actions.cpp: Body_TurnToAngle
+src/basic_actions/basic_actions.cpp: Body_TurnToBall
+src/basic_actions/basic_actions.cpp: Body_TurnToPoint
+src/basic_actions/basic_actions.cpp: __ left_rel=%.0f > maxNeck=%.0f
+src/basic_actions/basic_actions.cpp: __ left_rel=%.0f < minNeck=%.0f
+src/basic_actions/basic_actions.cpp: Neck_TurnToBall
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) angle_buf=%.0f  left_rel=%.0f right_rel=%.0f left_sum=%d  right_sum=%d
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) ball is near.
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) ball_next=(%.2f, %.2f) ball_angle=%.1f rel_angle=%.1f, next_view=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) ball_rel=%.0f view_half=%.0f left_rel=%.0f right_rel=%.0f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) could not find the player in the next view range
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) never look. scan field
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) opponent intercept. check ball. moment=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) target_angle=%.1f moment=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) view_half=%.1f min_neck=%.1f max_neck=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) visible distance
+src/basic_actions/basic_actions.cpp: Neck_TurnToPoint
+src/basic_actions/basic_actions.cpp: Neck_TurnToPoint (%.1f %.1f) rel_angle = %.1f
+src/basic_actions/basic_actions.cpp: Neck_TurnToPoint. cannot turn neck to target points. scan
+src/basic_actions/basic_actions.cpp: Neck_TurnToRelative
+src/basic_actions/basic_actions.cpp: __ right_rel%.0f > maxNeck=%.0f
+src/basic_actions/basic_actions.cpp: __ right_rel%.0f < minNeck=%.0f
+src/basic_actions/basic_actions.cpp: View_ChangeWidthTo %d
+src/basic_actions/basic_actions.cpp: View_Normal
+?src/basic_actions/basic_actions.cpp: View_Wide
+src/basic_actions/bhv_scan_field.cpp: Bhv_ScanField
+src/basic_actions/bhv_scan_field.cpp: (findBall) lost_count=%d, search_flag=%d, angle=%.1f
+src/basic_actions/bhv_scan_field.cpp: (findBall) no see info after the previous decision
+src/basic_actions/bhv_scan_field.cpp: invalid my pos
+src/basic_actions/bhv_scan_field.cpp: (scanAllField)
+src/basic_actions/bhv_scan_field.cpp:scanAllField) no see info after the previous decision
+src/basic_actions/body_hold_ball2008.cpp:(turnToPoint) already face to (%.1f %.1f).
+src/basic_actions/body_hold_ball2008.cpp:(turnToPoint) face target=(%.1f, %.1f)
+src/basic_actions/body_hold_ball2008.cpp:(turnToPoint) failed. out of pitch. ball_next=(%.2f %.2f)
+src/basic_actions/body_hold_ball2008.cpp:(turnToPoint) next_ball_dist=%.2f turn to (%.1f, %.1f) score=%f
+src/basic_actions/body_hold_ball2008.cpp:(turnToPoint) next_ball_pos(%.1f %.1f) is not safety
+src/basic_actions/body_hold_ball2008.cpp:(turnToPoint) no kickable at next cycle. ball_dist=%.3f
+src/basic_actions/body_pass.cpp
+src/basic_actions/body_pass.cpp: execute() failed to pass kick.
+src/basic_actions/body_pass.cpp: execute() one step kick
+src/basic_actions/body_pass.cpp: execute() set pass communication.
+src/basic_actions/intention_dribble2008.cpp: finished(). heard pass request.
+src/basic_actions/neck_scan_field.cpp: (execute) cached angle=%.1f
+src/basic_actions/neck_scan_field.cpp: (execute) detect ghost player %c %d
+src/basic_actions/neck_scan_field.cpp: (execute) scan players. target_angle=%.1f
+src/basic_actions/neck_scan_field.cpp: (execute) target_angle=%.1f
+src/basic_actions/neck_scan_field.cpp: (execute) wide mode scan 
+src/basic_actions/neck_scan_players.cpp: (execute) envalid angle
+src/basic_actions/neck_scan_players.cpp: (execute) target_angle=%.1f cached_value=%.1f
+src/basic_actions/neck_turn_to_ball_and_player.cpp: ball_angle = %.1f  player_angle = %.1f  my_next_body = %.1f
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to ball
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to ball and player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot look both ball and player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_ball_and_player.cpp: face to ball and player %d (%.1f %.1f), face_dir = %.1f 
+src/basic_actions/neck_turn_to_ball_and_player.cpp: Neck_TurnToBallAndPlayer
+src/basic_actions/neck_turn_to_ball_and_player.cpp: no target player
+src/basic_actions/neck_turn_to_ball_and_player.cpp: player %d.is already known
+src/basic_actions/neck_turn_to_ball_and_player.cpp: player %d is ghost
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: ball_count < count_thr, ScanField
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: ball_count(%d) count_thr(%d)
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: in visible distance.
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: never face to ball
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: turn neck to ball
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: detect ghost goalie
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: goalie not found, or already valid
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie and goal. angle=%.0f
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie and other area. angle=%.0f
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie. pos=(%.1f %.1f)
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: Neck_TurnToGoalieOrScan
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: never face to goalie. next_width_half=%.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to left max. player_angle=%.0f -> %.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to max player count. player_angle=%.0f -> %.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to right max. player_angle=%.0f -> %.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: look teammate %d (%.1f, %.1f). pos_count=%d
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: no candidate. pos_count=%d
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: no teammate
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: player_angle=%.0f  left_angle=%.0f  right_angle=%.0f
+src/basic_actions/neck_turn_to_player_or_scan.cpp: face to player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_player_or_scan.cpp: Neck_TurnToPlayerOrScan
+src/basic_actions/neck_turn_to_player_or_scan.cpp: never face to player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_player_or_scan.cpp: target player is ghost
+?src/basic_actions/view_synch.cpp
+src/bhv_basic_offensive_kick.cpp: (execute) do best pass
+src/bhv_basic_offensive_kick.cpp: (execute) pass
+src/chain_action/bhv_chain_action.cpp (Bhv_ChainAction) pass
+@src/chain_action/bhv_chain_action.cpp (doTurnToForward) already facing the forward direction. angle_diff=%.1f
+src/chain_action/bhv_chain_action.cpp (doTurnToForward) angle_diff=%.1f. try turn
+src/chain_action/bhv_chain_action.cpp (doTurnToForward) exist opponent
+src/chain_action/bhv_keep_dribble.cpp: (execute) view synch, neck scan field, set intention
+src/chain_action/bhv_keep_dribble.cpp:(Intentinon::setTurnNeckCheckOpponent) scan field
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) default turn_neck scan field
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) default view normal
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) default view synch
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) default view wide
+src/chain_action/bhv_keep_dribble.cpp:(setFirstTurnNeck) check player %c %d
+src/chain_action/bhv_keep_dribble.cpp:(setFirstTurnNeck) detect opponent %d
+src/chain_action/bhv_keep_dribble.cpp:(setFirstTurnNeck) detect teammate %d
+src/chain_action/bhv_keep_dribble.cpp:(setFirstTurnNeck) scan field
+src/chain_action/bhv_keep_dribble.cpp:(setTurnNeckCheckOpponent) check player %c %d
+src/chain_action/bhv_normal_dribble.cpp: (finished). heard pass request.
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) default turn_neck scan field
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) default view normal
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) default view synch
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) registered turn_neck
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) registered view
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) neck scan field
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) registered neck
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) registered view
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) view synch
+src/chain_action/bhv_normal_dribble_gl.cpp: (finished). heard pass request.
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) default turn_neck scan field
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) default view normal
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) default view synch
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) default view wide
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) registered turn_neck
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) registered view
+src/chain_action/bhv_pass_kick_find_receiver.cpp: 1 step kick.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: action(%d) is not a pass type.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: Bhv_PassKickFindReceiver
+src/chain_action/bhv_pass_kick_find_receiver.cpp (Bhv_PassKickFindReceiver) pass to %d receive_pos=(%.1f %.1f) speed=%.3f
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) can see receiver[%d](%.2f %.2f) angleDiff=%.1f viewRange=[%.1f %.1f]
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) Could not stop the ball???
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) exist near opponent. dist=%.2f
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) need turn. angleDiff=%.1f viewRange=[%.1f %.1f]
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) next_ball_dist=%.3f noised_kickable=%.3f(kickable=%.3f)
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) receiver already seen.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) stop the ball
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doKeepBall)  ballVel=(%.2f %.2f) kickPower=%.1f kickAngle=%.1f
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doKeepBall) no candidate.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doKeepBall) over kick power
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doKeepBall) register intention
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doSayPass) set pass communication.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doSayPrePass) set pass communication.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doTurnBodyNeckToReceiver) receiver=%d receivePos=(%.2f %.2f) turnTo=(%.2f %.2f)
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (execute) hold ball.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) already seen
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) exist kickable opponent
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) no kickable
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) NULL receiver
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) receiver is self
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) step=%d
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) time over
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) unkickable at next cycle
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (intentin) facePoint=(%.1f %.1f) faceAngle=%.1f
+src/chain_action/bhv_pass_kick_find_receiver.cpp: no kickable
+src/chain_action/bhv_pass_kick_find_receiver.cpp: NULL receiver.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: pass receiver unum=%d (%.1f %.1f)
+src/chain_action/bhv_pass_kick_find_receiver.cpp: receiver is a ghost.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: receiver is my self.
+src/chain_action/bhv_strict_check_shoot.cpp: turn_neck to the shoot point(%.2f %.2f)
+src/chain_action/cross_generator.cpp (generate) no receiver.
+src/chain_action/cross_generator.cpp (generate) passer not found.
+src/chain_action/field_analyzer.cpp: getBoundPredictBallPos current_pos = [%f, %f], predict_pos = [%f, %f], result = [%f, %f]
+src/chain_action/field_analyzer.cpp: getBoundPredictBallPos out of field, current_pos = [%f, %f], predict_pos = [%f, %f], result = [%f, %f]
+src/chain_action/neck_turn_to_receiver.cpp: facePoint=(%.1f %.1f) faceAngle=%.1f
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver (executeImpl)
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. look ball
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. next kickable. attack or side area. scan field
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. next kickable. look low conf teammate
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. self pass.
+./src/chain_action/predict_state.h
+src/chain_action/predict_state.h
+src/chain_action/self_pass_generator.cpp: (generate) PROFILE size=%d/%d elapsed %.3f [ms]
+src/goalie/neck_goalie_turn_neck.cpp: ball is their side
+src/goalie/neck_goalie_turn_neck.cpp: field scan
+@src/goalie/neck_goalie_turn_neck.cpp: Neck_GoalieTurnNeck
+src/goalie/neck_goalie_turn_neck.cpp: neck to ball
+src/intention_receive.cpp: prepass just 2 step in max
+src/move_def/bhv_defensive_move.cpp: def neck target=(%.1f %.1f) eval=%.2f
+src/move_off/bhv_attacker_offensive_move.cpp: execute. neck ball or scan. min_step=%d  see_cycle=%d  count_thr=%d
+src/move_off/bhv_attacker_offensive_move.cpp: (execute) turn neck to our ball holder.
+src/move_off/bhv_attacker_offensive_move.cpp: finished(). heard pass message.
+src/move_off/bhv_attacker_offensive_move.cpp: intention execute. ball or scan
+src/move_off/bhv_attacker_offensive_move.cpp: intention execute. scan field
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) not a pass type action
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) NULL receiver
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) receiver[%d] face_point=(%.2f %.2f)
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) receiver[%d] pos_count=%d already seen
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) self reach cycle >= 2 
+src/neck/neck_default_intercept_neck.cpp: (duTurnToReceiver) receiver[%d] cannot face to face_point=(%.2f %.2f)
+src/neck/neck_default_intercept_neck.cpp: Neck_DefaultInterceptNeck. default action
+src/neck/neck_offensive_intercept_neck.cpp: already seen. width=%.1f, diff=%.1f. shoot point(%.2f %.2f)
+src/neck/neck_offensive_intercept_neck.cpp: ball and player
+src/neck/neck_offensive_intercept_neck.cpp: cannot look the shoot point(%.2f %.2f)
+src/neck/neck_offensive_intercept_neck.cpp: default neck: ball or scan
+src/neck/neck_offensive_intercept_neck.cpp: default neck: goalie or scan. count_thr=%d
+src/neck/neck_offensive_intercept_neck.cpp: default neck: low conf teammate
+src/neck/neck_offensive_intercept_neck.cpp: empty shoot candidate
+src/neck/neck_offensive_intercept_neck.cpp: look ball
+src/neck/neck_offensive_intercept_neck.cpp: no best shoot?
+src/neck/neck_offensive_intercept_neck.cpp: set normal (2)
+src/neck/neck_offensive_intercept_neck.cpp: set normal for ball check
+src/neck/neck_offensive_intercept_neck.cpp: set normal. trap_ball_speed=%.3f
+src/neck/neck_offensive_intercept_neck.cpp: set synch
+src/neck/neck_offensive_intercept_neck.cpp: set wide (2)
+src/neck/neck_offensive_intercept_neck.cpp: set wide for ball check
+src/neck/neck_offensive_intercept_neck.cpp: set wide. trap_ball_speed=%.3f
+src/neck/neck_offensive_intercept_neck.cpp: turn_neck to the shoot point(%.2f %.2f)
+src/neck/view_tactical.cpp: big angle_diff=%.1f wide
+src/neck/view_tactical.cpp: default synch
+src/neck/view_tactical.cpp: doNormalChange. wide view
+src/neck/view_tactical.cpp: far ball_dist=%.2f normal
+src/neck/view_tactical.cpp: far ball_dist=%.2f wide
+src/neck/view_tactical.cpp: (goalie) ball_angle=%.1f angle_diff=%.1f change to normal
+src/neck/view_tactical.cpp: (goalie) ball_angle=%.1f angle_diff=%.1f change to wide
+src/neck/view_tactical.cpp: (goalie) ball_angle=%.1f angle_diff=%.1f default
+src/neck/view_tactical.cpp: View_Tactical
+src/setplay/bhv_set_play_free_kick.cpp:  force pass. target=(%.1f %.1f) speed=%.2f reach_step=%d
+src/setplay/bhv_set_play_indirect_free_kick.cpp:  pass to nearest teammate (%.1f %.1f) ball_speed=%.2f reach_step=%d
+src/setplay/bhv_set_play_indirect_free_kick.cpp:  pass to nearest teammate (%.1f %.1f) speed=%.2f
+src/yushanshoot_kick.cpp:(doHoldTurn) false. only turn neck
+St15_Sp_counted_ptrIP12PredictStateLN9__gnu_cxx12_Lock_policyE2EE
+St15_Sp_counted_ptrIP19PredictPlayerObjectLN9__gnu_cxx12_Lock_policyE2EE
+St15_Sp_counted_ptrIP23Neck_TurnToGoalieOrScanLN9__gnu_cxx12_Lock_policyE2EE
+St15_Sp_counted_ptrIPK12PredictStateLN9__gnu_cxx12_Lock_policyE2EE
+St15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EE
+St15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EE
+St15_Sp_counted_ptrIPN4rcsc4PassELN9__gnu_cxx12_Lock_policyE2EE
+##start extract pass angle
+############### Start Update Passer DNN ###########
+| stepRange=[%d, %d] receiverMove=%.3f receiverStep=%d
+| stepRange=[%d, %d] receiverStep=%d(penalty=%d)
+StrictPass opp %d pos(%.1f %.1f) vel(%.2f %.2f) bonus_dist=%.3f
+StrictPass receiver %d pos(%.1f %.1f) inertia=(%.1f %.1f) vel(%.2f %.2f) posCount %d velCount %d bodyCount %d penalty_dist=%.3f penalty_step=%d angle=%.1f
+------target_pos.dist(passer.ballpos) < min_dist_ball
+t%d: Pass to %d:bmangle:%.1f, tangle:%.1f, score:%.1f, (%.1f,%.1f)
+(through) receiver=%d ballPos=(%.1f %.1f) receivePos=(%.1f %.1f)
+(through) receiver=%d receivePoint=(%.1f %.1f)
+TryFindOneKickPassOppClose
+ unmark type :tmpass
+ ================ Update Passer ===================
+ (updatePasser) no passer.
+ (updatePasser) opponent ball.
+ (updatePasser) passer=%d(%.1f %.1f) reachStep=%d startPos=(%.1f %.1f)
+ (updatePasser) passer is too far.
+ (updatePasser) self kickable.
+ (update) PROFILE passer=%d size=%d/%d D=%d L=%d T=%d elapsed %f [ms]
+=============== Update Receiver =================
+(updateReceiver) unum=%d (%.2f %.2f) > offside=%.2f
+(updateReceiver) unum=%d > dist=%.1f more than max
+(updateReceiver) unum=%d > goalie danger area
+(updateReceiver) unum=%d > goalie near goal and reach cycle more than 3
+(updateReceiver) unum=%d > ignore other player
+(updateReceiver) unum=%d > poscount=%d
+(updateReceiver) unum=%d > tackling
+UsePredictionDNN
+UseThPassSimInVoroScape
+UseUnmarkPassPredictionDNN
+ViewNormal
+ViewRegisterd
+ViewSynch
+ViewWide
+wantAtToRecPass %d
+WorldModel::getDirConf. index over flow
+?: xxx SelfPass angle=%.1f over angle.
+?: xxx SelfPass angle=%.1f turn=%d dash=%d too short dash step.
+?: xxx SelfPass rel_angle=%.1f > maxTurn=%.1f cannot turn by 1 step.
+_ZN4rcsc10WorldModel12DIST_TOO_FARE
+_ZN4rcsc10WorldModel14setAudioMemoryESt10shared_ptrINS_11AudioMemoryEE
+_ZN4rcsc10WorldModel18setTheirPlayerTypeEii
+_ZN4rcsc10WorldModel8DIR_STEPE
+_ZN4rcsc11AudioMemory14setPassRequestEiRKNS_8Vector2DERKNS_8GameTimeE
+_ZN4rcsc11AudioMemory7setPassEiiRKNS_8Vector2DERKNS_8GameTimeERKbS8_
+_ZN4rcsc11PlayerAgent10doTurnNeckERKNS_8AngleDegE
+_ZN4rcsc11PlayerAgent12doChangeViewERKNS_9ViewWidthE
+_ZN4rcsc11PlayerAgent13setNeckActionEPNS_10NeckActionE
+_ZN4rcsc11PlayerAgent13setViewActionEPNS_10ViewActionE
+_ZN4rcsc12StaminaModel12simulateDashERKNS_10PlayerTypeERKd
+_ZN4rcsc12StaminaModel12simulateWaitERKNS_10PlayerTypeE
+_ZN4rcsc12StaminaModel13simulateWaitsERKNS_10PlayerTypeEi
+_ZN4rcsc17PassMessageParserC1ESt10shared_ptrINS_11AudioMemoryEE
+_ZN4rcsc24PassRequestMessageParserC1ESt10shared_ptrINS_11AudioMemoryEE
+_ZN4rcsc9ViewWidth5widthENS0_4TypeE
+_ZNK4rcsc10WorldModel10getPlayersEPKNS_15PlayerPredicateE
+_ZNK4rcsc10WorldModel12getOurGoalieEv
+_ZNK4rcsc10WorldModel13dirRangeCountERKNS_8AngleDegERKdPiS6_S6_
+_ZNK4rcsc10WorldModel14getTheirGoalieEv
+_ZNK4rcsc10WorldModel16penaltyKickStateEv
+_ZNK4rcsc10WorldModel18getPlayerNearestToERKNS_8Vector2DERKSt6vectorIPNS_12PlayerObjectESaIS6_EEiPd
+_ZNK4rcsc12StaminaModel18getSafetyDashPowerERKNS_10PlayerTypeEdd
+_ZNK4rcsc14ActionEffector19queuedNextViewWidthEv
+_ZNK4rcsc14ActionEffector28queuedNextCanSeeWithTurnNeckERKNS_8Vector2DERKd
+_ZNSt15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EE10_M_destroyEv
+_ZNSt15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EE10_M_disposeEv
+_ZNSt15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EE14_M_get_deleterERKSt9type_info
+_ZNSt15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EED0Ev
+_ZNSt15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EED1Ev
+_ZNSt15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EED2Ev
+_ZNSt15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EE10_M_destroyEv
+_ZNSt15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EE10_M_disposeEv
+_ZNSt15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EE14_M_get_deleterERKSt9type_info
+_ZNSt15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EED0Ev
+_ZNSt15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EED1Ev
+_ZNSt15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EED2Ev
+_ZTISt15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EE
+_ZTISt15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EE
+_ZTSSt15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EE
+_ZTSSt15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EE
+_ZTVN4rcsc11PassMessageE
+_ZTVN4rcsc18PassRequestMessageE
+_ZTVSt15_Sp_counted_ptrIPN4rcsc10NeckActionELN9__gnu_cxx12_Lock_policyE2EE
+_ZTVSt15_Sp_counted_ptrIPN4rcsc10ViewActionELN9__gnu_cxx12_Lock_policyE2EE

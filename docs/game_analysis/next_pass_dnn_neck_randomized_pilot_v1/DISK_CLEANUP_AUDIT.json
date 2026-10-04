@@ -1,0 +1,24 @@
+{
+  "document": "DISK_CLEANUP_AUDIT",
+  "utc": "2026-10-04T10:05:30.940268+00:00",
+  "free_before_gib": 7.695,
+  "free_after_gib": 8.672,
+  "removed": [
+    "/tmp/pv_parallel_opponent",
+    "/tmp/pv_parallel_runtime",
+    "/tmp/pv_parallel_logs",
+    "/tmp/pv_parallel_debug/match_1_port_49260",
+    "/tmp/pv_parallel_debug/match_1_port_49300",
+    "/tmp/pv_parallel_debug/match_2_port_49320",
+    "/tmp/pv_parallel_debug/match_3_port_49340",
+    "/tmp/pv_parallel_debug/match_4_port_49360",
+    "/tmp/pv_debug"
+  ],
+  "kept": [
+    "/tmp/pv_parallel_debug/match_1_port_48000",
+    "canonical archives",
+    "ledger",
+    "protocol"
+  ],
+  "note": "cleanup to resume acquire after INSUFFICIENT_DISK; ledger preserved"
+}

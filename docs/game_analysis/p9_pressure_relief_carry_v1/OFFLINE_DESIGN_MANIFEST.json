@@ -1,0 +1,193 @@
+{
+  "document": "OFFLINE_DESIGN_MANIFEST",
+  "version": "v1",
+  "label": "PRESSURE_RELIEF_CARRY_SPEC_NOT_RCT",
+  "written_before_replay": true,
+  "frozen_at": "2026-09-28T21:05:00-03:00",
+  "prerequisite": {
+    "c3_shadow_verdict": "C3_SHADOW_VALIDATED",
+    "prospective_archive": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614",
+    "n_NO_SUPPORT_REGION": 47,
+    "n_OUTLET_AVAILABLE": 4,
+    "do_not_relax_after_replay": true
+  },
+  "treatment_id": "PRESSURE_RELIEF_CARRY",
+  "unifies": ["CONTROLLED_DRIBBLE", "LATERAL_ESCAPE"],
+  "excluded_from_treatment": ["SAFE_BACK_PASS", "SHIELD_AND_WAIT", "NO_SAFE_ACTION"],
+  "scope": {
+    "implement_cpp": false,
+    "randomization": false,
+    "matches": false,
+    "pre_experiment_confirmatory": false,
+    "c3_remains_shadow": true,
+    "f15_v222": false
+  },
+  "eligibility": {
+    "all_required": [
+      "p9_kickable",
+      "playmode_play_on",
+      "c3_decision_NO_SUPPORT_REGION",
+      "no_priority_shoot",
+      "no_priority_safe_pass_any_teammate",
+      "carrier_fallback_not_SAFE_BACK_PASS",
+      "at_least_one_safe_carry_corridor",
+      "not_mandatory_clear_zone",
+      "no_active_trial_outcome_window",
+      "first_eligible_event_in_possession"
+    ],
+    "exclusion_reasons_logged": true
+  },
+  "geometry": {
+    "attack_frame": "+x",
+    "directions_deg_rel_attack": [-90, -60, -30, -15, 0, 15, 30, 60, 90],
+    "radii_m": [2.0, 3.5, 5.0],
+    "max_raw_candidates": 27,
+    "body_turn_bonus_if_aligned_deg": 35.0,
+    "primitive_reference": {
+      "Body_Dribble": {
+        "dist_thr": 1.0,
+        "dodge_default": true,
+        "typical_dash_power": "maxDashPower or fraction",
+        "typical_dash_count": [1, 2, 5]
+      },
+      "chain_dribble": "Bhv_NormalDribble / Bhv_ImprovedDribble + IntentionNormalDribble"
+    }
+  },
+  "hard_safety_gates": {
+    "sideline_margin_m_min": 1.5,
+    "endline_margin_m_min": 1.0,
+    "tackle_reach_m_max": 1.8,
+    "intercept_margin_s_min": 0.15,
+    "ball_control_margin_m_min": 0.7,
+    "max_turn_deg_under_pressure": 90.0,
+    "pressure_close_m": 2.5,
+    "max_regression_x_m": 3.0,
+    "congestion_radius_m": 3.0,
+    "congestion_opp_max": 3,
+    "min_stamina_remaining_frac": 0.25,
+    "dangerous_opp_approach_forbidden": true,
+    "score_never_overrides_hard_fail": true
+  },
+  "utility": {
+    "weights": {
+      "pressure_relief": 3.0,
+      "dangerous_opp_dist_gain": 2.5,
+      "free_space": 1.5,
+      "sideline_margin": 1.2,
+      "turn_cost": -1.0,
+      "progression_x": 1.0,
+      "next_pass_option": 1.5,
+      "stamina_cost": -0.5,
+      "ball_control": 1.0
+    },
+    "progression_cap_bonus_m": 4.0,
+    "lateral_indefinite_penalty": true,
+    "tie_break": ["higher_pressure_relief", "higher_sideline_margin", "lower_abs_y", "lower_direction_index"]
+  },
+  "duration_variants": {
+    "D0_ONE_ACTION_CARRY": {
+      "description": "Select target; emit one Body_Dribble-equivalent decision (dash_count=2); next cycle normal",
+      "dash_count": 2,
+      "dash_power_frac": 0.6,
+      "lock_cycles": 0,
+      "preferred_if_feasible": true
+    },
+    "D1_SHORT_LOCKED_CARRY": {
+      "description": "Hold target up to N cycles with early release on pass/shoot/pressure/kickable loss",
+      "dash_count": 2,
+      "dash_power_frac": 0.6,
+      "lock_cycles": 3,
+      "preferred_if_feasible": false
+    },
+    "D2_EXISTING_DRIBBLE_PRIMITIVE": {
+      "description": "Reuse Body_Dribble / Bhv_NormalDribble duration and dodge without new state machine",
+      "dash_count": "primitive_default",
+      "dash_power_frac": 1.0,
+      "lock_cycles": "primitive_intention",
+      "preferred_if_feasible": false
+    }
+  },
+  "primary_outcome": {
+    "id": "RETAINED_POSSESSION_WITH_NONNEGATIVE_PROGRESS",
+    "window_cycles": 10,
+    "retained_possession": true,
+    "opponent_possession_fails": true,
+    "tackle_fails": true,
+    "ball_out_fails": true,
+    "min_net_progress_x_m": 0.0,
+    "max_tolerated_regression_x_m": 1.5,
+    "censoring": ["restart", "time_over", "half_end"],
+    "missing_policy": "exclude_from_primary_if_wm_incomplete",
+    "must_not_reward_indefinite_lateral": true,
+    "rejected_alternative": "RETAINED_AND_CREATED_OPTION_WITHIN_WINDOW"
+  },
+  "safety_outcomes": {
+    "turnover_within_cycles": [3, 5, 10],
+    "tackle_suffered": true,
+    "interception": true,
+    "ball_out": true,
+    "regression_gt_m": 3.0,
+    "sideline_approach": true,
+    "kickability_loss": true,
+    "stamina": true,
+    "own_half_vulnerable": true,
+    "counter_after_loss": true
+  },
+  "secondary_outcomes": [
+    "progress_x",
+    "pressure_reduced",
+    "time_to_pass",
+    "safe_option_created",
+    "shoot_created",
+    "possession_duration",
+    "teammates_ahead",
+    "c3_outlet_later"
+  ],
+  "exposure_bars": {
+    "min_NO_SUPPORT_events": 30,
+    "min_carry_eligible": 15,
+    "min_safe_candidate_events": 10,
+    "max_dry_rate_among_eligible_prefilter": 0.55,
+    "min_fallback_classes_unified": 2,
+    "max_direction_share": 0.55,
+    "max_match_share_among_eligible": 0.60,
+    "min_distinct_matches": 2
+  },
+  "safety_bars": {
+    "max_projected_tackle_rate_among_selected": 0.15,
+    "max_projected_intercept_fail_rate": 0.20,
+    "min_median_sideline_margin_m": 2.0,
+    "max_median_regression_x_m": 1.0,
+    "min_median_intercept_margin_s": 0.20
+  },
+  "runtime_bars": {
+    "budget_usec": 400,
+    "p99_usec_le": 400,
+    "note": "carry evaluator only; separate from C3 1200us budget"
+  },
+  "robustness_bars": {
+    "perturb_m": 0.15,
+    "perturb_deg": 5.0,
+    "n_trials_per_event": 8,
+    "max_selected_to_empty_rate": 0.25,
+    "max_direction_flip_rate": 0.35,
+    "max_safety_gate_flip_rate": 0.30
+  },
+  "insertion_point_frozen": {
+    "id": "A_after_chain_category_known",
+    "file": "src/bhv_chain_action.cpp",
+    "gate": "first_action not Shoot and not Pass; C3 NO_SUPPORT; carry eligible",
+    "fallback_path": "src/bhv_basic_offensive_kick.cpp after pass attempts before Body_Dribble",
+    "do_not_insert_before_shoot_or_pass": true
+  },
+  "verdict_candidates": [
+    "ONE_ACTION_CARRY_FEASIBLE",
+    "SHORT_LOCKED_CARRY_FEASIBLE",
+    "EXISTING_DRIBBLE_PRIMITIVE_FEASIBLE",
+    "CARRY_EXPOSURE_INSUFFICIENT",
+    "CARRY_SAFETY_INSUFFICIENT",
+    "CARRY_ROBUSTNESS_FAILED",
+    "CURRENT_DRIBBLE_STACK_NOT_REUSABLE",
+    "DATA_INSUFFICIENT"
+  ]
+}

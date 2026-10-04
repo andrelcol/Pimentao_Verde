@@ -1,0 +1,87 @@
+{
+  "document": "REFERENCE_MATCH_SIGNATURES",
+  "logs_unmodified": true,
+  "search_scope": ["project", "Desktop", "Downloads", "elite logs", "no unrestricted /proc /sys walk"],
+  "files": {
+    "game1_rcg": {
+      "path": "/home/andrelcol/Desktop/elite/20260520010727-Rinobot-Team_1-vs-TitasDaRobotica_0.rcg",
+      "sha256": "7d56206ca75bbc9f78055cade3c418e90cc2936035feba512e8cd438182130c4",
+      "sha256_matches_reference": true
+    },
+    "game1_rcl": {
+      "path": "/home/andrelcol/Desktop/elite/20260520010727-Rinobot-Team_1-vs-TitasDaRobotica_0.rcl",
+      "sha256": "284e2701853de7e8253cbd2f8dcf2a2b198516826573ce3dc2b018b169c17e3b",
+      "sha256_matches_reference": true
+    },
+    "game2_rcg": {
+      "path": "/home/andrelcol/Desktop/elite/M.rcg",
+      "sha256": "e86cb43e0527551948284dce1c92efd804273e348322e753f4f402c85008df23",
+      "sha256_matches_reference": true
+    },
+    "game2_rcl": {
+      "path": "/home/andrelcol/Desktop/elite/M.rcl",
+      "sha256": "ae6fb750ccf9e97c4bccf67405a9a1620875ddf308689e7e2b723ef1c1156ac2",
+      "sha256_matches_reference": true
+    }
+  },
+  "game1": {
+    "result_localtime": "2026-05-20 01:07",
+    "score": "Rinobot-Team 1-0 TitasDaRobotica",
+    "rinobot_side": "LEFT",
+    "rinobot_protocol": 18,
+    "opponent": "TitasDaRobotica",
+    "opponent_protocol": 18,
+    "goal": {"cycle": 4177, "playmode": "goal_l_1"},
+    "time_over_cycle": 6000,
+    "player_types_rinobot": [[1, 0], [2, 6], [3, 2], [4, 15], [5, 7], [6, 11], [7, 16], [8, 4], [9, 12], [10, 5], [11, 8]],
+    "initial_formation_left_show1": {
+      "1": [-50, 0],
+      "2": [-30, -18],
+      "3": [-30, -10],
+      "4": [-30, -2],
+      "5": [-30, 8],
+      "6": [-30, 18],
+      "7": [-24, -18],
+      "8": [-18, -18],
+      "9": [-18, -10],
+      "10": [-23, -2],
+      "11": [-18, 18]
+    }
+  },
+  "game2": {
+    "result_localtime": "2026-05-20 14:22",
+    "score": "HELIOS2025 0-1 Rinobot-Team",
+    "rinobot_side": "RIGHT",
+    "rinobot_protocol": 18,
+    "opponent": "HELIOS2025",
+    "opponent_protocol": 19,
+    "goal": {"cycle": 5821, "playmode": "goal_r_1"},
+    "time_over_cycle": 6000,
+    "player_types_rinobot": [[1, 0], [2, 1], [3, 12], [4, 9], [5, 13], [6, 7], [7, 10], [8, 16], [9, 8], [10, 15], [11, 14]],
+    "initial_formation_right_show1_mirrored_negx_negy_equals_game1_left": true
+  },
+  "common_signature": {
+    "team_name": "Rinobot-Team",
+    "protocol": 18,
+    "initial_formation_matches_listed_R_shape": true,
+    "team_graphic_tiles_game1_left_equals_game2_right": true,
+    "team_graphic_tiles_join_sha256": "385b0932cfc091b6475d804c8f5b49207994e05cedb0d616aa07bb1555d0d3aa",
+    "claimed_normalized_team_graphic_sha256": "6564037c97d0b3661e2361017c75ba93179263ba66a2de3f711550fc1d68169f",
+    "claimed_normalized_formation_sha256": "e017acf38dd4383c0122453996cf53252fdcdbb702a2f3e8df6e67eb535bf7bf",
+    "claimed_hashes_reproduced": false,
+    "note": "Geometric formation and identical 224 team_graphic tiles confirmed. Claimed normalized hashes use a serialization not reproduced here. src/team_logo.xpm at 2a7d845 sha256 1828b831b3294ee95d09947c357a5bcaa781a39be176eb51a266ffa87a23abe8. Player types differ between the two matches (hetero assignment), so they are not a frozen executable fingerprint."
+  },
+  "formation_source_in_repo": {
+    "file": "src/setplay/bhv_custom_before_kick_off.cpp",
+    "function": "Bhv_CustomBeforeKickOff::getPimentaoVerdeRPosition",
+    "identical_at_HEAD_2a7d845_and_workdir": true,
+    "sha256": "630ba7e272c1690c323b0187987f8cd7d71850c49a749c373c58d79d29d3bd84",
+    "note": "Coordinates are hardcoded as an R-shape BKO, not F523_before-kick-off.conf samples."
+  },
+  "server_params_sample_game2": {
+    "player_size": 0.3,
+    "ball_size": 0.085,
+    "catchable_area_l": 1.2,
+    "max_dash_power": 100
+  }
+}

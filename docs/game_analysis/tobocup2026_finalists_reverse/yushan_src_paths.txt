@@ -1,0 +1,379 @@
+./data/settings/src/chain_action/generator_omni_dribble.cpp:(is_bad_body_angle) true(1)
+src/basic_actions/basic_actions.cpp: Bhv_BodyNeckToBall
+src/basic_actions/basic_actions.cpp: Bhv_BodyNeckToPoint
+src/basic_actions/basic_actions.cpp: Bhv_NeckBodyToBall
+src/basic_actions/basic_actions.cpp: Bhv_NeckBodyToPoint.(%.1f, %.1f) angle_buf=%.1f
+src/basic_actions/basic_actions.cpp: Bhv_NeckBodyToPoint: can face only turn
+src/basic_actions/basic_actions.cpp: Bhv_NeckBodyToPoin: turn & turn_neck
+src/basic_actions/basic_actions.cpp: __ left_rel=%.0f > maxNeck=%.0f
+src/basic_actions/basic_actions.cpp: __ left_rel=%.0f < minNeck=%.0f
+src/basic_actions/basic_actions.cpp: Neck_TurnToBall
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) angle_buf=%.0f  left_rel=%.0f right_rel=%.0f left_sum=%d  right_sum=%d
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) ball is near.
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) ball_next=(%.2f, %.2f) ball_angle=%.1f rel_angle=%.1f, next_view=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) ball_rel=%.0f view_half=%.0f left_rel=%.0f right_rel=%.0f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) could not find the player in the next view range
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) never look. scan field
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) opponent intercept. check ball. moment=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) target_angle=%.1f moment=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) view_half=%.1f min_neck=%.1f max_neck=%.1f
+src/basic_actions/basic_actions.cpp: (Neck_TurnToBall) visible distance
+src/basic_actions/basic_actions.cpp: Neck_TurnToPoint
+src/basic_actions/basic_actions.cpp: Neck_TurnToPoint (%.1f %.1f) rel_angle = %.1f
+src/basic_actions/basic_actions.cpp: Neck_TurnToPoint. cannot turn neck to target points. scan
+src/basic_actions/basic_actions.cpp: Neck_TurnToRelative
+src/basic_actions/basic_actions.cpp: __ right_rel%.0f > maxNeck=%.0f
+src/basic_actions/basic_actions.cpp: __ right_rel%.0f < minNeck=%.0f
+src/basic_actions/body_pass.cpp
+src/basic_actions/body_pass.cpp: execute() failed to pass kick.
+src/basic_actions/body_pass.cpp: execute() one step kick
+src/basic_actions/body_pass.cpp: execute() set pass communication.
+src/basic_actions/intention_dribble2008.cpp: finished(). heard pass request.
+src/basic_actions/neck_scan_field.cpp: (execute) cached angle=%.1f
+src/basic_actions/neck_scan_field.cpp: (execute) detect ghost player %c %d
+src/basic_actions/neck_scan_field.cpp: (execute) scan players. target_angle=%.1f
+src/basic_actions/neck_scan_field.cpp: (execute) target_angle=%.1f
+src/basic_actions/neck_scan_field.cpp: (execute) wide mode scan 
+src/basic_actions/neck_scan_players.cpp: (execute) envalid angle
+src/basic_actions/neck_scan_players.cpp: (execute) target_angle=%.1f cached_value=%.1f
+src/basic_actions/neck_turn_to_ball_and_player.cpp: ball_angle = %.1f  player_angle = %.1f  my_next_body = %.1f
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to ball
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to ball and player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot face to player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_ball_and_player.cpp: cannot look both ball and player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_ball_and_player.cpp: face to ball and player %d (%.1f %.1f), face_dir = %.1f 
+src/basic_actions/neck_turn_to_ball_and_player.cpp: Neck_TurnToBallAndPlayer
+src/basic_actions/neck_turn_to_ball_and_player.cpp: no target player
+src/basic_actions/neck_turn_to_ball_and_player.cpp: player %d.is already known
+src/basic_actions/neck_turn_to_ball_and_player.cpp: player %d is ghost
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: ball_count < count_thr, ScanField
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: ball_count(%d) count_thr(%d)
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: in visible distance.
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: never face to ball
+src/basic_actions/neck_turn_to_ball_or_scan.cpp: turn neck to ball
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: detect ghost goalie
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: goalie not found, or already valid
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie and goal. angle=%.0f
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie and other area. angle=%.0f
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: neck to goalie. pos=(%.1f %.1f)
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: Neck_TurnToGoalieOrScan
+src/basic_actions/neck_turn_to_goalie_or_scan.cpp: never face to goalie. next_width_half=%.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to left max. player_angle=%.0f -> %.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to max player count. player_angle=%.0f -> %.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to right max. player_angle=%.0f -> %.0f
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: look teammate %d (%.1f, %.1f). pos_count=%d
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: no candidate. pos_count=%d
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: no teammate
+src/basic_actions/neck_turn_to_low_conf_teammate.cpp: player_angle=%.0f  left_angle=%.0f  right_angle=%.0f
+src/basic_actions/neck_turn_to_player_or_scan.cpp: face to player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_player_or_scan.cpp: Neck_TurnToPlayerOrScan
+src/basic_actions/neck_turn_to_player_or_scan.cpp: never face to player %d (%.1f %.1f)
+src/basic_actions/neck_turn_to_player_or_scan.cpp: target player is ghost
+src/bhv_basic_offensive_kick.cpp: (execute) do best pass
+src/bhv_basic_offensive_kick.cpp: (execute) pass
+src/chain_action/bhv_chain_action.cpp: Bhv_ChainAction
+src/chain_action/bhv_chain_action.cpp (Bhv_ChainAction) dribble target=(%.1f %.1f)
+src/chain_action/bhv_chain_action.cpp (Bhv_ChainAction) hold
+src/chain_action/bhv_chain_action.cpp (Bhv_ChainAction) invalid category
+src/chain_action/bhv_chain_action.cpp (Bhv_ChainAction) move
+src/chain_action/bhv_chain_action.cpp (Bhv_ChainAction) no action
+src/chain_action/bhv_chain_action.cpp (Bhv_ChainAction) pass
+@src/chain_action/bhv_chain_action.cpp (doTurnToForward) already facing the forward direction. angle_diff=%.1f
+src/chain_action/bhv_chain_action.cpp (doTurnToForward) angle_diff=%.1f. try turn
+src/chain_action/bhv_chain_action.cpp (doTurnToForward) exist opponent
+src/chain_action/bhv_keep_dribble.cpp: (doAdjustDash) base_dash_dir=%.1f angle=%.1f n_dash=%d
+src/chain_action/bhv_keep_dribble.cpp: (doAdjustDash) dash=%d angle=%.1f ball_rel=(%.3f %.3f)
+src/chain_action/bhv_keep_dribble.cpp: (doAdjustDash) power=%.1f dir=%.1f
+src/chain_action/bhv_keep_dribble.cpp: (doAdjustDash) too big y difference %.3f
+src/chain_action/bhv_keep_dribble.cpp:(doFirstKick) ERROR illegal first vel
+src/chain_action/bhv_keep_dribble.cpp:(doFirstKick) ERROR no kick
+src/chain_action/bhv_keep_dribble.cpp:(doFirstKick) first kick. power=%.3f dir=%.1f
+src/chain_action/bhv_keep_dribble.cpp:(doFirstKick) multi kick. keep_relative_angle=%.1f
+src/chain_action/bhv_keep_dribble.cpp: (doFirstKick) over max accel %f
+src/chain_action/bhv_keep_dribble.cpp:(doFirstKick) over the max power. %.3f
+src/chain_action/bhv_keep_dribble.cpp:(doKeepCollideTurnKickDashes) collision kick. power=%.3f angle=%.1f
+src/chain_action/bhv_keep_dribble.cpp:(doKeepCollideTurnKickDashes) ERROR. illegal action count. kick=%d turn=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp:(doKeepCollideTurnKickDashes) ERROR illegal first vel
+src/chain_action/bhv_keep_dribble.cpp:(doKeepDashes) ERROR. illegal action count. kick=%d turn=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp:(doKeepDashes) ERROR. illegal dash power %.3f
+src/chain_action/bhv_keep_dribble.cpp:(doKeepDashes) first dash. dash_power=%.1f dir=%.1f
+src/chain_action/bhv_keep_dribble.cpp: (doKeepKickDashes)
+src/chain_action/bhv_keep_dribble.cpp:(doKeepKickDashes) ERROR. illegal action count. kick=%d turn=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp: (doKeepKickTurnDashes)
+src/chain_action/bhv_keep_dribble.cpp:(doKeepKickTurnDashes) ERROR. illegal action count. kick=%d turn=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp: (doKeepTurnKickDashes)
+src/chain_action/bhv_keep_dribble.cpp:(doKeepTurnKickDashes) ERROR. illegal action count. kick=%d turn=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp:(doKeepTurnKickDashes) ERROR. no turn moment
+src/chain_action/bhv_keep_dribble.cpp: (execute) cannot perform the action
+src/chain_action/bhv_keep_dribble.cpp: (execute). illegal target point or illegal total step
+src/chain_action/bhv_keep_dribble.cpp: (execute) index=%d mode=%d
+src/chain_action/bhv_keep_dribble.cpp: (execute). no kickable...
+src/chain_action/bhv_keep_dribble.cpp: (execute) unsupported mode %d
+src/chain_action/bhv_keep_dribble.cpp: (execute) view synch, neck scan field, set intention
+src/chain_action/bhv_keep_dribble.cpp:(finished). already target point
+src/chain_action/bhv_keep_dribble.cpp:(finished) collides with other player.
+src/chain_action/bhv_keep_dribble.cpp:(finished) not finished yet.
+src/chain_action/bhv_keep_dribble.cpp:(Intentinon::setTurnNeckCheckOpponent) scan field
+src/chain_action/bhv_keep_dribble.cpp: (intention:doDashes) count=%d dash_power=%.1f dash_dir=%.1f
+src/chain_action/bhv_keep_dribble.cpp: (intention:doDashes) no dash only keep dribble candidate.
+src/chain_action/bhv_keep_dribble.cpp: (intention:doDashes) no dash only keep dribble candidate. try adjust dash
+src/chain_action/bhv_keep_dribble.cpp: (intention:doDashes) no kickable. ball_dist=%.3f kickable=%.3f
+src/chain_action/bhv_keep_dribble.cpp: (intention:doDashes) no turn step
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) action not generated
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) kick=%d. KEEP_COLLIDE_TURN_KICK_DASHES does not support multi kicks.
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) kick=%d turn=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) kick index=%d kick_count=%d
+src/chain_action/bhv_keep_dribble.cpp: (intention:doKeepCollideTurnKickDashes) target_body_angle=%.1f moment=%.1f
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepCollideTurnKickDashes) turn=%d. KEEP_COLLIDE_TURN_KICK_DASHES does not support multi turns.
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepDashes) dash=%d
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepDashes) ERROR. kick=%d turn=%d
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepKickDashes) dash=%d
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepKickDashes) kick=%d.
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepKickDashes) kick=%d. KEEP_KICK_DASHES does not support multi kicks.
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepKickDashes) turn=%d. KEEP_KICKDASHES does not support turn action.
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepKickTurnDashes) kick=%d. KEEP_KICK_TURN_DASHES does not support multi kicks.
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepKickTurnDashes) kick=%d. KEEP_KICK_TURN_DASHES does not support multi turns.
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepKickTurnDashes) turn=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepTurnKickDashes) kick=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKeepTurnKickDashes) kick=%d. KEEP_TURN_KICK_DASHES does not support multi kicks.
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKick) action not generated
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKick) index=%d kick=%d turn=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKick) multi kick. keep_relative_angle=%.1f
+src/chain_action/bhv_keep_dribble.cpp: (intention:doKick) no kick step
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKick) overwrite kick count %d
+src/chain_action/bhv_keep_dribble.cpp:(intention:doKick) result_vel=(%.2f %.2f) next_ball_pos=(%.2f %.2f)
+src/chain_action/bhv_keep_dribble.cpp: (intention:doTurnDashes) adjusted_target=(%.2f %.2f)
+src/chain_action/bhv_keep_dribble.cpp: (intention:doTurnDashes) target_ball_rel=(%.2f %.2f)
+src/chain_action/bhv_keep_dribble.cpp: (intention:doTurnDashes) target_self_pos=(%.2f %.2f)
+src/chain_action/bhv_keep_dribble.cpp: (intention:doTurnDashes) turn_step=%d target_body_angle=%.1f moment=%.1f
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) default turn_neck scan field
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) default view normal
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) default view synch
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) default view wide
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) done body action
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) empty queue.
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) failed
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) kick=%d turn=%d dash=%d
+src/chain_action/bhv_keep_dribble.cpp: (intention:execute) unsupported mode %d
+src/chain_action/bhv_keep_dribble.cpp: (intention) nokickable_count=%d dash=%d ball_rel=(%.3f %.3f) kickable=%.3f
+src/chain_action/bhv_keep_dribble.cpp: (intention) xxx over nokickable count thrheshold
+src/chain_action/bhv_keep_dribble.cpp:(setFirstTurnNeck) check player %c %d
+src/chain_action/bhv_keep_dribble.cpp:(setFirstTurnNeck) detect opponent %d
+src/chain_action/bhv_keep_dribble.cpp:(setFirstTurnNeck) detect teammate %d
+src/chain_action/bhv_keep_dribble.cpp:(setFirstTurnNeck) scan field
+src/chain_action/bhv_keep_dribble.cpp:(setTurnNeckCheckOpponent) check player %c %d
+src/chain_action/bhv_normal_dribble.cpp
+src/chain_action/bhv_normal_dribble.cpp: (doDash) collision may occur. ball_dist = %f
+src/chain_action/bhv_normal_dribble.cpp: (doDash) dash. but run over. ball_dist=%f
+src/chain_action/bhv_normal_dribble.cpp: (doDash) last dash. but not kickable at next. ball_dist=%f
+src/chain_action/bhv_normal_dribble.cpp: (doDash) next Y difference is over. y_diff = %f ballnex=(%.2f,%.2f) body=%.2f selfnext(%.1f,%.1f)
+src/chain_action/bhv_normal_dribble.cpp: (doDash) power=%.1f  accel_mag=%.2f
+src/chain_action/bhv_normal_dribble.cpp: (doTurn)  but already facing(dash line).
+src/chain_action/bhv_normal_dribble.cpp: (doTurn) turn to (%.2f, %.2f) moment=%f
+src/chain_action/bhv_normal_dribble.cpp: (execute). first dash: dash power=%.1f dir=%.1f
+src/chain_action/bhv_normal_dribble.cpp: (execute). first kick: power=%f angle=%f, n_turn=%d n_dash=%d, fist_vel=(%.2f,%.2f)
+src/chain_action/bhv_normal_dribble.cpp: (execute). first turn: moment=%.2f, n_turn=%d n_dash=%d
+src/chain_action/bhv_normal_dribble.cpp: (execute). illegal target point or illegal total step
+src/chain_action/bhv_normal_dribble.cpp: (execute). no action steps
+src/chain_action/bhv_normal_dribble.cpp: (execute). no kickable...
+src/chain_action/bhv_normal_dribble.cpp: (execute) over the max power
+src/chain_action/bhv_normal_dribble.cpp: existOppnent(). No opponent
+src/chain_action/bhv_normal_dribble.cpp: existOpponent(). but exist kickable opp
+src/chain_action/bhv_normal_dribble.cpp: existOpponent(). but exist near opponent goalie
+src/chain_action/bhv_normal_dribble.cpp: existOpponent(). but opp may reachable(1).
+src/chain_action/bhv_normal_dribble.cpp: existOpponent(). but opp may reachable(2).
+src/chain_action/bhv_normal_dribble.cpp: existOpponent(). exist near opp. but avoidable?
+src/chain_action/bhv_normal_dribble.cpp: existOpponent(). opp angle is known. opp may not be reached.
+src/chain_action/bhv_normal_dribble.cpp: existOpponent(). opp never reach.
+src/chain_action/bhv_normal_dribble.cpp: (finished) ball will be out of pitch. stop intention.
+?src/chain_action/bhv_normal_dribble.cpp: (finished) check finished. empty queue
+src/chain_action/bhv_normal_dribble.cpp: (finished). exist other kickable player
+src/chain_action/bhv_normal_dribble.cpp: (finished). heard pass request.
+src/chain_action/bhv_normal_dribble.cpp: finished(). last execute time is not match
+src/chain_action/bhv_normal_dribble.cpp: (finished). not finished yet.
+src/chain_action/bhv_normal_dribble.cpp: (finished). reached target point
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute). but exist opponent. cancel intention.
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) cancel. select other action.
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) default turn_neck scan field
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) default view normal
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) default view synch
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute). done
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) empty queue.
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) failed to dashA.  clear intention
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) failed to dashB.  clear intention
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute). No command queue
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) registered turn_neck
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) registered view
+src/chain_action/bhv_normal_dribble.cpp: (intention:execute) turn=%d dash=%d
+src/chain_action/bhv_normal_dribble.cpp: (intention:exuecute) failed to turn. clear intention
+src/chain_action/bhv_normal_dribble_gl.cpp
+src/chain_action/bhv_normal_dribble_gl.cpp: cannot kick by 1 step
+src/chain_action/bhv_normal_dribble_gl.cpp: collision
+src/chain_action/bhv_normal_dribble_gl.cpp: collision. smart kick.
+src/chain_action/bhv_normal_dribble_gl.cpp: (doAdjustDash) dash=%d angle=%.1f ball_rel=(%.3f %.3f)
+src/chain_action/bhv_normal_dribble_gl.cpp: (doAdjustDash) power=%.1f dir=%.1f
+src/chain_action/bhv_normal_dribble_gl.cpp: (doAdjustDash) too big y difference %.3f
+src/chain_action/bhv_normal_dribble_gl.cpp: (doTurn) but already facing. diff = %.1f  margin=%.1f
+src/chain_action/bhv_normal_dribble_gl.cpp: (doTurn) turn to (%.2f, %.2f) moment=%f
+src/chain_action/bhv_normal_dribble_gl.cpp:(execute) failed first smart kick.
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute). first dash: dash power=%.1f dir=%.1f
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute). first kick(1): power=%.3f angle=%.1f, n_turn=%d n_dash=%d
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) first kick(2): power=%.3f angle=%.1f, n_kick=%d n_turn=%d n_dash=%d
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute). first turn: moment=%.2f, n_turn=%d n_dash=%d
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute). illegal target point or illegal total step
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) neck scan field
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute). no action steps
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute). no kickable...
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) over the max power. %.3f
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) registered neck
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) registered view
+src/chain_action/bhv_normal_dribble_gl.cpp:(execute) smart kick.
+src/chain_action/bhv_normal_dribble_gl.cpp: (execute) view synch
+src/chain_action/bhv_normal_dribble_gl.cpp: existOppnent(). No opponent
+src/chain_action/bhv_normal_dribble_gl.cpp: existOpponent(). but exist kickable opp
+src/chain_action/bhv_normal_dribble_gl.cpp: existOpponent(). but exist near opponent goalie
+src/chain_action/bhv_normal_dribble_gl.cpp: existOpponent(). but opp may reachable(1).
+src/chain_action/bhv_normal_dribble_gl.cpp: existOpponent(). but opp may reachable(2).
+src/chain_action/bhv_normal_dribble_gl.cpp: existOpponent(). exist near opp. but avoidable?
+src/chain_action/bhv_normal_dribble_gl.cpp: existOpponent(). opp angle is known. opp may not be reached.
+src/chain_action/bhv_normal_dribble_gl.cpp: existOpponent(). opp never reach.
+src/chain_action/bhv_normal_dribble_gl.cpp: (finished) ball will be out of pitch. stop intention.
+src/chain_action/bhv_normal_dribble_gl.cpp: (finished). ball will reach the different position
+>src/chain_action/bhv_normal_dribble_gl.cpp: (finished) check finished. empty queue
+src/chain_action/bhv_normal_dribble_gl.cpp: (finished) collision occured.
+src/chain_action/bhv_normal_dribble_gl.cpp: (finished). exist other kickable player
+src/chain_action/bhv_normal_dribble_gl.cpp: (finished). heard pass request.
+src/chain_action/bhv_normal_dribble_gl.cpp: (finished). last execute time is not match
+src/chain_action/bhv_normal_dribble_gl.cpp: (finished). not finished yet.
+src/chain_action/bhv_normal_dribble_gl.cpp: (finished). reached target point
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) cancel. select other action.
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) default turn_neck scan field
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) default view normal
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) default view synch
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) default view wide
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute). done
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) empty queue.
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute). exist opponent. cancel intention.
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) failed to dash.  clear intention
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) kick=%d turn=%d dash=%d dash_dir=%.1f
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute). No command queue
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) registered turn_neck
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:execute) registered view
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:exuecute) failed to kick. clear intention
+src/chain_action/bhv_normal_dribble_gl.cpp: (intention:exuecute) failed to turn. clear intention
+src/chain_action/bhv_pass_kick_find_receiver.cpp: 1 step kick.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: action(%d) is not a pass type.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: Bhv_PassKickFindReceiver
+src/chain_action/bhv_pass_kick_find_receiver.cpp (Bhv_PassKickFindReceiver) pass to %d receive_pos=(%.1f %.1f) speed=%.3f
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) can see receiver[%d](%.2f %.2f) angleDiff=%.1f viewRange=[%.1f %.1f]
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) Could not stop the ball???
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) exist near opponent. dist=%.2f
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) need turn. angleDiff=%.1f viewRange=[%.1f %.1f]
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) next_ball_dist=%.3f noised_kickable=%.3f(kickable=%.3f)
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) receiver already seen.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doCheckReceiver) stop the ball
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doKeepBall)  ballVel=(%.2f %.2f) kickPower=%.1f kickAngle=%.1f
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doKeepBall) no candidate.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doKeepBall) over kick power
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doKeepBall) register intention
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doSayPass) set pass communication.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doSayPrePass) set pass communication.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (doTurnBodyNeckToReceiver) receiver=%d receivePos=(%.2f %.2f) turnTo=(%.2f %.2f)
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (execute) hold ball.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) already seen
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) exist kickable opponent
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) no kickable
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) NULL receiver
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) receiver is self
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) step=%d
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) time over
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (finished) unkickable at next cycle
+src/chain_action/bhv_pass_kick_find_receiver.cpp: (intentin) facePoint=(%.1f %.1f) faceAngle=%.1f
+src/chain_action/bhv_pass_kick_find_receiver.cpp: no kickable
+src/chain_action/bhv_pass_kick_find_receiver.cpp: NULL receiver.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: pass receiver unum=%d (%.1f %.1f)
+src/chain_action/bhv_pass_kick_find_receiver.cpp: receiver is a ghost.
+src/chain_action/bhv_pass_kick_find_receiver.cpp: receiver is my self.
+src/chain_action/bhv_strict_check_shoot.cpp
+src/chain_action/bhv_strict_check_shoot.cpp: cannot look the shoot point(%.2f %.2f)
+src/chain_action/bhv_strict_check_shoot.cpp: failed
+src/chain_action/bhv_strict_check_shoot.cpp: no best shoot
+@src/chain_action/bhv_strict_check_shoot.cpp: no shoot course
+src/chain_action/bhv_strict_check_shoot.cpp:  not kickable
+src/chain_action/bhv_strict_check_shoot.cpp: shoot[%d] target=(%.2f, %.2f) first_speed=%f one_kick_max_speed=%f
+src/chain_action/bhv_strict_check_shoot.cpp: turn_neck to the shoot point(%.2f %.2f)
+src/chain_action/body_force_shoot.cpp: no course, force kick
+src/chain_action/clear_generator.cpp: (generate) PROFILE total_count=%d elapsed %.3f [ms]
+src/chain_action/cross_generator.cpp (generate) first point(%.1f %.1f) is too far from the goal.
+src/chain_action/cross_generator.cpp (generate) no receiver.
+src/chain_action/cross_generator.cpp (generate) passer not found.
+src/chain_action/cross_generator.cpp (generate) PROFILE course_size=%d/%d elapsed %f [ms]
+src/chain_action/field_analyzer.cpp: getBoundPredictBallPos current_pos = [%f, %f], predict_pos = [%f, %f], result = [%f, %f]
+src/chain_action/field_analyzer.cpp: getBoundPredictBallPos out of field, current_pos = [%f, %f], predict_pos = [%f, %f], result = [%f, %f]
+src/chain_action/generator_omni_dribble.cpp:(is_bad_body_angle) true(2)
+src/chain_action/neck_turn_to_receiver.cpp: facePoint=(%.1f %.1f) faceAngle=%.1f
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver (executeImpl)
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. look ball
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. next kickable. attack or side area. scan field
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. next kickable. look low conf teammate
+src/chain_action/neck_turn_to_receiver.cpp: Neck_TurnToReceiver. self pass.
+./src/chain_action/predict_state.h
+src/chain_action/predict_state.h
+src/chain_action/self_pass_generator.cpp: (generate) PROFILE size=%d/%d elapsed %.3f [ms]
+src/chain_action/tackle_generator.cpp: PROFILE. elapsed=%.3f [ms]
+src/goalie/bhv_goalie_basic_move.cpp: doPrepareDeepCross.ball is not in side cross area
+src/goalie/bhv_goalie_basic_move.cpp: doPrepareDeepCross  body angle = %.1f  move_point(%.1f %.1f)
+src/goalie/bhv_goalie_basic_move.cpp: doPrepareDeepCross. need to move. power=%.1f
+src/goalie/bhv_goalie_basic_move.cpp: doPrepareDeepCross no deep cross
+src/goalie/neck_goalie_turn_neck.cpp: ball is their side
+src/goalie/neck_goalie_turn_neck.cpp: field scan
+@src/goalie/neck_goalie_turn_neck.cpp: Neck_GoalieTurnNeck
+src/goalie/neck_goalie_turn_neck.cpp: neck to ball
+src/intention_receive.cpp: prepass just 2 step in max
+src/move_def/bhv_defensive_move.cpp: def neck target=(%.1f %.1f) eval=%.2f
+src/move_off/bhv_attacker_offensive_move.cpp: execute. neck ball or scan. min_step=%d  see_cycle=%d  count_thr=%d
+src/move_off/bhv_attacker_offensive_move.cpp: (execute) turn neck to our ball holder.
+src/move_off/bhv_attacker_offensive_move.cpp: finished(). heard pass message.
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) not a pass type action
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) NULL receiver
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) receiver[%d] face_point=(%.2f %.2f)
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) receiver[%d] pos_count=%d already seen
+src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) self reach cycle >= 2 
+src/neck/neck_default_intercept_neck.cpp: (duTurnToReceiver) receiver[%d] cannot face to face_point=(%.2f %.2f)
+src/neck/neck_default_intercept_neck.cpp: Neck_DefaultInterceptNeck. default action
+src/neck/neck_offensive_intercept_neck.cpp: already seen. width=%.1f, diff=%.1f. shoot point(%.2f %.2f)
+src/neck/neck_offensive_intercept_neck.cpp: ball and player
+src/neck/neck_offensive_intercept_neck.cpp: cannot look the shoot point(%.2f %.2f)
+src/neck/neck_offensive_intercept_neck.cpp: default neck: ball or scan
+src/neck/neck_offensive_intercept_neck.cpp: default neck: goalie or scan. count_thr=%d
+src/neck/neck_offensive_intercept_neck.cpp: default neck: low conf teammate
+src/neck/neck_offensive_intercept_neck.cpp: empty shoot candidate
+src/neck/neck_offensive_intercept_neck.cpp: look ball
+src/neck/neck_offensive_intercept_neck.cpp: no best shoot?
+src/neck/neck_offensive_intercept_neck.cpp: set normal (2)
+src/neck/neck_offensive_intercept_neck.cpp: set normal for ball check
+src/neck/neck_offensive_intercept_neck.cpp: set normal. trap_ball_speed=%.3f
+src/neck/neck_offensive_intercept_neck.cpp: set synch
+src/neck/neck_offensive_intercept_neck.cpp: set wide (2)
+src/neck/neck_offensive_intercept_neck.cpp: set wide for ball check
+src/neck/neck_offensive_intercept_neck.cpp: set wide. trap_ball_speed=%.3f
+src/neck/neck_offensive_intercept_neck.cpp: turn_neck to the shoot point(%.2f %.2f)
+src/neck/view_tactical.cpp: big angle_diff=%.1f wide
+src/neck/view_tactical.cpp: default synch
+src/neck/view_tactical.cpp: doNormalChange. wide view
+src/neck/view_tactical.cpp: far ball_dist=%.2f normal
+src/neck/view_tactical.cpp: far ball_dist=%.2f wide
+src/neck/view_tactical.cpp: (goalie) ball_angle=%.1f angle_diff=%.1f change to normal
+src/neck/view_tactical.cpp: (goalie) ball_angle=%.1f angle_diff=%.1f change to wide
+src/neck/view_tactical.cpp: (goalie) ball_angle=%.1f angle_diff=%.1f default
+src/neck/view_tactical.cpp: View_Tactical
+src/roles/role_defplayer.cpp: (execute) do chain action
+src/roles/role_goalie.cpp: (execute) do chain action
+src/roles/role_offplayer.cpp: (execute) do chain action
+src/roles/role_player.cpp: (execute) do chain action
+src/setplay/bhv_penalty_kick.cpp: (execute) do chain action
+src/setplay/bhv_set_play_free_kick.cpp:  force pass. target=(%.1f %.1f) speed=%.2f reach_step=%d
+src/setplay/bhv_set_play_indirect_free_kick.cpp:  pass to nearest teammate (%.1f %.1f) ball_speed=%.2f reach_step=%d
+src/setplay/bhv_set_play_indirect_free_kick.cpp:  pass to nearest teammate (%.1f %.1f) speed=%.2f
+src/yushanshoot_kick.cpp:(doHoldTurn) false. only turn neck
+@t@src/chain_action/body_force_shoot.cpp: execute()

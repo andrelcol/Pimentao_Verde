@@ -1,0 +1,37 @@
+{
+  "document": "COMPUTE_BUDGET",
+  "compiler": "g++ -O3 -ffp-contract=off -std=c++17",
+  "fast_math": false,
+  "fp_contract": "off",
+  "isolated_binary": "tools/k0_v211_conservative_gate/k0_v211_gate",
+  "linked_into_player": false,
+  "iec559_required": true,
+  "bench": {
+    "p50_us": 0.112,
+    "p90_us": 0.124,
+    "p99_us": 0.129,
+    "max_us": 7.753,
+    "multi11_p99_us": 0.401,
+    "combined_p99_us": 0.401,
+    "budget_us": 400,
+    "pass": true
+  },
+  "budget_us_p99": 400,
+  "pass": true,
+  "symbol_audit_object": "OK",
+  "banned_decision_symbols": [
+    "sin",
+    "cos",
+    "pow",
+    "hypot",
+    "sqrt"
+  ],
+  "python_advisory_us": {
+    "p50": 63.1139992037788,
+    "p90": 80.99400729406625,
+    "p99": 123.17387678194791,
+    "max": 123.80500265862793,
+    "note": "Python offline timing; isolated C++ bench is authoritative for budget"
+  },
+  "precount_hashes_intact": true
+}

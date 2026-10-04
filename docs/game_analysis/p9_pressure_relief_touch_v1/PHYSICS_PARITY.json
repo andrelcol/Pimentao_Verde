@@ -1,0 +1,31 @@
+{
+  "tolerances": {
+    "ball_pos_wm_vs_pred_m": 0.35,
+    "ball_pos_rcg_vs_pred_m": 0.25,
+    "self_pos_wm_vs_pred_m": 0.4,
+    "self_ball_dist_wm_vs_pred_m": 0.25,
+    "ball_speed_vs_first_speed_mps": 0.25,
+    "derivation": "RCG quantization + one-cycle server update + kick-rate/accel quantization + WM lag; NOT fit to observed errors",
+    "accepted_apply_physics_fail_rate_max": 0.0
+  },
+  "n_applied_with_outcome": 11,
+  "n_physics_fail": 3,
+  "fail_rate": 0.2727272727272727,
+  "samples": [
+    [
+      "ball_pos",
+      "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+      0.8833660225689063
+    ],
+    [
+      "dist",
+      "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+      0.841300788315401
+    ],
+    [
+      "speed",
+      "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+      0.7086731556606998
+    ]
+  ]
+}

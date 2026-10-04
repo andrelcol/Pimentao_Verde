@@ -1,0 +1,7 @@
+# Hashes of file build rules.
+6b0f7021465e57ba888c2b41453b49ab rcss/clang/coach_lang_parser.cpp
+f8466ff73c8b34a330a236b6170ad4fa rcss/clang/coach_lang_tok.cpp
+457416271cfe20ebecfc5e096cb15962 rcss/clang/raw_coach_lang_tok.cpp
+9a7550564e52c5a4c618289653d740d0 src/player_command_parser.cpp
+67ffaba2435fcdecd14589f2bfd8c7bc src/player_command_tok.cpp
+88e980122968fdd6a86acb6a20a94cbf src/raw_player_command_tok.cpp

@@ -1,0 +1,167 @@
+{
+  "document": "EVENT_1218_WM_OBSERVABILITY",
+  "cycle": 1218,
+  "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+  "wm_source": {
+    "archive_record": "phase_B_actuation/match_block_8/.../support_analysis.jsonl",
+    "record_type": "c3_hybrid_shadow",
+    "self_unum": 9,
+    "frame": "team-local as logged by C3",
+    "rcg_not_used_to_fill_wm": true
+  },
+  "A_RCG_GROUND_TRUTH_FIXTURE": {
+    "label": "RCG_GROUND_TRUTH_FIXTURE",
+    "cycle": 1218,
+    "proof": "HELIOS5 inside tackle geometry; (tackle 0); V2 offline nominal p\u22480.980",
+    "not_used_to_fill_wm_fields": true
+  },
+  "B_RUNTIME_WORLDMODEL_REPLAY": {
+    "ball_perceived": {
+      "pos": [
+        49.20940201569766,
+        -23.148296626411742
+      ],
+      "pos_hex": [
+        "hex:40489acdaf6c91a8",
+        "hex:c03725f6c4888baa"
+      ],
+      "pos_count": 0,
+      "ghost": false
+    },
+    "opponents_perceived": [
+      {
+        "unum": 3,
+        "pos": [
+          23.45055134308078,
+          -4.715918007117869
+        ],
+        "body_deg": 101.0,
+        "pos_count": 2,
+        "body_count": 92,
+        "vel_count": 1000,
+        "ghost": false,
+        "valid": true
+      },
+      {
+        "unum": 5,
+        "pos": [
+          49.603325943137214,
+          -22.140774799560504
+        ],
+        "body_deg": -118.40935302600462,
+        "pos_count": 0,
+        "body_count": 0,
+        "vel_count": 1,
+        "ghost": false,
+        "valid": true
+      },
+      {
+        "unum": 8,
+        "pos": [
+          45.78,
+          -11.32
+        ],
+        "body_deg": -3.0,
+        "pos_count": 8,
+        "body_count": 92,
+        "vel_count": 92,
+        "ghost": false,
+        "valid": true
+      },
+      {
+        "unum": 10,
+        "pos": [
+          40.92743075363513,
+          -17.57850448168486
+        ],
+        "body_deg": -28.0,
+        "pos_count": 2,
+        "body_count": 2,
+        "vel_count": 2,
+        "ghost": false,
+        "valid": true
+      }
+    ],
+    "opp5": {
+      "unum": 5,
+      "pos": [
+        49.603325943137214,
+        -22.140774799560504
+      ],
+      "body_deg": -118.40935302600462,
+      "pos_count": 0,
+      "body_count": 0,
+      "ghost": false,
+      "valid": true,
+      "dist_to_ball": 1.081793091210634
+    },
+    "gate_inputs_complete": true,
+    "gate_result": {
+      "reject": true,
+      "reject_nominal_only": true,
+      "reject_uncertainty_only": false,
+      "max_nominal": 0.9760718551680158,
+      "max_upper_sampled": 0.9760718551680158,
+      "threats": [
+        {
+          "unum": 5,
+          "dist": 1.081793091210634,
+          "nominal": {
+            "relative_ball_x_body": 1.0736032192428582,
+            "relative_ball_y_body": 0.13286240936559246,
+            "relative_ball_x_body_hex": "hex:3ff12d7a91b8744d",
+            "relative_ball_y_body_hex": "hex:3fc101a2ab8be6e4",
+            "front_or_back": "front",
+            "normalized_longitudinal_term": 0.5368016096214291,
+            "normalized_lateral_term": 0.10628992749247397,
+            "fail_prob": 0.023928144831984254,
+            "nominal_tackle_probability": 0.9760718551680158,
+            "nominal_tackle_probability_hex": "hex:3fef3bfb0b0fc401",
+            "tackle_region_reachable": true,
+            "observation_uncertainty": {
+              "pos_radius_m": 0.0,
+              "body_halfwidth_deg": 0.0,
+              "full_body_sweep": false,
+              "ghost": false
+            },
+            "upper_bound_tackle_probability": 0.9760718551680158,
+            "upper_bound_tackle_probability_hex": "hex:3fef3bfb0b0fc401",
+            "threat_reason": "IN_TACKLE_REGION"
+          },
+          "upper": {
+            "relative_ball_x_body": 1.0736032192428582,
+            "relative_ball_y_body": 0.13286240936559246,
+            "relative_ball_x_body_hex": "hex:3ff12d7a91b8744d",
+            "relative_ball_y_body_hex": "hex:3fc101a2ab8be6e4",
+            "front_or_back": "front",
+            "normalized_longitudinal_term": 0.5368016096214291,
+            "normalized_lateral_term": 0.10628992749247397,
+            "fail_prob": 0.023928144831984254,
+            "nominal_tackle_probability": 0.9760718551680158,
+            "nominal_tackle_probability_hex": "hex:3fef3bfb0b0fc401",
+            "tackle_region_reachable": true,
+            "observation_uncertainty": {
+              "pos_radius_m": 0.05,
+              "body_halfwidth_deg": 0.0,
+              "full_body_sweep": false,
+              "ghost": false,
+              "pos_count": 0,
+              "body_count": 0
+            },
+            "upper_bound_tackle_probability": 0.9760718551680158,
+            "upper_bound_tackle_probability_hex": "hex:3fef3bfb0b0fc401",
+            "threat_reason": "IN_TACKLE_REGION"
+          }
+        }
+      ]
+    },
+    "classification": "WM_REPLAY_REJECTED"
+  },
+  "classification": "WM_REPLAY_REJECTED",
+  "interpretation": [
+    "WM at 1218 observable via C3 dump (opp5 pos/body ages fresh).",
+    "WM-only gate rejects (nominal p\u22480.976 > 1e-15).",
+    "RCG remains separate physical fixture; not used to fill WM.",
+    "Sampled upper is frozen V2 method and is NOT continuously certified."
+  ]
+}

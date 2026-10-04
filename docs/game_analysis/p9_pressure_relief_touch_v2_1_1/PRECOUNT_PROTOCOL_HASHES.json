@@ -1,0 +1,8 @@
+{
+  "document": "PRECOUNT_PROTOCOL_HASHES",
+  "note": "Hashed BEFORE offline counting",
+  "sha256": {
+    "CONSERVATIVE_GATE_PROTOCOL_V2_1_1.json": "e51910a9388719e308321044bdb154a1f2ea3e35f79ed3bb17a84542c3339c7e",
+    "OFFLINE_DESIGN_MANIFEST.json": "08ed5e07334df1eea25103c4a6be98bb9c1608817dfaaac8c6463dde7cfc97df"
+  }
+}

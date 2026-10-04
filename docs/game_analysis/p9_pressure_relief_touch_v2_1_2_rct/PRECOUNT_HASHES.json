@@ -1,0 +1,73 @@
+{
+  "document": "PRECOUNT_HASHES",
+  "status": "COUNTING_BLOCKED",
+  "reason": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "frozen_at": "2026-10-03T22:47:01.773877+00:00",
+  "actuation_protocol_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+  "candidate_sources_sha256": {
+    "touch_v1_OUTCOME_DEFINITION_REVIEW.md": "fb0b6fc13d0338c72c1547a571cf599219a38e204613f26660cefb8a1317c92e",
+    "touch_v1_OFFLINE_DESIGN_MANIFEST.json": "5bda9948e889a12eeb9491ba8c42a0f50f9fe3645f28d5c251196df5a7127159",
+    "carry_v1_OUTCOME_DEFINITION.md": "d28b8d28f04d51bc686e300aea9965beeecc776b981ba1d21091e95adc5229d9",
+    "carry_v1_OFFLINE_DESIGN_MANIFEST.json": "a57b1e32d88459ef30544345cdc22f2a22e9df0bb8e18c4d25b03aff70e808cb"
+  },
+  "archives": {
+    "actuation": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_actuation_sanity_20261003_185413",
+    "shadow": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+    "immutability": {
+      "ACTUATION_PROTOCOL.json": {
+        "archive_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+        "docs_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+        "identical": true
+      },
+      "ACTUATION_EVENTS.json": {
+        "archive_sha256": "a5cfdbdb29bde0bbf55787c26c40cc7254e2d83ec3493e7b2bfe193e7053fb10",
+        "docs_sha256": "a5cfdbdb29bde0bbf55787c26c40cc7254e2d83ec3493e7b2bfe193e7053fb10",
+        "identical": true
+      },
+      "PHYSICS_COMPARISON.json": {
+        "archive_sha256": "6f04f64dbfb9e50b96114cfc0890022b36afbb2e8d84cd95470a22ee76c4fc44",
+        "docs_sha256": "6f04f64dbfb9e50b96114cfc0890022b36afbb2e8d84cd95470a22ee76c4fc44",
+        "identical": true
+      },
+      "CONTROL_AT_T1.json": {
+        "archive_sha256": "ad73ac9c69f47f86beeef544ba476dae1fbcbb1effd6aeddc34310f05fdc7e77",
+        "docs_sha256": "ad73ac9c69f47f86beeef544ba476dae1fbcbb1effd6aeddc34310f05fdc7e77",
+        "identical": true
+      },
+      "ACTUATION_SANITY_REPORT.md": {
+        "archive_sha256": "3f2465aa809502f52af03498fe456c1ef70bff8a6a0324fc076cea95282f539c",
+        "docs_sha256": "f5b8eea065f2c589ec29c38bdf83fcf8572c5e969c864890051116b404c58aee",
+        "identical": false,
+        "note": "Not used as hard gate; JSON protocol/events are canonical."
+      },
+      "shadow_RESULTS.json": {
+        "archive_sha256": "89d7e100eef77d0f4abb61d10cee277bfcfdfb82908da45317e89fe93a741f3b"
+      }
+    }
+  },
+  "baseline_confirmation": {
+    "n_applied_observable": 25,
+    "class_counts": {
+      "CONTROLLED_DRIBBLE": 7,
+      "LATERAL_ESCAPE": 18
+    },
+    "physics_failures": 0,
+    "p9_kickable_t1": "25/25",
+    "shadow_events": 86,
+    "shadow_SAFE": 84,
+    "shadow_REJECT": 2,
+    "decision_parity": "86/86",
+    "diagnostic_parity": "86/86",
+    "flags_all_false": true,
+    "flags": {
+      "UseP9PressureReliefTouchK0": false,
+      "UseP9PressureReliefTouchK0V212": false,
+      "LogP9PressureReliefTouchK0V212Shadow": false,
+      "LogP9PressureReliefTouchK0V212Actuation": false,
+      "EnableC3HybridShadowEvaluation": false
+    }
+  },
+  "analyzer_sha256": null,
+  "analyzer_status": "NOT_AUTHORIZED_NO_FROZEN_CONTRACT",
+  "conflict_fixtures_sha256": "04f70de5a480928d6bdd6f1901ca28419fefd62dff820acfdd646aed1aa4d397"
+}

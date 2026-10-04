@@ -1,0 +1,3184 @@
+{
+  "document": "DRIBBLE_OUTCOMES",
+  "outcome_counts": {
+    "DRIBBLE_RETAINED_AND_PROGRESSED": 30,
+    "DRIBBLE_OUTCOME_NOT_OBSERVABLE": 6,
+    "DRIBBLE_CREATED_LATER_PASS": 17,
+    "DRIBBLE_RETAINED_NO_PROGRESS": 5
+  },
+  "rows": [
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1841,
+          "source": "progression_analysis",
+          "ball_x": -0.5556545747336074,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1848,
+          "source": "progression_analysis",
+          "ball_x": 3.6885565700599776,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1853,
+          "source": "progression_analysis",
+          "ball_x": 5.80671953766513,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1839,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1843,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1845,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1849,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1851,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 4.7903999960716295,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_1|p9|1838|1838",
+      "match": "valid_acq_match_1",
+      "cycle": 1838
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1846,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1853,
+          "source": "progression_analysis",
+          "ball_x": 5.80671953766513,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1858,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1845,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1849,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1851,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1854,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1857,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 7.744461715017045,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_1|p9|1843|1843",
+      "match": "valid_acq_match_1",
+      "cycle": 1843
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1852,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1859,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1864,
+          "source": "progression_analysis",
+          "ball_x": 12.491520564891358,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1851,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1854,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1857,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1859,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1862,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1863,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 18.361146125099364,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_1|p9|1849|1849",
+      "match": "valid_acq_match_1",
+      "cycle": 1849
+    },
+    {
+      "outcome_class": "DRIBBLE_OUTCOME_NOT_OBSERVABLE",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1854,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1861,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1866,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1854,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1857,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1859,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1862,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1863,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": null,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_1|p9|1849|1851",
+      "match": "valid_acq_match_1",
+      "cycle": 1851
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1860,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1867,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1872,
+          "source": "progression_analysis",
+          "ball_x": 15.640769679243508,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1859,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1862,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1863,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1867,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1868,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1870,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1872,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 26.21089237882473,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_1|p9|1849|1857",
+      "match": "valid_acq_match_1",
+      "cycle": 1857
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1862,
+          "source": "progression_analysis",
+          "ball_x": 12.491520564891358,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1869,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1874,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1862,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1863,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1867,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1868,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1870,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1872,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1874,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 24.20207871558624,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_1|p9|1849|1859",
+      "match": "valid_acq_match_1",
+      "cycle": 1859
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1871,
+          "source": "progression_analysis",
+          "ball_x": 15.640769679243508,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1878,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1883,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1870,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1872,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1874,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1878,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1880,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 32.84817766811824,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_1|p9|1867|1868",
+      "match": "valid_acq_match_1",
+      "cycle": 1868
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1875,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1882,
+          "source": "progression_analysis",
+          "ball_x": 16.820002217584975,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1887,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1874,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1878,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1880,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1886,
+          "action": "pass",
+          "route": "DIRECT_PASS",
+          "receiver": 10
+        },
+        {
+          "cycle": 1887,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 10
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 34.57461506107238,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_1|p9|1867|1872",
+      "match": "valid_acq_match_1",
+      "cycle": 1872
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1883,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1890,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1895,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1886,
+          "action": "pass",
+          "route": "DIRECT_PASS",
+          "receiver": 10
+        },
+        {
+          "cycle": 1887,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 10
+        },
+        {
+          "cycle": 1888,
+          "action": "pass",
+          "route": "DIRECT_PASS",
+          "receiver": 10
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": null,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_1|p9|1878|1880",
+      "match": "valid_acq_match_1",
+      "cycle": 1880
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1912,
+          "source": "progression_analysis",
+          "ball_x": 16.955425314045804,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1919,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1924,
+          "source": "progression_analysis",
+          "ball_x": 22.85553924836013,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 42.284766086625766,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_1|p9|1902|1909",
+      "match": "valid_acq_match_1",
+      "cycle": 1909
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_NO_PROGRESS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 384,
+          "source": "progression_analysis",
+          "ball_x": -6.291888965816064,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 391,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 396,
+          "source": "progression_analysis",
+          "ball_x": -1.0563600810693015,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 385,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 388,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 393,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 395,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": -9.030481498273941,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_1|p9|378|381",
+      "match": "valid_acq_match_1",
+      "cycle": 381
+    },
+    {
+      "outcome_class": "DRIBBLE_OUTCOME_NOT_OBSERVABLE",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 388,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 395,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 400,
+          "source": "cycle_snapshot",
+          "ball_x_raw": 4.854958851563964,
+          "ball_x": null,
+          "carrier": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 388,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 393,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 395,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 397,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": null,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_1|p9|385|385",
+      "match": "valid_acq_match_1",
+      "cycle": 385
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 396,
+          "source": "progression_analysis",
+          "ball_x": -1.0563600810693015,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 403,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 408,
+          "source": "progression_analysis",
+          "ball_x": 4.8969763714295045,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 395,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 397,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 401,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 404,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 406,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 4.904358958009782,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_1|p9|393|393",
+      "match": "valid_acq_match_1",
+      "cycle": 393
+    },
+    {
+      "outcome_class": "DRIBBLE_OUTCOME_NOT_OBSERVABLE",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1997,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2004,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2009,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1996,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1997,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2002,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2004,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2008,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": null,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_2|p9|1994|1994",
+      "match": "valid_acq_match_2",
+      "cycle": 1994
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2016,
+          "source": "progression_analysis",
+          "ball_x": 16.72580628481289,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2023,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2028,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2014,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2016,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2020,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 5
+        }
+      ],
+      "pass_to_original_central_receiver": true,
+      "progress_ball_x_max": 32.928564641283984,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 5,
+      "episode_id": "valid_acq_match_2|p9|2013|2013",
+      "match": "valid_acq_match_2",
+      "cycle": 2013
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_NO_PROGRESS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2673,
+          "source": "progression_analysis",
+          "ball_x": -11.930510321145666,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2680,
+          "source": "progression_analysis",
+          "ball_x": -7.090763483606766,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2685,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2674,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2677,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2680,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2685,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": -18.97099483624698,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_2|p9|2670|2670",
+      "match": "valid_acq_match_2",
+      "cycle": 2670
+    },
+    {
+      "outcome_class": "DRIBBLE_OUTCOME_NOT_OBSERVABLE",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2677,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2684,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2689,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2677,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2680,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2685,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2689,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": null,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_2|p9|2674|2674",
+      "match": "valid_acq_match_2",
+      "cycle": 2674
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_NO_PROGRESS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2680,
+          "source": "progression_analysis",
+          "ball_x": -7.090763483606766,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2687,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2692,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2680,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2685,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2689,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": -14.65680266870994,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_2|p9|2674|2677",
+      "match": "valid_acq_match_2",
+      "cycle": 2677
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 3373,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 3380,
+          "source": "progression_analysis",
+          "ball_x": 6.519334210033554,
+          "carrier": 11,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 3385,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 3371,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 3372,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 3376,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 11
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 7.8512179118350645,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 5,
+      "episode_id": "valid_acq_match_2|p9|3370|3370",
+      "match": "valid_acq_match_2",
+      "cycle": 3370
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 3375,
+          "source": "progression_analysis",
+          "ball_x": 1.3575728977104777,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 3382,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 3387,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 3376,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 11
+        },
+        {
+          "cycle": 3387,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 3.681138467457668,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 5,
+      "episode_id": "valid_acq_match_2|p9|3370|3372",
+      "match": "valid_acq_match_2",
+      "cycle": 3372
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 5207,
+          "source": "progression_analysis",
+          "ball_x": 7.810442934461414,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 5214,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 5219,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 5208,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 5209,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 14.773450857595105,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 5,
+      "episode_id": "valid_acq_match_2|p9|5202|5204",
+      "match": "valid_acq_match_2",
+      "cycle": 5204
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 5211,
+          "source": "progression_analysis",
+          "ball_x": 7.82184168186619,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 5218,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 5223,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 5209,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 16.545720171418523,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 7,
+      "episode_id": "valid_acq_match_2|p9|5208|5208",
+      "match": "valid_acq_match_2",
+      "cycle": 5208
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 5212,
+          "source": "progression_analysis",
+          "ball_x": 7.82184168186619,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 5219,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 5224,
+          "source": null
+        }
+      },
+      "later_actions": [],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 16.957333708947537,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 5,
+      "episode_id": "valid_acq_match_2|p9|5208|5209",
+      "match": "valid_acq_match_2",
+      "cycle": 5209
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 808,
+          "source": "progression_analysis",
+          "ball_x": -0.17175918223405517,
+          "carrier": 9,
+          "lane": "half_space"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 815,
+          "source": "progression_analysis",
+          "ball_x": 3.8249437216404223,
+          "carrier": 9,
+          "lane": "half_space"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 820,
+          "source": "progression_analysis",
+          "ball_x": 5.21959633460979,
+          "carrier": 9,
+          "lane": "half_space"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 806,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 809,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 813,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 817,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 819,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 3.5304456575415064,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 7,
+      "episode_id": "valid_acq_match_2|p9|805|805",
+      "match": "valid_acq_match_2",
+      "cycle": 805
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 809,
+          "source": "progression_analysis",
+          "ball_x": -0.13738510276644264,
+          "carrier": 9,
+          "lane": "half_space"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 816,
+          "source": "progression_analysis",
+          "ball_x": 3.8249437216404223,
+          "carrier": 9,
+          "lane": "half_space"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 821,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 809,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 813,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 817,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 819,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 2.9966908419208282,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 7,
+      "episode_id": "valid_acq_match_2|p9|805|806",
+      "match": "valid_acq_match_2",
+      "cycle": 806
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 812,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 819,
+          "source": "progression_analysis",
+          "ball_x": 5.21959633460979,
+          "carrier": 9,
+          "lane": "half_space"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 824,
+          "source": "progression_analysis",
+          "ball_x": 9.616321558452105,
+          "carrier": 9,
+          "lane": "half_space"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 813,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 817,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 819,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 822,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 10.373377780259407,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 7,
+      "episode_id": "valid_acq_match_2|p9|805|809",
+      "match": "valid_acq_match_2",
+      "cycle": 809
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 816,
+          "source": "progression_analysis",
+          "ball_x": 3.8249437216404223,
+          "carrier": 9,
+          "lane": "half_space"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 823,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 828,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 817,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 819,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 822,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 826,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 7
+        }
+      ],
+      "pass_to_original_central_receiver": true,
+      "progress_ball_x_max": 7.3980652267930935,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 7,
+      "episode_id": "valid_acq_match_2|p9|813|813",
+      "match": "valid_acq_match_2",
+      "cycle": 813
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1083,
+          "source": "progression_analysis",
+          "ball_x": 2.225203724538494,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1090,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1095,
+          "source": "progression_analysis",
+          "ball_x": 8.28724544921142,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1086,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1089,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1093,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1095,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 11.10683423890069,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 7,
+      "episode_id": "valid_acq_match_3|p9|1080|1080",
+      "match": "valid_acq_match_3",
+      "cycle": 1080
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1096,
+          "source": "progression_analysis",
+          "ball_x": 8.28724544921142,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1103,
+          "source": "progression_analysis",
+          "ball_x": 13.660032157172026,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1108,
+          "source": "progression_analysis",
+          "ball_x": 14.551868585565217,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1095,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1100,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1101,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1104,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1105,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1107,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 24.783936370870904,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_3|p9|1093|1093",
+      "match": "valid_acq_match_3",
+      "cycle": 1093
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1103,
+          "source": "progression_analysis",
+          "ball_x": 13.660032157172026,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1110,
+          "source": "progression_analysis",
+          "ball_x": 14.90664719253329,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1115,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1101,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1104,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1105,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1107,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1109,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1113,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 28.182149533762775,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_3|p9|1100|1100",
+      "match": "valid_acq_match_3",
+      "cycle": 1100
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1104,
+          "source": "progression_analysis",
+          "ball_x": 13.660032157172026,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1111,
+          "source": "progression_analysis",
+          "ball_x": 14.90664719253329,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1116,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1104,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1105,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1107,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1109,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1113,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1116,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 28.870993721517298,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_3|p9|1100|1101",
+      "match": "valid_acq_match_3",
+      "cycle": 1101
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1107,
+          "source": "progression_analysis",
+          "ball_x": 14.551868585565217,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1114,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1119,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1105,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1107,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1109,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1113,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1116,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 30.117192103555343,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_3|p9|1100|1104",
+      "match": "valid_acq_match_3",
+      "cycle": 1104
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1110,
+          "source": "progression_analysis",
+          "ball_x": 14.90664719253329,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1117,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1122,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1109,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1113,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1116,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1120,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1122,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 31.164803306658087,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_3|p9|1100|1107",
+      "match": "valid_acq_match_3",
+      "cycle": 1107
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1112,
+          "source": "progression_analysis",
+          "ball_x": 14.906690932459455,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1119,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1124,
+          "source": "progression_analysis",
+          "ball_x": 15.891842684126944,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1113,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1116,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1120,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1122,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 32.27221322090768,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_3|p9|1100|1109",
+      "match": "valid_acq_match_3",
+      "cycle": 1109
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1116,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1123,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1128,
+          "source": "progression_analysis",
+          "ball_x": 16.07335145633328,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1116,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1120,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1122,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1125,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1128,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 33.928742463529034,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_3|p9|1113|1113",
+      "match": "valid_acq_match_3",
+      "cycle": 1113
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1119,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1126,
+          "source": "progression_analysis",
+          "ball_x": 15.891842684126944,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1131,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1120,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1122,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1125,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1128,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 34.77674865605053,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_3|p9|1113|1116",
+      "match": "valid_acq_match_3",
+      "cycle": 1116
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1123,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1130,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1135,
+          "source": "progression_analysis",
+          "ball_x": 17.587820622889865,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1122,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1125,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1128,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1132,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1133,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 35.57157142846028,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 6,
+      "episode_id": "valid_acq_match_3|p9|1120|1120",
+      "match": "valid_acq_match_3",
+      "cycle": 1120
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1125,
+          "source": "progression_analysis",
+          "ball_x": 15.891842684126944,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1132,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1137,
+          "source": "progression_analysis",
+          "ball_x": 17.638289169246978,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1125,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1128,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1132,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1133,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 35.62249914216681,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 6,
+      "episode_id": "valid_acq_match_3|p9|1120|1122",
+      "match": "valid_acq_match_3",
+      "cycle": 1122
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1128,
+          "source": "progression_analysis",
+          "ball_x": 16.07335145633328,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1135,
+          "source": "progression_analysis",
+          "ball_x": 17.587820622889865,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1140,
+          "source": "progression_analysis",
+          "ball_x": 19.217317709613845,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1128,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1132,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1133,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 38.252531035848065,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 6,
+      "episode_id": "valid_acq_match_3|p9|1120|1125",
+      "match": "valid_acq_match_3",
+      "cycle": 1125
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1131,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1138,
+          "source": "progression_analysis",
+          "ball_x": 17.638289169246978,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1143,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1132,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 1133,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 36.42884505776031,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 6,
+      "episode_id": "valid_acq_match_3|p9|1120|1128",
+      "match": "valid_acq_match_3",
+      "cycle": 1128
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1135,
+          "source": "progression_analysis",
+          "ball_x": 17.587820622889865,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1142,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1147,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 1133,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 36.77094437330781,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_3|p9|1132|1132",
+      "match": "valid_acq_match_3",
+      "cycle": 1132
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 1136,
+          "source": "progression_analysis",
+          "ball_x": 17.638289169246978,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 1143,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 1148,
+          "source": "progression_analysis",
+          "ball_x": 23.319359316422982,
+          "carrier": 9,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 42.8493166294342,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 6,
+      "episode_id": "valid_acq_match_3|p9|1132|1133",
+      "match": "valid_acq_match_3",
+      "cycle": 1133
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_NO_PROGRESS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2417,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2424,
+          "source": "progression_analysis",
+          "ball_x": -1.4699999999999982,
+          "carrier": 9,
+          "lane": "center"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2429,
+          "source": "progression_analysis",
+          "ball_x": 0.5905990614398084,
+          "carrier": 9,
+          "lane": "center"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2420,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2423,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2428,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": -6.680114414874815,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 10,
+      "episode_id": "valid_acq_match_3|p9|2414|2414",
+      "match": "valid_acq_match_3",
+      "cycle": 2414
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_NO_PROGRESS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2423,
+          "source": "progression_analysis",
+          "ball_x": -3.7281683880473997,
+          "carrier": 9,
+          "lane": "center"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2430,
+          "source": "progression_analysis",
+          "ball_x": 1.1742195549307173,
+          "carrier": 9,
+          "lane": "center"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2435,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2423,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2428,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2430,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": -2.7113741642667066,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_3|p9|2420|2420",
+      "match": "valid_acq_match_3",
+      "cycle": 2420
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2426,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2433,
+          "source": "progression_analysis",
+          "ball_x": 2.9399999999999977,
+          "carrier": 9,
+          "lane": "center"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2438,
+          "source": "progression_analysis",
+          "ball_x": 5.28753482367307,
+          "carrier": 9,
+          "lane": "half_space"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2428,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2430,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2438,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 11
+        }
+      ],
+      "pass_to_original_central_receiver": true,
+      "progress_ball_x_max": 3.830912010373771,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_3|p9|2420|2423",
+      "match": "valid_acq_match_3",
+      "cycle": 2423
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2433,
+          "source": "progression_analysis",
+          "ball_x": 2.9399999999999977,
+          "carrier": 9,
+          "lane": "center"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2440,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2445,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2438,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 11
+        }
+      ],
+      "pass_to_original_central_receiver": true,
+      "progress_ball_x_max": 6.4089375198364795,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 11,
+      "episode_id": "valid_acq_match_3|p9|2428|2430",
+      "match": "valid_acq_match_3",
+      "cycle": 2430
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2965,
+          "source": "progression_analysis",
+          "ball_x": 12.048156578299789,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2972,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2977,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2963,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2968,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2969,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2971,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 2975,
+          "action": "pass",
+          "route": "DIRECT_PASS",
+          "receiver": 11
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 25.315508822702284,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 6,
+      "episode_id": "valid_acq_match_3|p9|2962|2962",
+      "match": "valid_acq_match_3",
+      "cycle": 2962
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 2974,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 2981,
+          "source": "progression_analysis",
+          "ball_x": 21.12232747518872,
+          "carrier": 11,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 2986,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 2975,
+          "action": "pass",
+          "route": "DIRECT_PASS",
+          "receiver": 11
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 36.9377122044532,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 6,
+      "episode_id": "valid_acq_match_3|p9|2968|2971",
+      "match": "valid_acq_match_3",
+      "cycle": 2971
+    },
+    {
+      "outcome_class": "DRIBBLE_RETAINED_AND_PROGRESSED",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 3294,
+          "source": "progression_analysis",
+          "ball_x": 6.583782291246654,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 3301,
+          "source": "progression_analysis",
+          "ball_x": 6.666273496728099,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 3306,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 3295,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 3296,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 11.328468899300555,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 2,
+      "episode_id": "valid_acq_match_3|p9|3291|3291",
+      "match": "valid_acq_match_3",
+      "cycle": 3291
+    },
+    {
+      "outcome_class": "DRIBBLE_OUTCOME_NOT_OBSERVABLE",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 3298,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 3305,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 3310,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 3296,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": null,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 5,
+      "episode_id": "valid_acq_match_3|p9|3295|3295",
+      "match": "valid_acq_match_3",
+      "cycle": 3295
+    },
+    {
+      "outcome_class": "DRIBBLE_OUTCOME_NOT_OBSERVABLE",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 3299,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 3306,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 3311,
+          "source": null
+        }
+      },
+      "later_actions": [],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": null,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 5,
+      "episode_id": "valid_acq_match_3|p9|3295|3296",
+      "match": "valid_acq_match_3",
+      "cycle": 3296
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 378,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 385,
+          "source": "progression_analysis",
+          "ball_x": 0.1357783902123586,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 390,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 380,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 385,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 388,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 389,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 11
+        },
+        {
+          "cycle": 390,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 7
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": -5.090740316850858,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 3,
+      "episode_id": "valid_acq_match_3|p9|375|375",
+      "match": "valid_acq_match_3",
+      "cycle": 375
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 449,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 456,
+          "source": "progression_analysis",
+          "ball_x": 5.961495936208737,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 461,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 450,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 451,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 457,
+          "action": "pass",
+          "route": "DIRECT_PASS",
+          "receiver": 7
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 12.707489461657229,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 3,
+      "episode_id": "valid_acq_match_3|p9|446|446",
+      "match": "valid_acq_match_3",
+      "cycle": 446
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 453,
+          "source": "progression_analysis",
+          "ball_x": 4.810225559849258,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 460,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 465,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 451,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 457,
+          "action": "pass",
+          "route": "DIRECT_PASS",
+          "receiver": 7
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 10.090297637304282,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 2,
+      "episode_id": "valid_acq_match_3|p9|450|450",
+      "match": "valid_acq_match_3",
+      "cycle": 450
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 454,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 461,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 466,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 457,
+          "action": "pass",
+          "route": "DIRECT_PASS",
+          "receiver": 7
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": null,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 5,
+      "episode_id": "valid_acq_match_3|p9|450|451",
+      "match": "valid_acq_match_3",
+      "cycle": 451
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 4544,
+          "source": "progression_analysis",
+          "ball_x": 4.9493895340709235,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 4551,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 4556,
+          "source": "progression_analysis",
+          "ball_x": 12.839255581972733,
+          "carrier": 11,
+          "lane": "wing"
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 4548,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 4552,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 11
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 17.16630561899843,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 7,
+      "episode_id": "valid_acq_match_3|p9|4541|4541",
+      "match": "valid_acq_match_3",
+      "cycle": 4541
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 5420,
+          "source": "progression_analysis",
+          "ball_x": 2.705344953261185,
+          "carrier": 9,
+          "lane": "wing"
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 5427,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 5432,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 5419,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 5422,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 5428,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 11
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": 4.987281715622369,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 3,
+      "episode_id": "valid_acq_match_3|p9|5408|5417",
+      "match": "valid_acq_match_3",
+      "cycle": 5417
+    },
+    {
+      "outcome_class": "DRIBBLE_CREATED_LATER_PASS",
+      "horizons": {
+        "3": {
+          "horizon": 3,
+          "cycle": 5422,
+          "source": null
+        },
+        "10": {
+          "horizon": 10,
+          "cycle": 5429,
+          "source": null
+        },
+        "15": {
+          "horizon": 15,
+          "cycle": 5434,
+          "source": null
+        }
+      },
+      "later_actions": [
+        {
+          "cycle": 5422,
+          "action": "dribble",
+          "route": "DRIBBLE",
+          "receiver": 9
+        },
+        {
+          "cycle": 5428,
+          "action": "pass",
+          "route": "LEAD_PASS",
+          "receiver": 11
+        }
+      ],
+      "pass_to_original_central_receiver": false,
+      "progress_ball_x_max": null,
+      "final_third_entry": false,
+      "turnover_flag": false,
+      "original_central_receiver": 3,
+      "episode_id": "valid_acq_match_3|p9|5408|5419",
+      "match": "valid_acq_match_3",
+      "cycle": 5419
+    }
+  ]
+}

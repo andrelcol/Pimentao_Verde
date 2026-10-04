@@ -1,0 +1,105 @@
+{
+  "document": "DEFENSIVE_SHAPE_CLASSIFIER_V1",
+  "version": 1,
+  "owner": "rinobot_worldmodel_features",
+  "disclaimer": "Own transparent classifier. Categories do NOT claim to reproduce HELIOS internal algorithms. Continuous features are primary evidence; labels are a synthesis. Conceptual links to linebreak/wallbreak/deepbreak are documentary only.",
+  "calibration": {
+    "source_archives": [
+      "~/Desktop/pv_debug_archives/next_pass_dnn_neck_randomized_pilot_20261004_091339"
+    ],
+    "source_modality": "historical_RCG_positions_only",
+    "n_feature_frames": 3702,
+    "outcomes_consulted": false,
+    "notes": "Percentiles of opponent back-four median x (attack=+x) used to freeze cutpoints; no offensive outcome labels used."
+  },
+  "coordinate_frame": {
+    "our_attack": "+x",
+    "normalize_by_side": true
+  },
+  "features": [
+    "ball_x",
+    "ball_dist_to_opp_goal",
+    "opponent_defensive_line_x",
+    "back4_median_x",
+    "back4_x_dispersion",
+    "n_opponents_behind_ball",
+    "n_opponents_between_ball_and_goal",
+    "central_density",
+    "half_space_density",
+    "back4_lateral_width",
+    "back_to_mid_line_gap",
+    "offside_line_x",
+    "longitudinal_compaction",
+    "lateral_compaction"
+  ],
+  "feature_definitions": {
+    "opponent_defensive_line_x": "median x of the four non-goalie opponents with largest x (closest to opponent goal / deepest for them)",
+    "back4_median_x": "same as opponent_defensive_line_x",
+    "back4_x_dispersion": "population stdev of those four x values",
+    "n_opponents_behind_ball": "count opponents with x < ball_x",
+    "n_opponents_between_ball_and_goal": "count opponents with ball_x <= x <= +52.5",
+    "central_density": "opponents with |y|<=8.5 and 0<=x<=52.5",
+    "half_space_density": "opponents with 8.5<|y|<=20 and 0<=x<=52.5",
+    "back4_lateral_width": "max(y)-min(y) of back four",
+    "back_to_mid_line_gap": "back4_median_x - median_x of next four deepest opponents",
+    "offside_line_x": "WorldModel offsideLineX() in attack frame",
+    "longitudinal_compaction": "back4_x_dispersion",
+    "lateral_compaction": "34.0 - min(34.0, back4_lateral_width)"
+  },
+  "categories": [
+    "HIGH_COMPACT_LINE",
+    "MID_BLOCK",
+    "LOW_WALL",
+    "DEEP_BLOCK",
+    "UNCLASSIFIED"
+  ],
+  "deterministic_rules_priority": [
+    {
+      "class": "UNCLASSIFIED",
+      "when": "n_valid_field_opponents < 6 OR any required feature invalid/ghost-dominated"
+    },
+    {
+      "class": "HIGH_COMPACT_LINE",
+      "when": "back4_median_x <= 9.0 AND back4_x_dispersion <= 2.0 AND n_opponents_between_ball_and_goal >= 4",
+      "conceptual_map": "linebreak context (high line)"
+    },
+    {
+      "class": "DEEP_BLOCK",
+      "when": "back4_median_x > 28.0",
+      "conceptual_map": "deepbreak context"
+    },
+    {
+      "class": "LOW_WALL",
+      "when": "back4_median_x > 18.0 AND back4_median_x <= 28.0 AND back4_x_dispersion <= 3.0",
+      "conceptual_map": "wallbreak context"
+    },
+    {
+      "class": "MID_BLOCK",
+      "when": "back4_median_x > 9.0 AND back4_median_x <= 18.0"
+    },
+    {
+      "class": "UNCLASSIFIED",
+      "when": "else"
+    }
+  ],
+  "confidence": {
+    "margin_feature": "distance of back4_median_x to nearest cutpoint {9.0,18.0,28.0}",
+    "high_if_margin_ge": 2.0,
+    "low_if_margin_lt": 1.0
+  },
+  "validation_required": [
+    "LEFT_RIGHT_invariance",
+    "opponent_permutation_invariance",
+    "small_perturbation_stability",
+    "no_future_information",
+    "bitwise_determinism"
+  ],
+  "cutpoints_frozen": {
+    "high_line_max_x": 9.0,
+    "mid_block_max_x": 18.0,
+    "low_wall_max_x": 28.0,
+    "high_line_max_dispersion": 2.0,
+    "low_wall_max_dispersion": 3.0,
+    "high_line_min_between": 4
+  }
+}

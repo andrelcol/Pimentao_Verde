@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-09-29T06:39:00Z",
+  "note": "Frozen before diagnostic-only C++ edits. Object hash will change solely due to limiting diagnostic semantics.",
+  "evidence_pack_sha256": "9d96c0223f7d1d931baf0bec95e2587ae1d6e730476758b04a526c133124020d",
+  "sha256": {
+    "src/debug/p9_pressure_relief_touch_k0_v212_gate.cpp": "31c935e6594c867b93edce52457eaacf875e05fb6b776cc7843968aaaaf34484",
+    "src/debug/p9_pressure_relief_touch_k0_v212_gate.h": "73bf2fa351e1afe3c84d1554141e25e51b8017f9983b4d67fad68e3e5b02ae06",
+    "src/debug/k0_v212_fixtures_main.cpp": "44cd21e9dd5b3300926510a8c60020234d69432d88b770101a2b90aacf5786d2",
+    "src/debug/k0_v212_parity_replay_main.cpp": "071ea79ffb401aeb928d985a28ffc44939012b205b2d09db6c3957854514b9ad",
+    "src/debug/k0_v212_benchmark_main.cpp": "efb1cba0cc151cdb9f450bf94646d29cd8789e28a07bee9fa446daefff55f6be",
+    "build/src/k0_v212_parity_replay": "2ea357e5f9fb12b8cc4b0588f518e4eef31333e8838e67eaa8ff5716285a0c03",
+    "build/src/k0_v212_fixtures": "5efab5c90cea7eb250f8a418420e96b33fc211a16021c903a5072429d2d43ef9",
+    "build/src/k0_v212_benchmark": "c08486f97ce6e0d82d4fcc8c322206c0df68a6b5389a7bb2ab919b7ea0fdf5c6",
+    "build/src/CMakeFiles/p9_pressure_relief_touch_k0_v212_gate_lib.dir/debug/p9_pressure_relief_touch_k0_v212_gate.cpp.o": "081544856c8b8874aa66bebf1d51778ce210443b526e2420c664c352e3f65507"
+  },
+  "settings_flags_at_capture": {
+    "UseP9PressureReliefTouchK0": false,
+    "UseP9PressureReliefTouchK0V21": false,
+    "LogP9PressureReliefTouchK0V212Shadow": false
+  }
+}

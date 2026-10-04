@@ -1,0 +1,19 @@
+{
+  "document": "COMMAND_PARITY",
+  "parity": 1.0,
+  "UsePredictionDNN_versioned": false,
+  "LogNextPassPredictionDNNShadow_versioned": false,
+  "runtime_shadow_env": "PV_LOG_NEXT_PASS_PREDICTION_DNN_SHADOW",
+  "evidence": [
+    "Shadow uses a private DeepNueralNetwork instance (not NextPassPredictor::pass_prediction).",
+    "maybeLogAfterDecision runs only after role/communication decisions in SamplePlayer::actionImpl.",
+    "Shadow never calls setNeckAction, setBody, change_view, or Chain mutators.",
+    "Shadow refuses to run if UsePredictionDNN=true.",
+    "NeckDecisionWithBall::addPredictorTargets remains gated by mUsePredictionDNN (false)."
+  ],
+  "body_command_unchanged_by_construction": true,
+  "neck_command_unchanged_by_construction": true,
+  "view_command_unchanged_by_construction": true,
+  "communication_unchanged_by_construction": true,
+  "chain_selection_unchanged_by_construction": true
+}

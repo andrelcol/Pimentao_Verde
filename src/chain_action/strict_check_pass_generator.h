@@ -183,7 +183,8 @@ private:
                                    const int max_cycle,
                                    const rcsc::AbstractPlayerObject ** opponent,
 								   int & opp_dif_cycle,
-								   bool & safe_with_pos_count);
+								   bool & safe_with_pos_count,
+                                   const char ** safe_with_noise_reason = 0);
     int predictOpponentReachStep( const rcsc::WorldModel & wm,
                                   const Opponent & opponent,
                                   const rcsc::Vector2D & first_ball_pos,
@@ -192,7 +193,8 @@ private:
                                   const rcsc::Vector2D & receive_point,
                                   const int max_cycle,
 								  int & opp_dif_cycle,
-								  bool & safe_with_pos_count);
+								  bool & safe_with_pos_count,
+                                  const char ** safe_with_noise_reason = 0);
     int newpredictOpponentReachStep( const rcsc::WorldModel & wm,
 								  const Opponent & opponent,
 								  const rcsc::Vector2D & first_ball_pos,
@@ -213,6 +215,56 @@ private:
     								  bool & safe_with_pos_count);
 public:
     static std::vector<SimplePredictPlayer> OppPredictGenerator(const rcsc::WorldModel & wm, int opp_unum, rcsc::Vector2D target = rcsc::Vector2D::INVALIDATED);
+
+    struct DryRunResult {
+        bool strict_accepted = false;
+        bool found_in_generated_courses = false;
+        bool simple_pass_check_ok = false;
+        const char * strict_reject_reason = "unknown";
+        const char * simple_reject_reason = "unknown";
+        const char * pass_type_considered = "lead";
+        int step = -1;
+        int receiver_step = -1;
+        int opponent_step = -1;
+        int o_step = -1;
+        int kick_count = -1;
+        double pass_speed = -1.0;
+        double first_ball_speed = -1.0;
+        double min_first_ball_speed = -1.0;
+        double max_first_ball_speed = -1.0;
+        double ball_move_dist = -1.0;
+        int safety_margin = -1;
+        int opp_dif_cycle = -1;
+        int tm_dif_cycle = -1;
+        bool safe_with_noise = false;
+        const char * safe_with_noise_reason = "";
+        int danger = 0;
+        int blocking_opponent_unum = 0;
+        rcsc::Vector2D blocking_opponent_pos = rcsc::Vector2D::INVALIDATED;
+        double opponent_distance_to_target = -1.0;
+        double opponent_distance_to_path = -1.0;
+        int opponent_reach_margin = -1;
+    };
+
+    bool dryRunReceivePoint( const rcsc::WorldModel & wm,
+                             const int receiver_unum,
+                             const rcsc::Vector2D & receive_point,
+                             DryRunResult & out,
+                             const rcsc::Vector2D * receiver_hyp_pos = 0 );
+
+private:
+
+    int predictReceiverReachStepAtPos( const Receiver & receiver,
+                                       const rcsc::Vector2D & receiver_base_pos,
+                                       const rcsc::Vector2D & pos,
+                                       const rcsc::WorldModel & wm,
+                                       const bool use_penalty ) const;
+
+    bool dryRunPassCommonForPoint( const rcsc::WorldModel & wm,
+                                   const Receiver & receiver,
+                                   const rcsc::Vector2D & receive_point,
+                                   DryRunResult & out,
+                                   const rcsc::Vector2D * receiver_pos_override = 0 );
 
 };
 

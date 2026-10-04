@@ -74,6 +74,17 @@ for _sh in github.sh auto.sh train.sh keepaway.sh start-debug.sh start-offline.s
 done
 chmod +x "${ROOT}/dist_tmp/${PACKAGE_NAME}/start" "${ROOT}/dist_tmp/${PACKAGE_NAME}/kill" "${ROOT}/dist_tmp/${PACKAGE_NAME}/"*.sh 2>/dev/null || true
 
+if [ ! -f "${ROOT}/dist_tmp/${PACKAGE_NAME}/team_logo.xpm" ] \
+   && [ ! -f "${ROOT}/dist_tmp/${PACKAGE_NAME}/logo.xpm" ]; then
+  echo "AVISO: nenhum team_logo.xpm nem logo.xpm no pacote — logo nao aparecera no monitor." 1>&2
+else
+  echo "Logo incluida: $(
+    ls "${ROOT}/dist_tmp/${PACKAGE_NAME}/team_logo.xpm" \
+       "${ROOT}/dist_tmp/${PACKAGE_NAME}/logo.xpm" 2>/dev/null \
+    | xargs -r basename | tr '\n' ' '
+  )"
+fi
+
 cd "${ROOT}/dist_tmp"
 tar -czvf "${ROOT}/${PACKAGE_NAME}.tar.gz" "${PACKAGE_NAME}"
 cd "${ROOT}"

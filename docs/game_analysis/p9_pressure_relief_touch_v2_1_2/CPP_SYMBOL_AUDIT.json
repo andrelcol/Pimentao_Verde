@@ -1,0 +1,14 @@
+{
+  "document": "CPP_SYMBOL_AUDIT",
+  "object": "build/src/CMakeFiles/p9_pressure_relief_touch_k0_v212_gate_lib.dir/debug/p9_pressure_relief_touch_k0_v212_gate.cpp.o",
+  "banned": [
+    "sin",
+    "cos",
+    "tan",
+    "pow",
+    "hypot",
+    "sqrt"
+  ],
+  "hits": [],
+  "pass": true
+}

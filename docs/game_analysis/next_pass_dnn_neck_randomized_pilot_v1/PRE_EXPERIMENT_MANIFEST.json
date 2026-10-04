@@ -1,0 +1,20 @@
+{
+  "document": "PRE_EXPERIMENT_MANIFEST",
+  "created_utc": "2026-10-04T09:09:47Z",
+  "pilot_protocol_sha256": "bd0c060e00a4caa5ddd22f647de5f9d0fba284049a6b898497584972a4c308cc",
+  "randomization_plan_sha256": "aea2b1ff6e1d35b54d3d93964ac940709078934a90a7fff0041d14da92d1cf64",
+  "primary_outcome_contract_json_sha256": "9d526d8a25c89e0ce1e88b7c6eac83d4c0c34c25b374a5ad4c1dd0d60eb9beb2",
+  "primary_outcome_contract_md_sha256": "89e148fa3881683a7e614e3a172c27b9db7bf89415a9303eecb817c1130e3ebc",
+  "actuation_protocol_sha256": "58007086b488c25acbf2ca0c711a9839c5b9f1e760376edb562d42dfeb428e1d",
+  "model_sha256": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2",
+  "server_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+  "source_hashes_pre_impl": {
+    "next_pass_predictor.cpp": "a083aa486f8c42fe4e943bf550ae8754b0498c13cbc90d1559e96ff989c6de22",
+    "next_pass_predictor.h": "a0adf1485ca262565c5ecab35a1d43fc37a406c83ed2ac6f3801eef1e54fd6f4",
+    "neck_decision.cpp": "3efd50365b23c6b79104d3d104d94eb7b376c6b97555d0c1055c3b1766710e45",
+    "neck_decision.h": "13348c9d297788f0bba54faa1d19e8d7716de90657e6feccb579991f9bfcb52c",
+    "next_pass_dnn_neck_actuation.cpp": "ffdca0092ddd5f1b8f09fd743889fcf4fd26a5421e0eecd5587fc116cba0f619",
+    "next_pass_dnn_neck_actuation.h": "d1c1e90f97a5fd866f353b3f59cb8faefe5003381f768a8e076abdff88ee8a64"
+  },
+  "frozen_before_runner": true
+}

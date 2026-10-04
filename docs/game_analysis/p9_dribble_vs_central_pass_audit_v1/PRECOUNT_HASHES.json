@@ -1,0 +1,35 @@
+{
+  "document": "PRECOUNT_HASHES",
+  "note": "Generated before detailed episode/result aggregation artifacts",
+  "analysis_mode": "EXPLORATORY_POST_PROBE",
+  "sha256": {
+    "AUDIT_PROTOCOL.json": "fe8d235a76936db5c46d7e542d6d5aff759b4b98eb1ce61dfbd827cd39028c95",
+    "CLASSIFICATION_RULES.json": "c1d78e75164219ef6b1440d480f8f328bc4ea13fe6239fac4bbc798782cf76c4",
+    "ROUTE_DEFINITIONS.json": "75501337eaff6b5f7a783e7a8401ac0eb778891f84376c13fcc62f98d22a4472",
+    "DEFENSIVE_SHAPE_CLASSIFIER_V1.json": "1a535152ca42d71167c20b36bc923a24169b9c2f2f268a0447f6eb5cfa2dc280",
+    "PROBE_PROTOCOL.json": "2f26fc6bb3820d8e2ce2514fb8c884da46de880bac7eed47b13357ec1831b15b",
+    "PRE_EXPERIMENT_MANIFEST.json": "0689f7d7b2d86533148dc65a338130586a85fb6426d4488ad7f314116d8fe874"
+  },
+  "archive_support_analysis_sha256": {
+    "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532/valid_acq_match_1/support_analysis.jsonl": {
+      "size": 30836479,
+      "mtime_ns": 1791113229488039867,
+      "sha256": "98c92f6678780b6be1b2a827dc8379a6af60f885fa2396ef5c847b89f7091089"
+    },
+    "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532/valid_acq_match_2/support_analysis.jsonl": {
+      "size": 25148300,
+      "mtime_ns": 1791113927389583518,
+      "sha256": "cac4d1a61dcc16e769d48ac921854096b097d89160982a6d554f8920eb0fc4e8"
+    },
+    "/home/andrelcol/Desktop/pv_debug_archives/finalists_attack_inspired_probe_20261004_110532/valid_acq_match_3/support_analysis.jsonl": {
+      "size": 44493450,
+      "mtime_ns": 1791114619839307857,
+      "sha256": "ff0b2730f823c7b17fd7a13f1ada69e2ec5386411b921d272b9ba268ac7a61fa"
+    }
+  },
+  "reproduction_targets_declared": {
+    "p9_carrier_snapshots": 232,
+    "p9_with_central_route_in_chain": 88,
+    "p9_dribble_despite_central_route": 58
+  }
+}

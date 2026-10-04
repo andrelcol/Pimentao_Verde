@@ -1,0 +1,296 @@
+{
+  "document": "CERTIFICATION_FIXTURES",
+  "all_pass": true,
+  "n": 34,
+  "fails": [],
+  "results": [
+    {
+      "fixture_id": "angular_gap_1_75_1_25_rejected",
+      "pass": true,
+      "detail": {
+        "decision": "UNCERTAINTY_TACKLE_THREAT",
+        "upper": 0.5599071229185747
+      }
+    },
+    {
+      "fixture_id": "angular_gap_oracle_threat",
+      "pass": true,
+      "detail": {
+        "oracle": 0.001339413129153994
+      }
+    },
+    {
+      "fixture_id": "between_5deg_same_as_gap",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "between_5deg_must_reject",
+      "pass": true,
+      "detail": "UNCERTAINTY_TACKLE_THREAT"
+    },
+    {
+      "fixture_id": "ball_inside_disk_reject_or_safe_correct",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "fixture_id": "ball_inside_disk_no_false_accept",
+      "pass": true,
+      "detail": {
+        "oracle": 1.0,
+        "dec": "NOMINAL_TACKLE_THREAT"
+      }
+    },
+    {
+      "fixture_id": "interior_max_no_false_accept",
+      "pass": true,
+      "detail": {
+        "oracle": 1.0,
+        "dec": "NOMINAL_TACKLE_THREAT"
+      }
+    },
+    {
+      "fixture_id": "unc_gt_dist_no_false_accept",
+      "pass": true,
+      "detail": {
+        "oracle": 1.0,
+        "dec": "NOMINAL_TACKLE_THREAT"
+      }
+    },
+    {
+      "fixture_id": "immediate_inside_p_gt0",
+      "pass": true,
+      "detail": 0.002996252499062324
+    },
+    {
+      "fixture_id": "immediate_outside_p_0",
+      "pass": true,
+      "detail": 0.0
+    },
+    {
+      "fixture_id": "outer_radius_finite_e1.0",
+      "pass": true,
+      "detail": 2.3584952830141517
+    },
+    {
+      "fixture_id": "exponent_1.0_runs",
+      "pass": true,
+      "detail": "NOMINAL_TACKLE_THREAT"
+    },
+    {
+      "fixture_id": "outer_radius_finite_e2.0",
+      "pass": true,
+      "detail": 2.000000000000001
+    },
+    {
+      "fixture_id": "exponent_2.0_runs",
+      "pass": true,
+      "detail": "NOMINAL_TACKLE_THREAT"
+    },
+    {
+      "fixture_id": "outer_radius_finite_e6.0",
+      "pass": true,
+      "detail": 2.1510631122379134
+    },
+    {
+      "fixture_id": "exponent_6.0_runs",
+      "pass": true,
+      "detail": "NOMINAL_TACKLE_THREAT"
+    },
+    {
+      "fixture_id": "outer_radius_finite_e12.0",
+      "pass": true,
+      "detail": 2.2478769065772477
+    },
+    {
+      "fixture_id": "exponent_12.0_runs",
+      "pass": true,
+      "detail": "NOMINAL_TACKLE_THREAT"
+    },
+    {
+      "fixture_id": "tackle_back_dist_gt0_can_threat",
+      "pass": true,
+      "detail": {
+        "relative_ball_x_body": -0.2,
+        "relative_ball_y_body": 0.05,
+        "relative_ball_x_body_hex": "hex:bfc999999999999a",
+        "relative_ball_y_body_hex": "hex:3fa999999999999a",
+        "front_or_back": "back",
+        "normalized_longitudinal_term": 0.4,
+        "normalized_lateral_term": 0.04,
+        "fail_prob": 0.004096004096000002,
+        "nominal_tackle_probability": 0.995903995904,
+        "nominal_tackle_probability_hex": "hex:3fefde720e8ba0f5",
+        "tackle_region_reachable": true,
+        "observation_uncertainty": {
+          "pos_radius_m": 0.0,
+          "body_halfwidth_deg": 0.0,
+          "full_body_sweep": false,
+          "ghost": false
+        },
+        "upper_bound_tackle_probability": 0.995903995904,
+        "upper_bound_tackle_probability_hex": "hex:3fefde720e8ba0f5",
+        "threat_reason": "IN_TACKLE_REGION"
+      }
+    },
+    {
+      "fixture_id": "tackle_back_dist_0_fault",
+      "pass": true,
+      "detail": {
+        "relative_ball_x_body": -0.2,
+        "relative_ball_y_body": 0.05,
+        "relative_ball_x_body_hex": "hex:bfc999999999999a",
+        "relative_ball_y_body_hex": "hex:3fa999999999999a",
+        "front_or_back": "back",
+        "normalized_longitudinal_term": null,
+        "normalized_lateral_term": 0.04,
+        "fail_prob": 1.0,
+        "nominal_tackle_probability": 0.0,
+        "nominal_tackle_probability_hex": "hex:0000000000000000",
+        "tackle_region_reachable": false,
+        "observation_uncertainty": {
+          "pos_radius_m": 0.0,
+          "body_halfwidth_deg": 0.0,
+          "full_body_sweep": false,
+          "ghost": false
+        },
+        "upper_bound_tackle_probability": 0.0,
+        "upper_bound_tackle_probability_hex": "hex:0000000000000000",
+        "threat_reason": "BACK_DISABLED_OR_ZERO_LENGTH"
+      }
+    },
+    {
+      "fixture_id": "far_small_body_outer_or_interval_safe",
+      "pass": true,
+      "detail": "CERTIFIED_SAFE_OUTER_RADIUS"
+    },
+    {
+      "fixture_id": "far_full_sweep_safe",
+      "pass": true,
+      "detail": "CERTIFIED_SAFE_OUTER_RADIUS"
+    },
+    {
+      "fixture_id": "box_overapprox_no_false_accept",
+      "pass": true,
+      "detail": {
+        "oracle": 0.9311652364827411,
+        "dec": "NOMINAL_TACKLE_THREAT"
+      }
+    },
+    {
+      "fixture_id": "bnb_resolve_safe",
+      "pass": true,
+      "detail": "CERTIFIED_SAFE_OUTER_RADIUS"
+    },
+    {
+      "fixture_id": "bnb_resolve_threat_nominal",
+      "pass": true,
+      "detail": "NOMINAL_TACKLE_THREAT"
+    },
+    {
+      "fixture_id": "node_limit_unresolved_reject",
+      "pass": true,
+      "detail": "NOMINAL_TACKLE_THREAT"
+    },
+    {
+      "fixture_id": "node_limit_never_accept",
+      "pass": true,
+      "detail": "NOMINAL_TACKLE_THREAT"
+    },
+    {
+      "fixture_id": "nan_param_reject",
+      "pass": true,
+      "detail": "INVALID_SERVER_PARAMS"
+    },
+    {
+      "fixture_id": "property_no_false_accept_40",
+      "pass": true,
+      "detail": {
+        "false_accepts": 0
+      }
+    },
+    {
+      "fixture_id": "left_right_both_nominal_threat",
+      "pass": true,
+      "detail": {
+        "L": "NOMINAL_TACKLE_THREAT",
+        "R": "NOMINAL_TACKLE_THREAT"
+      }
+    },
+    {
+      "fixture_id": "different_L_W_outer",
+      "pass": true,
+      "detail": 2.2489707226377083
+    },
+    {
+      "fixture_id": "event_1218_wm_rejected",
+      "pass": true,
+      "detail": {
+        "reject": true,
+        "max_nominal": 0.9760718551680158,
+        "max_certified_upper": 0.9760718551680158,
+        "threats": [
+          {
+            "unum": 5,
+            "nominal_probability": 0.9760718551680158,
+            "certified_upper_probability": 0.9760718551680158,
+            "certificate_type": "NOMINAL_TACKLE_THREAT",
+            "outer_radius": 2.1510631122379134,
+            "distance_lower_bound": 1.031793091210634,
+            "nodes_visited": 0,
+            "max_depth": 0,
+            "front_back_branches": 0,
+            "resolved_safe": false,
+            "threat_or_unresolved_reason": "nominal_p_gt_eps",
+            "decision": "NOMINAL_TACKLE_THREAT",
+            "runtime_us": 7.4699928518384695,
+            "observation_uncertainty": {
+              "pos_radius_m": 0.05,
+              "body_halfwidth_deg": 0.0,
+              "full_body_sweep": false,
+              "ghost": false,
+              "pos_count": 0,
+              "body_count": 0
+            }
+          }
+        ],
+        "worst": {
+          "unum": 5,
+          "nominal_probability": 0.9760718551680158,
+          "certified_upper_probability": 0.9760718551680158,
+          "certificate_type": "NOMINAL_TACKLE_THREAT",
+          "outer_radius": 2.1510631122379134,
+          "distance_lower_bound": 1.031793091210634,
+          "nodes_visited": 0,
+          "max_depth": 0,
+          "front_back_branches": 0,
+          "resolved_safe": false,
+          "threat_or_unresolved_reason": "nominal_p_gt_eps",
+          "decision": "NOMINAL_TACKLE_THREAT",
+          "runtime_us": 7.4699928518384695,
+          "observation_uncertainty": {
+            "pos_radius_m": 0.05,
+            "body_halfwidth_deg": 0.0,
+            "full_body_sweep": false,
+            "ghost": false,
+            "pos_count": 0,
+            "body_count": 0
+          }
+        },
+        "decision": "REJECT"
+      }
+    },
+    {
+      "fixture_id": "event_1218_rcg_fixture_separate",
+      "pass": true,
+      "detail": "WM fixture above; RCG kept as GT label in results"
+    },
+    {
+      "fixture_id": "determinism_1218",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "FIXTURES_OK": true
+}

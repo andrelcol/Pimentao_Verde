@@ -1,0 +1,81 @@
+{
+  "FIXTURES_OK": true,
+  "decision_permutation_mismatches": 0,
+  "limiting_permutation_mismatches": 0,
+  "margin_permutation_mismatches": 0,
+  "cases": [
+    {
+      "id": 1,
+      "name": "two_SAFE_far_then_closer",
+      "expect_limiting": 5,
+      "expect_reject": false
+    },
+    {
+      "id": 2,
+      "name": "same_list_permuted",
+      "expect_identical_decision_limiting_margin": true
+    },
+    {
+      "id": 3,
+      "name": "exact_margin_tie",
+      "expect_limiting": 3,
+      "tie_break": "ascending_unum"
+    },
+    {
+      "id": 4,
+      "name": "one_REJECT_rest_SAFE",
+      "expect_limiting": 9,
+      "expect_reject": true
+    },
+    {
+      "id": 5,
+      "name": "two_REJECTS_argmin",
+      "expect_limiting": 8,
+      "expect_reject": true
+    },
+    {
+      "id": 6,
+      "name": "zero_valid",
+      "certificate": "NO_VALID_OPPONENT",
+      "limiting": null
+    },
+    {
+      "id": 7,
+      "name": "invalid_state_nan",
+      "certificate": "INVALID_OPPONENT_STATE",
+      "failure_opponent_unum": 4,
+      "limiting": null
+    },
+    {
+      "id": 8,
+      "name": "event_904_regression",
+      "expect_limiting": 5,
+      "expect_margin_approx": 40.4846,
+      "expect_reject": false
+    },
+    {
+      "id": 9,
+      "name": "prospective_rejects_5227_1775",
+      "expect_limiting": [
+        10,
+        10
+      ],
+      "expect_margins_approx": [
+        -9.53254,
+        -6.11808
+      ]
+    },
+    {
+      "id": 10,
+      "name": "random_permutation_bit_equality",
+      "trials": 32,
+      "mismatches": 0
+    },
+    {
+      "id": "coord",
+      "name": "RCG_global_to_RIGHT_WM_negation",
+      "gate_unchanged": true
+    }
+  ],
+  "binary": "build/src/k0_v212_fixtures"
+}

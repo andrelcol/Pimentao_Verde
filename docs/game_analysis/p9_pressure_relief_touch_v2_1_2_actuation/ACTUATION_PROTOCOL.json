@@ -1,0 +1,150 @@
+{
+  "protocol_id": "k0_v212_actuation_sanity_20260929",
+  "label": "K0_V2_1_2_ACTUATION_MECHANICAL_SANITY_NOT_RCT",
+  "written_before_code_and_matches": true,
+  "prerequisite": {
+    "diagnostic_verdict": "K0_V2_1_2_DIAGNOSTIC_SEMANTICS_REPAIRED",
+    "full_shadow_reinterpretation": [
+      "DECISION_AND_BIT_PARITY_VALIDATED",
+      "LIMITING_DIAGNOSTIC_SEMANTICS_REPAIRED",
+      "ACTUATION_NOT_AUTHORIZED_UNTIL_THIS_SANITY"
+    ],
+    "corpus": {
+      "events": 86,
+      "safe": 84,
+      "reject": 2,
+      "decisions_unchanged": "86/86",
+      "diagnostics_corrected": "86/86",
+      "event_1218": "REJECT"
+    }
+  },
+  "immutable_gate": {
+    "no_geometry_change": true,
+    "no_margin_threshold": true,
+    "no_retune_from_margin_distribution": true,
+    "no_target_first_speed_change": true,
+    "no_F15_C3_V222_change": true,
+    "diagnostic_semantics": {
+      "margin": "lower_d2 - upper_threshold_d2",
+      "limiting": "argmin(margin), tie ascending unum",
+      "failure": "failure_opponent_unum; limiting null"
+    }
+  },
+  "physics_tolerances_from_k0_v1_preregistered": {
+    "source_manifest": "docs/game_analysis/p9_pressure_relief_touch_v1/ACTUATION_SANITY_MANIFEST.json",
+    "source_protocol": "docs/game_analysis/p9_pressure_relief_touch_v1/ACTUATION_PROTOCOL.md",
+    "source_manifest_sha256": "313bcdebd7d35be4010d06750eeef7350291f2e78be2e60adaa6be3fb1557f75",
+    "source_protocol_sha256": "b4b9042d72e0e579902715b52c40f41184be5e8d0645eed982046d495b324b01",
+    "ball_pos_wm_vs_pred_m": 0.35,
+    "ball_pos_rcg_vs_pred_m": 0.25,
+    "self_pos_wm_vs_pred_m": 0.40,
+    "self_ball_dist_wm_vs_pred_m": 0.25,
+    "ball_speed_vs_first_speed_mps": 0.25,
+    "accepted_apply_physics_fail_rate_max": 0.0,
+    "derivation_note": "RCG quantization + one-cycle server update + kick-rate/accel quantization + WM lag; NOT fit to observed errors; NOT retuned for V2.1.2",
+    "prediction_model": {
+      "self_t1": "pos+vel; vel*=player_decay; no dash on kick cycle",
+      "ball_t1_nominal": "reconstructed from actual RCL kick command (power, dir) via kickRate/accel, then pos+=first_vel; vel=first_vel*ball_decay",
+      "noise_treatment": "tolerances already envelope quantization/noise; exceedance is fail; do not expand tolerances post-hoc",
+      "temporal_alignment": "decision cycle C logs APPLIED; RCL Recv kick at C; RCG show C pre-command; RCG show C+1 first affected; WM outcome at t+1"
+    },
+    "coordinate_frame": "RCG global → WM RIGHT: (x,y,vx,vy)->(-x,-y,-vx,-vy); analyzers only"
+  },
+  "actuation_contract": {
+    "flag": "UseP9PressureReliefTouchK0V212",
+    "flag_default": false,
+    "do_not_reuse_flags": [
+      "UseP9PressureReliefTouchK0",
+      "UseP9PressureReliefTouchK0V21"
+    ],
+    "primitive": "Body_KickOneStep(frozen_target, frozen_first_speed, force_mode=false)",
+    "no_SoccerIntention": true,
+    "no_setIntention": true,
+    "latch_only_after_execute_success": true,
+    "max_one_per_possession_episode": true,
+    "log_schema": "k0_v212_actuation_v1",
+    "episode_semantics": "reuse validated K0 latch/episode (flicker_gap=2; end not_play_on OR opp_kickable OR (dist>4 AND nearer_opp)); audit resets"
+  },
+  "stopping_rule": {
+    "min_observable_applies": 12,
+    "min_valid_matches": 2,
+    "min_CONTROLLED_DRIBBLE": 3,
+    "min_LATERAL_ESCAPE": 3,
+    "max_complete_matches": 3,
+    "finish_current_match_if_rule_met_mid_match": true
+  },
+  "server": {
+    "path": "tools/rcssserver-19-audited/bin/rcssserver",
+    "sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+    "half_time": 300,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "coach_w_referee": true,
+    "exactly_two_start": true,
+    "force_play_on": false,
+    "time_over_required": true,
+    "ports": [47000, 47020, 47040],
+    "opponent": "HELIOS",
+    "arms": "treatment_only"
+  },
+  "disk_policy": {
+    "min_free_gib_before_run": 8.0,
+    "post_match_reserve_gib": 3.0,
+    "cleanup_allowed_root": "/tmp/pv_debug/batch_runs/",
+    "require_canonical_archive": true,
+    "never_remove": [
+      "~/Desktop/pv_debug_archives/",
+      "evidence packs",
+      "repo paths",
+      "docs/code/manifests",
+      "incomplete undiagnosed matches",
+      "active run paths"
+    ],
+    "insufficient_verdict": "INSUFFICIENT_DISK_CAPACITY"
+  },
+  "mechanical_acceptance_requires_all": [
+    "execute_success_all_counted",
+    "exactly_one_rcl_kick_per_apply",
+    "no_second_apply_same_episode",
+    "zero_SoccerIntention_from_actuation",
+    "normal_tree_at_t1",
+    "ball_in_field_t1_t2",
+    "no_opp_kickable_t1",
+    "p9_kickable_t1_rcg_and_wm_when_observable",
+    "physics_within_v1_tolerances",
+    "no_unmodeled_tackle_collision_above_tol",
+    "gate_diagnostic_parity_1_0",
+    "K0_V212_APPLIED_only_after_SAFE",
+    "no_REJECT_actuated"
+  ],
+  "observational_not_gates": [
+    "possession_retention_t2_t10",
+    "ball_x_progress",
+    "pressure",
+    "subsequent_pass",
+    "ball_loss",
+    "out_of_field_later",
+    "real_pass_option",
+    "match_scores_WDL"
+  ],
+  "allowed_verdicts": [
+    "K0_V2_1_2_ACTUATION_SANITY_VALIDATED",
+    "K0_V2_1_2_PHYSICS_PREDICTION_FAILED",
+    "K0_V2_1_2_CONTROL_PREDICTION_FAILED",
+    "K0_V2_1_2_TACKLE_COLLISION_GATE_FAILED",
+    "K0_V2_1_2_ACTUATION_SEMANTICS_FAILED",
+    "K0_V2_1_2_DIAGNOSTIC_PARITY_FAILED",
+    "K0_V2_1_2_LOW_EXPOSURE",
+    "K0_V2_1_2_REFEREE_VALIDITY_FAILED",
+    "K0_V2_1_2_SERVER_PIN_FAILED",
+    "K0_V2_1_2_ACTUATION_PROTOCOL_UNRESOLVED",
+    "INSUFFICIENT_DISK_CAPACITY"
+  ],
+  "post_validated_still": {
+    "mechanical_only": true,
+    "behavioral_tactical_not_established": true,
+    "rct_not_authorized": true,
+    "feature_default_false": true
+  }
+}

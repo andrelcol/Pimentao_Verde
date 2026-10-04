@@ -24,6 +24,7 @@
 #include <rcsc/common/audio_memory.h>
 #include <rcsc/common/say_message_parser.h>
 #include "../neck/neck_decision.h"
+#include "../debug/game_analysis_context.h"
 using namespace std;
 using namespace rcsc;
 
@@ -36,7 +37,10 @@ enum unmark_type{
     ut_homepos
 };
 
-bool go_to_target(PlayerAgent * agent, Vector2D target, unmark_type type){
+bool go_to_target(PlayerAgent * agent,
+                  Vector2D target,
+                  unmark_type type,
+                  const char * reason){
     const WorldModel & wm = agent->world();
     int mate_min = wm.interceptTable().teammateStep();
     int opp_min = wm.interceptTable().opponentStep();
@@ -88,6 +92,7 @@ bool go_to_target(PlayerAgent * agent, Vector2D target, unmark_type type){
     }
     agent->debugClient().setTarget(target);
     NeckDecisionWithBall().setNeck(agent, NeckDecisionType::unmarking);
+    gameAnalysisNoteMovementDecision( wm, "unmark", target, reason );
     return true;
 
 }
@@ -159,7 +164,7 @@ public:
         M_step --;
         agent->debugClient().addMessage("voronoi inten");
 
-        go_to_target(agent, M_target_point, M_type);
+        go_to_target(agent, M_target_point, M_type, "voronoi_intention");
         //        if(Body_GoToPoint(M_target_point,0.5,100).execute(agent)){
         //            agent->debugClient().setTarget(M_target_point);
         //            Bhv_BasicMove().offense_set_neck_action(agent);
@@ -244,7 +249,7 @@ public:
                 now_passer = wm.interceptTable().firstTeammate()->unum();
             agent->setIntention(new IntentionUnmark(best,5,wm.time().cycle(),now_passer,wm.ball().inertiaPoint(wm.interceptTable().teammateStep()),type_of_unmark[0]));
             agent->debugClient().addMessage("voronoi");
-            go_to_target(agent,best,type_of_unmark[0]);
+            go_to_target(agent,best,type_of_unmark[0], "voronoi_unmark");
             return true;
         } else
             dlog.addText(Logger::BLOCK, "not valid point");

@@ -1,0 +1,7 @@
+{
+  "hints": {
+    "normal_tree": 11
+  },
+  "note": "descriptive only; not a mechanical gate",
+  "normal_tree_return": "next_cycle_category_hint logged as normal_tree from onCycle"
+}

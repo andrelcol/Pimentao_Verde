@@ -51,6 +51,10 @@ class WorldModel;
 class CooperativeAction;
 class PredictState;
 
+#include "cooperative_action.h"
+#include "center_inside_selection_preference.h"
+#include "../debug/game_analysis_decision_log.h"
+
 class SimpleActionValue{
 public:
     rcsc::Vector2D target;
@@ -62,6 +66,25 @@ public:
         this->index = index_;
     }
 };
+
+struct ActionChainFirstStepCandidate {
+    ActionStatePair pair;
+    double evaluation;
+    bool centrality_reward_enabled = false;
+    bool centrality_reward_applied = false;
+    double centrality_reward_value = 0.0;
+    bool approach_central_lane_reward_enabled = false;
+    bool approach_central_lane_reward_applied = false;
+    double approach_central_lane_reward_value = 0.0;
+    double self_x = -1.0e10;
+    double candidate_abs_y = -1.0;
+    double candidate_x = -1.0e10;
+    double score_before_centrality = -1.0e10;
+    double score_after_centrality = -1.0e10;
+    double score_before_approach_central_reward = -1.0e10;
+    double score_after_approach_central_reward = -1.0e10;
+};
+
 class ActionChainGraph {
 public:
 
@@ -88,18 +111,30 @@ private:
 
     std::vector< ActionStatePair > M_all_pass;
     std::vector< ActionStatePair > M_all_dribble;
+    std::vector< ActionChainFirstStepCandidate > M_first_step_candidates;
 
+    std::vector< ActionStatePair > M_raw_original_chain;
+    std::vector< ActionStatePair > M_raw_best_chain;
     std::vector< ActionStatePair > M_best_chain;
     std::vector< ActionStatePair > M_best_chain_pass;
     std::vector< ActionStatePair > M_best_chain_danger;
     std::vector< ActionStatePair > M_result_one_kick;
     std::vector< ActionStatePair > M_result_one_kick_danger;
 
+    bool M_danger_evaluation_enabled;
+    bool M_central_raw_tiebreak_enabled;
+    bool M_central_raw_tiebreak_applied;
+    double M_central_raw_tiebreak_score_margin;
+    double M_raw_original_evaluation;
+    double M_raw_best_evaluation;
+    GameAnalysisDecisionLog::LineBreakPassPreferenceRecord M_line_break_pass_preference;
+    CenterInsideSelectionPreferenceState M_center_inside_selection_preference;
     double M_best_evaluation;
     double M_best_evaluation_pass;
     double M_best_evaluation_danger;
     double M_best_evaluation_one_kick;
     double M_best_evaluation_one_kick_danger;
+    const char * M_final_choice_reason;
 
 	void calculateResult( const rcsc::PlayerAgent * agent );
 	void add_hold_to_result(const rcsc::WorldModel & wm);
@@ -159,6 +194,85 @@ public:
 	 {
          return (*(M_best_chain.rbegin())).state();
 	 };
+
+	 double bestEvaluation() const
+	 {
+		 return M_best_evaluation;
+	 }
+
+	 const std::vector< ActionStatePair > & rawBestChain() const
+	 {
+		 return M_raw_best_chain;
+	 }
+
+	 const std::vector< ActionStatePair > & rawOriginalChain() const
+	 {
+		 return M_raw_original_chain;
+	 }
+
+	 bool centralRawTieBreakEnabled() const
+	 {
+		 return M_central_raw_tiebreak_enabled;
+	 }
+
+	 bool dangerEvaluationEnabled() const
+	 {
+		 return M_danger_evaluation_enabled;
+	 }
+
+	 bool centralRawTieBreakApplied() const
+	 {
+		 return M_central_raw_tiebreak_applied;
+	 }
+
+	 double centralRawTieBreakScoreMargin() const
+	 {
+		 return M_central_raw_tiebreak_score_margin;
+	 }
+
+	 double rawOriginalEvaluation() const
+	 {
+		 return M_raw_original_evaluation;
+	 }
+
+	 double rawBestEvaluation() const
+	 {
+		 return M_raw_best_evaluation;
+	 }
+
+	 const char * finalChoiceReason() const
+	 {
+		 return M_final_choice_reason;
+	 }
+
+	 const GameAnalysisDecisionLog::LineBreakPassPreferenceRecord &
+	 lineBreakPassPreference() const
+	 {
+		 return M_line_break_pass_preference;
+	 }
+
+	 const CenterInsideSelectionPreferenceState &
+	 centerInsideSelectionPreference() const
+	 {
+		 return M_center_inside_selection_preference;
+	 }
+
+	 bool centerInsideSelectionPreferenceEvaluated() const
+	 {
+		 return M_center_inside_selection_preference.evaluated;
+	 }
+
+	 std::size_t bestChainLength() const
+	 {
+		 return M_best_chain.size();
+	 }
+
+	 bool bestChainContainsCategory( const CooperativeAction::ActionCategory category ) const;
+
+	 const std::vector< ActionChainFirstStepCandidate > & firstStepCandidates() const
+	 {
+		 return M_first_step_candidates;
+	 }
 
 public:
 	 static

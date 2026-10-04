@@ -1,0 +1,37 @@
+{
+  "document": "COMPUTE_BUDGET",
+  "compiler": "g++ -O3 -ffp-contract=off -std=c++17",
+  "fast_math": false,
+  "fp_contract": "off",
+  "isolated_binary": "tools/k0_v212_conservative_gate/k0_v212_gate",
+  "linked_into_player": false,
+  "does_not_overwrite_v211_tools": true,
+  "iec559_required": true,
+  "fe_tonearest_required": true,
+  "bench": {
+    "empty_p99_us": 0.019,
+    "one_p99_us": 0.147,
+    "eleven_p99_us": 1.68439,
+    "combined_p99_us": 1.68439,
+    "budget_us": 400,
+    "pass": true
+  },
+  "budget_us_p99": 400,
+  "pass": true,
+  "symbol_audit": {
+    "object": "tools/k0_v212_conservative_gate/k0_v212_gate.o",
+    "banned_decision_symbols": [
+      "sin",
+      "cos",
+      "tan",
+      "pow",
+      "hypot",
+      "sqrt"
+    ],
+    "hits": [],
+    "pass": true
+  },
+  "precount_hashes_intact": true,
+  "fixtures_ok": true,
+  "property_pass": true
+}

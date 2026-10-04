@@ -339,6 +339,17 @@ public:
     void setNeckAction( NeckAction * act );
 
     /*!
+      \brief optional observational hook for setNeckAction (null = no-op).
+      Called after the pending neck action pointer is updated; must not mutate
+      agent commands. Used by counterfactual neck probes only.
+    */
+    using NeckActionObserver = void (*)( PlayerAgent * agent,
+                                         NeckAction * act,
+                                         bool overwritten );
+    static void setNeckActionObserver( NeckActionObserver observer );
+    static NeckActionObserver neckActionObserver();
+
+    /*!
       \brief reserve change view action
       \param act pointer to the action. must be a dynamically allocated object.
     */

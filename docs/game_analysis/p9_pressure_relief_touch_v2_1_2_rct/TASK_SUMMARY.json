@@ -1,0 +1,28 @@
+{
+  "verdict": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "protocol_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+  "FIXTURES_OK": true,
+  "n_divergences": 2,
+  "this_task_files": [
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/ACTUATION_OUTCOMES.json",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/DRAFT_PRE_EXPERIMENT_MANIFEST.json",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/OBSERVABILITY_AUDIT.json",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/OUTCOME_CONTRACT.json",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/OUTCOME_CONTRACT.md",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/PRECOUNT_HASHES.json",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/RANDOMIZATION_DESIGN.md",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/RCT_READINESS_REPORT.md",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/SAMPLE_SIZE_AND_RUNTIME.json",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/SHADOW_OUTCOMES.json",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/fixtures/CONTRACT_CONFLICT_FIXTURES.json"
+  ],
+  "free_GiB": 13.534774780273438,
+  "flags": {
+    "UseP9PressureReliefTouchK0": false,
+    "UseP9PressureReliefTouchK0V212": false,
+    "LogP9PressureReliefTouchK0V212Shadow": false,
+    "LogP9PressureReliefTouchK0V212Actuation": false,
+    "EnableC3HybridShadowEvaluation": false
+  },
+  "json_archives_immutable": true
+}

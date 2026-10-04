@@ -1,0 +1,31 @@
+{
+  "document": "REPRODUCTION",
+  "targets": {
+    "p9_carrier_snapshots": 232,
+    "p9_with_central_route_in_chain": 88,
+    "p9_dribble_despite_central_route": 58
+  },
+  "observed": {
+    "p9_carrier_snapshots": 232,
+    "p9_with_central_route_in_chain": 88,
+    "p9_dribble_despite_central_route": 58
+  },
+  "by_match": {
+    "valid_acq_match_1": {
+      "p9": 81,
+      "central": 27,
+      "dribble_central": 13
+    },
+    "valid_acq_match_2": {
+      "p9": 63,
+      "central": 24,
+      "dribble_central": 14
+    },
+    "valid_acq_match_3": {
+      "p9": 88,
+      "central": 37,
+      "dribble_central": 31
+    }
+  },
+  "status": "OK"
+}

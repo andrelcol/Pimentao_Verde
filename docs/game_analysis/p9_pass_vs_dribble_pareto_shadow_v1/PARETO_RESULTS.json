@@ -1,0 +1,2011 @@
+{
+  "document": "PARETO_RESULTS",
+  "n_units": 55,
+  "decision_counts": {
+    "PASS_PREFERRED": 50,
+    "DRIBBLE_RETAINED": 5
+  },
+  "reason_counts": {
+    "PASS_PREFERRED": 50,
+    "PASS_LOWER_PRESSURE_RESERVE": 5
+  },
+  "receiver_counts": {
+    "11": 18,
+    "3": 7,
+    "2": 4,
+    "10": 6,
+    "5": 10,
+    "6": 5,
+    "7": 4,
+    "8": 1
+  },
+  "shape_counts": {
+    "UNCLASSIFIED": 42,
+    "MID_BLOCK": 8,
+    "DEEP_BLOCK": 5
+  },
+  "strict_dim_counts": {
+    "progress_x": 55,
+    "pressure_reserve": 50,
+    "bypassed_opponents": 50
+  },
+  "pass_preferred_matches": [
+    "valid_acq_match_1",
+    "valid_acq_match_2",
+    "valid_acq_match_3",
+    "valid_acq_match_4"
+  ],
+  "pareto_applied_sum": 0,
+  "units": [
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|574",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 574,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "DIRECT_PASS",
+      "corridor": "CENTER",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -0.8268282271540563,
+        "pressure_reserve": 3.156394111562294,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.3293244110365765,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 6.094980490655038,
+        "pressure_reserve": 5.500178805428256,
+        "bypassed_opponents": 2,
+        "completion_cycles": 6,
+        "distance": 11.593367594137774,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|1225",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1225,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 3,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.2214696031688101,
+        "pressure_reserve": 4.893126705649077,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.794049625893667,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 24.17667324115849,
+        "pressure_reserve": 19.07237099117107,
+        "bypassed_opponents": 3,
+        "completion_cycles": 15,
+        "distance": 26.13030540358373,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|1233",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1233,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 3,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -5.108487904235855,
+        "pressure_reserve": 7.546125732833855,
+        "bypassed_opponents": 0,
+        "completion_cycles": 8,
+        "distance": 5.496706106233561,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 25.38989965887339,
+        "pressure_reserve": 21.622699645565355,
+        "bypassed_opponents": 3,
+        "completion_cycles": 16,
+        "distance": 27.126940125025776,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|1468",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1468,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 2,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": 0.18324073407034902,
+        "pressure_reserve": 5.49593031704038,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 1.9723763402001917,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 20.63853706605613,
+        "pressure_reserve": 10.886201704180547,
+        "bypassed_opponents": 5,
+        "completion_cycles": 15,
+        "distance": 26.166052584955963,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|2250",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2250,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -5.366581194683826,
+        "pressure_reserve": 5.84967668223676,
+        "bypassed_opponents": 0,
+        "completion_cycles": 7,
+        "distance": 5.3691664464325175,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 3.281430972713462,
+        "pressure_reserve": 9.143590389268347,
+        "bypassed_opponents": 0,
+        "completion_cycles": 7,
+        "distance": 10.569111987982998,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|2255",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2255,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "MID_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.159648668176782,
+        "pressure_reserve": 5.389119810401888,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 3.1694340417777243,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 7.39384674600492,
+        "pressure_reserve": 9.728817411325576,
+        "bypassed_opponents": 0,
+        "completion_cycles": 10,
+        "distance": 10.77781485194673,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|2263",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2263,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "MID_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.6255066929109914,
+        "pressure_reserve": 6.15238123557748,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 3.681943119315921,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 11.92967781728403,
+        "pressure_reserve": 10.17637556032076,
+        "bypassed_opponents": 2,
+        "completion_cycles": 10,
+        "distance": 14.667292081358205,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|2270",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2270,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "MID_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.351909623160001,
+        "pressure_reserve": 5.8387964528044245,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 3.4318365652471154,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 12.882341376871238,
+        "pressure_reserve": 15.127028199516385,
+        "bypassed_opponents": 2,
+        "completion_cycles": 13,
+        "distance": 14.93518439234267,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|2274",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2274,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "MID_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -2.695251405920871,
+        "pressure_reserve": 4.305086576694818,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 2.7333144866680215,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 12.687654661328017,
+        "pressure_reserve": 14.765594152490255,
+        "bypassed_opponents": 2,
+        "completion_cycles": 13,
+        "distance": 14.029528279131602,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|2691",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2691,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -2.4269652284350336,
+        "pressure_reserve": 3.6325159347496214,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 2.8890198832901537,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 4.641932668833363,
+        "pressure_reserve": 4.890675716749494,
+        "bypassed_opponents": 1,
+        "completion_cycles": 8,
+        "distance": 12.013440921239862,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|3616",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3616,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 10,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.3464134124348384,
+        "pressure_reserve": 4.855593051412154,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 3.3756440438206066,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 3.7141902814242194,
+        "pressure_reserve": 6.6013579695772995,
+        "bypassed_opponents": 2,
+        "completion_cycles": 11,
+        "distance": 18.658128387389894,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_1",
+      "possession_id": "valid_acq_match_1|p9|4662",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 4662,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.4250413388737648,
+        "pressure_reserve": 3.5996732663299094,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.6848591510615039,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 9.564072890933142,
+        "pressure_reserve": 6.972067490576543,
+        "bypassed_opponents": 2,
+        "completion_cycles": 9,
+        "distance": 13.596919079194867,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|251",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 251,
+      "decision": "DRIBBLE_RETAINED",
+      "reason": "PASS_LOWER_PRESSURE_RESERVE",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_DRIBBLE_RETAINED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -0.8360786346391933,
+        "pressure_reserve": 11.07243292237997,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 0.8398028096658982,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 9.090550703660506,
+        "pressure_reserve": 6.134615033999719,
+        "bypassed_opponents": 3,
+        "completion_cycles": 10,
+        "distance": 14.266300782723372,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|255",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 255,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.0687245933247809,
+        "pressure_reserve": 4.371044797147116,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.57796390901613,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 8.979237380034853,
+        "pressure_reserve": 7.350862321580702,
+        "bypassed_opponents": 2,
+        "completion_cycles": 10,
+        "distance": 13.640592963395513,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|273",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 273,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -0.8468603951151223,
+        "pressure_reserve": 4.7772406228267315,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.6282802650170902,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 22.855827847482207,
+        "pressure_reserve": 12.312947225130607,
+        "bypassed_opponents": 4,
+        "completion_cycles": 14,
+        "distance": 23.958929589049983,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|282",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 282,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -0.8372169997260066,
+        "pressure_reserve": 2.8956860280344845,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.3774819948358377,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 25.3371647901984,
+        "pressure_reserve": 13.731325213025745,
+        "bypassed_opponents": 4,
+        "completion_cycles": 15,
+        "distance": 25.89408932696021,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|1014",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1014,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.149088458932031,
+        "pressure_reserve": 2.8061548637621088,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.191812756234309,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 6.776278599841737,
+        "pressure_reserve": 3.7643560834460947,
+        "bypassed_opponents": 2,
+        "completion_cycles": 9,
+        "distance": 13.573175944599988,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|1038",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1038,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": 1.3895139265640317,
+        "pressure_reserve": 2.8556357626861653,
+        "bypassed_opponents": 1,
+        "completion_cycles": 3,
+        "distance": 1.3961186923394597,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 14.145667656826056,
+        "pressure_reserve": 8.024419082553138,
+        "bypassed_opponents": 5,
+        "completion_cycles": 11,
+        "distance": 19.518051925595657,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|1325",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1325,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.9300109196037676,
+        "pressure_reserve": 3.8068872743748745,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 2.2570907845980503,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 13.48851554465912,
+        "pressure_reserve": 13.35722500153738,
+        "bypassed_opponents": 3,
+        "completion_cycles": 11,
+        "distance": 15.393682722730633,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|1682",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1682,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 3,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -2.8670549711994537,
+        "pressure_reserve": 5.839553228204534,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 2.9822361882833373,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 18.8753121793436,
+        "pressure_reserve": 15.634550860957788,
+        "bypassed_opponents": 5,
+        "completion_cycles": 14,
+        "distance": 21.45607436802988,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|1686",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1686,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 3,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.4262153088257143,
+        "pressure_reserve": 5.583276526901095,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 3.621871580555654,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 37.37713605524165,
+        "pressure_reserve": 34.22068499925509,
+        "bypassed_opponents": 5,
+        "completion_cycles": 29,
+        "distance": 38.8929197612079,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|4170",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 4170,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 3,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "DEEP_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -6.217900576296987,
+        "pressure_reserve": 8.77417888011902,
+        "bypassed_opponents": 0,
+        "completion_cycles": 8,
+        "distance": 6.345683424021113,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 14.314653415487408,
+        "pressure_reserve": 12.239656542129207,
+        "bypassed_opponents": 2,
+        "completion_cycles": 13,
+        "distance": 17.842650538373437,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|4176",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 4176,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 6,
+      "pass_type": "LEAD_PASS",
+      "corridor": "CENTER",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -5.216375694046235,
+        "pressure_reserve": 8.551435010744587,
+        "bypassed_opponents": 0,
+        "completion_cycles": 8,
+        "distance": 5.353242943577326,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 2.81544171204205,
+        "pressure_reserve": 9.501743095804727,
+        "bypassed_opponents": 0,
+        "completion_cycles": 14,
+        "distance": 23.457399710131916,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_2",
+      "possession_id": "valid_acq_match_2|p9|4225",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 4225,
+      "decision": "DRIBBLE_RETAINED",
+      "reason": "PASS_LOWER_PRESSURE_RESERVE",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_DRIBBLE_RETAINED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.7970725237971088,
+        "pressure_reserve": 7.941333915263191,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 2.988102295974365,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 8.188724662644283,
+        "pressure_reserve": 7.799402932926754,
+        "bypassed_opponents": 2,
+        "completion_cycles": 9,
+        "distance": 12.984161345149374,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|1529",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1529,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 7,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "DEEP_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.7315105627959335,
+        "pressure_reserve": 5.587137183692322,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 3.9144569103891813,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 10.211719536886333,
+        "pressure_reserve": 10.610375477520197,
+        "bypassed_opponents": 1,
+        "completion_cycles": 11,
+        "distance": 14.001480561842149,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|1533",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1533,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "DEEP_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.166046299225639,
+        "pressure_reserve": 4.960865677067449,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 3.1722071999205954,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 3.028641038059234,
+        "pressure_reserve": 9.859264322120112,
+        "bypassed_opponents": 1,
+        "completion_cycles": 12,
+        "distance": 20.931744117152025,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|1548",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1548,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 10,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "DEEP_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.2692131587040905,
+        "pressure_reserve": 5.16495014846248,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 3.281699845009974,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 4.649412266073919,
+        "pressure_reserve": 9.507526449160114,
+        "bypassed_opponents": 1,
+        "completion_cycles": 12,
+        "distance": 17.969044310833752,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|1552",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1552,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 10,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "DEEP_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -2.968006358040313,
+        "pressure_reserve": 5.207906271012981,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 3.8535542669272433,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 5.6617190561184945,
+        "pressure_reserve": 9.619761349346337,
+        "bypassed_opponents": 1,
+        "completion_cycles": 12,
+        "distance": 19.407175355092072,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|1562",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1562,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 10,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -0.3490822818870001,
+        "pressure_reserve": 4.746060475509699,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 1.5813594563222426,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 3.708456927881217,
+        "pressure_reserve": 5.424578684718688,
+        "bypassed_opponents": 1,
+        "completion_cycles": 8,
+        "distance": 12.492810845040431,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|1576",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 1576,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.8443758866333049,
+        "pressure_reserve": 5.8244070166560915,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 2.619350633091853,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 12.06117815316603,
+        "pressure_reserve": 8.347336006386154,
+        "bypassed_opponents": 2,
+        "completion_cycles": 8,
+        "distance": 15.004053180317383,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|2279",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2279,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -0.851435599129065,
+        "pressure_reserve": 3.3919092453341158,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.4579437431639115,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 15.84188747926281,
+        "pressure_reserve": 8.139275605862757,
+        "bypassed_opponents": 4,
+        "completion_cycles": 10,
+        "distance": 19.907416020020914,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|3555",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3555,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "CENTER",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -0.5381668126111805,
+        "pressure_reserve": 3.2872177552289994,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 2.536270523075897,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 16.52333431254296,
+        "pressure_reserve": 9.185974032067158,
+        "bypassed_opponents": 5,
+        "completion_cycles": 11,
+        "distance": 16.60936143825105,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|3738",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3738,
+      "decision": "DRIBBLE_RETAINED",
+      "reason": "PASS_LOWER_PRESSURE_RESERVE",
+      "eligible": true,
+      "receiver": 7,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_DRIBBLE_RETAINED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.3484766161819675,
+        "pressure_reserve": 5.89262014543915,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 3.357214901722919,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 4.112027193002675,
+        "pressure_reserve": 2.790768590908708,
+        "bypassed_opponents": 2,
+        "completion_cycles": 5,
+        "distance": 4.90435619470156,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|3751",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3751,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 2,
+      "pass_type": "LEAD_PASS",
+      "corridor": "CENTER",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.6894796595350847,
+        "pressure_reserve": 4.9054245572464055,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.9096962088181986,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 14.82942246451432,
+        "pressure_reserve": 11.251266027533493,
+        "bypassed_opponents": 4,
+        "completion_cycles": 12,
+        "distance": 17.247628327354285,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|3760",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3760,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 3,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -2.0334251197164885,
+        "pressure_reserve": 5.100552335302905,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 4.174822394862913,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 17.15225561039039,
+        "pressure_reserve": 8.761390054565169,
+        "bypassed_opponents": 4,
+        "completion_cycles": 11,
+        "distance": 17.335210348749793,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|3764",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3764,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 2,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.4528053319525522,
+        "pressure_reserve": 4.123642724692724,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 2.7720853090598956,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 18.403842027570732,
+        "pressure_reserve": 16.724260820956555,
+        "bypassed_opponents": 4,
+        "completion_cycles": 14,
+        "distance": 21.050564603665016,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_3",
+      "possession_id": "valid_acq_match_3|p9|4887",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 4887,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 6,
+      "pass_type": "LEAD_PASS",
+      "corridor": "CENTER",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.692691970380931,
+        "pressure_reserve": 7.8722127926856755,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 1.819038911218735,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 4.167906612668956,
+        "pressure_reserve": 13.07108625546012,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 4.589379797646397,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|787",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 787,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 2,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": 0.4803031188477078,
+        "pressure_reserve": 4.081042263495791,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 1.6578841630162544,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 23.49318084842224,
+        "pressure_reserve": 11.4074635094438,
+        "bypassed_opponents": 5,
+        "completion_cycles": 17,
+        "distance": 28.798477074265676,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|967",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 967,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 3,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.0811533476422,
+        "pressure_reserve": 2.0907899564732135,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.1778179104374111,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 28.160233074280693,
+        "pressure_reserve": 17.50218493372852,
+        "bypassed_opponents": 5,
+        "completion_cycles": 17,
+        "distance": 28.718404174526974,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2493",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2493,
+      "decision": "DRIBBLE_RETAINED",
+      "reason": "PASS_LOWER_PRESSURE_RESERVE",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_DRIBBLE_RETAINED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -2.4987331946346814,
+        "pressure_reserve": 4.6865246956932385,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 2.5852632775317095,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 5.092686547494799,
+        "pressure_reserve": 3.9746462824574538,
+        "bypassed_opponents": 1,
+        "completion_cycles": 8,
+        "distance": 12.870583338624648,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2497",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2497,
+      "decision": "DRIBBLE_RETAINED",
+      "reason": "PASS_LOWER_PRESSURE_RESERVE",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_DRIBBLE_RETAINED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.4331083079371645,
+        "pressure_reserve": 6.064115909929526,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 3.4350350558957206,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 5.191917543514139,
+        "pressure_reserve": 4.803964415043935,
+        "bypassed_opponents": 1,
+        "completion_cycles": 8,
+        "distance": 11.226658759819168,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2503",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2503,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 10,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.42580425269648,
+        "pressure_reserve": 5.438328136354053,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 2.195677499902822,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 7.925391720802816,
+        "pressure_reserve": 9.745719115116415,
+        "bypassed_opponents": 2,
+        "completion_cycles": 11,
+        "distance": 19.505241631380553,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2518",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2518,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 6,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "MID_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": 0.4693407728898791,
+        "pressure_reserve": 4.289603504274304,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 0.626552881713964,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 21.97991150927201,
+        "pressure_reserve": 17.505528899577353,
+        "bypassed_opponents": 2,
+        "completion_cycles": 15,
+        "distance": 25.035321521088658,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2535",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2535,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 6,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.8813555539149753,
+        "pressure_reserve": 4.425669763667883,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 1.9279745276732438,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 17.330709843465105,
+        "pressure_reserve": 16.626958744351043,
+        "bypassed_opponents": 2,
+        "completion_cycles": 14,
+        "distance": 22.38170660395267,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2586",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2586,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 10,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.8972270965211244,
+        "pressure_reserve": 5.471734522336299,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 1.929810194651658,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 3.0846944358846216,
+        "pressure_reserve": 7.155601455359506,
+        "bypassed_opponents": 1,
+        "completion_cycles": 10,
+        "distance": 17.45367693148721,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2807",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2807,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 7,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "MID_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -2.4764754029341938,
+        "pressure_reserve": 8.59095430011725,
+        "bypassed_opponents": 0,
+        "completion_cycles": 8,
+        "distance": 6.803764290211822,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 7.642483812034811,
+        "pressure_reserve": 12.251793648367048,
+        "bypassed_opponents": 1,
+        "completion_cycles": 9,
+        "distance": 9.335248288226412,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2813",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2813,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 7,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "MID_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.2598564996131918,
+        "pressure_reserve": 8.118055890255697,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 2.9380708833727565,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 7.799637744493067,
+        "pressure_reserve": 8.3343404581722,
+        "bypassed_opponents": 1,
+        "completion_cycles": 8,
+        "distance": 10.809868476971221,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2839",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2839,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -2.534095449228756,
+        "pressure_reserve": 4.412896365700855,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 3.0532577516496495,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 5.159864263050302,
+        "pressure_reserve": 6.506111596284202,
+        "bypassed_opponents": 1,
+        "completion_cycles": 11,
+        "distance": 16.58255270758714,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|2852",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 2852,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 5,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -0.7784647708919792,
+        "pressure_reserve": 4.661566959307688,
+        "bypassed_opponents": 0,
+        "completion_cycles": 3,
+        "distance": 1.6524414726847931,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 18.30716469178071,
+        "pressure_reserve": 9.252345220370657,
+        "bypassed_opponents": 3,
+        "completion_cycles": 12,
+        "distance": 21.00429268114342,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|3098",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3098,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 8,
+      "pass_type": "LEAD_PASS",
+      "corridor": "CENTER",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -0.6763347474452612,
+        "pressure_reserve": 8.611568860447612,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 1.4472889054547786,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 1.8033147914507748,
+        "pressure_reserve": 11.958710240358528,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 5.3961109767203475,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|3401",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3401,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -3.073576074524474,
+        "pressure_reserve": 5.6721429459970025,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 3.0785618476686127,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 5.520631294087845,
+        "pressure_reserve": 7.1593947952875245,
+        "bypassed_opponents": 1,
+        "completion_cycles": 11,
+        "distance": 19.362873827749343,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|3407",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3407,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -1.3239576580333505,
+        "pressure_reserve": 4.474442526806022,
+        "bypassed_opponents": 0,
+        "completion_cycles": 4,
+        "distance": 2.2340077839814887,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 3.7632227077422957,
+        "pressure_reserve": 8.815993893264498,
+        "bypassed_opponents": 1,
+        "completion_cycles": 10,
+        "distance": 17.472416298888092,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|3414",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 3414,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -4.380647725180657,
+        "pressure_reserve": 6.1255245035832155,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 4.394601610919008,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 4.587574321662421,
+        "pressure_reserve": 7.095221107478413,
+        "bypassed_opponents": 1,
+        "completion_cycles": 9,
+        "distance": 14.806024992741166,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|4282",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 4282,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 11,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "MID_BLOCK",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -4.017064064463434,
+        "pressure_reserve": 6.503368947591978,
+        "bypassed_opponents": 0,
+        "completion_cycles": 6,
+        "distance": 4.018205189720607,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 2.160438679961401,
+        "pressure_reserve": 7.395516602136019,
+        "bypassed_opponents": 1,
+        "completion_cycles": 10,
+        "distance": 12.01875386057413,
+        "observable": true
+      }
+    },
+    {
+      "match": "valid_acq_match_4",
+      "possession_id": "valid_acq_match_4|p9|4831",
+      "carrier_unum": 9,
+      "first_p0_eligible_cycle": 4831,
+      "decision": "PASS_PREFERRED",
+      "reason": "PASS_PREFERRED",
+      "eligible": true,
+      "receiver": 6,
+      "pass_type": "LEAD_PASS",
+      "corridor": "HALF_SPACE",
+      "shape": "UNCLASSIFIED",
+      "strict": [
+        "progress_x",
+        "pressure_reserve",
+        "bypassed_opponents"
+      ],
+      "event_tag": "PARETO_PASS_PREFERRED",
+      "PARETO_APPLIED": 0,
+      "dribble_metrics": {
+        "progress_x": -2.1114487726079076,
+        "pressure_reserve": 4.827067294893007,
+        "bypassed_opponents": 0,
+        "completion_cycles": 5,
+        "distance": 2.4309962383628263,
+        "observable": true
+      },
+      "pass_metrics": {
+        "progress_x": 10.940058409216498,
+        "pressure_reserve": 7.1738272556041,
+        "bypassed_opponents": 3,
+        "completion_cycles": 13,
+        "distance": 22.560376074334222,
+        "observable": true
+      }
+    }
+  ]
+}

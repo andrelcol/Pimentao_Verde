@@ -1,0 +1,40 @@
+{
+  "document": "DECISION_DISTRIBUTION",
+  "label": "EXPLORATORY_POST_RCT",
+  "by_arm": {
+    "DNN_CANDIDATE_ENABLED": {
+      "n": 63,
+      "first_decision_counts": {
+        "dribble": 36,
+        "pass": 21,
+        "possession_lost": 4,
+        "hold": 2
+      },
+      "any_pass": 46,
+      "any_pass_rate": 0.7301587301587301,
+      "fresh_targeted_pass_success": 22,
+      "pass_to_dnn": 6,
+      "pass_direction": {
+        "forward": 12,
+        "backward": 2,
+        "lateral": 2
+      }
+    },
+    "NORMAL_NECK_CONTROL_SHADOW": {
+      "n": 62,
+      "first_decision_counts": {
+        "dribble": 39,
+        "pass": 20,
+        "possession_lost": 3
+      },
+      "any_pass": 51,
+      "any_pass_rate": 0.8225806451612904,
+      "fresh_targeted_pass_success": 26,
+      "pass_to_dnn": 10,
+      "pass_direction": {
+        "forward": 18,
+        "backward": 4
+      }
+    }
+  }
+}

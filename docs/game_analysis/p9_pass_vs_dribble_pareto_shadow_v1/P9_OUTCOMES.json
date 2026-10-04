@@ -1,0 +1,461 @@
+{
+  "document": "P9_OUTCOMES",
+  "n": 50,
+  "counts": {
+    "NOT_OBSERVABLE_OR_HANDOFF": 16,
+    "RETAINED_AND_PROGRESSED": 26,
+    "RETAINED_NO_PROGRESS": 8
+  },
+  "rows": [
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 574,
+      "receiver": 11,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 1225,
+      "receiver": 3,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 1233,
+      "receiver": 3,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 1468,
+      "receiver": 2,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 2250,
+      "receiver": 11,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 2255,
+      "receiver": 11,
+      "shape": "MID_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 2263,
+      "receiver": 11,
+      "shape": "MID_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 2270,
+      "receiver": 11,
+      "shape": "MID_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 2274,
+      "receiver": 11,
+      "shape": "MID_BLOCK",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 2691,
+      "receiver": 11,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 3616,
+      "receiver": 10,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_1",
+      "cycle": 4662,
+      "receiver": 5,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 255,
+      "receiver": 11,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 273,
+      "receiver": 5,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 282,
+      "receiver": 5,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 1014,
+      "receiver": 5,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 1038,
+      "receiver": 5,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 1325,
+      "receiver": 5,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 1682,
+      "receiver": 3,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 1686,
+      "receiver": 3,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 4170,
+      "receiver": 3,
+      "shape": "DEEP_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_2",
+      "cycle": 4176,
+      "receiver": 6,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 1529,
+      "receiver": 7,
+      "shape": "DEEP_BLOCK",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 1533,
+      "receiver": 11,
+      "shape": "DEEP_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 1548,
+      "receiver": 10,
+      "shape": "DEEP_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 1552,
+      "receiver": 10,
+      "shape": "DEEP_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 1562,
+      "receiver": 10,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 1576,
+      "receiver": 11,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 2279,
+      "receiver": 5,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 3555,
+      "receiver": 5,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 3751,
+      "receiver": 2,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 3760,
+      "receiver": 3,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 3764,
+      "receiver": 2,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_3",
+      "cycle": 4887,
+      "receiver": 6,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 787,
+      "receiver": 2,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 967,
+      "receiver": 3,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": false,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 2503,
+      "receiver": 10,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 2518,
+      "receiver": 6,
+      "shape": "MID_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 2535,
+      "receiver": 6,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 2586,
+      "receiver": 10,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 2807,
+      "receiver": 7,
+      "shape": "MID_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 2813,
+      "receiver": 7,
+      "shape": "MID_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 2839,
+      "receiver": 11,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 2852,
+      "receiver": 5,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 3098,
+      "receiver": 8,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": false,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 3401,
+      "receiver": 11,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 3407,
+      "receiver": 11,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 3414,
+      "receiver": 11,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 4282,
+      "receiver": 11,
+      "shape": "MID_BLOCK",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    },
+    {
+      "match": "valid_acq_match_4",
+      "cycle": 4831,
+      "receiver": 6,
+      "shape": "UNCLASSIFIED",
+      "real_dribble_retained_p9": true,
+      "real_dribble_progressed": true,
+      "note": "Descriptive real dribble only; not counterfactual pass"
+    }
+  ]
+}

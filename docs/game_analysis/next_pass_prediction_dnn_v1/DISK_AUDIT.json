@@ -1,0 +1,8 @@
+{
+  "document": "DISK_AUDIT",
+  "initial_GiB": 9.463481903076172,
+  "min_observed_GiB": 8.616783142089844,
+  "final_GiB": 8.500114440917969,
+  "reserve_GiB": 3.0,
+  "min_required_GiB": 8.0
+}

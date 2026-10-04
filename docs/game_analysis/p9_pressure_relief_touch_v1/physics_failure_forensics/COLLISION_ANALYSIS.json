@@ -1,0 +1,111 @@
+{
+  "divergent": {
+    "near_t": [
+      {
+        "side": "r",
+        "unum": 9,
+        "dist": 0.5405926100123838,
+        "pos_raw": [
+          -49.7593,
+          23.359
+        ],
+        "vel_raw": [
+          0.1249,
+          -0.24
+        ],
+        "body": 98.512,
+        "flags": "0x1",
+        "within_tackle_dist": true,
+        "is_opp": false
+      },
+      {
+        "side": "l",
+        "unum": 5,
+        "dist": 1.0421641425418553,
+        "pos_raw": [
+          -49.687,
+          22.1848
+        ],
+        "vel_raw": [
+          0.1562,
+          0.3335
+        ],
+        "body": 65.451,
+        "flags": "0x1",
+        "within_tackle_dist": true,
+        "is_opp": true
+      }
+    ],
+    "opp_tackle_cmds": [
+      {
+        "team": "HELIOS2025",
+        "unum": 5,
+        "dir": 0.0,
+        "raw": "(tackle 0)(turn_neck -39)(attentionto our 10)"
+      }
+    ],
+    "tackle_dist": 2.0,
+    "any_opp_within_tackle_dist": true,
+    "predictable_proximity": true
+  },
+  "predictable": true,
+  "mechanism": "HELIOS unum 5 at dist\u22481.04m (< tackle_dist=2.0) issued (tackle 0) same cycle as K0 (kick 100 1.25278). RCG t+1 shows redirected ball velocity incompatible with kick-only nominal model.",
+  "possible_gate_not_implemented": "Reject K0 eligibility when any opponent is within tackle_dist (+ safety margin) at decision cycle, or when tackle probability under server geometry is non-negligible.",
+  "all_touches_collision_flags": {
+    "k0touch-k0poss-live-521-521-dir-90_r5.0_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-858-875-dir-90_r3.5_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-904-904-dir-90_r2.0_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-698-698-dir-90_r2.0_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-976-976-dir-60_r5.0_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-992-992-dir90_r2.0_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-383-387-dir-90_r2.0_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-901-901-dir-30_r5.0_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0": {
+      "opp_in_tackle_range": false,
+      "opp_tackle_cmd": false,
+      "physics_fail": false
+    },
+    "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0": {
+      "opp_in_tackle_range": true,
+      "opp_tackle_cmd": true,
+      "physics_fail": true
+    }
+  }
+}

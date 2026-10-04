@@ -1,0 +1,61 @@
+{
+  "document": "CLASSIFICATION_RULES",
+  "utility_classes": {
+    "CENTRAL_PROGRESSIVE_STRONG": {
+      "requires": [
+        "direction==FORWARD (frozen >=0.5)",
+        "accepted via safe_with_noise&&danger<=0",
+        "corridor in CENTER|HALF_SPACE",
+        "receiver present",
+        "no danger_gt_0 rejection"
+      ],
+      "race_path_pressure_margins": "NOT_OBSERVABLE_IN_PROBE_FIELDS \u2014 binary accepted used; continuous margins not invented"
+    },
+    "CENTRAL_VALID_BUT_LATERAL": "accepted AND direction==LATERAL AND corridor central/half",
+    "CENTRAL_VALID_BUT_FRAGILE": "accepted AND existing continuous race/path/pressure margin fields show small margin; if fields absent do not invent \u2014 use CENTRAL_UTILITY_NOT_OBSERVABLE for that axis",
+    "CENTRAL_RECYCLE_LIKE": "corridor central/half AND direction in {BACKWARD,LATERAL} functioning as recycle",
+    "CENTRAL_UTILITY_NOT_OBSERVABLE": "insufficient logged fields"
+  },
+  "cause_classes": {
+    "A_CHAIN_TOP_PASS_OVERRIDDEN": "rank1 / chain-top action is accepted central FORWARD pass but executed body action is dribble via later module",
+    "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS": "CENTRAL_PROGRESSIVE_STRONG exists; final_choice_reason choose_better_from_safe; dribble wins on Chain evaluation vs that pass",
+    "C_PASS_BELOW_PRIORITY_THRESHOLD": "CENTRAL_PROGRESSIVE_STRONG exists; choose_better_from_danger (safe M_best empty because pass eval <= hold/current_evaluation threshold) or pass cannot enter safe-best channel",
+    "D_CENTRAL_PASS_LOW_UTILITY": "best central utility in {LATERAL,FRAGILE,RECYCLE_LIKE}",
+    "E_PASS_INVALIDATED_BEFORE_EXECUTION": "accepted at generation but invalidated before body command with observable WM fields",
+    "F_MODULE_OR_LOG_MISMATCH": "chain/logger/body cannot be reconciled",
+    "G_NOT_OBSERVABLE": "essential fields missing"
+  },
+  "cause_priority": [
+    "A_CHAIN_TOP_PASS_OVERRIDDEN",
+    "E_PASS_INVALIDATED_BEFORE_EXECUTION",
+    "B_DRIBBLE_RANKED_ABOVE_STRONG_PASS",
+    "C_PASS_BELOW_PRIORITY_THRESHOLD",
+    "D_CENTRAL_PASS_LOW_UTILITY",
+    "F_MODULE_OR_LOG_MISMATCH",
+    "G_NOT_OBSERVABLE"
+  ],
+  "outcome_classes": [
+    "DRIBBLE_RETAINED_AND_PROGRESSED",
+    "DRIBBLE_RETAINED_NO_PROGRESS",
+    "DRIBBLE_CREATED_LATER_PASS",
+    "DRIBBLE_CREATED_SHOT",
+    "DRIBBLE_TURNOVER",
+    "DRIBBLE_OUTCOME_NOT_OBSERVABLE"
+  ],
+  "validity_classes": [
+    "VALID_AT_GENERATION_AND_EXECUTION",
+    "VALID_AT_GENERATION_STALE_AT_EXECUTION",
+    "INVALIDATED_BEFORE_EXECUTION",
+    "EXECUTION_STATE_NOT_OBSERVABLE"
+  ],
+  "verdicts": [
+    "P9_DRIBBLE_OVERRIDE_ARBITRATION_BOTTLENECK",
+    "P9_DRIBBLE_RANKING_BOTTLENECK",
+    "P9_CENTRAL_CANDIDATES_LOW_UTILITY",
+    "P9_PASS_INVALIDATION_BOTTLENECK",
+    "P9_DRIBBLE_OUTCOME_BOTTLENECK",
+    "P9_DRIBBLE_CHOICE_NOT_OBSERVABLE",
+    "P9_DRIBBLE_CHOICE_MIXED",
+    "P9_DRIBBLE_CHOICE_LOW_EXPOSURE"
+  ]
+}

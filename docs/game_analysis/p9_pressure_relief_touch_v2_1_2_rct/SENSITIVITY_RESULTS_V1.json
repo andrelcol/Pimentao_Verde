@@ -1,0 +1,50 @@
+{
+  "document": "SENSITIVITY_RESULTS_V1",
+  "protocol_sha256": "77e532ef146ffe2d40026c1ef9cee3bd09b6737a2d731e354d732edf9d4da662",
+  "note": "Exploratory only; not primary; no post-hoc promotion",
+  "actuation": {
+    "S1_MEANINGFUL_PROGRESS": {
+      "n": 25,
+      "true": 24,
+      "rate": 0.96
+    },
+    "S2_NONCATASTROPHIC_REGRESSION": {
+      "n": 25,
+      "true": 24,
+      "rate": 0.96
+    },
+    "S3_RETENTION_ONLY": {
+      "n": 25,
+      "true": 8,
+      "rate": 0.32
+    },
+    "S4_BALL_OR_CARRIER": {
+      "n": 25,
+      "mean": 4.5103279999999994,
+      "median": 4.7759
+    }
+  },
+  "shadow": {
+    "S1_MEANINGFUL_PROGRESS": {
+      "n": 29,
+      "true": 22,
+      "rate": 0.7586206896551724
+    },
+    "S2_NONCATASTROPHIC_REGRESSION": {
+      "n": 29,
+      "true": 26,
+      "rate": 0.896551724137931
+    },
+    "S3_RETENTION_ONLY": {
+      "n": 29,
+      "true": 17,
+      "rate": 0.5862068965517241
+    },
+    "S4_BALL_OR_CARRIER": {
+      "n": 29,
+      "mean": 3.0020000000000002,
+      "median": 4.097299999999999
+    }
+  },
+  "causal_comparison": false
+}

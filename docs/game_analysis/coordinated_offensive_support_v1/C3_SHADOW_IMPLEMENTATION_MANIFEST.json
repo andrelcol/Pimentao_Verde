@@ -1,0 +1,158 @@
+{
+  "document": "C3_SHADOW_IMPLEMENTATION_MANIFEST",
+  "version": "v1",
+  "written_before_runtime": true,
+  "label": "SHADOW_ONLY_NOT_RCT",
+  "parent_verdict": "SUPPORT_AND_CARRIER_HYBRID_REQUIRED",
+  "parent_design": "docs/game_analysis/coordinated_offensive_support_v1/",
+  "joint_generator_closeout": "docs/game_analysis/advanced_support_joint_generator_v1/DECISION_RECORD.md",
+  "forbidden_in_this_task": [
+    "ApplyC3Outlet",
+    "ApplyC3CarrierFallback",
+    "C3 assignment / hold / release",
+    "P9 dribble/pass/hold mutation",
+    "treatment randomization",
+    "confirmatory RCT freeze",
+    "relax utility or safety gates after observing runtime",
+    "RCG as runtime input",
+    "enable F15 or V222"
+  ],
+  "flags": {
+    "EnableC3HybridShadowEvaluation": {
+      "default": false,
+      "setting": "OffensiveMove.EnableC3HybridShadowEvaluation",
+      "env": "PV_ENABLE_C3_HYBRID_SHADOW_EVALUATION"
+    },
+    "LogC3HybridShadow": {
+      "default": false,
+      "setting": "GameAnalysis.LogC3HybridShadow",
+      "env": "PV_LOG_C3_HYBRID_SHADOW",
+      "requires": ["EnableGameAnalysisLog"]
+    },
+    "explicitly_absent": [
+      "ApplyC3Outlet",
+      "ApplyC3CarrierFallback"
+    ]
+  },
+  "eligibility": {
+    "playmode": ["play_on"],
+    "our_ball": true,
+    "p9_is_carrier_or_kickable": true,
+    "evaluator_self_unum": 9,
+    "exclude_playmodes": ["before_kick_off", "time_over", "half_time", "kick_off_*", "kick_in_*", "corner_*", "goal_kick_*", "free_kick_*", "penalty_*"],
+    "one_evaluation_per_possession": true,
+    "possession_definition": "contiguous interval while our team keeps ball and P9 remains carrier/kickable; new possession_id when our ball regained after lose or kickoff"
+  },
+  "eligible_runners": [10, 11],
+  "shadow_algorithm": {
+    "name": "C3_via_C0_outlet_plus_defensive_safety",
+    "note": "C2 pair search excluded from shadow runtime due to offline compute_budget failure; C3 routes C0 OUTLET then NO_SUPPORT_REGION. Stretch recorded diagnostically only, never applied.",
+    "candidate_generator": "REACHABLE_LATTICE polar (J0 geometry) per runner",
+    "max_raw_per_runner": 48,
+    "radials_m": [2.0, 3.5, 5.0, 6.5, 8.0],
+    "angles_deg_from_body": [-60, -30, -15, 0, 15, 30, 60],
+    "v_run_mps": 7.0,
+    "horizon_s": 1.5,
+    "theta_max_deg": 75.0,
+    "r_max_m": 8.5
+  },
+  "outlet_hard_gates_order": [
+    "in_field",
+    "onside_margin_ge_1.0",
+    "pass_dist_in_[3,28]",
+    "team_sep_ge_2.5",
+    "reachable_anisotropic_eta_le_1.5",
+    "lane_clearance_ge_2.0",
+    "race_margin_ge_0.20",
+    "outlet_exit_ok_gain_x_ge_-4_or_abs_dy_ge_1"
+  ],
+  "defensive_safety_hard_gates": {
+    "required_for_OUTLET_AVAILABLE": true,
+    "note": "C0 failed open_corridor offline; do not hide. Only utility-pass+safety-pass => OUTLET_AVAILABLE.",
+    "gates": {
+      "offside_n_eq_0": true,
+      "open_central_corridor_eq_false": true,
+      "home_displacement_le_m": 10.0,
+      "recovery_eta_le_s": 2.5,
+      "players_ahead_of_ball_le": 2
+    }
+  },
+  "decision_classes": {
+    "OUTLET_AVAILABLE": "utility_pass AND safety_pass; runner+target selected",
+    "NO_SUPPORT_REGION": "no utility-pass+safety-pass among {10,11}; includes utility_pass_safety_fail",
+    "NOT_ELIGIBLE": "eligibility failed; explicit reason"
+  },
+  "outlet_score_tie_break": [
+    "race_margin desc",
+    "lane_clearance desc",
+    "runner_eta asc",
+    "abs_gain_x asc",
+    "team_sep desc",
+    "runner_unum asc",
+    "generation_index asc"
+  ],
+  "carrier_fallback_shadow_only": [
+    "SHIELD_AND_WAIT",
+    "LATERAL_ESCAPE",
+    "SAFE_BACK_PASS",
+    "CONTROLLED_DRIBBLE",
+    "NO_SAFE_ACTION"
+  ],
+  "compute_budget": {
+    "estimated_usec_budget_per_cycle": 1200,
+    "on_budget_exhausted": "stop; keep best utility+safety seen; else NO_SUPPORT_REGION",
+    "max_evaluated_total": 96
+  },
+  "purity": {
+    "no_assignment": true,
+    "no_hold_release": true,
+    "no_command_mutation": true,
+    "no_body_neck_view_change": true,
+    "no_p9_decision_change": true,
+    "no_runner_state_change": true,
+    "no_randomization_arm_consume": true,
+    "snapshot_before_after_required": true
+  },
+  "world_model_input": "perceived_only_no_rcg",
+  "log_type": "c3_hybrid_shadow",
+  "schema_file": "C3_WORLD_MODEL_SCHEMA.json",
+  "smoke": {
+    "lifecycle": {
+      "safe_kickoff": true,
+      "coach_w_referee": true,
+      "exactly_two_starts": true,
+      "extras": 0,
+      "penalties": false,
+      "golden_goal": false,
+      "time_over": true,
+      "force_play_on": 0,
+      "oob_stuck": 0
+    },
+    "n_matches_max": 4,
+    "match_duration_s": 180,
+    "min_eligible_evaluations": 10,
+    "min_OUTLET_AVAILABLE": 3,
+    "min_NO_SUPPORT_REGION": 3,
+    "both_runners_evaluated_required": true,
+    "min_fallback_classes": 2,
+    "parity_required": 1.0,
+    "runtime_p99_usec_le": 1200,
+    "zero_behavioral_diff": true,
+    "on_insufficient_exposure": "C3_SHADOW_LOW_EXPOSURE",
+    "do_not_relax_gates_for_exposure": true
+  },
+  "approval_criteria_frozen": {
+    "runtime_offline_wm_parity": 1.0,
+    "zero_assignments": true,
+    "zero_command_diff_attributable_to_shadow": true,
+    "zero_state_contamination": true,
+    "schema_complete_opponents": true,
+    "lifecycle_valid": true,
+    "outlet_and_no_support_observed": true,
+    "rejection_reasons_auditable": true
+  },
+  "f15_v222": false,
+  "apply_outlet": false,
+  "apply_carrier_fallback": false,
+  "randomization": false
+}

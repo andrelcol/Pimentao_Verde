@@ -1,0 +1,27 @@
+{
+  "document": "SAMPLE_SIZE_AND_RUNTIME",
+  "status": "DEFERRED",
+  "reason": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "note": "Baseline/MDE/Wilson require observable labels under a frozen contract.",
+  "disk_measurement_only": {
+    "free_bytes_now": 14532853760,
+    "free_GiB_now": 13.534774780273438,
+    "last_observed_final_approx_GiB_note": 13.5,
+    "actuation_match_slot_bytes": [
+      165408632,
+      190192122,
+      149457272
+    ],
+    "shadow_valid_match_bytes": [
+      154579559,
+      161658091,
+      170697520
+    ],
+    "mean_match_bytes_across_six": 165332199.33333334,
+    "mean_match_GiB": 0.1539776095499595,
+    "nothing_deleted_this_task": true
+  },
+  "pilot_budget": null,
+  "confirmatory_budget": null,
+  "recommended_minimum_reserve_GiB": null
+}

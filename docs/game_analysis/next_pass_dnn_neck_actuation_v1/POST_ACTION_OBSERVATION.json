@@ -1,0 +1,8 @@
+{
+  "document": "POST_ACTION_OBSERVATION",
+  "n_post": 51,
+  "seen_or_age_improved": 47,
+  "rate": 0.9215686274509803,
+  "ball_valid_all": true,
+  "fov_at_apply_by_selected": true
+}

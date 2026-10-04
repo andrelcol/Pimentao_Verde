@@ -1,0 +1,5938 @@
+{
+  "summary": {
+    "verdict": "JOINT_USEFUL_REGION_TOO_RARE",
+    "chosen_variant": null,
+    "rcg_proxy_offline_only": true,
+    "n_eligible_states": 68,
+    "summaries": {
+      "J0": {
+        "states_evaluated": 68,
+        "non_empty_useful_region": 25,
+        "non_empty_rate": 0.36764705882352944,
+        "selected": 25,
+        "selection_rate": 0.36764705882352944,
+        "full_pass_fraction_among_raw_mean": 0.03781512605042017,
+        "candidates_raw_mean": 34.9264705882353,
+        "candidates_full_mean": 1.3235294117647058,
+        "runtime_us_p50": 324.5269908802584,
+        "runtime_us_p90": 485.57099944446236,
+        "runtime_us_p99": 848.1119875796139,
+        "budget_usec": 800,
+        "runtime_within_budget_p90": true,
+        "dry_match_fraction": 0.5434782608695652,
+        "enrollments_per_match": 0.5434782608695652,
+        "runner_share": {
+          "11": 0.96,
+          "10": 0.04
+        },
+        "max_runner_share": 0.96,
+        "max_match_share": 0.08,
+        "useful_fraction_among_selected": 0.64,
+        "forward_n": 7,
+        "lateral_n": 10,
+        "backward_n": 9,
+        "mean_lane_clearance": 4.378484255652384,
+        "mean_race_margin": 0.39462003961443687,
+        "mean_runner_eta": 0.3957142857142857,
+        "mean_offside_margin": 6.032706701769159,
+        "offside_violations": 0,
+        "hard_gate_violations": 0,
+        "empty_reason_top": [
+          [
+            "pass_lane",
+            11
+          ],
+          [
+            "defender_race",
+            10
+          ],
+          [
+            "onside",
+            8
+          ],
+          [
+            "progression",
+            7
+          ],
+          [
+            "pass_distance",
+            7
+          ]
+        ]
+      },
+      "J1": {
+        "states_evaluated": 68,
+        "non_empty_useful_region": 2,
+        "non_empty_rate": 0.029411764705882353,
+        "selected": 2,
+        "selection_rate": 0.029411764705882353,
+        "full_pass_fraction_among_raw_mean": 0.0026960784313725494,
+        "candidates_raw_mean": 4.676470588235294,
+        "candidates_full_mean": 0.029411764705882353,
+        "runtime_us_p50": 17.345999367535114,
+        "runtime_us_p90": 108.89899567700922,
+        "runtime_us_p99": 153.96000526379794,
+        "budget_usec": 800,
+        "runtime_within_budget_p90": true,
+        "dry_match_fraction": 0.9565217391304348,
+        "enrollments_per_match": 0.043478260869565216,
+        "runner_share": {
+          "11": 1.0
+        },
+        "max_runner_share": 1.0,
+        "max_match_share": 0.5,
+        "useful_fraction_among_selected": 1.0,
+        "forward_n": 2,
+        "lateral_n": 0,
+        "backward_n": 0,
+        "mean_lane_clearance": 3.3153821514298443,
+        "mean_race_margin": 0.24607905674294442,
+        "mean_runner_eta": 0.4191869552117099,
+        "mean_offside_margin": 3.4220842474513056,
+        "offside_violations": 0,
+        "hard_gate_violations": 0,
+        "empty_reason_top": [
+          [
+            "no_raw",
+            24
+          ],
+          [
+            "defender_race",
+            19
+          ],
+          [
+            "onside",
+            15
+          ],
+          [
+            "pass_lane",
+            8
+          ]
+        ]
+      },
+      "J2": {
+        "states_evaluated": 68,
+        "non_empty_useful_region": 12,
+        "non_empty_rate": 0.17647058823529413,
+        "selected": 12,
+        "selection_rate": 0.17647058823529413,
+        "full_pass_fraction_among_raw_mean": 0.007290095525389643,
+        "candidates_raw_mean": 26.426470588235293,
+        "candidates_full_mean": 0.19117647058823528,
+        "runtime_us_p50": 165.1170023251325,
+        "runtime_us_p90": 255.0310018705204,
+        "runtime_us_p99": 439.37499867752194,
+        "budget_usec": 800,
+        "runtime_within_budget_p90": true,
+        "dry_match_fraction": 0.7391304347826086,
+        "enrollments_per_match": 0.2608695652173913,
+        "runner_share": {
+          "11": 0.9166666666666666,
+          "10": 0.08333333333333333
+        },
+        "max_runner_share": 0.9166666666666666,
+        "max_match_share": 0.08333333333333333,
+        "useful_fraction_among_selected": 0.75,
+        "forward_n": 5,
+        "lateral_n": 5,
+        "backward_n": 3,
+        "mean_lane_clearance": 4.323757139272748,
+        "mean_race_margin": 0.3148205824761104,
+        "mean_runner_eta": 0.47422822638801515,
+        "mean_offside_margin": 5.41854131072095,
+        "offside_violations": 0,
+        "hard_gate_violations": 0,
+        "empty_reason_top": [
+          [
+            "reachable",
+            23
+          ],
+          [
+            "onside",
+            18
+          ],
+          [
+            "defender_race",
+            7
+          ],
+          [
+            "pass_distance",
+            4
+          ],
+          [
+            "pass_lane",
+            3
+          ],
+          [
+            "progression",
+            1
+          ]
+        ]
+      },
+      "F15": {
+        "states_evaluated": 68,
+        "selected": 0,
+        "selection_rate": 0.0,
+        "note": "F15 primary under identical joint hard gates (diagnostic)",
+        "mean_n_valid": 5.485294117647059
+      }
+    },
+    "feasibility": {
+      "J0": {
+        "fail": [
+          "dry_matches",
+          "runner_balance"
+        ],
+        "ok": false
+      },
+      "J1": {
+        "fail": [
+          "selection_rate",
+          "dry_matches",
+          "runner_balance",
+          "match_concentration"
+        ],
+        "ok": false
+      },
+      "J2": {
+        "fail": [
+          "selection_rate",
+          "dry_matches",
+          "runner_balance"
+        ],
+        "ok": false
+      }
+    },
+    "comparison_note": "F15 column = primary under same joint gates",
+    "figures": [
+      {
+        "file": "figures/J0_selected_trial1.png",
+        "trial": 1,
+        "label": "selected"
+      },
+      {
+        "file": "figures/J0_selected_trial10.png",
+        "trial": 10,
+        "label": "selected"
+      },
+      {
+        "file": "figures/J0_empty_trial0.png",
+        "trial": 0,
+        "label": "empty"
+      },
+      {
+        "file": "figures/J0_empty_trial2.png",
+        "trial": 2,
+        "label": "empty"
+      }
+    ],
+    "implementation_sentence": "Do not implement a joint generator yet: joint useful region too rare under frozen constraints on this development set (proxy opponents); next step is richer candidate geometry and mandatory full-WM dumps \u2014 not constraint relaxation.",
+    "comparison_table": {
+      "F15": {
+        "states_evaluated": 68,
+        "non_empty_useful_region": 0,
+        "selected": 0,
+        "selection_rate": 0.0,
+        "full_pass_fraction": null,
+        "candidates_evaluated_mean": 5.485294117647059,
+        "runtime_us_p50": null,
+        "runtime_us_p90": null,
+        "runtime_us_p99": null,
+        "dry_match_fraction": null,
+        "enrollments_per_match": null,
+        "max_runner_share": null,
+        "max_match_share": null,
+        "useful_fraction_among_selected": null,
+        "forward_lateral_backward": null,
+        "mean_lane_clearance": null,
+        "mean_race_margin": null,
+        "mean_runner_eta": null,
+        "mean_offside_margin": null,
+        "offside_violations": 0,
+        "hard_gate_violations": 0
+      },
+      "J0": {
+        "states_evaluated": 68,
+        "non_empty_useful_region": 25,
+        "selected": 25,
+        "selection_rate": 0.3676,
+        "full_pass_fraction": 0.0378,
+        "candidates_evaluated_mean": 34.93,
+        "runtime_us_p50": 324.5,
+        "runtime_us_p90": 485.6,
+        "runtime_us_p99": 848.1,
+        "dry_match_fraction": 0.5435,
+        "enrollments_per_match": 0.5435,
+        "max_runner_share": 0.96,
+        "max_match_share": 0.08,
+        "useful_fraction_among_selected": 0.64,
+        "forward_lateral_backward": [
+          7,
+          10,
+          9
+        ],
+        "mean_lane_clearance": 4.378,
+        "mean_race_margin": 0.395,
+        "mean_runner_eta": 0.396,
+        "mean_offside_margin": 6.033,
+        "offside_violations": 0,
+        "hard_gate_violations": 0
+      },
+      "J1": {
+        "states_evaluated": 68,
+        "non_empty_useful_region": 2,
+        "selected": 2,
+        "selection_rate": 0.0294,
+        "full_pass_fraction": 0.0027,
+        "candidates_evaluated_mean": 4.68,
+        "runtime_us_p50": 17.3,
+        "runtime_us_p90": 108.9,
+        "runtime_us_p99": 154.0,
+        "dry_match_fraction": 0.9565,
+        "enrollments_per_match": 0.0435,
+        "max_runner_share": 1.0,
+        "max_match_share": 0.5,
+        "useful_fraction_among_selected": 1.0,
+        "forward_lateral_backward": [
+          2,
+          0,
+          0
+        ],
+        "mean_lane_clearance": 3.315,
+        "mean_race_margin": 0.246,
+        "mean_runner_eta": 0.419,
+        "mean_offside_margin": 3.422,
+        "offside_violations": 0,
+        "hard_gate_violations": 0
+      },
+      "J2": {
+        "states_evaluated": 68,
+        "non_empty_useful_region": 12,
+        "selected": 12,
+        "selection_rate": 0.1765,
+        "full_pass_fraction": 0.0073,
+        "candidates_evaluated_mean": 26.43,
+        "runtime_us_p50": 165.1,
+        "runtime_us_p90": 255.0,
+        "runtime_us_p99": 439.4,
+        "dry_match_fraction": 0.7391,
+        "enrollments_per_match": 0.2609,
+        "max_runner_share": 0.9167,
+        "max_match_share": 0.0833,
+        "useful_fraction_among_selected": 0.75,
+        "forward_lateral_backward": [
+          5,
+          5,
+          3
+        ],
+        "mean_lane_clearance": 4.324,
+        "mean_race_margin": 0.315,
+        "mean_runner_eta": 0.474,
+        "mean_offside_margin": 5.419,
+        "offside_violations": 0,
+        "hard_gate_violations": 0
+      }
+    }
+  },
+  "trials": [
+    {
+      "trial_index": 0,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_1_20260928_063627",
+      "block_id": "acquire_block_1",
+      "runner_unum": 11,
+      "eligible_cycle": 485,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": true,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999998,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 14,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 11,
+          "defender_race": 19,
+          "pass_lane": 1,
+          "pass_distance": 4
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 492.60699597653,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 1,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 19.728002371266484,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 11,
+          "defender_race": 12,
+          "onside": 1,
+          "progression": 1,
+          "pass_distance": 2
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 219.21399456914514,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 1,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_2_20260928_063627",
+      "block_id": "acquire_block_2",
+      "runner_unum": 11,
+      "eligible_cycle": 3385,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "D_OPTION_AVAILABLE_NOT_USED",
+        "target_useful": true,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6000000000000005,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 13,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          21.48638609299629,
+          -25.041666894945635
+        ],
+        "n_raw": 35,
+        "n_full": 5,
+        "funnel": {
+          "defender_race": 12,
+          "full_pass": 5,
+          "onside": 7,
+          "pass_distance": 8,
+          "pass_lane": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 309.1260005021468,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 3.3894139070037106,
+          "pass_dist": 5.8714191318644335,
+          "team_sep": 15.518513585879246,
+          "runner_dist": 2.0000000000000013,
+          "runner_eta": 0.285714285714286,
+          "clearance": 3.7626916416117724,
+          "race_margin": 0.44990151597262135,
+          "gain_x": 2.851596241566824,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": true,
+        "pos": [
+          21.134789851429467,
+          -25.843981935813858
+        ],
+        "n_raw": 10,
+        "n_full": 1,
+        "funnel": {
+          "pass_lane": 4,
+          "onside": 4,
+          "defender_race": 1,
+          "full_pass": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 82.06599159166217,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 3.7410101485705347,
+          "pass_dist": 4.999999999999998,
+          "team_sep": 14.895444407550961,
+          "runner_dist": 2.824016245694738,
+          "runner_eta": 0.4133888577243923,
+          "clearance": 3.7233913366898013,
+          "race_margin": 0.23392627003988214,
+          "gain_x": 2.5,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          20.59515,
+          -25.4313
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "pass_lane": 1,
+          "defender_race": 2,
+          "reachable": 7,
+          "onside": 12,
+          "full_pass": 1,
+          "pass_distance": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 89.56299279816449,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.280650000000001,
+          "pass_dist": 5.131982920200333,
+          "team_sep": 14.54592749463527,
+          "runner_dist": 2.549665589268655,
+          "runner_eta": 0.39266834762968167,
+          "clearance": 4.008548065640104,
+          "race_margin": 0.34221177299114,
+          "gain_x": 1.9603601485705333,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      }
+    },
+    {
+      "trial_index": 2,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_3_20260928_063627",
+      "block_id": "acquire_block_3",
+      "runner_unum": 11,
+      "eligible_cycle": 513,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.11080675644803106,
+          "clearance": 6.273029302916032,
+          "runner_eta": 1.1299286840045524,
+          "onside_margin": 17.596702640940713
+        },
+        "n_valid": 9,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 27,
+          "defender_race": 8
+        },
+        "empty_reason": "progression",
+        "elapsed_us": 473.3240057248622,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.5039910320192575,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 12,
+          "progression": 10,
+          "defender_race": 5
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 259.3180106487125,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 3,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_4_20260928_063627",
+      "block_id": "acquire_block_4",
+      "runner_unum": 11,
+      "eligible_cycle": 2916,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 7,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 17,
+          "onside": 5,
+          "pass_lane": 5,
+          "pass_distance": 8
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 309.10699570085853,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 12,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 3,
+          "onside": 4,
+          "defender_race": 5
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 119.73199434578419,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 6,
+          "pass_lane": 4,
+          "defender_race": 3,
+          "onside": 12,
+          "pass_distance": 2
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 129.48099174536765,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 4,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_5_20260928_063627",
+      "block_id": "acquire_block_5",
+      "runner_unum": 11,
+      "eligible_cycle": 4968,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 9,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 14,
+          "onside": 16,
+          "team_separation": 2,
+          "pass_distance": 3
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 188.14099894370884,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 6,
+        "n_full": 0,
+        "funnel": {
+          "onside": 6
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 3.806999302469194,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 3,
+          "pass_lane": 4,
+          "reachable": 6,
+          "team_separation": 1,
+          "onside": 12
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 83.03100185003132,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 5,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_6_20260928_063627",
+      "block_id": "acquire_block_6",
+      "runner_unum": 11,
+      "eligible_cycle": 1059,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "H_NOT_OBSERVABLE",
+        "target_useful": true,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999998,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 8,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 10,
+          "pass_lane": 9,
+          "onside": 15,
+          "pass_distance": 1
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 269.14999762084335,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 7,
+        "n_full": 0,
+        "funnel": {
+          "onside": 6,
+          "pass_lane": 1
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 17.345999367535114,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 8,
+          "pass_lane": 4,
+          "team_separation": 1,
+          "defender_race": 3,
+          "onside": 11
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 124.10800263751298,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 6,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_7_20260928_063627",
+      "block_id": "acquire_block_7",
+      "runner_unum": 11,
+      "eligible_cycle": 2265,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.4670290980282156,
+          "clearance": 4.655502847745727,
+          "runner_eta": 1.1321009334204624,
+          "onside_margin": 13.235434925303137
+        },
+        "n_valid": 3,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 9,
+          "defender_race": 23,
+          "pass_lane": 3
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 479.4429987668991,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.9469949873164296,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 12,
+          "defender_race": 12,
+          "progression": 1,
+          "pass_lane": 2
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 255.77799533493817,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 7,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_7_20260928_063627",
+      "block_id": "acquire_block_7",
+      "runner_unum": 10,
+      "eligible_cycle": 2297,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "n_valid": 0
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 23,
+          "defender_race": 9,
+          "team_separation": 2,
+          "pass_lane": 1
+        },
+        "empty_reason": "progression",
+        "elapsed_us": 470.6449981313199,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.9299983503296971,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 15,
+          "onside": 1,
+          "progression": 4,
+          "team_separation": 1,
+          "defender_race": 4,
+          "pass_lane": 2
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 188.1669886643067,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 8,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_7_20260928_063627",
+      "block_id": "acquire_block_7",
+      "runner_unum": 11,
+      "eligible_cycle": 5125,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.600000000000001,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 4,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 21,
+          "onside": 14
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 273.3590081334114,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 6,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 3,
+          "onside": 3
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 40.660001104697585,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 7,
+          "pass_lane": 7,
+          "team_separation": 1,
+          "onside": 12
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 126.9369968213141,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 9,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_8_20260928_063627",
+      "block_id": "acquire_block_8",
+      "runner_unum": 11,
+      "eligible_cycle": 793,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.6837127513988972,
+          "clearance": 3.418618354791944,
+          "runner_eta": 1.1720868020834607,
+          "onside_margin": 1.1385246191591563
+        },
+        "n_valid": 3,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 22,
+          "progression": 2,
+          "defender_race": 10,
+          "onside": 1
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 441.27198634669185,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.9849900379776955,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 1,
+          "reachable": 10,
+          "defender_race": 10,
+          "pass_lane": 5,
+          "onside": 1
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 222.24900021683425,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 10,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_9_20260928_063627",
+      "block_id": "acquire_block_9",
+      "runner_unum": 11,
+      "eligible_cycle": 3378,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "D_OPTION_AVAILABLE_NOT_USED",
+        "target_useful": true,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 3,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          19.997382645768774,
+          -22.228897387351395
+        ],
+        "n_raw": 35,
+        "n_full": 3,
+        "funnel": {
+          "pass_lane": 4,
+          "defender_race": 22,
+          "full_pass": 3,
+          "onside": 3,
+          "pass_distance": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 400.7859970442951,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 5.641217354231227,
+          "pass_dist": 8.31144933177947,
+          "team_sep": 7.491185353321495,
+          "runner_dist": 2.0,
+          "runner_eta": 0.32738095238095244,
+          "clearance": 3.9092804677426702,
+          "race_margin": 0.23108768586800044,
+          "gain_x": -0.5915466101045084,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 3,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 2,
+          "onside": 1
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 34.890996175818145,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 10,
+          "pass_lane": 2,
+          "defender_race": 11,
+          "onside": 4
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 205.51099441945553,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 11,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_10_20260928_063627",
+      "block_id": "acquire_block_10",
+      "runner_unum": 11,
+      "eligible_cycle": 3782,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6000000000000005,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 12,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 10,
+          "onside": 20,
+          "defender_race": 3,
+          "pass_distance": 2
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 187.5220041256398,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 7,
+        "n_full": 0,
+        "funnel": {
+          "onside": 7
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 4.196990630589426,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 2,
+          "pass_lane": 3,
+          "reachable": 6,
+          "onside": 14,
+          "defender_race": 1
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 91.2529940251261,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 12,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_11_20260928_063627",
+      "block_id": "acquire_block_11",
+      "runner_unum": 11,
+      "eligible_cycle": 1053,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.16036302584860485,
+          "clearance": 6.232123605297771,
+          "runner_eta": 1.1623922501199242,
+          "onside_margin": 9.64891362233965
+        },
+        "n_valid": 8,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 11,
+          "defender_race": 24
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 537.1259903768077,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.5979964043945074,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 15,
+          "defender_race": 11,
+          "pass_lane": 1
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 277.8220077743754,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 13,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_11_20260928_063627",
+      "block_id": "acquire_block_11",
+      "runner_unum": 11,
+      "eligible_cycle": 4590,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.4040306868280824,
+          "clearance": 5.34648774548809,
+          "runner_eta": 1.1752629539593296,
+          "onside_margin": 5.582260840968692
+        },
+        "n_valid": 12,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 15,
+          "progression": 1,
+          "defender_race": 16,
+          "team_separation": 3
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 432.8340000938624,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.5269976099953055,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 2,
+          "reachable": 8,
+          "team_separation": 2,
+          "defender_race": 12,
+          "onside": 1,
+          "pass_lane": 2
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 219.03699962422252,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 14,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_12_20260928_063627",
+      "block_id": "acquire_block_12",
+      "runner_unum": 11,
+      "eligible_cycle": 4403,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.049000592825014344,
+          "clearance": 5.9485711230283504,
+          "runner_eta": 1.1504039692928112,
+          "onside_margin": 14.551287139947203
+        },
+        "n_valid": 8,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 31,
+          "defender_race": 4
+        },
+        "empty_reason": "progression",
+        "elapsed_us": 467.1030037570745,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.5070032784715295,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 12,
+          "progression": 11,
+          "defender_race": 3
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 240.03098951652646,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 15,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_13_20260928_063627",
+      "block_id": "acquire_block_13",
+      "runner_unum": 11,
+      "eligible_cycle": 1764,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "n_valid": 0
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 32,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 12,
+          "pass_lane": 6,
+          "defender_race": 7,
+          "onside": 7
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 205.66998864524066,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 11,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 3,
+          "pass_lane": 4,
+          "onside": 4
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 108.89899567700922,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 24,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 3,
+          "pass_lane": 4,
+          "reachable": 10,
+          "pass_distance": 1,
+          "onside": 6
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 142.88100646808743,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 16,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_14_20260928_063627",
+      "block_id": "acquire_block_14",
+      "runner_unum": 11,
+      "eligible_cycle": 4025,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "E_OPTION_USED_NO_PROGRESSION",
+        "target_useful": true,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.505744072673791,
+          "clearance": 3.114144298715422,
+          "runner_eta": 0.9506218296331369,
+          "onside_margin": 8.543430982571216
+        },
+        "n_valid": 1,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          17.991047395722088,
+          -27.580433880516665
+        ],
+        "n_raw": 35,
+        "n_full": 3,
+        "funnel": {
+          "full_pass": 3,
+          "pass_distance": 16,
+          "defender_race": 11,
+          "pass_lane": 2,
+          "team_separation": 2,
+          "progression": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 271.31800015922636,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 11.085552604277911,
+          "pass_dist": 4.064851489638945,
+          "team_sep": 11.261360173161817,
+          "runner_dist": 6.499999999999999,
+          "runner_eta": 1.0119047619047619,
+          "clearance": 7.262797031931005,
+          "race_margin": 0.5388397872846757,
+          "gain_x": -2.164313827416759,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 3,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 2,
+          "pass_lane": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 43.55600685812533,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 13,
+          "onside": 7,
+          "pass_lane": 2,
+          "team_separation": 1,
+          "defender_race": 1,
+          "progression": 2
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 137.92100071441382,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 17,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_14_20260928_063627",
+      "block_id": "acquire_block_14",
+      "runner_unum": 11,
+      "eligible_cycle": 4838,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "E_OPTION_USED_NO_PROGRESSION",
+        "target_useful": true,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 1,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          19.192051217781827,
+          -24.53314805042945
+        ],
+        "n_raw": 35,
+        "n_full": 1,
+        "funnel": {
+          "pass_distance": 14,
+          "full_pass": 1,
+          "defender_race": 14,
+          "pass_lane": 2,
+          "onside": 4
+        },
+        "empty_reason": null,
+        "elapsed_us": 282.34999626874924,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 6.077148782218174,
+          "pass_dist": 3.2972269652311614,
+          "team_sep": 10.01486641854976,
+          "runner_dist": 2.0000000000000004,
+          "runner_eta": 0.3690476190476191,
+          "clearance": 5.6919472083038105,
+          "race_margin": 0.4440876964243538,
+          "gain_x": 0.6403710824651476,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 11,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 7,
+          "pass_lane": 3,
+          "onside": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 126.99399667326361,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 5,
+          "pass_lane": 6,
+          "defender_race": 9,
+          "team_separation": 1,
+          "onside": 4,
+          "pass_distance": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 208.95998750347644,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 18,
+      "missing_archive": true
+    },
+    {
+      "trial_index": 19,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_20_20260928_063627",
+      "block_id": "acquire_block_20",
+      "runner_unum": 11,
+      "eligible_cycle": 4074,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 11,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 8,
+          "pass_lane": 19,
+          "defender_race": 8
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 455.12898941524327,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.5270121619105339,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 6,
+          "pass_distance": 1,
+          "pass_lane": 14,
+          "team_separation": 2,
+          "defender_race": 3,
+          "onside": 1
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 232.0689964108169,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 20,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_21_20260928_063627",
+      "block_id": "acquire_block_21",
+      "runner_unum": 11,
+      "eligible_cycle": 433,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.22742766335832743,
+          "clearance": 6.6225333656066505,
+          "runner_eta": 1.174050921028494,
+          "onside_margin": 9.990862351734789
+        },
+        "n_valid": 11,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 9,
+          "progression": 9,
+          "defender_race": 17
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 480.08399608079344,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.5930050974711776,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 13,
+          "defender_race": 11,
+          "pass_lane": 1,
+          "progression": 2
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 255.0310018705204,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 21,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_21_20260928_063627",
+      "block_id": "acquire_block_21",
+      "runner_unum": 11,
+      "eligible_cycle": 5221,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999998,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 6,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          17.062761770986302,
+          -24.193101487675154
+        ],
+        "n_raw": 35,
+        "n_full": 4,
+        "funnel": {
+          "pass_lane": 15,
+          "full_pass": 4,
+          "defender_race": 9,
+          "pass_distance": 6,
+          "onside": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 379.82100911904126,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 7.924138229013696,
+          "pass_dist": 6.299966379374868,
+          "team_sep": 10.736970457658765,
+          "runner_dist": 1.999999999999999,
+          "runner_eta": 0.28571428571428553,
+          "clearance": 2.0192095447830387,
+          "race_margin": 0.4298969534845278,
+          "gain_x": -1.0525010132269195,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": true
+        },
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 4,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 2,
+          "defender_race": 2
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 51.444993005134165,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          17.48875,
+          -24.76145
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "reachable": 8,
+          "pass_lane": 7,
+          "full_pass": 1,
+          "defender_race": 6,
+          "pass_distance": 3,
+          "onside": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 217.06800907850266,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 7.498149999999999,
+          "pass_dist": 5.6777501163760995,
+          "team_sep": 11.187064828618404,
+          "runner_dist": 2.7085350369152654,
+          "runner_eta": 0.3886308261414651,
+          "clearance": 2.0615879244674415,
+          "race_margin": 0.38353703555225543,
+          "gain_x": -0.6265127842132223,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      }
+    },
+    {
+      "trial_index": 22,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_22_20260928_063627",
+      "block_id": "acquire_block_22",
+      "runner_unum": 11,
+      "eligible_cycle": 2603,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 9,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 22,
+          "onside": 8,
+          "defender_race": 3,
+          "pass_distance": 2
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 337.388992193155,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 6,
+        "n_full": 0,
+        "funnel": {
+          "onside": 3,
+          "pass_lane": 3
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 39.542996091768146,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 7,
+          "pass_lane": 5,
+          "team_separation": 1,
+          "onside": 12,
+          "defender_race": 2
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 120.84998888894916,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 23,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_23_20260928_063627",
+      "block_id": "acquire_block_23",
+      "runner_unum": 11,
+      "eligible_cycle": 4522,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6000000000000005,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 10,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          24.450991448431964,
+          -23.964644426895337
+        ],
+        "n_raw": 35,
+        "n_full": 1,
+        "funnel": {
+          "full_pass": 1,
+          "pass_lane": 11,
+          "onside": 13,
+          "defender_race": 6,
+          "pass_distance": 4
+        },
+        "empty_reason": null,
+        "elapsed_us": 260.21098892670125,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.198508551568036,
+          "pass_dist": 6.7834906740352015,
+          "team_sep": 9.745618302053671,
+          "runner_dist": 2.0000000000000004,
+          "runner_eta": 0.3690476190476192,
+          "clearance": 2.3324462564064676,
+          "race_margin": 0.30992847003527146,
+          "gain_x": -0.827348796748268,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 7,
+        "n_full": 0,
+        "funnel": {
+          "onside": 7
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 4.458997864276171,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          25.2057,
+          -23.477
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "pass_distance": 2,
+          "pass_lane": 2,
+          "reachable": 5,
+          "onside": 15,
+          "full_pass": 1,
+          "defender_race": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 83.48299888893962,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 3.4437999999999995,
+          "pass_dist": 7.220857623114873,
+          "team_sep": 10.46842402078695,
+          "runner_dist": 1.1411526169095063,
+          "runner_eta": 0.2324244872770434,
+          "clearance": 2.021903630267573,
+          "race_margin": 0.36002691691281113,
+          "gain_x": -0.07264024518023149,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      }
+    },
+    {
+      "trial_index": 24,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_24_20260928_063627",
+      "block_id": "acquire_block_24",
+      "runner_unum": 11,
+      "eligible_cycle": 613,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 1,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 14,
+          "pass_lane": 12,
+          "onside": 9
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 342.08400757052004,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 3,
+        "n_full": 0,
+        "funnel": {
+          "onside": 3
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 2.5030021788552403,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 1,
+          "pass_lane": 6,
+          "reachable": 5,
+          "team_separation": 1,
+          "defender_race": 3,
+          "onside": 11
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 145.9199993405491,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 25,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_24_20260928_063627",
+      "block_id": "acquire_block_24",
+      "runner_unum": 11,
+      "eligible_cycle": 1078,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.600000000000001,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 7,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          15.557497405351898,
+          -23.971544995277632
+        ],
+        "n_raw": 35,
+        "n_full": 7,
+        "funnel": {
+          "progression": 2,
+          "full_pass": 7,
+          "defender_race": 19,
+          "pass_lane": 1,
+          "pass_distance": 6
+        },
+        "empty_reason": null,
+        "elapsed_us": 416.138005675748,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 9.277702594648103,
+          "pass_dist": 6.625627347662266,
+          "team_sep": 12.902354800109348,
+          "runner_dist": 1.9999999999999991,
+          "runner_eta": 0.3065476190476189,
+          "clearance": 5.52359540742951,
+          "race_margin": 0.4825374391565968,
+          "gain_x": -2.98103478095822,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 2,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 2
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 41.01300146430731,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          17.479345419450656,
+          -25.174645140066524
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "reachable": 11,
+          "progression": 1,
+          "defender_race": 10,
+          "onside": 1,
+          "pass_distance": 2,
+          "full_pass": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 199.3589976336807,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 7.3558545805493445,
+          "pass_dist": 4.831553356247128,
+          "team_sep": 13.800073276959358,
+          "runner_dist": 4.103656905736638,
+          "runner_eta": 0.5889868748212673,
+          "clearance": 6.052351955213386,
+          "race_margin": 0.2756348330663593,
+          "gain_x": -1.0591867668594617,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": true
+        },
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 26,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_24_20260928_063627",
+      "block_id": "acquire_block_24",
+      "runner_unum": 11,
+      "eligible_cycle": 2411,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.600000000000001,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 2,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          19.990212820035914,
+          -24.5201182295614
+        ],
+        "n_raw": 35,
+        "n_full": 3,
+        "funnel": {
+          "pass_lane": 3,
+          "defender_race": 13,
+          "full_pass": 3,
+          "pass_distance": 11,
+          "onside": 4,
+          "team_separation": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 285.3559999493882,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 5.0753871799640855,
+          "pass_dist": 5.678761123205808,
+          "team_sep": 10.750728991966506,
+          "runner_dist": 2.0000000000000013,
+          "runner_eta": 0.3690476190476192,
+          "clearance": 3.68134219201494,
+          "race_margin": 0.2760185981910701,
+          "gain_x": 1.0393047369150707,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 7,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 3,
+          "defender_race": 3,
+          "onside": 1
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 76.65499288123101,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 10,
+          "pass_lane": 1,
+          "defender_race": 9,
+          "pass_distance": 2,
+          "onside": 4
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 175.98200065549463,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 27,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_25_20260928_063627",
+      "block_id": "acquire_block_25",
+      "runner_unum": 11,
+      "eligible_cycle": 5319,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 4,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          20.68802393256109,
+          -24.07203671988685
+        ],
+        "n_raw": 35,
+        "n_full": 3,
+        "funnel": {
+          "pass_distance": 11,
+          "full_pass": 3,
+          "defender_race": 13,
+          "onside": 7,
+          "pass_lane": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 312.0720066362992,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 3.950776067438909,
+          "pass_dist": 3.300378382492602,
+          "team_sep": 13.87595508903588,
+          "runner_dist": 1.999999999999998,
+          "runner_eta": 0.3273809523809521,
+          "clearance": 5.741709853728021,
+          "race_margin": 0.4928633124373366,
+          "gain_x": 2.512963609607592,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 12,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 8,
+          "onside": 4
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 127.76399671565741,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          21.70655,
+          -23.8752
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "reachable": 9,
+          "defender_race": 7,
+          "full_pass": 1,
+          "onside": 7,
+          "pass_distance": 1,
+          "pass_lane": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 169.1009965725243,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 2.93225,
+          "pass_dist": 4.234376509566421,
+          "team_sep": 14.847049869075622,
+          "runner_dist": 2.916042871496158,
+          "runner_eta": 0.4743134667807358,
+          "clearance": 4.942802799272898,
+          "race_margin": 0.2318012188296782,
+          "gain_x": 3.531489677046501,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      }
+    },
+    {
+      "trial_index": 28,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_26_20260928_063627",
+      "block_id": "acquire_block_26",
+      "runner_unum": 11,
+      "eligible_cycle": 707,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "F_OPTION_USED_AND_PROGRESSED",
+        "target_useful": true,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999998,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 1,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          21.33859049350171,
+          -24.18036614283964
+        ],
+        "n_raw": 35,
+        "n_full": 2,
+        "funnel": {
+          "pass_distance": 8,
+          "full_pass": 2,
+          "defender_race": 17,
+          "pass_lane": 2,
+          "onside": 6
+        },
+        "empty_reason": null,
+        "elapsed_us": 298.22099895682186,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.479409506498293,
+          "pass_dist": 3.3258503449923635,
+          "team_sep": 14.77961017845438,
+          "runner_dist": 1.9999999999999993,
+          "runner_eta": 0.32738095238095233,
+          "clearance": 5.226455641901662,
+          "race_margin": 0.4192555678907137,
+          "gain_x": 3.078821832641225,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 12,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 7,
+          "onside": 5
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 96.14299051463604,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          21.7066,
+          -23.469250000000002
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "reachable": 8,
+          "pass_lane": 2,
+          "defender_race": 7,
+          "full_pass": 1,
+          "pass_distance": 2,
+          "onside": 6
+        },
+        "empty_reason": null,
+        "elapsed_us": 165.1170023251325,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.1114,
+          "pass_dist": 3.9695586294172083,
+          "team_sep": 15.425369280945468,
+          "runner_dist": 2.2663956832954995,
+          "runner_eta": 0.39381045290662886,
+          "clearance": 4.434905603561364,
+          "race_margin": 0.23974749045928034,
+          "gain_x": 3.446831339139518,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      }
+    },
+    {
+      "trial_index": 29,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_26_20260928_063627",
+      "block_id": "acquire_block_26",
+      "runner_unum": 10,
+      "eligible_cycle": 2552,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "pass_lane",
+          "clearance": 0.3730344333331841,
+          "onside_margin": 10.332591486036387,
+          "runner_eta": 1.1455146216445002,
+          "pass_dist": 12.834876283702595
+        },
+        "n_valid": 6,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 33,
+          "defender_race": 2
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 460.7330047292635,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.7899943739175797,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 12,
+          "defender_race": 2,
+          "pass_lane": 13
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 218.19099492859095,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 30,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_27_20260928_063627",
+      "block_id": "acquire_block_27",
+      "runner_unum": 11,
+      "eligible_cycle": 4169,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "D_OPTION_AVAILABLE_NOT_USED",
+        "target_useful": true,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999997,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 1,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          21.411833516834392,
+          -25.56495795073634
+        ],
+        "n_raw": 35,
+        "n_full": 4,
+        "funnel": {
+          "pass_lane": 5,
+          "defender_race": 14,
+          "full_pass": 4,
+          "pass_distance": 7,
+          "onside": 5
+        },
+        "empty_reason": null,
+        "elapsed_us": 329.85099824145436,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 3.5646664831656096,
+          "pass_dist": 7.209081798626741,
+          "team_sep": 11.280755176093294,
+          "runner_dist": 1.9999999999999993,
+          "runner_eta": 0.36904761904761896,
+          "clearance": 4.026016876715891,
+          "race_margin": 0.3678051789146014,
+          "gain_x": 2.5102054964632323,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 9,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 3,
+          "pass_lane": 3,
+          "onside": 3
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 80.18099470064044,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 10,
+          "pass_lane": 2,
+          "defender_race": 5,
+          "onside": 7,
+          "pass_distance": 2
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 132.7560021309182,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 31,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_27_20260928_063627",
+      "block_id": "acquire_block_27",
+      "runner_unum": 11,
+      "eligible_cycle": 4724,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": 0.0029726177455153824,
+          "clearance": 5.750343541066065,
+          "runner_eta": 1.164193419451471,
+          "onside_margin": 13.804496989105495
+        },
+        "n_valid": 12,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 31,
+          "defender_race": 4
+        },
+        "empty_reason": "progression",
+        "elapsed_us": 445.93799975700676,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.5619949661195278,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 13,
+          "pass_distance": 1,
+          "progression": 10,
+          "defender_race": 3
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 213.3999951183796,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 32,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_28_20260928_063627",
+      "block_id": "acquire_block_28",
+      "runner_unum": 11,
+      "eligible_cycle": 667,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 4,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 11,
+          "onside": 20,
+          "defender_race": 2,
+          "pass_distance": 2
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 178.86700516100973,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 7,
+        "n_full": 0,
+        "funnel": {
+          "onside": 6,
+          "pass_lane": 1
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 16.739999409765005,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 7,
+          "pass_distance": 2,
+          "pass_lane": 4,
+          "team_separation": 1,
+          "defender_race": 1,
+          "onside": 12
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 93.00999226979911,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 33,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_28_20260928_063627",
+      "block_id": "acquire_block_28",
+      "runner_unum": 10,
+      "eligible_cycle": 4976,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 5,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          25.641430023020575,
+          -23.576092266842885
+        ],
+        "n_raw": 35,
+        "n_full": 12,
+        "funnel": {
+          "full_pass": 12,
+          "defender_race": 13,
+          "progression": 1,
+          "pass_lane": 1,
+          "pass_distance": 5,
+          "onside": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 584.5069972565398,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 6.300469976979425,
+          "pass_dist": 6.3665631683424895,
+          "team_sep": 12.701340433926783,
+          "runner_dist": 2.0000000000000004,
+          "runner_eta": 0.306547619047619,
+          "clearance": 5.415139630764516,
+          "race_margin": 0.46704375677588333,
+          "gain_x": -0.2708583627354386,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 5,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 3,
+          "onside": 1,
+          "pass_lane": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 53.66299592424184,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          22.92945,
+          -24.024
+        ],
+        "n_raw": 27,
+        "n_full": 1,
+        "funnel": {
+          "reachable": 11,
+          "defender_race": 5,
+          "pass_lane": 1,
+          "onside": 7,
+          "full_pass": 1,
+          "pass_distance": 2
+        },
+        "empty_reason": null,
+        "elapsed_us": 152.1619997220114,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 9.012450000000001,
+          "pass_dist": 6.6226585663735875,
+          "team_sep": 13.694949251289582,
+          "runner_dist": 3.4658361204274035,
+          "runner_eta": 0.5887456946315905,
+          "clearance": 6.846255692895206,
+          "race_margin": 0.38929083292486755,
+          "gain_x": -2.982838385756015,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 34,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_28_20260928_063627",
+      "block_id": "acquire_block_28",
+      "runner_unum": 11,
+      "eligible_cycle": 5330,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "pass_lane",
+          "clearance": 0.8788752005976398,
+          "onside_margin": 14.154904304588827,
+          "runner_eta": 1.1410553113339192,
+          "pass_dist": 11.973319355579399
+        },
+        "n_valid": 10,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 14,
+          "pass_lane": 12,
+          "defender_race": 9
+        },
+        "empty_reason": "progression",
+        "elapsed_us": 531.4220034051687,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.5710026016458869,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 12,
+          "onside": 1,
+          "progression": 2,
+          "defender_race": 4,
+          "pass_lane": 8
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 241.46700161509216,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 35,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_29_20260928_063627",
+      "block_id": "acquire_block_29",
+      "runner_unum": 11,
+      "eligible_cycle": 730,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 6,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 4,
+          "defender_race": 15,
+          "onside": 16
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 263.23900965508074,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 9,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 4,
+          "onside": 5
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 56.71399412676692,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 6,
+          "pass_lane": 1,
+          "reachable": 5,
+          "team_separation": 1,
+          "onside": 13
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 120.65299961250275,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 36,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_30_20260928_063627",
+      "block_id": "acquire_block_30",
+      "runner_unum": 11,
+      "eligible_cycle": 2126,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6000000000000005,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 7,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 8,
+          "pass_lane": 13,
+          "onside": 6,
+          "pass_distance": 8
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 316.31799356546253,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 12,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 4,
+          "onside": 5,
+          "pass_lane": 3
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 96.04499791748822,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 2,
+          "pass_lane": 2,
+          "reachable": 9,
+          "pass_distance": 2,
+          "onside": 11
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 89.66001041699201,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 37,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_30_20260928_063627",
+      "block_id": "acquire_block_30",
+      "runner_unum": 11,
+      "eligible_cycle": 3555,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 6.4,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 2,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          18.283635249687826,
+          -25.068145208941754
+        ],
+        "n_raw": 35,
+        "n_full": 8,
+        "funnel": {
+          "defender_race": 12,
+          "full_pass": 8,
+          "pass_lane": 4,
+          "pass_distance": 9,
+          "onside": 2
+        },
+        "empty_reason": null,
+        "elapsed_us": 359.18899811804295,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 6.266864750312173,
+          "pass_dist": 4.1598951391634795,
+          "team_sep": 10.687182299460599,
+          "runner_dist": 2.000000000000001,
+          "runner_eta": 0.3273809523809526,
+          "clearance": 3.8225275446244247,
+          "race_margin": 0.501307829786366,
+          "gain_x": 0.05940238966123701,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 7,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 2,
+          "defender_race": 4,
+          "onside": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 84.8420022521168,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          19.24235,
+          -25.087049999999998
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "reachable": 8,
+          "pass_lane": 1,
+          "defender_race": 8,
+          "full_pass": 1,
+          "pass_distance": 4,
+          "onside": 4
+        },
+        "empty_reason": null,
+        "elapsed_us": 216.81799262296408,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 5.308150000000001,
+          "pass_dist": 4.263900909586884,
+          "team_sep": 11.19728919973971,
+          "runner_dist": 2.941103155385031,
+          "runner_eta": 0.467859389733136,
+          "clearance": 3.8225275446244247,
+          "race_margin": 0.4044191091958912,
+          "gain_x": 1.018117139973409,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      }
+    },
+    {
+      "trial_index": 38,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_30_20260928_063627",
+      "block_id": "acquire_block_30",
+      "runner_unum": 11,
+      "eligible_cycle": 5172,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 5,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          23.65236748271845,
+          -22.86961965360654
+        ],
+        "n_raw": 35,
+        "n_full": 3,
+        "funnel": {
+          "pass_distance": 12,
+          "full_pass": 3,
+          "defender_race": 11,
+          "pass_lane": 3,
+          "onside": 6
+        },
+        "empty_reason": null,
+        "elapsed_us": 277.2309962892905,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 3.48943251728155,
+          "pass_dist": 4.744476275093075,
+          "team_sep": 8.699769827514388,
+          "runner_dist": 2.000000000000001,
+          "runner_eta": 0.3690476190476191,
+          "clearance": 2.8295518850445953,
+          "race_margin": 0.2594296128623564,
+          "gain_x": 3.443948044645417,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": true,
+        "pos": [
+          24.038641653667923,
+          -22.919004603392697
+        ],
+        "n_raw": 12,
+        "n_full": 1,
+        "funnel": {
+          "defender_race": 4,
+          "pass_lane": 3,
+          "onside": 4,
+          "full_pass": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 108.84601215366274,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 3.1031583463320764,
+          "pass_dist": 4.999999999999999,
+          "team_sep": 8.985462233837096,
+          "runner_dist": 2.3893187785748546,
+          "runner_eta": 0.4249850526990274,
+          "clearance": 2.9073729661698873,
+          "race_margin": 0.2582318434460067,
+          "gain_x": 3.8302222155948904,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 9,
+          "pass_lane": 2,
+          "defender_race": 7,
+          "pass_distance": 2,
+          "onside": 6
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 157.78999659232795,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 39,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_31_20260928_063627",
+      "block_id": "acquire_block_31",
+      "runner_unum": 11,
+      "eligible_cycle": 725,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "n_valid": 0
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 20,
+          "onside": 15
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 36.201003240421414,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.7479975465685129,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 25,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 13,
+          "onside": 12
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 16.785998013801873,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 40,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_31_20260928_063627",
+      "block_id": "acquire_block_31",
+      "runner_unum": 11,
+      "eligible_cycle": 935,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999998,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 6,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 9,
+          "defender_race": 18,
+          "team_separation": 3,
+          "pass_lane": 3,
+          "onside": 2
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 465.43699863832444,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 1.110005541704595,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 1,
+          "reachable": 9,
+          "pass_lane": 4,
+          "defender_race": 8,
+          "progression": 1,
+          "onside": 3,
+          "team_separation": 1
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 202.04800239298493,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 41,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_32_20260928_063627",
+      "block_id": "acquire_block_32",
+      "runner_unum": 11,
+      "eligible_cycle": 2245,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6000000000000005,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 4,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          16.320712857818325,
+          -23.16530551056948
+        ],
+        "n_raw": 35,
+        "n_full": 4,
+        "funnel": {
+          "progression": 4,
+          "full_pass": 4,
+          "pass_distance": 12,
+          "defender_race": 12,
+          "pass_lane": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 346.4379988145083,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 10.643587142181676,
+          "pass_dist": 3.063941497577993,
+          "team_sep": 9.890986401106426,
+          "runner_dist": 2.0000000000000013,
+          "runner_eta": 0.3273809523809526,
+          "clearance": 6.224547585160555,
+          "race_margin": 0.5618401312134125,
+          "gain_x": -2.5165739535281197,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 4,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 4
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 56.59800081048161,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 12,
+          "defender_race": 7,
+          "progression": 1,
+          "pass_distance": 4,
+          "pass_lane": 3
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 185.43201440479606,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 42,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_32_20260928_063627",
+      "block_id": "acquire_block_32",
+      "runner_unum": 11,
+      "eligible_cycle": 5262,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.5261251871933738,
+          "clearance": 2.5700410714443698,
+          "runner_eta": 1.1866775444822315,
+          "onside_margin": 10.076239808483837
+        },
+        "n_valid": 3,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 25,
+          "defender_race": 10
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 471.9200078397989,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 2.2180029191076756,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 10,
+          "pass_lane": 10,
+          "defender_race": 6
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 246.9019964337349,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 43,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_33_20260928_063627",
+      "block_id": "acquire_block_33",
+      "runner_unum": 11,
+      "eligible_cycle": 733,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 3,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          16.902286161943763,
+          -23.341281819678407
+        ],
+        "n_raw": 35,
+        "n_full": 2,
+        "funnel": {
+          "pass_distance": 17,
+          "full_pass": 2,
+          "defender_race": 15,
+          "pass_lane": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 368.3090035337955,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 8.727813838056235,
+          "pass_dist": 3.6070743807872954,
+          "team_sep": 9.929165905148553,
+          "runner_dist": 1.9999999999999993,
+          "runner_eta": 0.369047619047619,
+          "clearance": 5.036639809570906,
+          "race_margin": 0.3504723537482248,
+          "gain_x": -1.8186214452039557,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 6,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 6
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 86.0820000525564,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 10,
+          "defender_race": 12,
+          "pass_distance": 4
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 202.88999076001346,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 44,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_33_20260928_063627",
+      "block_id": "acquire_block_33",
+      "runner_unum": 11,
+      "eligible_cycle": 1594,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.10857073719381449,
+          "clearance": 6.156458228698916,
+          "runner_eta": 1.15778094248639,
+          "onside_margin": 14.302715068566135
+        },
+        "n_valid": 9,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 16,
+          "progression": 19
+        },
+        "empty_reason": "progression",
+        "elapsed_us": 485.57099944446236,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.5210022209212184,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 11,
+          "progression": 8,
+          "defender_race": 7
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 235.49600155092776,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 45,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_34_20260928_063627",
+      "block_id": "acquire_block_34",
+      "runner_unum": 11,
+      "eligible_cycle": 310,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 5,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 15,
+          "onside": 15,
+          "pass_lane": 3,
+          "pass_distance": 2
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 311.6499865427613,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 9,
+        "n_full": 0,
+        "funnel": {
+          "onside": 6,
+          "pass_lane": 1,
+          "defender_race": 2
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 44.303989852778614,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 6,
+          "pass_lane": 4,
+          "team_separation": 1,
+          "onside": 14,
+          "defender_race": 1,
+          "pass_distance": 1
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 99.86800432670861,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 46,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_35_20260928_063627",
+      "block_id": "acquire_block_35",
+      "runner_unum": 11,
+      "eligible_cycle": 1389,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.600000000000001,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 6,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          24.93026141981531,
+          -25.358663743346504
+        ],
+        "n_raw": 35,
+        "n_full": 1,
+        "funnel": {
+          "full_pass": 1,
+          "defender_race": 6,
+          "pass_lane": 9,
+          "onside": 13,
+          "pass_distance": 6
+        },
+        "empty_reason": null,
+        "elapsed_us": 231.72701185103506,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.690838580184689,
+          "pass_dist": 5.802979912615853,
+          "team_sep": 10.44548201364767,
+          "runner_dist": 2.0000000000000004,
+          "runner_eta": 0.36904761904761907,
+          "clearance": 2.4896798050697644,
+          "race_margin": 0.2693095603215404,
+          "gain_x": -1.88078665161866,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 5,
+        "n_full": 0,
+        "funnel": {
+          "onside": 5
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 3.588007530197501,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 2,
+          "pass_lane": 3,
+          "reachable": 4,
+          "team_separation": 1,
+          "onside": 15,
+          "defender_race": 1
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 81.14300726447254,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 47,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_35_20260928_063627",
+      "block_id": "acquire_block_35",
+      "runner_unum": 11,
+      "eligible_cycle": 5975,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 12,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          18.981107735919586,
+          -24.00114349043259
+        ],
+        "n_raw": 35,
+        "n_full": 4,
+        "funnel": {
+          "pass_lane": 6,
+          "defender_race": 16,
+          "full_pass": 4,
+          "pass_distance": 6,
+          "onside": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 2479.4780038064346,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 5.5117922640804125,
+          "pass_dist": 6.46659893920065,
+          "team_sep": 11.98053706756062,
+          "runner_dist": 1.9999999999999991,
+          "runner_eta": 0.3065476190476189,
+          "clearance": 3.2814485341603574,
+          "race_margin": 0.35402387024065946,
+          "gain_x": 0.9538727339456905,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 5,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 1,
+          "defender_race": 3,
+          "onside": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 243.9560048514977,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          19.810850000000002,
+          -24.06575
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "reachable": 9,
+          "defender_race": 7,
+          "pass_lane": 1,
+          "full_pass": 1,
+          "pass_distance": 3,
+          "onside": 5
+        },
+        "empty_reason": null,
+        "elapsed_us": 539.6340129664168,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.682049999999997,
+          "pass_dist": 6.577693873552188,
+          "team_sep": 12.406764987649733,
+          "runner_dist": 2.61791531380152,
+          "runner_eta": 0.4142585729756825,
+          "clearance": 3.660197486952625,
+          "race_margin": 0.308689649476617,
+          "gain_x": 1.7836149980261062,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      }
+    },
+    {
+      "trial_index": 48,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_36_20260928_063627",
+      "block_id": "acquire_block_36",
+      "runner_unum": 11,
+      "eligible_cycle": 812,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 11,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          21.88713399551541,
+          -24.099191391031706
+        ],
+        "n_raw": 35,
+        "n_full": 6,
+        "funnel": {
+          "defender_race": 20,
+          "full_pass": 6,
+          "pass_distance": 5,
+          "pass_lane": 2,
+          "onside": 2
+        },
+        "empty_reason": null,
+        "elapsed_us": 396.36899600736797,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 6.226366004484589,
+          "pass_dist": 6.343852356045435,
+          "team_sep": 13.0639120939945,
+          "runner_dist": 2.000000000000001,
+          "runner_eta": 0.2857142857142859,
+          "clearance": 3.8712609673457714,
+          "race_margin": 0.26732299533510995,
+          "gain_x": 1.9871601978597866,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 8,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 5,
+          "onside": 2,
+          "pass_lane": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 82.38099690061063,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          23.67855,
+          -23.4078
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "reachable": 10,
+          "pass_lane": 3,
+          "full_pass": 1,
+          "defender_race": 5,
+          "pass_distance": 2,
+          "onside": 5
+        },
+        "empty_reason": null,
+        "elapsed_us": 162.57099923677742,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.434949999999997,
+          "pass_dist": 7.705972579038089,
+          "team_sep": 12.736533602095582,
+          "runner_dist": 2.4442088101981203,
+          "runner_eta": 0.4185901950238158,
+          "clearance": 4.3794122198806535,
+          "race_margin": 0.21637469943404108,
+          "gain_x": 3.7785762023443787,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      }
+    },
+    {
+      "trial_index": 49,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_37_20260928_063627",
+      "block_id": "acquire_block_37",
+      "runner_unum": 11,
+      "eligible_cycle": 3976,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "C_OPTION_TOO_SHORT",
+        "target_useful": true,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.372587708548603,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 3,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          21.354054561061076,
+          -25.97150339850545
+        ],
+        "n_raw": 35,
+        "n_full": 1,
+        "funnel": {
+          "full_pass": 1,
+          "defender_race": 7,
+          "pass_lane": 9,
+          "onside": 11,
+          "pass_distance": 7
+        },
+        "empty_reason": null,
+        "elapsed_us": 242.23500804509968,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.026145438938922,
+          "pass_dist": 5.938419861968022,
+          "team_sep": 12.5299878686321,
+          "runner_dist": 1.999999999999998,
+          "runner_eta": 0.36904761904761874,
+          "clearance": 2.6746623737375037,
+          "race_margin": 0.24198978320890974,
+          "gain_x": 1.2571255841575635,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 11,
+        "n_full": 0,
+        "funnel": {
+          "onside": 9,
+          "pass_lane": 2
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 31.47499228361994,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 3,
+          "pass_lane": 2,
+          "reachable": 8,
+          "pass_distance": 2,
+          "onside": 11
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 104.84299855306745,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 50,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_37_20260928_063627",
+      "block_id": "acquire_block_37",
+      "runner_unum": 11,
+      "eligible_cycle": 5062,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999998,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 9,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "onside": 27,
+          "pass_lane": 5,
+          "pass_distance": 3
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 125.05300401244313,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 13,
+        "n_full": 0,
+        "funnel": {
+          "onside": 13
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 7.180991815403104,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 3,
+          "pass_lane": 7,
+          "reachable": 4,
+          "onside": 12
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 109.64099783450365,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 51,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_37_20260928_063627",
+      "block_id": "acquire_block_37",
+      "runner_unum": 11,
+      "eligible_cycle": 5853,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "H_NOT_OBSERVABLE",
+        "target_useful": true,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "n_valid": 0
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "onside": 30,
+          "pass_distance": 5
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 30.526003683917224,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.6120098987594247,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 13,
+          "onside": 14
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 20.141989807598293,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 52,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_38_20260928_063627",
+      "block_id": "acquire_block_38",
+      "runner_unum": 11,
+      "eligible_cycle": 1713,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 5,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 13,
+          "pass_lane": 7,
+          "defender_race": 7,
+          "onside": 8
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 203.13001004979014,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 10,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 3,
+          "pass_lane": 4,
+          "onside": 3
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 89.63698928710073,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 6,
+          "pass_lane": 9,
+          "defender_race": 4,
+          "onside": 5,
+          "pass_distance": 2
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 203.97998741827905,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 53,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_39_20260928_063627",
+      "block_id": "acquire_block_39",
+      "runner_unum": 11,
+      "eligible_cycle": 2463,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.7247263896800377,
+          "clearance": 3.173586427892372,
+          "runner_eta": 1.1804473202852048,
+          "onside_margin": 4.848713171012069
+        },
+        "n_valid": 1,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          15.509831022042334,
+          -26.31160253586634
+        ],
+        "n_raw": 35,
+        "n_full": 6,
+        "funnel": {
+          "progression": 4,
+          "full_pass": 6,
+          "pass_distance": 12,
+          "defender_race": 13
+        },
+        "empty_reason": null,
+        "elapsed_us": 341.1390061955899,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 9.078468977957666,
+          "pass_dist": 3.1004156652259938,
+          "team_sep": 12.119879019602847,
+          "runner_dist": 1.9999999999999993,
+          "runner_eta": 0.3273809523809522,
+          "clearance": 6.172102869403126,
+          "race_margin": 0.707769852022445,
+          "gain_x": -2.7782922917862933,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 2,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 2
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 31.179995858110487,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 8,
+          "defender_race": 10,
+          "onside": 2,
+          "progression": 1,
+          "pass_distance": 5
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 180.79899018630385,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 54,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_40_20260928_063627",
+      "block_id": "acquire_block_40",
+      "runner_unum": 11,
+      "eligible_cycle": 1177,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6000000000000005,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 4,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          30.652912075174584,
+          -19.502039140216812
+        ],
+        "n_raw": 35,
+        "n_full": 2,
+        "funnel": {
+          "progression": 9,
+          "full_pass": 2,
+          "defender_race": 16,
+          "pass_lane": 3,
+          "onside": 5
+        },
+        "empty_reason": null,
+        "elapsed_us": 420.2330019325018,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.335987924825417,
+          "pass_dist": 9.781654081776821,
+          "team_sep": 9.861998683809103,
+          "runner_dist": 1.9999999999999993,
+          "runner_eta": 0.32738095238095233,
+          "clearance": 3.186737185868588,
+          "race_margin": 0.44306007213249454,
+          "gain_x": -2.9075829400951108,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.6290065357461572,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 2,
+          "pass_lane": 4,
+          "reachable": 8,
+          "progression": 1,
+          "onside": 8,
+          "defender_race": 4
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 164.2949937377125,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 55,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_41_20260928_063627",
+      "block_id": "acquire_block_41",
+      "runner_unum": 11,
+      "eligible_cycle": 3380,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 6.4,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 2,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 29,
+          "onside": 6
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 350.67398857790977,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 3,
+        "n_full": 0,
+        "funnel": {
+          "onside": 3
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 2.5120098143815994,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 1,
+          "reachable": 7,
+          "pass_lane": 9,
+          "onside": 10
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 133.5869892500341,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 56,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_42_20260928_063627",
+      "block_id": "acquire_block_42",
+      "runner_unum": 11,
+      "eligible_cycle": 1791,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "defender_race",
+          "race_margin": -0.04312038457913814,
+          "clearance": 4.985336652201066,
+          "runner_eta": 1.127132812905408,
+          "onside_margin": 4.86693897750618
+        },
+        "n_valid": 11,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          18.605770014267783,
+          -3.414097239959354
+        ],
+        "n_raw": 35,
+        "n_full": 1,
+        "funnel": {
+          "progression": 16,
+          "defender_race": 13,
+          "pass_distance": 5,
+          "full_pass": 1
+        },
+        "empty_reason": null,
+        "elapsed_us": 848.1119875796139,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 5.537529985732217,
+          "pass_dist": 3.5062152933676356,
+          "team_sep": 16.597085111759874,
+          "runner_dist": 6.500000000000002,
+          "runner_eta": 0.9494047619047622,
+          "clearance": 4.985336652201066,
+          "race_margin": 0.21631436363669143,
+          "gain_x": -2.3375256417176686,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 1.14399881567806,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          18.131608851897944,
+          -3.9930939961351246
+        ],
+        "n_raw": 27,
+        "n_full": 2,
+        "funnel": {
+          "reachable": 9,
+          "pass_distance": 4,
+          "defender_race": 9,
+          "full_pass": 2,
+          "progression": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 439.37499867752194,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 6.011691148102056,
+          "pass_dist": 3.4704631634253373,
+          "team_sep": 15.874678758286034,
+          "runner_dist": 5.999999999999998,
+          "runner_eta": 0.8708783061993426,
+          "clearance": 4.985336652201066,
+          "race_margin": 0.3036007730067809,
+          "gain_x": -2.8116868040875076,
+          "lane_useful_any": false,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": false,
+          "backward": true
+        },
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 57,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_43_20260928_063627",
+      "block_id": "acquire_block_43",
+      "runner_unum": 11,
+      "eligible_cycle": 291,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 4,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 21,
+          "pass_distance": 9,
+          "defender_race": 5
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 324.5269908802584,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 3,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 3
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 42.696003220044076,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 9,
+          "defender_race": 6,
+          "pass_lane": 7,
+          "pass_distance": 3,
+          "onside": 1
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 192.17199587728828,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 58,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_44_20260928_063627",
+      "block_id": "acquire_block_44",
+      "runner_unum": 11,
+      "eligible_cycle": 586,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "F_OPTION_USED_AND_PROGRESSED",
+        "target_useful": true,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 6.4,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 1,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          20.527226187237915,
+          -24.521276307570375
+        ],
+        "n_raw": 35,
+        "n_full": 2,
+        "funnel": {
+          "pass_distance": 15,
+          "full_pass": 2,
+          "defender_race": 14,
+          "pass_lane": 1,
+          "onside": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 283.8609943864867,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 4.844873812762085,
+          "pass_dist": 3.5472802989540533,
+          "team_sep": 10.87944026014555,
+          "runner_dist": 3.5,
+          "runner_eta": 0.5416666666666666,
+          "clearance": 5.625723329493409,
+          "race_margin": 0.31741148999950597,
+          "gain_x": 2.467226187236516,
+          "lane_useful_any": true,
+          "lane_useful_forward": true,
+          "forward": true,
+          "lateral": false,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 10,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 9,
+          "pass_lane": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 130.92100562062114,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 6,
+          "pass_lane": 4,
+          "defender_race": 10,
+          "pass_distance": 3,
+          "onside": 3
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 205.3159987553954,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 59,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_45_20260928_063627",
+      "block_id": "acquire_block_45",
+      "runner_unum": 11,
+      "eligible_cycle": 2480,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "n_valid": 0
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 25,
+          "onside": 10
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 36.21001087594777,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.7269991328939795,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 18,
+          "onside": 8
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 17.330996342934668,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 60,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_46_20260928_063627",
+      "block_id": "acquire_block_46",
+      "runner_unum": 11,
+      "eligible_cycle": 3710,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 9,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 14,
+          "defender_race": 17,
+          "onside": 3,
+          "team_separation": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 401.5400045318529,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 3,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 2,
+          "onside": 1
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 27.668997063301504,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 10,
+          "pass_lane": 6,
+          "team_separation": 2,
+          "defender_race": 7,
+          "onside": 2
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 207.582997973077,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 61,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_47_20260928_063627",
+      "block_id": "acquire_block_47",
+      "runner_unum": 11,
+      "eligible_cycle": 1065,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "n_valid": 0
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 22,
+          "onside": 13
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 27.080997824668884,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.48200308810919523,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 16,
+          "onside": 11
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 17.583006410859525,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 62,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_48_20260928_063627",
+      "block_id": "acquire_block_48",
+      "runner_unum": 11,
+      "eligible_cycle": 188,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "F_OPTION_USED_AND_PROGRESSED",
+        "target_useful": true,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.599999999999999,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 3,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": true,
+        "pos": [
+          19.964024929575835,
+          -23.634246149278773
+        ],
+        "n_raw": 35,
+        "n_full": 2,
+        "funnel": {
+          "pass_distance": 11,
+          "full_pass": 2,
+          "defender_race": 17,
+          "pass_lane": 2,
+          "onside": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 295.29900348279625,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 6.473575070424165,
+          "pass_dist": 3.0355673599942703,
+          "team_sep": 9.707686634580977,
+          "runner_dist": 1.999999999999999,
+          "runner_eta": 0.3690476190476189,
+          "clearance": 4.669256096296228,
+          "race_margin": 0.46598311341755266,
+          "gain_x": 0.7707602191289986,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 12,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 9,
+          "pass_lane": 2,
+          "onside": 1
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 153.96000526379794,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": true,
+        "pos": [
+          20.4865,
+          -23.276699999999998
+        ],
+        "n_raw": 26,
+        "n_full": 1,
+        "funnel": {
+          "reachable": 5,
+          "pass_lane": 3,
+          "defender_race": 12,
+          "pass_distance": 2,
+          "full_pass": 1,
+          "onside": 3
+        },
+        "empty_reason": null,
+        "elapsed_us": 348.4399931039661,
+        "eval": {
+          "full_pass": true,
+          "onside_margin": 5.9511,
+          "pass_dist": 3.5384271578651463,
+          "team_sep": 9.398244266238505,
+          "runner_dist": 2.633098634254434,
+          "runner_eta": 0.4595721025357924,
+          "clearance": 4.669256096296228,
+          "race_margin": 0.3225126578636027,
+          "gain_x": 1.293235289553163,
+          "lane_useful_any": true,
+          "lane_useful_forward": false,
+          "forward": false,
+          "lateral": true,
+          "backward": false
+        },
+        "geometric_useful": true
+      }
+    },
+    {
+      "trial_index": 63,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_49_20260928_063627",
+      "block_id": "acquire_block_49",
+      "runner_unum": 11,
+      "eligible_cycle": 2705,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "progression",
+          "gain_x": -9.544309260305226,
+          "clearance": 6.084704018311011,
+          "race_margin": 0.25682096646805475,
+          "runner_eta": 1.1348187690743103,
+          "onside_margin": 16.196346227223692
+        },
+        "n_valid": 12,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "progression": 31,
+          "defender_race": 4
+        },
+        "empty_reason": "progression",
+        "elapsed_us": 649.1569947684184,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.7020134944468737,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 11,
+          "progression": 14,
+          "defender_race": 2
+        },
+        "empty_reason": "progression",
+        "elapsed_us": 282.66200388316065,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 64,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_49_20260928_063627",
+      "block_id": "acquire_block_49",
+      "runner_unum": 11,
+      "eligible_cycle": 5294,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "C_OPTION_TOO_SHORT",
+        "target_useful": true,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 6.400000000000001,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 1,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 33,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 11,
+          "pass_distance": 13,
+          "pass_lane": 3,
+          "onside": 6
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 229.29999977350235,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 10,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 5,
+          "onside": 3,
+          "pass_lane": 2
+        },
+        "empty_reason": "defender_race",
+        "elapsed_us": 126.24000373762101,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 25,
+        "n_full": 0,
+        "funnel": {
+          "defender_race": 4,
+          "pass_lane": 2,
+          "reachable": 10,
+          "pass_distance": 1,
+          "onside": 8
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 117.51199781429023,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 65,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_50_20260928_063627",
+      "block_id": "acquire_block_50",
+      "runner_unum": 11,
+      "eligible_cycle": 1716,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6000000000000005,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 5,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 26,
+          "onside": 9
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 307.84099362790585,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 4,
+        "n_full": 0,
+        "funnel": {
+          "onside": 3,
+          "pass_lane": 1
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 16.542006051167846,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "reachable": 9,
+          "pass_lane": 9,
+          "onside": 9
+        },
+        "empty_reason": "reachable",
+        "elapsed_us": 147.33000716660172,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 66,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_50_20260928_063627",
+      "block_id": "acquire_block_50",
+      "runner_unum": 11,
+      "eligible_cycle": 4922,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": true
+      },
+      "F15": {
+        "selected": false,
+        "n_valid": 0
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "onside": 25,
+          "pass_distance": 10
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 35.53199348971248,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.6029877113178372,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 12,
+          "onside": 15
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 16.488993423990905,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 67,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "acquire_match_51_20260928_063627",
+      "block_id": "acquire_block_51",
+      "runner_unum": 11,
+      "eligible_cycle": 949,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "n_valid": 0
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 35
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 32.652998925186694,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 0,
+        "n_full": 0,
+        "funnel": {},
+        "empty_reason": "no_raw",
+        "elapsed_us": 0.4489993443712592,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 27,
+        "n_full": 0,
+        "funnel": {
+          "pass_distance": 27
+        },
+        "empty_reason": "pass_distance",
+        "elapsed_us": 20.03900590352714,
+        "eval": null,
+        "geometric_useful": false
+      }
+    },
+    {
+      "trial_index": 68,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "acquire_match_51_20260928_063627",
+      "block_id": "acquire_block_51",
+      "runner_unum": 11,
+      "eligible_cycle": 3175,
+      "missing_archive": false,
+      "wm_opponents_source": "rcg_proxy_offline_only",
+      "historical": {
+        "class": "A_TARGET_NOT_USEFUL",
+        "target_useful": false,
+        "primary_success": false
+      },
+      "F15": {
+        "selected": false,
+        "pos": null,
+        "eval": {
+          "full_pass": false,
+          "stage": "reachable",
+          "runner_dist": 7.6,
+          "runner_eta": 1000000000.0
+        },
+        "n_valid": 9,
+        "n_raw": 15
+      },
+      "J0": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 35,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 22,
+          "onside": 11,
+          "pass_distance": 2
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 266.72899548429996,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J1": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 9,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 5,
+          "onside": 4
+        },
+        "empty_reason": "pass_lane",
+        "elapsed_us": 74.31799895130098,
+        "eval": null,
+        "geometric_useful": false
+      },
+      "J2": {
+        "selected": false,
+        "pos": null,
+        "n_raw": 26,
+        "n_full": 0,
+        "funnel": {
+          "pass_lane": 9,
+          "reachable": 5,
+          "onside": 12
+        },
+        "empty_reason": "onside",
+        "elapsed_us": 126.98600767180324,
+        "eval": null,
+        "geometric_useful": false
+      }
+    }
+  ]
+}

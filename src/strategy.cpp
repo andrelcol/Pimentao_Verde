@@ -40,6 +40,11 @@
 #include "roles/role_player.h"
 #include "chain_action/field_analyzer.h"
 #include "setting.h"
+#include "debug/game_analysis_context.h"
+#include "debug/game_analysis_logger.h"
+
+#include <rapidjson/stringbuffer.h>
+#include <rapidjson/writer.h>
 
 #include <rcsc/player/world_model.h>
 #include <rcsc/formation/formation_parser.h>
@@ -51,11 +56,351 @@
 #include <rcsc/formation/formation_static.h>
 
 #include <set>
+#include <algorithm>
+#include <cmath>
+#include <cstring>
 #include <iostream>
 #include <cstdio>
 
 
 using namespace rcsc;
+
+namespace {
+
+const double ADVANCED_SUPPORT_NEAR_BALL_MAX_DIST = 2.5;
+const double ADVANCED_SUPPORT_FORWARD_PASS_MAX_DIST = 25.0;
+const double ADVANCED_SUPPORT_SAFE_FORWARD_OPP_DIST = 3.5;
+const double ADVANCED_SUPPORT_SAFE_BACKWARD_OPP_DIST = 3.0;
+
+double
+nearestOpponentToPoint( const WorldModel & wm,
+                        const Vector2D & point )
+{
+    double best = -1.0;
+    for ( int unum = 1; unum <= 11; ++unum )
+    {
+        const AbstractPlayerObject * opp = wm.theirPlayer( unum );
+        if ( ! opp || opp->unum() < 1 || ! opp->pos().isValid() )
+        {
+            continue;
+        }
+        const double dist = opp->pos().dist( point );
+        if ( best < 0.0 || dist < best )
+        {
+            best = dist;
+        }
+    }
+    return best;
+}
+
+bool
+isCentralOrHalfSpaceLane( const Vector2D & pos )
+{
+    const char * lane = gameAnalysisAttackLaneFromPos( pos );
+    return std::strcmp( lane, "center" ) == 0
+        || std::strcmp( lane, "half_space" ) == 0;
+}
+
+struct SupportCarrier
+{
+    bool valid = false;
+    bool kickable_by_us = false;
+    int unum = 0;
+    Vector2D pos = Vector2D::INVALIDATED;
+};
+
+SupportCarrier
+detectSupportCarrier( const WorldModel & wm )
+{
+    SupportCarrier carrier;
+
+    if ( wm.self().isKickable() )
+    {
+        carrier.valid = true;
+        carrier.kickable_by_us = true;
+        carrier.unum = wm.self().unum();
+        carrier.pos = wm.self().pos();
+        return carrier;
+    }
+
+    if ( wm.kickableTeammate() )
+    {
+        const PlayerObject * tm = wm.kickableTeammate();
+        carrier.valid = true;
+        carrier.kickable_by_us = true;
+        carrier.unum = tm->unum();
+        carrier.pos = tm->pos();
+        return carrier;
+    }
+
+    const PlayerObject::Cont & tms = wm.teammatesFromBall();
+    if ( tms.empty() || ! tms.front() || ! tms.front()->pos().isValid() )
+    {
+        return carrier;
+    }
+
+    double opp_dist = 1000.0;
+    if ( ! wm.opponentsFromBall().empty() && wm.opponentsFromBall().front() )
+    {
+        opp_dist = wm.opponentsFromBall().front()->distFromBall();
+    }
+
+    if ( tms.front()->distFromBall() <= ADVANCED_SUPPORT_NEAR_BALL_MAX_DIST
+         && tms.front()->distFromBall() + 0.3 < opp_dist )
+    {
+        carrier.valid = true;
+        carrier.kickable_by_us = false;
+        carrier.unum = tms.front()->unum();
+        carrier.pos = tms.front()->pos();
+    }
+
+    return carrier;
+}
+
+struct AdvancedSupportContext
+{
+    bool enabled = false;
+    bool likely_possession = false;
+    bool trigger = false;
+    int carrier_unum = 0;
+    Vector2D carrier_pos = Vector2D::INVALIDATED;
+    int safe_forward_options = 0;
+    int central_ahead_options = 0;
+    int backward_options = 0;
+    const char * reason = "";
+    const char * skip_reason = "";
+};
+
+AdvancedSupportContext
+analyzeAdvancedSupportContext( const WorldModel & wm )
+{
+    AdvancedSupportContext ctx;
+    const OffensiveMoveSetting * setting = Setting::i()->mOffensiveMove;
+    if ( ! setting || ! setting->mUseAdvancedOffensiveSupport )
+    {
+        ctx.skip_reason = "disabled";
+        return ctx;
+    }
+    ctx.enabled = true;
+
+    if ( wm.gameMode().type() != GameMode::PlayOn )
+    {
+        ctx.skip_reason = "not_play_on";
+        return ctx;
+    }
+
+    const SupportCarrier carrier = detectSupportCarrier( wm );
+    if ( ! carrier.valid || ! carrier.pos.isValid() )
+    {
+        ctx.skip_reason = "no_likely_possession";
+        return ctx;
+    }
+
+    ctx.likely_possession = true;
+    ctx.carrier_unum = carrier.unum;
+    ctx.carrier_pos = carrier.pos;
+
+    if ( carrier.pos.x <= setting->mAdvancedSupportCarrierMinX )
+    {
+        ctx.skip_reason = "carrier_not_advanced";
+        return ctx;
+    }
+
+    for ( int unum = 2; unum <= 11; ++unum )
+    {
+        if ( unum == carrier.unum )
+        {
+            continue;
+        }
+
+        const AbstractPlayerObject * tm = wm.ourPlayer( unum );
+        if ( ! tm || tm->unum() < 1 || ! tm->pos().isValid() )
+        {
+            continue;
+        }
+
+        const double x_diff = tm->pos().x - carrier.pos.x;
+        const double pass_dist = tm->pos().dist( carrier.pos );
+        const double opp_dist = nearestOpponentToPoint( wm, tm->pos() );
+        const bool ahead = x_diff > 1.0;
+        const bool central = isCentralOrHalfSpaceLane( tm->pos() );
+
+        if ( ahead && central )
+        {
+            ++ctx.central_ahead_options;
+        }
+        if ( ahead
+             && central
+             && pass_dist <= ADVANCED_SUPPORT_FORWARD_PASS_MAX_DIST
+             && opp_dist >= ADVANCED_SUPPORT_SAFE_FORWARD_OPP_DIST )
+        {
+            ++ctx.safe_forward_options;
+        }
+        if ( x_diff < -1.0
+             && pass_dist <= ADVANCED_SUPPORT_FORWARD_PASS_MAX_DIST
+             && opp_dist >= ADVANCED_SUPPORT_SAFE_BACKWARD_OPP_DIST )
+        {
+            ++ctx.backward_options;
+        }
+    }
+
+    const bool low_forward
+        = ctx.safe_forward_options < setting->mAdvancedSupportMinForwardOptions;
+    const bool low_central
+        = ctx.central_ahead_options <= setting->mAdvancedSupportMaxCentralAhead;
+
+    if ( ! low_forward && ! low_central )
+    {
+        ctx.skip_reason = "support_already_sufficient";
+        return ctx;
+    }
+
+    ctx.trigger = true;
+    if ( low_forward && low_central )
+    {
+        ctx.reason = "low_forward_and_central_support";
+    }
+    else if ( low_forward )
+    {
+        ctx.reason = "low_forward_support";
+    }
+    else
+    {
+        ctx.reason = "low_central_support";
+    }
+    return ctx;
+}
+
+const char *
+advancedSupportRoleForPlayer( const int unum,
+                              const AdvancedSupportContext & ctx,
+                              const OffensiveMoveSetting * setting,
+                              double & target_y )
+{
+    const int side = ( ctx.carrier_pos.y >= 0.0 ? 1 : -1 );
+    if ( unum == 10 )
+    {
+        target_y = static_cast< double >( side ) * setting->mAdvancedSupportHalfSpaceY;
+        return "half_space_support";
+    }
+
+    if ( std::fabs( ctx.carrier_pos.y ) < setting->mAdvancedSupportHalfSpaceY * 0.6 )
+    {
+        target_y = -static_cast< double >( side ) * setting->mAdvancedSupportHalfSpaceY;
+        return "opposite_half_space_support";
+    }
+
+    target_y = setting->mAdvancedSupportCenterY;
+    return "central_support";
+}
+
+Vector2D
+computeAdvancedSupportTarget( const WorldModel & wm,
+                              const int unum,
+                              const Vector2D & old_target,
+                              const AdvancedSupportContext & ctx,
+                              const OffensiveMoveSetting * setting,
+                              const char ** support_role )
+{
+    double target_y = 0.0;
+    const char * role
+        = advancedSupportRoleForPlayer( unum, ctx, setting, target_y );
+    if ( support_role )
+    {
+        *support_role = role;
+    }
+
+    double target_x = std::min( ctx.carrier_pos.x + setting->mAdvancedSupportTargetXOffset,
+                                setting->mAdvancedSupportMaxTargetX );
+    if ( ServerParam::i().useOffside() )
+    {
+        target_x = std::min( target_x, wm.offsideLineX() - 1.0 );
+    }
+    target_x = std::max( target_x, old_target.x );
+    target_x = std::max( target_x, -52.0 );
+    target_x = std::min( target_x, 52.0 );
+    target_y = std::max( -33.0, std::min( 33.0, target_y ) );
+    return Vector2D( target_x, target_y );
+}
+
+void
+logAdvancedSupportEvent( const WorldModel & wm,
+                         const AdvancedSupportContext & ctx,
+                         const Vector2D & old_target,
+                         const Vector2D & new_target,
+                         const char * support_role,
+                         const bool applied,
+                         const char * skip_reason )
+{
+    if ( ! Setting::i()->mGameAnalysis
+         || ! Setting::i()->mGameAnalysis->mEnableGameAnalysisLog )
+    {
+        return;
+    }
+
+    rapidjson::StringBuffer buffer;
+    rapidjson::Writer< rapidjson::StringBuffer > writer( buffer );
+    writer.StartObject();
+    writer.Key( "type" );
+    writer.String( "advanced_offensive_support" );
+    writer.Key( "cycle" );
+    writer.Int( wm.time().cycle() );
+    writer.Key( "play_mode" );
+    writer.String( gameAnalysisPlayModeString( wm.gameMode() ).c_str() );
+    writer.Key( "player_unum" );
+    writer.Int( wm.self().unum() );
+    writer.Key( "carrier_unum" );
+    writer.Int( ctx.carrier_unum );
+    writer.Key( "carrier_pos" );
+    writer.StartObject();
+    writer.Key( "x" );
+    writer.Double( ctx.carrier_pos.x );
+    writer.Key( "y" );
+    writer.Double( ctx.carrier_pos.y );
+    writer.EndObject();
+    writer.Key( "old_move_target" );
+    writer.StartObject();
+    writer.Key( "x" );
+    writer.Double( old_target.x );
+    writer.Key( "y" );
+    writer.Double( old_target.y );
+    writer.EndObject();
+    writer.Key( "new_move_target" );
+    writer.StartObject();
+    writer.Key( "x" );
+    writer.Double( new_target.x );
+    writer.Key( "y" );
+    writer.Double( new_target.y );
+    writer.EndObject();
+    writer.Key( "reason" );
+    writer.String( ctx.reason && ctx.reason[0] != '\0' ? ctx.reason : "none" );
+    writer.Key( "support_before" );
+    writer.StartObject();
+    writer.Key( "safe_forward_options" );
+    writer.Int( ctx.safe_forward_options );
+    writer.Key( "central_ahead_options" );
+    writer.Int( ctx.central_ahead_options );
+    writer.Key( "backward_options" );
+    writer.Int( ctx.backward_options );
+    writer.EndObject();
+    writer.Key( "support_target_role" );
+    writer.String( support_role && support_role[0] != '\0'
+                       ? support_role
+                       : "unknown" );
+    writer.Key( "applied" );
+    writer.Bool( applied );
+    if ( skip_reason && skip_reason[0] != '\0' )
+    {
+        writer.Key( "skip_reason" );
+        writer.String( skip_reason );
+    }
+    writer.EndObject();
+
+    GameAnalysisLogger::i().appendSupportAnalysisLine( wm, buffer.GetString() );
+}
+
+}
+
 const std::string Strategy::F433_BEFORE_KICK_OFF_CONF = "F433_before-kick-off.conf";
 const std::string Strategy::F433_BEFORE_KICK_OFF_CONF_FOR_OUR_KICK = "F433_before-kick-off_for_our_kick.conf";
 const std::string Strategy::F433_DEFENSE_FORMATION_CONF = "F433_defense-formation.conf";
@@ -773,6 +1118,68 @@ Strategy::updatePosition( const WorldModel & wm )
                               M_positions[unum].x, max_x );
                 M_positions[unum].x = max_x;
             }
+        }
+    }
+
+    const OffensiveMoveSetting * offensive = Setting::i()->mOffensiveMove;
+    const int self_unum = wm.self().unum();
+    if ( offensive
+         && offensive->mUseAdvancedOffensiveSupport
+         && ( self_unum == 10 || self_unum == 11 ) )
+    {
+        const AdvancedSupportContext ctx = analyzeAdvancedSupportContext( wm );
+        const Vector2D old_target = M_positions[self_unum];
+        Vector2D new_target = old_target;
+        const char * support_role = "";
+        const char * skip_reason = ctx.skip_reason;
+        bool applied = false;
+
+        if ( ! ctx.enabled )
+        {
+            skip_reason = "disabled";
+        }
+        else if ( ! ctx.trigger )
+        {
+            skip_reason = ctx.skip_reason;
+        }
+        else if ( wm.self().isKickable() )
+        {
+            skip_reason = "self_kickable";
+        }
+        else if ( tmLine( self_unum ) != PostLine::forward )
+        {
+            skip_reason = "not_forward_role";
+        }
+        else
+        {
+            new_target = computeAdvancedSupportTarget( wm,
+                                                       self_unum,
+                                                       old_target,
+                                                       ctx,
+                                                       offensive,
+                                                       &support_role );
+            applied = new_target.dist( old_target ) > 1.0e-6;
+            if ( applied )
+            {
+                M_positions[self_unum] = new_target;
+            }
+            else
+            {
+                skip_reason = "target_unchanged";
+            }
+        }
+
+        if ( ctx.likely_possession
+             && ctx.carrier_pos.isValid()
+             && ctx.carrier_pos.x > offensive->mAdvancedSupportCarrierMinX )
+        {
+            logAdvancedSupportEvent( wm,
+                                     ctx,
+                                     old_target,
+                                     new_target,
+                                     support_role,
+                                     applied,
+                                     skip_reason );
         }
     }
 

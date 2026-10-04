@@ -1,0 +1,113 @@
+{
+  "document": "OFFLINE_DESIGN_MANIFEST",
+  "version": "v1",
+  "written_before_variant_comparison": true,
+  "label": "DESIGN_FREEZE_NOT_RCT_MANIFEST",
+  "historical_data_policy": {
+    "v222_archive": "development set only",
+    "primary_outcome_not_for_parameter_selection": true,
+    "rcg_proxy_offline_only": true,
+    "rcg_proxy_limitation": "Historical dumps lack full perceived opponent sets; lane/ETA use RCG opponents as labeled proxy. decision_parity on proxy ≠ runtime validation. Full WM dump required before any RCT."
+  },
+  "forbidden": [
+    "F15 offsets / orbit invalid primary",
+    "Filter-only of F15 candidates as the generator",
+    "Relax lane/race/progression to force exposure",
+    "RCG as runtime input",
+    "Future cycles / historical outcomes / arm labels as inputs"
+  ],
+  "attack_frame": {
+    "convention": "team_attack_plus_x",
+    "units": "meters; time seconds; angles degrees",
+    "cycle_dt_s": 0.1,
+    "horizon_cycles": 15,
+    "horizon_s": 1.5
+  },
+  "regions": {
+    "REACHABLE_REGION": {
+      "formula": "Anisotropic wedge: points p with runner_dist(p)<=R_max AND angle_diff(body_dir, p-runner)<=theta_max; body_dir from perceived vel if ||vel||>=0.3 else facing carrier→forward(+x); R_max=8.5m; theta_max=75deg; ETA=dist/v_run with v_run=7.0 m/s and turn penalty = angle_diff/180 * 0.25s; require ETA+turn_penalty<=1.5s"
+    },
+    "PASS_CORRIDOR_REGION": {
+      "formula": "Segment clearance(P9,p)=min distance of opponents to segment >=2.0m; pass_dist in [3,28]m; not receiver_offside with margin 1.0m"
+    },
+    "RACE_REGION": {
+      "formula": "ETA_def(nearest_opp_to_p)/v_run - ETA_runner >= 0.20s; same v_run=7.0"
+    },
+    "ONSIDE_REGION": {
+      "formula": "offside_line_x - p.x >= 1.0m"
+    },
+    "PROGRESSION_REGION": {
+      "formula": "gain_x=p.x-carrier.x >= -1.0 OR (abs(p.y-carrier.y)>=1.0 AND gain_x>=-3.0)"
+    },
+    "TEAM_SHAPE_REGION": {
+      "formula": "min dist to other teammates (excl carrier,runner) >= 2.5m; field clamp"
+    }
+  },
+  "hard_invariants_first": [
+    "in_field",
+    "onside",
+    "pass_distance",
+    "team_separation"
+  ],
+  "hard_joint_second": [
+    "pass_lane_clearance",
+    "runner_eta_window",
+    "defender_race_margin",
+    "progression"
+  ],
+  "score_among_full_pass": {
+    "order": [
+      "race_margin desc",
+      "lane_clearance desc",
+      "runner_eta asc",
+      "gain_x desc",
+      "team_sep desc",
+      "generation_index asc"
+    ],
+    "note": "Score never rescues a hard failure"
+  },
+  "variants": {
+    "J0_REACHABLE_LATTICE": {
+      "raw_cap": 48,
+      "method": "Polar lattice around runner: radials [2,3.5,5,6.5,8] x angles body_dir + [-60,-30,-15,0,15,30,60] truncated to REACHABLE; evaluate_all_constraints; select max score among full-pass"
+    },
+    "J1_PASS_LANE_SEEDED": {
+      "raw_cap": 48,
+      "method": "From carrier, rays at angles [-60,-40,-20,-10,0,10,20,40,60] deg toward +x; sample distances [5,8,11,14,18,22]m; keep points in REACHABLE∩ONSIDE∩PASS_DIST; then joint filters; select max score among full-pass"
+    },
+    "J2_JOINT_BOUNDARY_SEARCH": {
+      "raw_cap": 48,
+      "method": "Seed: (a) points on offside_line-1.5 along y in runner±12m; (b) midpoints between nearest 4 opponents projected into reachable wedge; (c) reach-boundary arc at R=7.5; (d) points where approx race margin==0.25 along runner→forward; filter joint; select max score among full-pass"
+    }
+  },
+  "compute_budget": {
+    "max_raw_candidates": 48,
+    "max_evaluated": 48,
+    "spatial_resolution_m_nominal": 1.5,
+    "max_refinements": 0,
+    "deterministic_order": true,
+    "tie_break": "generation_index ascending",
+    "estimated_usec_budget_per_cycle": 800,
+    "on_budget_exhausted": "stop enumeration; select best full-pass seen; else EMPTY_REGION"
+  },
+  "exposure_bars_pre_registered": {
+    "min_selection_rate_among_historical_eligible_states": 0.35,
+    "min_geometric_useful_fraction_among_selected": 0.50,
+    "max_dry_match_fraction": 0.50,
+    "runner_dominant_max_share": 0.75,
+    "match_dominant_max_share": 0.20,
+    "zero_offside_among_selected_proxy": true,
+    "zero_hard_gate_violations": true
+  },
+  "robustness": {
+    "seed": 20260929,
+    "n_perturbations_per_state": 6,
+    "runner_jitter_m": 0.25,
+    "opponent_jitter_m": 0.35,
+    "offside_jitter_m": 0.50,
+    "carrier_jitter_m": 0.20,
+    "max_selected_to_empty_flip_rate": 0.30,
+    "prefer_interior": "among full-pass, soft penalty if race_margin<0.35 or clearance<2.4"
+  },
+  "f15_reference_column": "diagnostic only; F15 remains frozen/disabled in production"
+}

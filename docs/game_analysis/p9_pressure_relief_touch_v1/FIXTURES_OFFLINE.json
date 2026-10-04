@@ -1,0 +1,102 @@
+{
+  "cases": [
+    {
+      "id": "predicted_control_ok",
+      "expect_eligible": true,
+      "got": true,
+      "exclusions": [],
+      "pass": true
+    },
+    {
+      "id": "kickable_limit_loss",
+      "expect_eligible": false,
+      "got": false,
+      "exclusions": [
+        "NEXT_CYCLE_NOT_KICKABLE"
+      ],
+      "pass": true
+    },
+    {
+      "id": "opponent_wins_race",
+      "expect_eligible": false,
+      "got": false,
+      "exclusions": [
+        "NO_SAFE_ACTION"
+      ],
+      "pass": true
+    },
+    {
+      "id": "ball_near_sideline_field_safe",
+      "expect_eligible": "any_if_field_ok",
+      "got": false,
+      "exclusions": [
+        "PRESSURE_INCREASE"
+      ],
+      "pass": true
+    },
+    {
+      "id": "high_initial_ball_vel",
+      "expect_eligible": "feasible_only",
+      "got": false,
+      "exclusions": [
+        "KICK_NOT_FEASIBLE"
+      ],
+      "pass": true
+    },
+    {
+      "id": "symmetry_left_right",
+      "expect_eligible": "symmetric",
+      "got": [
+        true,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "id": "determinism",
+      "pass": true,
+      "got": {
+        "candidate_id": "dir-90_r5.0_k0",
+        "dir_deg": -90,
+        "kind": "LATERAL_ESCAPE",
+        "geom_radius_ref": 5.0,
+        "first_speed": 0.7749218831743514,
+        "kick_power": 34.41638945020515,
+        "touch_target": [
+          0.5,
+          -0.7749218831743514
+        ],
+        "self_t1": [
+          0.0,
+          0.0
+        ],
+        "self_ball_dist_t1": 0.9222276969504241,
+        "kickable_margin_t1": 2.2303049575955747e-05,
+        "min_opp_dist_t0": 7.5,
+        "min_opp_dist_t1": 7.539927315632591,
+        "press_delta": 0.039927315632590776,
+        "progress_x": 0.0,
+        "max_speed_along_dir": 2.251607142857143,
+        "primitive": "Body_KickOneStep",
+        "force_mode": false,
+        "installs_intention": false
+      }
+    },
+    {
+      "id": "margin_monotonic",
+      "pass": true,
+      "loose": true,
+      "tight": true
+    },
+    {
+      "id": "safe_back_pass",
+      "pass": true,
+      "exclusions": [
+        "SAFE_BACK_PASS"
+      ]
+    }
+  ],
+  "all_pass": true,
+  "unsafe_accepts": 0,
+  "zero_unsafe_accepts": true
+}

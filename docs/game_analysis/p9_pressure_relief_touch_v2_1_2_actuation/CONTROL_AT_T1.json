@@ -1,0 +1,254 @@
+{
+  "rows": [
+    {
+      "touch_id": "k0v212touch-k0poss-live-262-262-dir-15_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.9439600521208495,
+      "kickable_area": 1.13023
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1362-1362-dir-90_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.977024180867599,
+      "kickable_area": 1.13023
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4028-4028-dir-60_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.9338217924208028,
+      "kickable_area": 1.13023
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4068-4075-dir90_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 1.007758403586892,
+      "kickable_area": 1.13023
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4421-4421-dir-90_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.9689634926043394,
+      "kickable_area": 1.13023
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4898-4908-dir-90_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8497464327668572,
+      "kickable_area": 1.13023
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5201-5201-dir-60_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.7318711635253857,
+      "kickable_area": 1.13023
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5263-5263-dir-90_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 1.050327967827194,
+      "kickable_area": 1.13023
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5729-5729-dir-90_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 1.0407562875140364,
+      "kickable_area": 1.13023
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-438-447-dir-60_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8345524908596212,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-638-638-dir-15_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8514581492944915,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1648-1648-dir-90_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8558698791288292,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1793-1800-dir90_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8085390404921731,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1914-1914-dir-30_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.7699811231452354,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-2808-2808-dir-90_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.7605585118845258,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-2831-2831-dir-90_r3.5_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.7093534873390009,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-3220-3220-dir-90_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8058141038726009,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5333-5333-dir-90_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.7434501731790795,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5481-5481-dir0_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.7023998932232254,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5838-5838-dir-60_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8083386542780197,
+      "kickable_area": 0.989649
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-300-306-dir-90_r2.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8543224683923506,
+      "kickable_area": 0.99987
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1264-1264-dir-30_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8355060322942012,
+      "kickable_area": 0.99987
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1851-1851-dir0_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.8123611819874222,
+      "kickable_area": 0.99987
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-2874-2874-dir-90_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.7348823035017233,
+      "kickable_area": 0.99987
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4363-4363-dir-15_r5.0_k0",
+      "p9_kickable_rcg_t1": true,
+      "p9_kickable_wm_t1": true,
+      "opp_kickable_t1": false,
+      "ball_in_t1": true,
+      "ball_in_t2": true,
+      "dist_t1": 0.5087349211524606,
+      "kickable_area": 0.99987
+    }
+  ]
+}

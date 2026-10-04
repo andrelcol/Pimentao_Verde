@@ -1,0 +1,388 @@
+{
+  "generation": {
+    "n": 23,
+    "ok": 23,
+    "rate": 1.0
+  },
+  "selection": {
+    "n": 23,
+    "ok": 19,
+    "rate": 0.8260869565217391
+  },
+  "n": 23,
+  "ok": 19,
+  "rate": 0.8260869565217391,
+  "pass": false,
+  "generation_pass": true,
+  "details": [
+    {
+      "key": "exploratory|match_1_match_20260927_025558_Rinobot-Team_vs_unknown_right|11|401",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        17.56150945854158,
+        -16.47657785930063
+      ],
+      "offline": [
+        17.56150945854158,
+        -16.47657785930063
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "exploratory|match_1_match_20260927_025558_Rinobot-Team_vs_unknown_right|11|407",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        16.52002769691746,
+        -15.15734874794663
+      ],
+      "offline": [
+        16.52002769691746,
+        -15.15734874794663
+      ],
+      "offline_index": 1,
+      "runtime_index": 1
+    },
+    {
+      "key": "exploratory|match_1_match_20260927_025558_Rinobot-Team_vs_unknown_right|11|672",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        14.433815082791558,
+        -17.517815561833253
+      ],
+      "offline": [
+        14.433815082791558,
+        -17.517815561833253
+      ],
+      "offline_index": 3,
+      "runtime_index": 3
+    },
+    {
+      "key": "exploratory|match_1_match_20260927_025558_Rinobot-Team_vs_unknown_right|11|924",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        20.060168745070378,
+        -14.919012456674146
+      ],
+      "offline": [
+        20.060168745070378,
+        -14.919012456674146
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "exploratory|match_1_match_20260927_025558_Rinobot-Team_vs_unknown_right|11|931",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        22.51105595991338,
+        -13.812794726767502
+      ],
+      "offline": [
+        22.51105595991338,
+        -13.812794726767502
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_080123_Rinobot-Team_vs_unknown_right|11|852",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        20.768856684432585,
+        -16.163215690516797
+      ],
+      "offline": [
+        20.768856684432585,
+        -16.163215690516797
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_080123_Rinobot-Team_vs_unknown_right|11|859",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        19.59236502985777,
+        -16.35094904889616
+      ],
+      "offline": [
+        19.59236502985777,
+        -16.35094904889616
+      ],
+      "offline_index": 1,
+      "runtime_index": 1
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_080123_Rinobot-Team_vs_unknown_right|11|872",
+      "gen_ok": true,
+      "sel_ok": false,
+      "dist": 3.8140613179549145,
+      "runtime": [
+        24.84508685804615,
+        -16.303080821924663
+      ],
+      "offline": [
+        22.927725080188075,
+        -13.005993084249353
+      ],
+      "offline_index": 0,
+      "runtime_index": 4
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_081223_Rinobot-Team_vs_unknown_right|11|633",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 3.552713678800501e-15,
+      "runtime": [
+        16.439084522656575,
+        -15.148486770030335
+      ],
+      "offline": [
+        16.43908452265657,
+        -15.148486770030335
+      ],
+      "offline_index": 1,
+      "runtime_index": 1
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_081223_Rinobot-Team_vs_unknown_right|10|646",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 1.7763568394002505e-15,
+      "runtime": [
+        22.187134387230824,
+        -10.091285832974068
+      ],
+      "offline": [
+        22.187134387230824,
+        -10.091285832974066
+      ],
+      "offline_index": 11,
+      "runtime_index": 11
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_081223_Rinobot-Team_vs_unknown_right|11|948",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        23.318719175013147,
+        -16.385610085367453
+      ],
+      "offline": [
+        23.318719175013147,
+        -16.385610085367453
+      ],
+      "offline_index": 2,
+      "runtime_index": 2
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_081223_Rinobot-Team_vs_unknown_right|11|997",
+      "gen_ok": true,
+      "sel_ok": false,
+      "dist": 3.934049485558317,
+      "runtime": [
+        21.024425740008738,
+        -14.014371700896632
+      ],
+      "offline": [
+        24.953923308957243,
+        -13.825178121593733
+      ],
+      "offline_index": 0,
+      "runtime_index": 3
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_081223_Rinobot-Team_vs_unknown_right|11|1005",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        26.48551888735237,
+        -13.122710280536523
+      ],
+      "offline": [
+        26.48551888735237,
+        -13.122710280536523
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_081223_Rinobot-Team_vs_unknown_right|11|1831",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        21.766559095617662,
+        -19.5689988448086
+      ],
+      "offline": [
+        21.766559095617662,
+        -19.5689988448086
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_081223_Rinobot-Team_vs_unknown_right|11|1839",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        22.90305257271524,
+        -16.92915036000496
+      ],
+      "offline": [
+        22.90305257271524,
+        -16.92915036000496
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_081223_Rinobot-Team_vs_unknown_right|11|2172",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        14.493498971128366,
+        -14.973603108532672
+      ],
+      "offline": [
+        14.493498971128366,
+        -14.973603108532672
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_083422_Rinobot-Team_vs_unknown_right|11|709",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        13.4258695074423,
+        -13.894604506809591
+      ],
+      "offline": [
+        13.4258695074423,
+        -13.894604506809591
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_083422_Rinobot-Team_vs_unknown_right|11|714",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        17.511764554970597,
+        -13.610944365957614
+      ],
+      "offline": [
+        17.511764554970597,
+        -13.610944365957614
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "confirmatory|match_1_match_20260927_083422_Rinobot-Team_vs_unknown_right|11|716",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        19.081685153947205,
+        -13.510258304238283
+      ],
+      "offline": [
+        19.081685153947205,
+        -13.510258304238283
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "extension|match_1_match_20260927_114843_Rinobot-Team_vs_unknown_right|11|665",
+      "gen_ok": true,
+      "sel_ok": false,
+      "dist": 3.9340494855583117,
+      "runtime": [
+        18.058776179684042,
+        -15.666869769012088
+      ],
+      "offline": [
+        21.65460449356648,
+        -17.262728187513865
+      ],
+      "offline_index": 2,
+      "runtime_index": 1
+    },
+    {
+      "key": "extension|match_1_match_20260927_114843_Rinobot-Team_vs_unknown_right|11|668",
+      "gen_ok": true,
+      "sel_ok": false,
+      "dist": 4.043433205195551,
+      "runtime": [
+        20.37472989706417,
+        -15.147149531181206
+      ],
+      "offline": [
+        16.706820724919677,
+        -16.848852910086077
+      ],
+      "offline_index": 13,
+      "runtime_index": 0
+    },
+    {
+      "key": "extension|match_1_match_20260927_114843_Rinobot-Team_vs_unknown_right|11|672",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        22.402400324195067,
+        -13.78627331555682
+      ],
+      "offline": [
+        22.402400324195067,
+        -13.78627331555682
+      ],
+      "offline_index": 0,
+      "runtime_index": 0
+    },
+    {
+      "key": "extension|match_1_match_20260927_120942_Rinobot-Team_vs_unknown_right|11|827",
+      "gen_ok": true,
+      "sel_ok": true,
+      "dist": 0.0,
+      "runtime": [
+        16.40946024735254,
+        -16.5392859166259
+      ],
+      "offline": [
+        16.40946024735254,
+        -16.5392859166259
+      ],
+      "offline_index": 1,
+      "runtime_index": 1
+    }
+  ],
+  "note": "selection_parity uses RCG world; mismatches expected when runtime WorldModel differs from RCG"
+}

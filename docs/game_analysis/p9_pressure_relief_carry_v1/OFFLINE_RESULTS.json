@@ -1,0 +1,2106 @@
+{
+  "manifest_frozen_before_replay": true,
+  "archive": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614",
+  "n_NO_SUPPORT": 47,
+  "verdict": "ONE_ACTION_CARRY_FEASIBLE",
+  "chosen_specification": "D0_ONE_ACTION_CARRY",
+  "bar_failures_on_chosen_path": [],
+  "comparison_table": {
+    "Current": {
+      "eligible": 0,
+      "note": "current P9 behavior; treatment not applied",
+      "fallback_shadow": {
+        "LATERAL_ESCAPE": 18,
+        "CONTROLLED_DRIBBLE": 25,
+        "SAFE_BACK_PASS": 4
+      }
+    },
+    "D0_ONE_ACTION_CARRY": {
+      "variant": "D0_ONE_ACTION_CARRY",
+      "n_nosup": 47,
+      "n_prefilter_excl_safe_back": 43,
+      "eligible": 35,
+      "candidate_available_events": 47,
+      "candidate_safe_events": 41,
+      "dry_among_structural": 6,
+      "dry_rate_structural": 0.14634146341463414,
+      "kind_share": {
+        "lateral": 0.42857142857142855,
+        "diagonal": 0.2857142857142857,
+        "frontal": 0.2857142857142857
+      },
+      "direction_share": {
+        "-60": 0.14285714285714285,
+        "-30": 0.2857142857142857,
+        "-15": 0.11428571428571428,
+        "15": 0.02857142857142857,
+        "0": 0.14285714285714285,
+        "-90": 0.14285714285714285,
+        "90": 0.08571428571428572,
+        "60": 0.05714285714285714
+      },
+      "max_direction_share": 0.2857142857142857,
+      "max_match_share": 0.45714285714285713,
+      "n_matches_with_eligible": 3,
+      "median_target_dist": 3.5,
+      "median_pressure_delta": 3.0673645360986415,
+      "median_intercept_margin_s": 0.512072183210562,
+      "median_sideline_margin": 2.20966751732702,
+      "median_turn_deg": 26.00000000000003,
+      "median_progress_x": 3.031088913245533,
+      "next_pass_rate": 0.2,
+      "runtime_us_p50": 94,
+      "runtime_us_p90": 94,
+      "runtime_us_p99": 94,
+      "exclusion_counts": {
+        "no_safe_corridor": 6,
+        "safe_back_pass_preferred": 4,
+        "priority_safe_pass": 2
+      },
+      "fallback_among_eligible": {
+        "LATERAL_ESCAPE": 15,
+        "CONTROLLED_DRIBBLE": 20
+      }
+    },
+    "D1_SHORT_LOCKED_CARRY": {
+      "variant": "D1_SHORT_LOCKED_CARRY",
+      "n_nosup": 47,
+      "n_prefilter_excl_safe_back": 43,
+      "eligible": 35,
+      "candidate_available_events": 47,
+      "candidate_safe_events": 41,
+      "dry_among_structural": 6,
+      "dry_rate_structural": 0.14634146341463414,
+      "kind_share": {
+        "lateral": 0.42857142857142855,
+        "diagonal": 0.2857142857142857,
+        "frontal": 0.2857142857142857
+      },
+      "direction_share": {
+        "-60": 0.14285714285714285,
+        "-30": 0.2857142857142857,
+        "-15": 0.11428571428571428,
+        "15": 0.02857142857142857,
+        "0": 0.14285714285714285,
+        "-90": 0.14285714285714285,
+        "90": 0.08571428571428572,
+        "60": 0.05714285714285714
+      },
+      "max_direction_share": 0.2857142857142857,
+      "max_match_share": 0.45714285714285713,
+      "n_matches_with_eligible": 3,
+      "median_target_dist": 3.5,
+      "median_pressure_delta": 3.0673645360986415,
+      "median_intercept_margin_s": 0.512072183210562,
+      "median_sideline_margin": 2.20966751732702,
+      "median_turn_deg": 26.00000000000003,
+      "median_progress_x": 3.031088913245533,
+      "next_pass_rate": 0.2,
+      "runtime_us_p50": 94,
+      "runtime_us_p90": 94,
+      "runtime_us_p99": 94,
+      "exclusion_counts": {
+        "no_safe_corridor": 6,
+        "safe_back_pass_preferred": 4,
+        "priority_safe_pass": 2
+      },
+      "fallback_among_eligible": {
+        "LATERAL_ESCAPE": 15,
+        "CONTROLLED_DRIBBLE": 20
+      }
+    },
+    "D2_EXISTING_DRIBBLE_PRIMITIVE": {
+      "variant": "D2_EXISTING_DRIBBLE_PRIMITIVE",
+      "n_nosup": 47,
+      "n_prefilter_excl_safe_back": 43,
+      "eligible": 35,
+      "candidate_available_events": 47,
+      "candidate_safe_events": 41,
+      "dry_among_structural": 6,
+      "dry_rate_structural": 0.14634146341463414,
+      "kind_share": {
+        "lateral": 0.37142857142857144,
+        "diagonal": 0.22857142857142856,
+        "frontal": 0.4
+      },
+      "direction_share": {
+        "-90": 0.17142857142857143,
+        "-30": 0.22857142857142856,
+        "-15": 0.17142857142857143,
+        "0": 0.2,
+        "15": 0.02857142857142857,
+        "-60": 0.05714285714285714,
+        "90": 0.11428571428571428,
+        "60": 0.02857142857142857
+      },
+      "max_direction_share": 0.22857142857142856,
+      "max_match_share": 0.45714285714285713,
+      "n_matches_with_eligible": 3,
+      "median_target_dist": 5.0,
+      "median_pressure_delta": 3.749597437258638,
+      "median_intercept_margin_s": 0.5110562303653405,
+      "median_sideline_margin": 2.300391025753882,
+      "median_turn_deg": 23.0,
+      "median_progress_x": 4.330127018922191,
+      "next_pass_rate": 0.2,
+      "runtime_us_p50": 121,
+      "runtime_us_p90": 121,
+      "runtime_us_p99": 121,
+      "exclusion_counts": {
+        "no_safe_corridor": 6,
+        "safe_back_pass_preferred": 4,
+        "priority_safe_pass": 2
+      },
+      "fallback_among_eligible": {
+        "LATERAL_ESCAPE": 15,
+        "CONTROLLED_DRIBBLE": 20
+      }
+    }
+  },
+  "robustness": {
+    "D0_ONE_ACTION_CARRY": {
+      "n_trials": 376,
+      "selected_to_empty_rate": 0.005319148936170213,
+      "direction_flip_rate": 0.07180851063829788,
+      "safety_gate_flip_rate": 0.007978723404255319,
+      "bars": {
+        "perturb_m": 0.15,
+        "perturb_deg": 5.0,
+        "n_trials_per_event": 8,
+        "max_selected_to_empty_rate": 0.25,
+        "max_direction_flip_rate": 0.35,
+        "max_safety_gate_flip_rate": 0.3
+      },
+      "pass": true
+    },
+    "D1_SHORT_LOCKED_CARRY": {
+      "n_trials": 376,
+      "selected_to_empty_rate": 0.005319148936170213,
+      "direction_flip_rate": 0.07180851063829788,
+      "safety_gate_flip_rate": 0.007978723404255319,
+      "bars": {
+        "perturb_m": 0.15,
+        "perturb_deg": 5.0,
+        "n_trials_per_event": 8,
+        "max_selected_to_empty_rate": 0.25,
+        "max_direction_flip_rate": 0.35,
+        "max_safety_gate_flip_rate": 0.3
+      },
+      "pass": true
+    },
+    "D2_EXISTING_DRIBBLE_PRIMITIVE": {
+      "n_trials": 376,
+      "selected_to_empty_rate": 0.005319148936170213,
+      "direction_flip_rate": 0.047872340425531915,
+      "safety_gate_flip_rate": 0.007978723404255319,
+      "bars": {
+        "perturb_m": 0.15,
+        "perturb_deg": 5.0,
+        "n_trials_per_event": 8,
+        "max_selected_to_empty_rate": 0.25,
+        "max_direction_flip_rate": 0.35,
+        "max_safety_gate_flip_rate": 0.3
+      },
+      "pass": true
+    }
+  },
+  "primary_outcome": {
+    "id": "RETAINED_POSSESSION_WITH_NONNEGATIVE_PROGRESS",
+    "window_cycles": 10,
+    "retained_possession": true,
+    "opponent_possession_fails": true,
+    "tackle_fails": true,
+    "ball_out_fails": true,
+    "min_net_progress_x_m": 0.0,
+    "max_tolerated_regression_x_m": 1.5,
+    "censoring": [
+      "restart",
+      "time_over",
+      "half_end"
+    ],
+    "missing_policy": "exclude_from_primary_if_wm_incomplete",
+    "must_not_reward_indefinite_lateral": true,
+    "rejected_alternative": "RETAINED_AND_CREATED_OPTION_WITHIN_WINDOW"
+  },
+  "selected_events": [
+    {
+      "cycle": 437,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -60,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          -8.344666664527582,
+          -28.84143020850116
+        ],
+        "score": 42.50452306571179,
+        "metrics": {
+          "sideline_margin": 5.1585697914988415,
+          "endline_margin": 44.15533333547242,
+          "intercept_margin_s": 2.004892338323674,
+          "turn_deg": 7.0,
+          "pressure_now": 15.740880719366336,
+          "pressure_at_target": 17.534246368265716,
+          "progress_x": 1.75,
+          "carry_dist": 3.500000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.372648154437231
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 447,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -60,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          -3.9409085044412753,
+          -31.85459435571867
+        ],
+        "score": 41.68958282690016,
+        "metrics": {
+          "sideline_margin": 2.145405644281329,
+          "endline_margin": 48.559091495558725,
+          "intercept_margin_s": 1.4863951131135082,
+          "turn_deg": 25.0,
+          "pressure_now": 10.405923830316409,
+          "pressure_at_target": 13.90476579179456,
+          "progress_x": 1.7500000000000004,
+          "carry_dist": 3.5000000000000013,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.498841961478151
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 453,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 3.5,
+        "kind": "diagonal",
+        "target": [
+          2.0817437431314953,
+          -31.457226936599223
+        ],
+        "score": 34.60396911849885,
+        "metrics": {
+          "sideline_margin": 2.5427730634007766,
+          "endline_margin": 50.4182562568685,
+          "intercept_margin_s": 1.0099979744059628,
+          "turn_deg": 23.0,
+          "pressure_now": 7.526673256878058,
+          "pressure_at_target": 10.56998582084174,
+          "progress_x": 3.0310889132455356,
+          "carry_dist": 3.5000000000000004,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.043312563963682
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 459,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 3.5,
+        "kind": "diagonal",
+        "target": [
+          7.242722304601919,
+          -32.31656604468504
+        ],
+        "score": 33.71033373460189,
+        "metrics": {
+          "sideline_margin": 1.6834339553149604,
+          "endline_margin": 45.25727769539808,
+          "intercept_margin_s": 0.8303283830772055,
+          "turn_deg": 22.999999999999943,
+          "pressure_now": 6.057210999999998,
+          "pressure_at_target": 9.312298681540437,
+          "progress_x": 3.0310889132455356,
+          "carry_dist": 3.4999999999999987,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.255087681540439
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 467,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -15,
+        "radius": 3.5,
+        "kind": "frontal",
+        "target": [
+          14.769141460600693,
+          -32.44761882163309
+        ],
+        "score": 33.80248624629299,
+        "metrics": {
+          "sideline_margin": 1.5523811783669075,
+          "endline_margin": 37.73085853939931,
+          "intercept_margin_s": 0.8990634857450115,
+          "turn_deg": 7.999999999999943,
+          "pressure_now": 6.694254,
+          "pressure_at_target": 9.79344440021508,
+          "progress_x": 3.38074039201174,
+          "carry_dist": 3.5,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.09919040021508
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 475,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 15,
+        "radius": 3.5,
+        "kind": "frontal",
+        "target": [
+          22.061861247461614,
+          -31.79033248267298
+        ],
+        "score": 27.466193270466427,
+        "metrics": {
+          "sideline_margin": 2.20966751732702,
+          "endline_margin": 30.438138752538386,
+          "intercept_margin_s": 0.7702431859886231,
+          "turn_deg": 22.0,
+          "pressure_now": 6.694253999999999,
+          "pressure_at_target": 8.891702301920361,
+          "progress_x": 3.380740392011738,
+          "carry_dist": 3.499999999999999,
+          "congestion": 0,
+          "dangerous_dist_gain": 2.197448301920362
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 480,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 0,
+        "radius": 3.5,
+        "kind": "frontal",
+        "target": [
+          25.818008318527,
+          -31.699608974246118
+        ],
+        "score": 32.10377114346246,
+        "metrics": {
+          "sideline_margin": 2.300391025753882,
+          "endline_margin": 26.681991681473,
+          "intercept_margin_s": 0.7333633148108318,
+          "turn_deg": 22.0,
+          "pressure_now": 5.5312118259953875,
+          "pressure_at_target": 8.633543203675822,
+          "progress_x": 3.5,
+          "carry_dist": 3.5,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.102331377680435
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 483,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -15,
+        "radius": 3.5,
+        "kind": "frontal",
+        "target": [
+          27.519661882343616,
+          -31.799018743914694
+        ],
+        "score": 32.62522608437342,
+        "metrics": {
+          "sideline_margin": 2.2009812560853064,
+          "endline_margin": 24.980338117656384,
+          "intercept_margin_s": 0.6094856236557288,
+          "turn_deg": 37.0,
+          "pressure_now": 4.293425402339302,
+          "pressure_at_target": 7.7663993655901,
+          "progress_x": 3.380740392011738,
+          "carry_dist": 3.499999999999999,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.472973963250798
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 492,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -15,
+        "radius": 3.5,
+        "kind": "frontal",
+        "target": [
+          35.155729380852904,
+          -31.36326532863518
+        ],
+        "score": 31.7764490343223,
+        "metrics": {
+          "sideline_margin": 2.6367346713648203,
+          "endline_margin": 17.344270619147096,
+          "intercept_margin_s": 0.512072183210562,
+          "turn_deg": 23.0,
+          "pressure_now": 3.6240117126755624,
+          "pressure_at_target": 7.084505282473936,
+          "progress_x": 3.3807403920117416,
+          "carry_dist": 3.5000000000000027,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.4604935697983734
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 495,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 3.5,
+        "kind": "diagonal",
+        "target": [
+          36.94177567419264,
+          -31.875790522791643
+        ],
+        "score": 30.067351487921954,
+        "metrics": {
+          "sideline_margin": 2.124209477208357,
+          "endline_margin": 15.558224325807359,
+          "intercept_margin_s": 0.3831878589059415,
+          "turn_deg": 38.0,
+          "pressure_now": 2.721680999999999,
+          "pressure_at_target": 6.182315012341588,
+          "progress_x": 3.031088913245533,
+          "carry_dist": 3.4999999999999982,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.4606340123415893
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 498,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 3.5,
+        "kind": "diagonal",
+        "target": [
+          37.75550363617409,
+          -32.39367905354956
+        ],
+        "score": 25.459003401974606,
+        "metrics": {
+          "sideline_margin": 1.6063209464504382,
+          "endline_margin": 14.74449636382591,
+          "intercept_margin_s": 0.32183682140131403,
+          "turn_deg": 29.99999999999997,
+          "pressure_now": 3.010309805628711,
+          "pressure_at_target": 5.752857749809197,
+          "progress_x": 3.031088913245533,
+          "carry_dist": 3.4999999999999982,
+          "congestion": 0,
+          "dangerous_dist_gain": 2.7425479441804854
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 500,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -15,
+        "radius": 3.5,
+        "kind": "frontal",
+        "target": [
+          38.54353595913195,
+          -32.39347521234766
+        ],
+        "score": 24.94813502599399,
+        "metrics": {
+          "sideline_margin": 1.60652478765234,
+          "endline_margin": 13.956464040868049,
+          "intercept_margin_s": 0.4065080263012575,
+          "turn_deg": 45.0,
+          "pressure_now": 3.844677647405957,
+          "pressure_at_target": 6.345556184108801,
+          "progress_x": 3.380740392011738,
+          "carry_dist": 3.499999999999999,
+          "congestion": 0,
+          "dangerous_dist_gain": 2.5042700336755415
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 502,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 0,
+        "radius": 3.5,
+        "kind": "frontal",
+        "target": [
+          39.17248497614025,
+          -32.35831361801673
+        ],
+        "score": 22.676252475263166,
+        "metrics": {
+          "sideline_margin": 1.6416863819832699,
+          "endline_margin": 13.327515023859753,
+          "intercept_margin_s": 0.46141080430412384,
+          "turn_deg": 59.0,
+          "pressure_now": 4.813216632126149,
+          "pressure_at_target": 6.729875630128867,
+          "progress_x": 3.5,
+          "carry_dist": 3.5,
+          "congestion": 0,
+          "dangerous_dist_gain": 2.1134721260882445
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 597,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 3.5,
+        "kind": "diagonal",
+        "target": [
+          50.58235985647492,
+          -29.43074605798728
+        ],
+        "score": 35.632631994529724,
+        "metrics": {
+          "sideline_margin": 4.569253942012718,
+          "endline_margin": 1.9176401435250767,
+          "intercept_margin_s": 0.9592012352239576,
+          "turn_deg": 120.00000000000001,
+          "pressure_now": 6.7648214936045035,
+          "pressure_at_target": 10.214408646567701,
+          "progress_x": 3.031088913245533,
+          "carry_dist": 3.4999999999999982,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.449587152963198
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 1023,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -90,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          -5.262143873070277,
+          -31.722625545949207
+        ],
+        "score": 25.022913105720306,
+        "metrics": {
+          "sideline_margin": 2.2773744540507934,
+          "endline_margin": 47.23785612692972,
+          "intercept_margin_s": 1.301497608169102,
+          "turn_deg": 32.0,
+          "pressure_now": 11.7000707326946,
+          "pressure_at_target": 12.610483257183715,
+          "progress_x": 0.0,
+          "carry_dist": 3.5,
+          "congestion": 0,
+          "dangerous_dist_gain": 0.9104125244891144
+        },
+        "next_pass": true,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 1027,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -90,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          -3.979300785059014,
+          -32.220985016964704
+        ],
+        "score": 22.10418826162113,
+        "metrics": {
+          "sideline_margin": 1.779014983035296,
+          "endline_margin": 48.52069921494098,
+          "intercept_margin_s": 1.1800421455227013,
+          "turn_deg": 74.0,
+          "pressure_now": 11.045719571522921,
+          "pressure_at_target": 11.760295018658908,
+          "progress_x": 0.0,
+          "carry_dist": 3.5,
+          "congestion": 0,
+          "dangerous_dist_gain": 0.7145754471359869
+        },
+        "next_pass": true,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 841,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 3.5,
+        "kind": "diagonal",
+        "target": [
+          9.553090464079816,
+          -30.81573904918086
+        ],
+        "score": 28.772244697887892,
+        "metrics": {
+          "sideline_margin": 3.184260950819141,
+          "endline_margin": 42.946909535920184,
+          "intercept_margin_s": 0.2482492602970663,
+          "turn_deg": 22.0,
+          "pressure_now": 1.8258452783089338,
+          "pressure_at_target": 5.237744822079465,
+          "progress_x": 3.0310889132455365,
+          "carry_dist": 3.500000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.4118995437705313
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 860,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 0,
+        "radius": 3.5,
+        "kind": "frontal",
+        "target": [
+          27.135380223942697,
+          -31.706399605911113
+        ],
+        "score": 26.15371744734211,
+        "metrics": {
+          "sideline_margin": 2.2936003940888874,
+          "endline_margin": 25.364619776057303,
+          "intercept_margin_s": 0.31386479870962936,
+          "turn_deg": 9.0,
+          "pressure_now": 2.9017050487722726,
+          "pressure_at_target": 5.697053590967405,
+          "progress_x": 3.5,
+          "carry_dist": 3.5,
+          "congestion": 0,
+          "dangerous_dist_gain": 2.7953485421951325
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 865,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 0,
+        "radius": 3.5,
+        "kind": "frontal",
+        "target": [
+          31.34684937392401,
+          -32.351302791039544
+        ],
+        "score": 27.323739115216853,
+        "metrics": {
+          "sideline_margin": 1.6486972089604564,
+          "endline_margin": 21.15315062607599,
+          "intercept_margin_s": 0.21961527967213146,
+          "turn_deg": 9.0,
+          "pressure_now": 1.825845278274487,
+          "pressure_at_target": 5.03730695770492,
+          "progress_x": 3.5,
+          "carry_dist": 3.5,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.2114616794304327
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 1000,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -90,
+        "radius": 2.0,
+        "kind": "lateral",
+        "target": [
+          13.711683385041507,
+          -32.03570184360686
+        ],
+        "score": 17.117652023627492,
+        "metrics": {
+          "sideline_margin": 1.9642981563931414,
+          "endline_margin": 38.78831661495849,
+          "intercept_margin_s": 0.7676874639247949,
+          "turn_deg": 84.0,
+          "pressure_now": 6.356101819387773,
+          "pressure_at_target": 7.373812247473564,
+          "progress_x": 0.0,
+          "carry_dist": 2.0,
+          "congestion": 0,
+          "dangerous_dist_gain": 1.017710428085791
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 1115,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 90,
+        "radius": 2.0,
+        "kind": "lateral",
+        "target": [
+          18.33901661620474,
+          -5.0910618359370226
+        ],
+        "score": 19.928061016354643,
+        "metrics": {
+          "sideline_margin": 28.908938164062977,
+          "endline_margin": 34.160983383795255,
+          "intercept_margin_s": 0.7514338545849227,
+          "turn_deg": 47.0,
+          "pressure_now": 6.204602323294606,
+          "pressure_at_target": 7.260036982094459,
+          "progress_x": 0.0,
+          "carry_dist": 2.0,
+          "congestion": 0,
+          "dangerous_dist_gain": 1.6775695156142474
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 1118,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -90,
+        "radius": 2.0,
+        "kind": "lateral",
+        "target": [
+          19.247639085909732,
+          -8.172720767442241
+        ],
+        "score": 10.772066625185088,
+        "metrics": {
+          "sideline_margin": 25.827279232557757,
+          "endline_margin": 33.25236091409027,
+          "intercept_margin_s": 0.5927030137992836,
+          "turn_deg": 133.0,
+          "pressure_now": 7.354667935546575,
+          "pressure_at_target": 6.148921096594985,
+          "progress_x": 0.0,
+          "carry_dist": 2.0,
+          "congestion": 0,
+          "dangerous_dist_gain": 1.7774813099700646
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 1124,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -90,
+        "radius": 2.0,
+        "kind": "lateral",
+        "target": [
+          20.97681672461015,
+          -9.839162371277705
+        ],
+        "score": 14.225277188682046,
+        "metrics": {
+          "sideline_margin": 24.160837628722295,
+          "endline_margin": 31.52318327538985,
+          "intercept_margin_s": 0.1551159219929007,
+          "turn_deg": 44.0,
+          "pressure_now": 1.6520934727420373,
+          "pressure_at_target": 3.085811453950306,
+          "progress_x": 0.0,
+          "carry_dist": 2.000000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": 1.4337179812082685
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 364,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 90,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          -0.9566320096747996,
+          4.990550317860229
+        ],
+        "score": 28.494288620569378,
+        "metrics": {
+          "sideline_margin": 29.00944968213977,
+          "endline_margin": 51.5433679903252,
+          "intercept_margin_s": 0.24586834208954034,
+          "turn_deg": 19.0,
+          "pressure_now": 1.825845278310361,
+          "pressure_at_target": 5.221078394626782,
+          "progress_x": 2.220446049250313e-16,
+          "carry_dist": 3.5,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.3952331163164216
+        },
+        "next_pass": true,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 366,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 90,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          -0.943663238450448,
+          6.131137074710837
+        ],
+        "score": 28.55364466116768,
+        "metrics": {
+          "sideline_margin": 27.868862925289164,
+          "endline_margin": 51.55633676154955,
+          "intercept_margin_s": 0.2160695754353012,
+          "turn_deg": 19.0,
+          "pressure_now": 1.5495733498274473,
+          "pressure_at_target": 5.012487028047108,
+          "progress_x": 2.220446049250313e-16,
+          "carry_dist": 3.4999999999999996,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.4629136782196603
+        },
+        "next_pass": true,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 512,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 0,
+        "radius": 2.0,
+        "kind": "frontal",
+        "target": [
+          16.55801472613667,
+          -32.103364076190445
+        ],
+        "score": 2.85858294884342,
+        "metrics": {
+          "sideline_margin": 1.896635923809555,
+          "endline_margin": 35.94198527386333,
+          "intercept_margin_s": 0.24129395758170458,
+          "turn_deg": 13.0,
+          "pressure_now": 4.490855220541377,
+          "pressure_at_target": 3.6890577030719323,
+          "progress_x": 2.0,
+          "carry_dist": 2.0,
+          "congestion": 0,
+          "dangerous_dist_gain": -0.8017975174694447
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 532,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 2.0,
+        "kind": "diagonal",
+        "target": [
+          21.74755508154055,
+          -31.827604269102842
+        ],
+        "score": 5.210249059941102,
+        "metrics": {
+          "sideline_margin": 2.1723957308971578,
+          "endline_margin": 30.75244491845945,
+          "intercept_margin_s": 0.34208917302074277,
+          "turn_deg": 11.0,
+          "pressure_now": 4.9631618261681325,
+          "pressure_at_target": 4.3946242111452,
+          "progress_x": 1.7320508075688785,
+          "carry_dist": 2.000000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": -0.5685376150229322
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 579,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -60,
+        "radius": 2.0,
+        "kind": "lateral",
+        "target": [
+          13.069053052569954,
+          -32.25251311740625
+        ],
+        "score": 16.901535006419603,
+        "metrics": {
+          "sideline_margin": 1.7474868825937477,
+          "endline_margin": 39.430946947430044,
+          "intercept_margin_s": 0.515501717386192,
+          "turn_deg": 8.999999999999972,
+          "pressure_now": 4.610463004004102,
+          "pressure_at_target": 5.608512021703345,
+          "progress_x": 1.0,
+          "carry_dist": 2.000000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": 0.9980490176992429
+        },
+        "next_pass": true,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 585,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 3.5,
+        "kind": "diagonal",
+        "target": [
+          16.04921613376288,
+          -31.287428738223316
+        ],
+        "score": 28.42659083666856,
+        "metrics": {
+          "sideline_margin": 2.7125712617766844,
+          "endline_margin": 36.45078386623712,
+          "intercept_margin_s": 0.20877487115653282,
+          "turn_deg": 67.0,
+          "pressure_now": 1.8940595619970892,
+          "pressure_at_target": 4.961424098095731,
+          "progress_x": 3.0310889132455365,
+          "carry_dist": 3.500000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.490607618002705
+        },
+        "next_pass": true,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 669,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -60,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          36.09648123651748,
+          -32.23878795345754
+        ],
+        "score": 32.77728341088033,
+        "metrics": {
+          "sideline_margin": 1.761212046542461,
+          "endline_margin": 16.403518763482523,
+          "intercept_margin_s": 0.8249882392611031,
+          "turn_deg": 56.0,
+          "pressure_now": 6.057211,
+          "pressure_at_target": 9.274917674827723,
+          "progress_x": 1.75,
+          "carry_dist": 3.500000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.217706674827723
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 673,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -60,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          38.64022790696214,
+          -32.22510076783028
+        ],
+        "score": 33.40604623803074,
+        "metrics": {
+          "sideline_margin": 1.774899232169723,
+          "endline_margin": 13.859772093037861,
+          "intercept_margin_s": 0.775697857701828,
+          "turn_deg": 56.0,
+          "pressure_now": 5.504255711558283,
+          "pressure_at_target": 8.929885003912796,
+          "progress_x": 1.75,
+          "carry_dist": 3.500000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.425629292354513
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 681,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 3.5,
+        "kind": "diagonal",
+        "target": [
+          44.96675181282669,
+          -31.588354571662713
+        ],
+        "score": 30.280073363286306,
+        "metrics": {
+          "sideline_margin": 2.4116454283372875,
+          "endline_margin": 7.533248187173307,
+          "intercept_margin_s": 0.4513438539388002,
+          "turn_deg": 26.00000000000003,
+          "pressure_now": 3.3249068917826987,
+          "pressure_at_target": 6.659406977571599,
+          "progress_x": 3.031088913245533,
+          "carry_dist": 3.4999999999999982,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.3345000857889007
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 686,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": -30,
+        "radius": 3.5,
+        "kind": "diagonal",
+        "target": [
+          48.9317218766194,
+          -31.96549922951339
+        ],
+        "score": 28.583405895884418,
+        "metrics": {
+          "sideline_margin": 2.034500770486609,
+          "endline_margin": 3.568278123380601,
+          "intercept_margin_s": 0.23034548780335934,
+          "turn_deg": 26.00000000000003,
+          "pressure_now": 1.6507829999999988,
+          "pressure_at_target": 5.112418414623513,
+          "progress_x": 3.031088913245533,
+          "carry_dist": 3.4999999999999982,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.4616354146235144
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 1542,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 60,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          9.278215557461307,
+          -29.260619795088
+        ],
+        "score": 28.282005350534366,
+        "metrics": {
+          "sideline_margin": 4.739380204911999,
+          "endline_margin": 43.22178444253869,
+          "intercept_margin_s": 0.4010453156080792,
+          "turn_deg": 74.0,
+          "pressure_now": 3.4422488969130365,
+          "pressure_at_target": 6.3073172092565555,
+          "progress_x": 1.75,
+          "carry_dist": 3.500000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": 2.865068312343519
+        },
+        "next_pass": true,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    },
+    {
+      "cycle": 1559,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [],
+      "eligible": true,
+      "selected": {
+        "dir_deg": 60,
+        "radius": 3.5,
+        "kind": "lateral",
+        "target": [
+          17.64998950454733,
+          -26.673155451411503
+        ],
+        "score": 28.089187113251057,
+        "metrics": {
+          "sideline_margin": 7.326844548588497,
+          "endline_margin": 34.850010495452665,
+          "intercept_margin_s": 0.22549778978590918,
+          "turn_deg": 5.0,
+          "pressure_now": 1.8258452783096257,
+          "pressure_at_target": 5.078484528501365,
+          "progress_x": 1.75,
+          "carry_dist": 3.500000000000001,
+          "congestion": 0,
+          "dangerous_dist_gain": 3.252639250191739
+        },
+        "next_pass": false,
+        "dash_count": 2,
+        "dash_power_frac": 0.6,
+        "lock_cycles": 0
+      }
+    }
+  ],
+  "exclusion_events": [
+    {
+      "cycle": 505,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [
+        "no_safe_corridor"
+      ],
+      "n_safe": 0
+    },
+    {
+      "cycle": 508,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [
+        "no_safe_corridor"
+      ],
+      "n_safe": 0
+    },
+    {
+      "cycle": 806,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [
+        "no_safe_corridor"
+      ],
+      "n_safe": 0
+    },
+    {
+      "cycle": 851,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "SAFE_BACK_PASS",
+      "exclusions": [
+        "safe_back_pass_preferred"
+      ],
+      "n_safe": 11
+    },
+    {
+      "cycle": 1121,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "SAFE_BACK_PASS",
+      "exclusions": [
+        "safe_back_pass_preferred"
+      ],
+      "n_safe": 5
+    },
+    {
+      "cycle": 551,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [
+        "no_safe_corridor"
+      ],
+      "n_safe": 0
+    },
+    {
+      "cycle": 623,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [
+        "no_safe_corridor"
+      ],
+      "n_safe": 0
+    },
+    {
+      "cycle": 675,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "SAFE_BACK_PASS",
+      "exclusions": [
+        "safe_back_pass_preferred"
+      ],
+      "n_safe": 13
+    },
+    {
+      "cycle": 678,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "SAFE_BACK_PASS",
+      "exclusions": [
+        "safe_back_pass_preferred"
+      ],
+      "n_safe": 11
+    },
+    {
+      "cycle": 729,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "exclusions": [
+        "no_safe_corridor"
+      ],
+      "n_safe": 0
+    },
+    {
+      "cycle": 1553,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [
+        "priority_safe_pass"
+      ],
+      "n_safe": 15
+    },
+    {
+      "cycle": 1556,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "exclusions": [
+        "priority_safe_pass"
+      ],
+      "n_safe": 12
+    }
+  ],
+  "exploratory_historical": [
+    {
+      "cycle": 437,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 1.75,
+        "projected_pressure_delta": 1.79336564889938,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 447,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 1.7500000000000004,
+        "projected_pressure_delta": 3.498841961478151,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 453,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 3.0310889132455356,
+        "projected_pressure_delta": 3.043312563963682,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 459,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 3.0310889132455356,
+        "projected_pressure_delta": 3.255087681540439,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 467,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 3.38074039201174,
+        "projected_pressure_delta": 3.09919040021508,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 475,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 3.380740392011738,
+        "projected_pressure_delta": 2.197448301920362,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 480,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 3.5,
+        "projected_pressure_delta": 3.102331377680435,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 483,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 3.380740392011738,
+        "projected_pressure_delta": 3.472973963250798,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 492,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 3.3807403920117416,
+        "projected_pressure_delta": 3.4604935697983734,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 495,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 3.031088913245533,
+        "projected_pressure_delta": 3.4606340123415893,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 498,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 3.031088913245533,
+        "projected_pressure_delta": 2.7425479441804854,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 500,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 3.380740392011738,
+        "projected_pressure_delta": 2.500878536702844,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 502,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 3.5,
+        "projected_pressure_delta": 1.9166589980027178,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 505,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 508,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 597,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 3.031088913245533,
+        "projected_pressure_delta": 3.449587152963198,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 1023,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 0.0,
+        "projected_pressure_delta": 0.9104125244891144,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 1027,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 0.0,
+        "projected_pressure_delta": 0.7145754471359869,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 806,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 841,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 3.0310889132455365,
+        "projected_pressure_delta": 3.4118995437705313,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 851,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "SAFE_BACK_PASS",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 860,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 3.5,
+        "projected_pressure_delta": 2.7953485421951325,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 865,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 3.5,
+        "projected_pressure_delta": 3.2114616794304327,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 1000,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 0.0,
+        "projected_pressure_delta": 1.017710428085791,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 1115,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 0.0,
+        "projected_pressure_delta": 1.0554346587998529,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 1118,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 0.0,
+        "projected_pressure_delta": -1.2057468389515904,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 1121,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "SAFE_BACK_PASS",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 1124,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 0.0,
+        "projected_pressure_delta": 1.4337179812082685,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 364,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 2.220446049250313e-16,
+        "projected_pressure_delta": 3.3952331163164216,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 366,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 2.220446049250313e-16,
+        "projected_pressure_delta": 3.4629136782196603,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 512,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "frontal",
+        "projected_progress_x": 2.0,
+        "projected_pressure_delta": -0.8017975174694447,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 532,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 1.7320508075688785,
+        "projected_pressure_delta": -0.5685376150229322,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 551,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 579,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 1.0,
+        "projected_pressure_delta": 0.9980490176992429,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 585,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 3.0310889132455365,
+        "projected_pressure_delta": 3.0673645360986415,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 623,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 669,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 1.75,
+        "projected_pressure_delta": 3.217706674827723,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 673,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "LATERAL_ESCAPE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 1.75,
+        "projected_pressure_delta": 3.425629292354513,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 675,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "SAFE_BACK_PASS",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 678,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "SAFE_BACK_PASS",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 681,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 3.031088913245533,
+        "projected_pressure_delta": 3.3345000857889007,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 686,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "diagonal",
+        "projected_progress_x": 3.031088913245533,
+        "projected_pressure_delta": 3.4616354146235144,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 729,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 1542,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 1.75,
+        "projected_pressure_delta": 2.865068312343519,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    },
+    {
+      "cycle": 1553,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 1556,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "LATERAL_ESCAPE",
+      "eligible": false,
+      "exploratory": {
+        "label": "EXPLORATORY_no_safe_carry",
+        "note": "not_for_selection"
+      }
+    },
+    {
+      "cycle": 1559,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "fallback": "CONTROLLED_DRIBBLE",
+      "eligible": true,
+      "exploratory": {
+        "label": "EXPLORATORY_outcome_not_for_selection",
+        "shadow_fallback": "CONTROLLED_DRIBBLE",
+        "carry_kind": "lateral",
+        "projected_progress_x": 1.75,
+        "projected_pressure_delta": 3.252639250191739,
+        "note": "no player_decision.jsonl in archive; historical action not observed"
+      }
+    }
+  ],
+  "rct_blocked": true,
+  "implementation": false
+}

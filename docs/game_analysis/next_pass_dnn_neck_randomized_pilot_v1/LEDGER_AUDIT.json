@@ -1,0 +1,8 @@
+{
+  "document": "LEDGER_AUDIT",
+  "n_enrolled": 125,
+  "sequence_equals_plan_prefix": true,
+  "next_trial_index": 125,
+  "plan_sha256": "aea2b1ff6e1d35b54d3d93964ac940709078934a90a7fff0041d14da92d1cf64",
+  "protocol_sha256": "bd0c060e00a4caa5ddd22f647de5f9d0fba284049a6b898497584972a4c308cc"
+}

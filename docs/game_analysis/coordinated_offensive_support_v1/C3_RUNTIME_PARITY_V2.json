@@ -1,0 +1,61 @@
+{
+  "parity": 1.0,
+  "decision_parity": 1.0,
+  "target_exact_parity": 1.0,
+  "candidate_identity_parity": 1.0,
+  "component_parity": 1.0,
+  "target_bit_mismatches_n": 0,
+  "n_events": 4996,
+  "n_matched": 4996,
+  "engine": "c3_parity_replay_cpp",
+  "matches": [
+    {
+      "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_1/match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "n_events": 1651,
+      "n_matched": 1651,
+      "parity": 1.0,
+      "decision_parity": 1.0,
+      "candidate_identity_parity": 1.0,
+      "candidate_identity_matched": 1651,
+      "target_exact_matched": 1651,
+      "target_exact_parity": 1.0,
+      "component_parity": 1.0,
+      "target_bit_mismatches_n": 0,
+      "target_bit_mismatches": [],
+      "mismatches": [],
+      "engine": "c3_parity_replay_cpp"
+    },
+    {
+      "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_2/match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "n_events": 1677,
+      "n_matched": 1677,
+      "parity": 1.0,
+      "decision_parity": 1.0,
+      "candidate_identity_parity": 1.0,
+      "candidate_identity_matched": 1677,
+      "target_exact_matched": 1677,
+      "target_exact_parity": 1.0,
+      "component_parity": 1.0,
+      "target_bit_mismatches_n": 0,
+      "target_bit_mismatches": [],
+      "mismatches": [],
+      "engine": "c3_parity_replay_cpp"
+    },
+    {
+      "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_3/match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "n_events": 1668,
+      "n_matched": 1668,
+      "parity": 1.0,
+      "decision_parity": 1.0,
+      "candidate_identity_parity": 1.0,
+      "candidate_identity_matched": 1668,
+      "target_exact_matched": 1668,
+      "target_exact_parity": 1.0,
+      "component_parity": 1.0,
+      "target_bit_mismatches_n": 0,
+      "target_bit_mismatches": [],
+      "mismatches": [],
+      "engine": "c3_parity_replay_cpp"
+    }
+  ]
+}

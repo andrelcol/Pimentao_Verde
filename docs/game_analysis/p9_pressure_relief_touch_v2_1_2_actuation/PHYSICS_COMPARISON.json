@@ -1,0 +1,275 @@
+{
+  "tolerances": {
+    "source_manifest": "docs/game_analysis/p9_pressure_relief_touch_v1/ACTUATION_SANITY_MANIFEST.json",
+    "source_protocol": "docs/game_analysis/p9_pressure_relief_touch_v1/ACTUATION_PROTOCOL.md",
+    "source_manifest_sha256": "313bcdebd7d35be4010d06750eeef7350291f2e78be2e60adaa6be3fb1557f75",
+    "source_protocol_sha256": "b4b9042d72e0e579902715b52c40f41184be5e8d0645eed982046d495b324b01",
+    "ball_pos_wm_vs_pred_m": 0.35,
+    "ball_pos_rcg_vs_pred_m": 0.25,
+    "self_pos_wm_vs_pred_m": 0.4,
+    "self_ball_dist_wm_vs_pred_m": 0.25,
+    "ball_speed_vs_first_speed_mps": 0.25,
+    "accepted_apply_physics_fail_rate_max": 0.0,
+    "derivation_note": "RCG quantization + one-cycle server update + kick-rate/accel quantization + WM lag; NOT fit to observed errors; NOT retuned for V2.1.2",
+    "prediction_model": {
+      "self_t1": "pos+vel; vel*=player_decay; no dash on kick cycle",
+      "ball_t1_nominal": "reconstructed from actual RCL kick command (power, dir) via kickRate/accel, then pos+=first_vel; vel=first_vel*ball_decay",
+      "noise_treatment": "tolerances already envelope quantization/noise; exceedance is fail; do not expand tolerances post-hoc",
+      "temporal_alignment": "decision cycle C logs APPLIED; RCL Recv kick at C; RCG show C pre-command; RCG show C+1 first affected; WM outcome at t+1"
+    },
+    "coordinate_frame": "RCG global \u2192 WM RIGHT: (x,y,vx,vy)->(-x,-y,-vx,-vy); analyzers only"
+  },
+  "rows": [
+    {
+      "touch_id": "k0v212touch-k0poss-live-262-262-dir-15_r5.0_k0",
+      "ball_err_wm": 0.1418651719337146,
+      "ball_err_rcg": 0.23084213220293948,
+      "self_err_wm": 0.045864022132232646,
+      "dist_err_wm": 0.07511177438784811,
+      "speed_err": 0.07309569127177529,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1362-1362-dir-90_r5.0_k0",
+      "ball_err_wm": 0.0037588806074080323,
+      "ball_err_rcg": 0.08096167419835168,
+      "self_err_wm": 0.036997841573074605,
+      "dist_err_wm": 0.03379306103804591,
+      "speed_err": 0.03467556009750439,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4028-4028-dir-60_r2.0_k0",
+      "ball_err_wm": 0.06380574140835785,
+      "ball_err_rcg": 0.029953766040351677,
+      "self_err_wm": 0.023094040710238746,
+      "dist_err_wm": 0.05431599399739584,
+      "speed_err": 0.04351444970935647,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4068-4075-dir90_r5.0_k0",
+      "ball_err_wm": 0.08811455535662363,
+      "ball_err_rcg": 0.07758814342410897,
+      "self_err_wm": 0.08427532440682252,
+      "dist_err_wm": 0.03379448759421444,
+      "speed_err": 0.02359585349784865,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4421-4421-dir-90_r2.0_k0",
+      "ball_err_wm": 0.037081180166737865,
+      "ball_err_rcg": 0.026748646694738556,
+      "self_err_wm": 0.0033230276230374407,
+      "dist_err_wm": 0.03377748443368789,
+      "speed_err": 0.02235649599199785,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4898-4908-dir-90_r2.0_k0",
+      "ball_err_wm": 0.10817009560634265,
+      "ball_err_rcg": 0.12328095051953453,
+      "self_err_wm": 0.06822710723534163,
+      "dist_err_wm": 0.08836493929110734,
+      "speed_err": 0.12114143149265466,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5201-5201-dir-60_r5.0_k0",
+      "ball_err_wm": 0.21569785472635708,
+      "ball_err_rcg": 0.1967142597779835,
+      "self_err_wm": 0.07049477572617607,
+      "dist_err_wm": 0.2230800005404281,
+      "speed_err": 0.22393230766203787,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5263-5263-dir-90_r2.0_k0",
+      "ball_err_wm": 0.07974629139117272,
+      "ball_err_rcg": 0.08381677397752864,
+      "self_err_wm": 0.03622867525956985,
+      "dist_err_wm": 0.03378448020675029,
+      "speed_err": 0.018045031315068405,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5729-5729-dir-90_r5.0_k0",
+      "ball_err_wm": 0.1095809140628511,
+      "ball_err_rcg": 0.19417320129204133,
+      "self_err_wm": 0.05581953120277654,
+      "dist_err_wm": 0.03378110450878913,
+      "speed_err": 0.032540400905176625,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-438-447-dir-60_r2.0_k0",
+      "ball_err_wm": 0.1038437026482749,
+      "ball_err_rcg": 0.04323944958021452,
+      "self_err_wm": 0.0980402201618473,
+      "dist_err_wm": 0.007137795705675076,
+      "speed_err": 0.026945861071253296,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-638-638-dir-15_r5.0_k0",
+      "ball_err_wm": 0.11955288307080164,
+      "ball_err_rcg": 0.1079067189752336,
+      "self_err_wm": 0.06131356090379627,
+      "dist_err_wm": 0.01314128013508531,
+      "speed_err": 0.0224809120942302,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1648-1648-dir-90_r2.0_k0",
+      "ball_err_wm": 0.028374376207074174,
+      "ball_err_rcg": 0.15839324354276937,
+      "self_err_wm": 0.025498978843863547,
+      "dist_err_wm": 0.007125970897952638,
+      "speed_err": 0.007138576362061944,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1793-1800-dir90_r2.0_k0",
+      "ball_err_wm": 0.022865146372664617,
+      "ball_err_rcg": 0.08954831098351487,
+      "self_err_wm": 0.03000000000000031,
+      "dist_err_wm": 0.007125141149723291,
+      "speed_err": 0.0050875985285872005,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1914-1914-dir-30_r5.0_k0",
+      "ball_err_wm": 0.06674655936166832,
+      "ball_err_rcg": 0.02749872724327462,
+      "self_err_wm": 0.04765438766062453,
+      "dist_err_wm": 0.021004669517474706,
+      "speed_err": 0.013810522173244133,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-2808-2808-dir-90_r5.0_k0",
+      "ball_err_wm": 0.08611272769750815,
+      "ball_err_rcg": 0.060203840409060516,
+      "self_err_wm": 0.00414032531685342,
+      "dist_err_wm": 0.08233714061287511,
+      "speed_err": 0.08096238003010958,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-2831-2831-dir-90_r3.5_k0",
+      "ball_err_wm": 0.27668719355060895,
+      "ball_err_rcg": 0.1968845600853467,
+      "self_err_wm": 0.20580429693999716,
+      "dist_err_wm": 0.03886069341212439,
+      "speed_err": 0.09030917739998268,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-3220-3220-dir-90_r2.0_k0",
+      "ball_err_wm": 0.02907933825520657,
+      "ball_err_rcg": 0.07331417598254827,
+      "self_err_wm": 0.03457956883021874,
+      "dist_err_wm": 0.007127863436119264,
+      "speed_err": 0.004606731420230659,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5333-5333-dir-90_r2.0_k0",
+      "ball_err_wm": 0.1569003330980439,
+      "ball_err_rcg": 0.10324027508680957,
+      "self_err_wm": 0.013727622234531913,
+      "dist_err_wm": 0.11866600730090937,
+      "speed_err": 0.14156120713159814,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5481-5481-dir0_r5.0_k0",
+      "ball_err_wm": 0.0637192534578496,
+      "ball_err_rcg": 0.09410260357715908,
+      "self_err_wm": 0.03463689564061743,
+      "dist_err_wm": 0.04805990275662808,
+      "speed_err": 0.044409490417709696,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-5838-5838-dir-60_r2.0_k0",
+      "ball_err_wm": 0.08120724261815618,
+      "ball_err_rcg": 0.10852305791858273,
+      "self_err_wm": 0.03624603355331571,
+      "dist_err_wm": 0.014555454047400884,
+      "speed_err": 0.06791018249888359,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-300-306-dir-90_r2.0_k0",
+      "ball_err_wm": 0.1349055643895614,
+      "ball_err_rcg": 0.11459818017752266,
+      "self_err_wm": 0.05791140045755459,
+      "dist_err_wm": 0.01734347235368494,
+      "speed_err": 0.011245640591361905,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1264-1264-dir-30_r5.0_k0",
+      "ball_err_wm": 0.03670897413635868,
+      "ball_err_rcg": 0.06330284353802826,
+      "self_err_wm": 0.02153903957073259,
+      "dist_err_wm": 0.01711229852323115,
+      "speed_err": 0.01677517469716855,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-1851-1851-dir0_r5.0_k0",
+      "ball_err_wm": 0.0840756676196908,
+      "ball_err_rcg": 0.059036005962463126,
+      "self_err_wm": 0.05657059168902721,
+      "dist_err_wm": 0.01735661328516891,
+      "speed_err": 0.03660015147735829,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-2874-2874-dir-90_r5.0_k0",
+      "ball_err_wm": 0.0499108026010021,
+      "ball_err_rcg": 0.08444655114331077,
+      "self_err_wm": 0.021567831113896714,
+      "dist_err_wm": 0.023602625210489392,
+      "speed_err": 0.05511382162029943,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    },
+    {
+      "touch_id": "k0v212touch-k0poss-live-4363-4363-dir-15_r5.0_k0",
+      "ball_err_wm": 0.1561877790521928,
+      "ball_err_rcg": 0.16873565124181683,
+      "self_err_wm": 0.09574888654480221,
+      "dist_err_wm": 0.099119912508427,
+      "speed_err": 0.09426141973569035,
+      "phys_fail": [],
+      "tackle_same_cycle": false
+    }
+  ],
+  "n_fail": 0
+}

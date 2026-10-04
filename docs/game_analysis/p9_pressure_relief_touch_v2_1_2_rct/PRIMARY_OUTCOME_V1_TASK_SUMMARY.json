@@ -1,0 +1,40 @@
+{
+  "verdict": "K0_V2_1_2_PILOT_REQUIRED_BEFORE_RCT",
+  "protocol_sha256": "77e532ef146ffe2d40026c1ef9cee3bd09b6737a2d731e354d732edf9d4da662",
+  "FIXTURES_OK": true,
+  "actuation": {
+    "n": 25,
+    "SUCCESS": 8,
+    "FAILURE": 17,
+    "NOT_OBSERVABLE": 0,
+    "observable_rate": 1.0,
+    "primary_success_rate_among_observable": 0.32,
+    "wilson95_among_observable": {
+      "low": 0.1720498751689114,
+      "high": 0.515900862654233
+    }
+  },
+  "shadow": {
+    "n": 29,
+    "SUCCESS": 16,
+    "FAILURE": 13,
+    "NOT_OBSERVABLE": 0,
+    "observable_rate": 1.0,
+    "primary_success_rate_among_observable": 0.5517241379310345,
+    "wilson95_among_observable": {
+      "low": 0.37547667068067625,
+      "high": 0.715870888512542
+    }
+  },
+  "observability_pass": true,
+  "bars": {
+    "treatment_observable_ge_95pct": true,
+    "shadow_observable_ge_95pct": true,
+    "deterministic_rerun_100pct": true,
+    "no_generic_exceptions": true,
+    "zero_unresolved_duplicates": true,
+    "right_side_fixtures_ok": true,
+    "explicit_missing_reasons": true,
+    "indecent_overlap_zero_required_for_gate": true
+  }
+}

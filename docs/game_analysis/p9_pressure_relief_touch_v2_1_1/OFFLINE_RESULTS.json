@@ -1,0 +1,404 @@
+{
+  "verdict": "K0_V2_1_1_CONSERVATIVE_GATE_FEASIBLE",
+  "fails": [],
+  "server_params_used": {
+    "tackle_dist": 2.0,
+    "tackle_back_dist": 0.0,
+    "tackle_width": 1.25,
+    "tackle_exponent": 6.0
+  },
+  "provenance_sha_ok": true,
+  "funnel": {
+    "n_NO_SUPPORT": 47,
+    "n_structural_prefilter": 41,
+    "n_K0_V1_eligible": 29,
+    "n_K0_V2_1_1_eligible": 23,
+    "n_rejected_among_v1": 6,
+    "selection_rate_of_v1": 0.7931034482758621,
+    "dry_rate_structural": 0.4390243902439024,
+    "class_mix": {
+      "LATERAL_ESCAPE": 8,
+      "CONTROLLED_DRIBBLE": 15
+    },
+    "reject_reasons_among_v1": {
+      "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE": 6
+    }
+  },
+  "vs_v21_note": "V2.1 accepted all 29 via C1 outer; V2.1.1 uses L+W (+ double-conservative r) so may reject more; do not force 29.",
+  "vs_v21": {
+    "v21_eligible": 29,
+    "v211_eligible": 23,
+    "delta_rejects_vs_v21": 6
+  },
+  "match_distribution_v211": {
+    "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right": 14,
+    "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right": 4,
+    "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right": 5
+  },
+  "historical_v1_29": [
+    {
+      "cycle": 437,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 2481.218336363108
+    },
+    {
+      "cycle": 447,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 1955.1412905252632
+    },
+    {
+      "cycle": 453,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 1917.7634952114934
+    },
+    {
+      "cycle": 459,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 1581.7647487921347
+    },
+    {
+      "cycle": 467,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 1300.530196973393
+    },
+    {
+      "cycle": 480,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.4000000000010018,
+      "lower_d2": 965.2769022505341
+    },
+    {
+      "cycle": 483,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 847.9249925715166
+    },
+    {
+      "cycle": 492,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.4000000000010018,
+      "lower_d2": 700.0389751219292
+    },
+    {
+      "cycle": 495,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 618.7905578735955
+    },
+    {
+      "cycle": 498,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.600000000001002,
+      "lower_d2": 648.4450129912367
+    },
+    {
+      "cycle": 500,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.800000000001002,
+      "lower_d2": 669.5392080595648
+    },
+    {
+      "cycle": 597,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.600000000001002,
+      "lower_d2": 332.30694855021835
+    },
+    {
+      "cycle": 1023,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.4000000000010018,
+      "lower_d2": 2511.5225743217275
+    },
+    {
+      "cycle": 1027,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 2417.942418435629
+    },
+    {
+      "cycle": 841,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "v2_1_1_eligible": false,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 6.066710719271522
+    },
+    {
+      "cycle": 860,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.4000000000010018,
+      "lower_d2": 1054.7491607606735
+    },
+    {
+      "cycle": 1000,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 1315.325041745328
+    },
+    {
+      "cycle": 1115,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.600000000001002,
+      "lower_d2": 468.43248538311025
+    },
+    {
+      "cycle": 1118,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 449.9203588335684
+    },
+    {
+      "cycle": 364,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "v2_1_1_eligible": false,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 5.7758805575270715
+    },
+    {
+      "cycle": 366,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "v2_1_1_eligible": false,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 5.543068306502741
+    },
+    {
+      "cycle": 512,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 1302.4166405838719
+    },
+    {
+      "cycle": 579,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.4000000000010018,
+      "lower_d2": 1370.7042753563192
+    },
+    {
+      "cycle": 585,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "v2_1_1_eligible": false,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 5.129151736700584
+    },
+    {
+      "cycle": 669,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 691.1650565322902
+    },
+    {
+      "cycle": 673,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 621.4170192408254
+    },
+    {
+      "cycle": 681,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": false,
+      "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+      "v2_1_1_eligible": true,
+      "threshold": 3.4000000000010018,
+      "lower_d2": 584.3589509521717
+    },
+    {
+      "cycle": 1542,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "v2_1_1_eligible": false,
+      "threshold": 3.600000000001002,
+      "lower_d2": 6.090156052651371
+    },
+    {
+      "cycle": 1559,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "reject": true,
+      "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "v2_1_1_eligible": false,
+      "threshold": 3.3000000000010017,
+      "lower_d2": 5.486739649026139
+    }
+  ],
+  "event_1218_wm": {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "cycle": 1218,
+    "reject": true,
+    "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+    "source": "WM",
+    "event": "1218"
+  },
+  "actuation_v1_eleven": {
+    "n": 11,
+    "would_reject": 2,
+    "would_accept": 9,
+    "rows": [
+      {
+        "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+        "cycle": 698,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+        "cycle": 387,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+        "cycle": 901,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+        "cycle": 1414,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+        "cycle": 521,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+        "cycle": 875,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+        "cycle": 904,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+        "cycle": 1084,
+        "reject": true,
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+        "cycle": 1218,
+        "reject": true,
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "source": "WM",
+        "event": "1218"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+        "cycle": 976,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+        "cycle": 992,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "source": "WM"
+      }
+    ]
+  },
+  "prospective_shadow_nosupport_available": 18,
+  "runtime_us_python": {
+    "p50": 63.1139992037788,
+    "p90": 80.99400729406625,
+    "p99": 123.17387678194791,
+    "max": 123.80500265862793,
+    "note": "Python offline timing; isolated C++ bench is authoritative for budget"
+  },
+  "fixtures_ok": true,
+  "property_false_accepts": 0
+}

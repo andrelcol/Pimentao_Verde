@@ -1,0 +1,150 @@
+{
+  "document": "PROBE_PROTOCOL",
+  "schema_version": "next_pass_dnn_neck_mechanism_probe_v1",
+  "frozen_before_implementation": true,
+  "immutable_after_first_match": true,
+  "created_utc": "2026-10-04T02:10:00Z",
+  "prior_verdict": "DNN_PREDICTIVE_BUT_NOT_ACTIONABLE",
+  "hypothesis": "DNN Top-1 counterfactual FOV covers relevant next receivers that the real neck FOV would not cover, without applying DNN neck commands.",
+  "model": {
+    "path": "src/data/deep/pass_prediction_yushan_w_fw.txt",
+    "sha256": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2"
+  },
+  "prior_artifacts": {
+    "archive": "pv_debug_archives/next_pass_dnn_smoke_20261004_012254",
+    "mechanism_report": "docs/game_analysis/next_pass_prediction_dnn_v1/MECHANISM_REPORT.md",
+    "mechanism_verdict": "DNN_PREDICTIVE_BUT_NOT_ACTIONABLE",
+    "k0_status": "K0_V2_1_2_NO_GO"
+  },
+  "flags": {
+    "LogNextPassDNNNeckMechanism_default": false,
+    "UsePredictionDNN_must_remain": false,
+    "LogNextPassPredictionDNNShadow_must_remain_false_at_end": true,
+    "all_K0_must_remain_false": true,
+    "dnn_never_calls_setNeckAction": true,
+    "dnn_never_mutates_body_view_chain": true
+  },
+  "possession_unit": {
+    "canonical_episode": "match_id|possession_id|carrier_unum|first_eligible_cycle",
+    "possession_id_source": "RCG kickable-segment rebuild for our side; not shadow self-carrier-cycle id",
+    "event_level_retained": true,
+    "independence": "bootstrap clustered by possession and match; consecutive cycles not independent"
+  },
+  "logger_fields": {
+    "identity": [
+      "schema_version", "match_id", "cycle", "side", "self_unum", "carrier_unum",
+      "possession_id", "episode_first_eligible", "decision_stage",
+      "neck_override_count", "final_neck_decision_observed"
+    ],
+    "visual_state": [
+      "body_angle", "neck_angle", "global_face_angle", "view_width",
+      "ball_pos", "ball_pos_count", "teammates_1_11_pos_vel_valid_ghost_ages",
+      "critical_opponents", "server_param_neck_view", "side_LR",
+      "queued_neck_moment_real", "predicted_resulting_neck_angle_real"
+    ],
+    "current_decision": [
+      "current_action_type", "current_target_unum", "current_target_point",
+      "current_requested_neck_moment", "current_queued_neck_moment",
+      "current_resulting_gaze_angle", "current_view_left_bound", "current_view_right_bound",
+      "current_decision_module", "current_override_source"
+    ],
+    "action_type_enum": [
+      "TURN_TO_PLAYER", "TURN_TO_POINT", "TURN_TO_BALL", "SCAN_FIELD",
+      "BALL_OR_SCAN", "PLAYER_OR_SCAN", "KEEP_CURRENT", "OTHER", "NO_COMMAND"
+    ],
+    "counterfactual_dnn": [
+      "probabilities", "top1", "top2", "top3", "dnn_target_unum", "dnn_target_pos",
+      "dnn_requested_moment", "dnn_clamped_moment", "dnn_resulting_gaze_angle",
+      "dnn_view_left_bound", "dnn_view_right_bound", "geometry_feasible",
+      "ball_preserved_in_view", "critical_object_conflict", "counterfactual_reject_reason"
+    ],
+    "null_target_unum_semantics": "NOT automatically NOT_OBSERVABLE; may be SCAN/BALL/POINT/OR_SCAN"
+  },
+  "fov_reconstruction": {
+    "gaze_angle": "queued_next_body + resulting_neck_relative",
+    "half_width_deg": "queuedNextViewWidth().width() * ServerParam::visibleAngle() / ViewWidth::NORMAL.width() / 2, or equivalent librcsc queued visible cone",
+    "point_in_fov": "abs(normalize(angle_to_point - gaze)) <= half_width + epsilon_edge",
+    "epsilon_edge_deg": 0.5,
+    "geometry_uses_wm_at_inference_only": true,
+    "no_future_receiver_position_in_fov": true
+  },
+  "freshness": {
+    "rule": "STALE_POS_COUNT_GE_2",
+    "fresh": "posCount <= 1",
+    "stale": "posCount >= 2",
+    "frozen_before_matches": true,
+    "no_post_hoc_retune": true
+  },
+  "labeling": {
+    "pass_horizon_cycles": 10,
+    "receiver_confirm_horizon": 10,
+    "no_runtime_future_labels": true,
+    "analyzer_associates_next_pass_offline": true
+  },
+  "primary_endpoint": {
+    "name": "NET_INCREMENTAL_RECEIVER_COVERAGE",
+    "definition": "rate(DNN_ONLY_COVERS_RECEIVER) - rate(CURRENT_ONLY_COVERS_RECEIVER)",
+    "population": "unique labeled geometrically comparable episodes without safety conflict"
+  },
+  "coverage_classes": [
+    "BOTH_COVER_RECEIVER",
+    "DNN_ONLY_COVERS_RECEIVER",
+    "CURRENT_ONLY_COVERS_RECEIVER",
+    "NEITHER_COVERS_RECEIVER",
+    "DNN_GEOMETRY_INFEASIBLE",
+    "DNN_BALL_VISIBILITY_CONFLICT",
+    "DNN_CRITICAL_OBJECT_CONFLICT",
+    "NO_PASS_WITHIN_HORIZON",
+    "NOT_OBSERVABLE"
+  ],
+  "stopping_rule": {
+    "max_complete_matches": 3,
+    "opponent": "HELIOS",
+    "stop_early_if": "INSUFFICIENT_DISK_CAPACITY or DNN_NECK_INSTRUMENTATION_INVALID or FIXTURES fail"
+  },
+  "ports": {
+    "match_1": 49100,
+    "match_2": 49120,
+    "match_3": 49140
+  },
+  "lifecycle": {
+    "server_bin": "tools/rcssserver-19-audited/bin/rcssserver",
+    "server_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+    "half_time": 300,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "coach_w_referee": true,
+    "safe_kickoff_two_start": true,
+    "require_time_over": true,
+    "force_play_on_count_must_be_zero": true
+  },
+  "disk_policy": {
+    "required_gib": "max(8, p90_match_size_gib * remaining_matches * 2 * 1.5)",
+    "cleanup_only_inactive_tmp_with_intact_canonical_archive": true,
+    "never_remove_canonical_archive_rcg_rcl_ledger_report_incomplete": true,
+    "audit_file": "DISK_CLEANUP_AUDIT.json"
+  },
+  "gates_for_DNN_NECK_COUNTERFACTUAL_MECHANISM_SUPPORTED": [
+    "fixtures_and_command_invariance_pass",
+    "3_lifecycle_valid_matches",
+    ">=100_unique_labeled_pass_episodes",
+    ">=80_comparable_episodes",
+    ">=30_DNN_ONLY_COVERS_RECEIVER",
+    "NET_INCREMENTAL_RECEIVER_COVERAGE > 0",
+    "IC95_lower_of_net > 0",
+    "net_positive_in_>=2_of_3_matches",
+    "zero_actionable_with_ball_or_critical_conflict",
+    "not_single_player_concentration",
+    "P9_mechanism_observable"
+  ],
+  "alternate_verdicts": [
+    "DNN_PREDICTIVE_BUT_REDUNDANT_WITH_CURRENT_NECK",
+    "DNN_NECK_HARM_RISK",
+    "DNN_NECK_PROBE_LOW_EXPOSURE",
+    "DNN_NECK_INSTRUMENTATION_INVALID",
+    "INSUFFICIENT_DISK_CAPACITY"
+  ],
+  "no_rct_no_activation": true,
+  "pilot_draft_only_if_gate_passes": true
+}

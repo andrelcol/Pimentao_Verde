@@ -1,0 +1,7 @@
+{
+  "budget_usec": 400,
+  "arm_C_k0_p50": 158,
+  "arm_C_k0_p90": 158,
+  "arm_C_k0_p99": 158,
+  "pass": true
+}

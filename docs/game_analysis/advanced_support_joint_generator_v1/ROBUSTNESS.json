@@ -1,0 +1,20 @@
+{
+  "J0": {
+    "n_evals": 210,
+    "selected_to_empty_flip_rate": 0.0,
+    "candidate_move_rate_given_both_selected": 0.023809523809523808,
+    "robust_ok": true
+  },
+  "J1": {
+    "n_evals": 210,
+    "selected_to_empty_flip_rate": 0.0,
+    "candidate_move_rate_given_both_selected": 0.0,
+    "robust_ok": true
+  },
+  "J2": {
+    "n_evals": 210,
+    "selected_to_empty_flip_rate": 0.02857142857142857,
+    "candidate_move_rate_given_both_selected": 0.0,
+    "robust_ok": true
+  }
+}

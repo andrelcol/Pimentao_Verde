@@ -89,6 +89,7 @@ private:
     bool M_final_action; //!< if this value is true, this action is the final one of action chain.
 
     bool M_safe_with_noise;
+    const char * M_safe_with_noise_reason;
     const char * M_description; //!< description message for debugging purpose
     double M_body_target_angle;
     rcsc::Vector2D M_first_kick_target;
@@ -146,6 +147,21 @@ public:
 
     int M_tm_min_dif_cycle;
 	int M_opp_min_dif_cycle;
+    int M_generator_ball_move_step = -1;
+    int M_generator_receiver_step = -1;
+    int M_generator_opponent_step = -1;
+    int M_generator_kick_count = -1;
+    int M_generator_o_step = -1;
+    int M_generator_self_step = -1;
+    int M_generator_tm_step = -1;
+    int M_generator_opp_step = -1;
+    int M_generator_opp_minus_receiver_step = 0;
+    int M_generator_opp_minus_ball_step = 0;
+    int M_generator_opp_minus_kick_count = 0;
+    int M_generator_blocking_opponent_unum = 0;
+    rcsc::Vector2D M_generator_blocking_opponent_pos = rcsc::Vector2D::INVALIDATED;
+    rcsc::Vector2D M_generator_receiver_pos = rcsc::Vector2D::INVALIDATED;
+    rcsc::Vector2D M_generator_ball_pos = rcsc::Vector2D::INVALIDATED;
     double M_shoot_open_angle;
     /*!
       \brief virtual destructor.
@@ -173,6 +189,8 @@ public:
     void setShootOpenAngle(const double shoot_open_angle);
 
     void setDescription( const char * description );
+    void setSafeWithNoiseReason( const char * reason )
+    { M_safe_with_noise_reason = reason ? reason : ""; }
 
     /*!
      */
@@ -234,6 +252,7 @@ public:
     int dashCount() const { return M_dash_count; }
 
     bool safeWithNoise() const { return M_safe_with_noise; }
+    const char * safeWithNoiseReason() const { return M_safe_with_noise_reason; }
     int danger() const { return M_danger; }
     rcsc::Vector2D getPlayerTargetPoint()const{
         return M_player_target_point;

@@ -1,0 +1,118 @@
+{
+  "document": "OUTCOME_CONTRACT_CONFLICT_FIXTURES",
+  "purpose": "Demonstrate candidate definitions disagree; not an authorized outcome analyzer.",
+  "FIXTURES_OK": true,
+  "n_cases": 10,
+  "n_divergences": 2,
+  "cases": [
+    {
+      "name": "success_touch_and_carry",
+      "window": {
+        "possession_retained": true,
+        "delta_x": 1.2
+      },
+      "touch_review_classifier": "SUCCESS",
+      "carry_frozen_classifier": "SUCCESS",
+      "diverges": false
+    },
+    {
+      "name": "failure_loss",
+      "window": {
+        "possession_retained": false,
+        "delta_x": 0.5,
+        "opponent_kickable": true
+      },
+      "touch_review_classifier": "FAILURE",
+      "carry_frozen_classifier": "FAILURE",
+      "diverges": false
+    },
+    {
+      "name": "restart",
+      "window": {
+        "possession_retained": true,
+        "delta_x": 0.5,
+        "restart": true
+      },
+      "touch_review_classifier": "NOT_OBSERVABLE",
+      "carry_frozen_classifier": "NOT_OBSERVABLE",
+      "diverges": false
+    },
+    {
+      "name": "truncated_missing",
+      "window": {
+        "possession_retained": true,
+        "delta_x": 0.0,
+        "missing": true
+      },
+      "touch_review_classifier": "NOT_OBSERVABLE",
+      "carry_frozen_classifier": "NOT_OBSERVABLE",
+      "diverges": false
+    },
+    {
+      "name": "loss_and_recovery_not_modeled_as_success",
+      "window": {
+        "possession_retained": false,
+        "delta_x": 0.8,
+        "opponent_kickable": true
+      },
+      "touch_review_classifier": "FAILURE",
+      "carry_frozen_classifier": "FAILURE",
+      "diverges": false
+    },
+    {
+      "name": "right_side_progress_positive_attack_frame",
+      "window": {
+        "possession_retained": true,
+        "delta_x": 0.3,
+        "side": "RIGHT"
+      },
+      "touch_review_classifier": "SUCCESS",
+      "carry_frozen_classifier": "FAILURE",
+      "diverges": true
+    },
+    {
+      "name": "tie_progress_zero",
+      "window": {
+        "possession_retained": true,
+        "delta_x": 0.0
+      },
+      "touch_review_classifier": "SUCCESS",
+      "carry_frozen_classifier": "FAILURE",
+      "diverges": true
+    },
+    {
+      "name": "absent_ball",
+      "window": {
+        "possession_retained": true,
+        "delta_x": 0.0,
+        "missing": true
+      },
+      "touch_review_classifier": "NOT_OBSERVABLE",
+      "carry_frozen_classifier": "NOT_OBSERVABLE",
+      "diverges": false
+    },
+    {
+      "name": "duplicate_key_sentinel",
+      "window": {
+        "possession_retained": true,
+        "delta_x": 1.0,
+        "episode_key": "DUP"
+      },
+      "touch_review_classifier": "SUCCESS",
+      "carry_frozen_classifier": "SUCCESS",
+      "diverges": false
+    },
+    {
+      "name": "overlap_window_sentinel",
+      "window": {
+        "possession_retained": true,
+        "delta_x": 1.0,
+        "overlap_flag": true
+      },
+      "touch_review_classifier": "SUCCESS",
+      "carry_frozen_classifier": "SUCCESS",
+      "diverges": false
+    }
+  ],
+  "note": "Real episode counting BLOCKED until single frozen K0 touch contract authorized."
+}

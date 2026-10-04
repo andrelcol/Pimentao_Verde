@@ -1,0 +1,14 @@
+{
+  "n_NO_SUPPORT": 47,
+  "n_structural_prefilter": 41,
+  "n_K0_V1_eligible": 29,
+  "n_rejected_nominal_tackle": 0,
+  "n_rejected_uncertainty_only": 0,
+  "n_K0_V2_eligible": 29,
+  "selection_rate_v2_of_v1": 1.0,
+  "dry_rate_structural": 0.29268292682926833,
+  "class_mix_v2": {
+    "LATERAL_ESCAPE": 12,
+    "CONTROLLED_DRIBBLE": 17
+  }
+}

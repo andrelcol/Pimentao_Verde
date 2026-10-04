@@ -1,0 +1,29 @@
+{
+  "document": "VERSION_MANIFEST_B",
+  "arm": "CURRENT_WORKTREE",
+  "head": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+  "dirty": true,
+  "settings_path": "/home/andrelcol/Desktop/pimentaoVerde/src/data/settings/pimentao_verde.json",
+  "settings_sha256": "aa6b70a1722e77f9368c339ee8b8cc22da449b8109e8f121c86dd251c403f5e3",
+  "experimental_flags": {
+    "LogP9PassVsDribbleParetoShadow": false,
+    "UsePredictionDNN": false,
+    "UseNextPassDNNNeckActuationSanity": false,
+    "UseNextPassDNNNeckRandomizedPilot": false,
+    "UseP9PressureReliefTouchK0": false,
+    "UseP9PressureReliefTouchK0V21": false,
+    "UseP9PressureReliefTouchK0V212": false,
+    "EnableC3HybridShadowEvaluation": false,
+    "UseAdvancedOffensiveSupport": false,
+    "UseAdvancedOffensiveSupportV2": false,
+    "EnableGameAnalysisLog": false
+  },
+  "all_listed_false": true,
+  "elf_sha256": "86eaf80c2c743474e936bb96f39200b7edd04a38b4424ed84165cb6e025afece",
+  "git_status_before_sha256": "7b2ea8d8ef08ad12ad4c3ff291d7a9cdc6fcce252f7f4cfad1da725919aff606",
+  "git_status_before_lines": 536,
+  "elf": "/tmp/pv_may20_current_20261004_102943/build/src/sample_player",
+  "build_id": "1ea58d5c163f20a1c0ade15e9a299a43963c447b",
+  "size": 5693824,
+  "libdir": "/tmp/pv_may20_current_20261004_102943/lib_install/lib"
+}

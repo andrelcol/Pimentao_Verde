@@ -1,0 +1,26 @@
+{
+  "document": "SHADOW_VALIDATION",
+  "archive": "/tmp/pv_debug/batch_runs/k0_v21_shadow_smoke_20260929_011507",
+  "server_pin": {
+    "document": "SERVER_RUNTIME_PIN",
+    "PV_RCSSSERVER_BIN": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited/bin/rcssserver",
+    "realpath": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited/bin/rcssserver",
+    "sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+    "expected_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+    "version": "rcssserver-19.0.0",
+    "match": true,
+    "source_commit": "ce870013f2c6",
+    "verdict": "SERVER_PIN_OK"
+  },
+  "arm_C_k0_v21_events": 1,
+  "K0_V21_APPLIED": 0,
+  "K0_V21_WOULD_APPLY_logged": 1,
+  "contamination": false,
+  "server_log_19": true,
+  "lifecycle_signal": true,
+  "parity_structural_ok": 1,
+  "parity_structural_fail": 0,
+  "note": "ok",
+  "verdict": "K0_V2_1_SHADOW_VALIDATED",
+  "pass": true
+}

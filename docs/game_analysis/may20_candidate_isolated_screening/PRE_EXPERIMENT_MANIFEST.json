@@ -1,0 +1,86 @@
+{
+  "document": "PRE_EXPERIMENT_MANIFEST",
+  "PARETO_APPLIED": 0,
+  "stc7": {
+    "path": "/home/andrelcol/.config/Cursor/User/History/6c8c3c70/StC7.json",
+    "sha256": "cad306bef02a105234173caca8d23eccd0ae41b53066ef6ae4da61cd4d991d44",
+    "size": 1142,
+    "mtime": 1779224407.5353675
+  },
+  "settings_b": {
+    "path": "/home/andrelcol/Desktop/pimentaoVerde/src/data/settings/pimentao_verde.json",
+    "sha256": "aa6b70a1722e77f9368c339ee8b8cc22da449b8109e8f121c86dd251c403f5e3",
+    "size": 20900,
+    "mtime": 1791115548.0757244
+  },
+  "server": {
+    "path": "/usr/local/bin/rcssserver",
+    "sha256": "640ecb363670c4c8b143e6d1beccd79fcc0d69ce443b290a73440ba8913ac903",
+    "size": 22120080,
+    "mtime": 1772802533.5437207
+  },
+  "helios": {
+    "dir": "/home/andrelcol/Downloads/HELIOS2025",
+    "helios_player": {
+      "path": "/home/andrelcol/Downloads/HELIOS2025/helios_player",
+      "sha256": "d7873de0c613e079f0759b737d97bba5efa80c1d6e81882fe0693bde9334db79",
+      "size": 4430184,
+      "mtime": 1753002491.0
+    },
+    "helios_coach": {
+      "path": "/home/andrelcol/Downloads/HELIOS2025/helios_coach",
+      "sha256": "9caa6ace784e392f50450a4748fcc7aa59aca0b9e482164eac6871bad608ebca",
+      "size": 802152,
+      "mtime": 1753002491.0
+    },
+    "start.sh": {
+      "path": "/home/andrelcol/Downloads/HELIOS2025/start.sh",
+      "sha256": "b6aa59b0e4e66df11b304da94cdf19e3904f1e0357d0119092d333ff0108f75d",
+      "size": 643,
+      "mtime": 1753002491.0
+    },
+    "start": {
+      "path": "/home/andrelcol/Downloads/HELIOS2025/start",
+      "sha256": "c10537f4eb3feb0757410bf05aa28fb9b53a0dd51699dbc413f632f56b658cfc",
+      "size": 4816,
+      "mtime": 1753002491.0
+    },
+    "player.conf": {
+      "path": "/home/andrelcol/Downloads/HELIOS2025/player.conf",
+      "sha256": "aedb411799e13040df2779585cb9c7bb02ecb8d2ab6f24ac091e324ff1ec47ba",
+      "size": 762,
+      "mtime": 1711333763.0
+    }
+  },
+  "titas": {
+    "dir": "/home/andrelcol/Downloads/TitasDaRobotica-20260422T011357Z-3-001/TitasDaRobotica",
+    "sample_player": {
+      "path": "/home/andrelcol/Downloads/TitasDaRobotica-20260422T011357Z-3-001/TitasDaRobotica/sample_player",
+      "sha256": "64cbce4c8f50c9c2bc03cf29e2b91926545b246b76601837be949a465cfb36c2",
+      "size": 2621944,
+      "mtime": 1772717262.0
+    },
+    "sample_coach": {
+      "path": "/home/andrelcol/Downloads/TitasDaRobotica-20260422T011357Z-3-001/TitasDaRobotica/sample_coach",
+      "sha256": "7ef0d1e6d2f5dfa17b1cca7c4da95304a5a6fbf0352ca66fdf372796451c897f",
+      "size": 110272,
+      "mtime": 1772717262.0
+    },
+    "start.sh": {
+      "path": "/home/andrelcol/Downloads/TitasDaRobotica-20260422T011357Z-3-001/TitasDaRobotica/start.sh",
+      "sha256": "2e533634976da334ab57c2ffc0ef33f89321c1fbf7b9298a47bffc47f27f63f1",
+      "size": 8568,
+      "mtime": 1772717246.0
+    },
+    "player.conf": {
+      "path": "/home/andrelcol/Downloads/TitasDaRobotica-20260422T011357Z-3-001/TitasDaRobotica/player.conf",
+      "sha256": "024461ad1fce682dbf8eb2cb1bacae02aab22f074270d3407fa462338af5eab7",
+      "size": 743,
+      "mtime": 1772394424.0
+    }
+  },
+  "OPPONENT_VERSION_NOT_EXACTLY_PROVEN": true,
+  "opponent_note": "HELIOS tree named 20250720; Titas archive dated 2026-04-22. Cannot prove they are the May 20 binaries.",
+  "disk_free_gib_at_freeze": 15,
+  "hashes_generated_before_compile": true
+}

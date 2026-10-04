@@ -1,0 +1,157 @@
+{
+  "verdict": "K0_V2_1_2_OPPONENT_CONTRACT_RESOLVED_OFFLINE_FEASIBLE",
+  "fails": [],
+  "server_params_used": {
+    "tackle_dist": 2.0,
+    "tackle_back_dist": 0.0,
+    "tackle_width": 1.25,
+    "tackle_exponent": 6.0
+  },
+  "provenance_sha_ok": true,
+  "v211_protocol_hashes_intact": true,
+  "funnel": {
+    "n_NO_SUPPORT": 47,
+    "n_structural_prefilter": 41,
+    "n_K0_V1_eligible": 29,
+    "n_K0_V2_1_2_eligible": 23,
+    "n_rejected_among_v1": 6,
+    "selection_rate_of_v1": 0.7931034482758621,
+    "dry_rate_structural": 0.4390243902439024,
+    "class_mix": {
+      "LATERAL_ESCAPE": 8,
+      "CONTROLLED_DRIBBLE": 15
+    },
+    "reject_reasons_among_v1": {
+      "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE": 6
+    }
+  },
+  "evaluated_opponent_counts_among_v1": {
+    "n": 29,
+    "min": 11,
+    "median": 11,
+    "p90": 11.0,
+    "max": 12,
+    "zero_count_events": 0,
+    "zero_events": []
+  },
+  "vs_v211": {
+    "v211_eligible": 23,
+    "v212_eligible": 23,
+    "delta": 0,
+    "note": "Geometry identical; only empty-set aggregation changed. Historical 29 had >=11 valid so funnel expected equal."
+  },
+  "match_distribution_v212": {
+    "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right": 14,
+    "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right": 4,
+    "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right": 5
+  },
+  "event_1218_wm": {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "cycle": 1218,
+    "reject": true,
+    "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+    "evaluated_valid_opponent_count": 4,
+    "source": "WM",
+    "event": "1218"
+  },
+  "actuation_v1_eleven": {
+    "n": 11,
+    "would_reject": 2,
+    "would_accept": 9,
+    "rows": [
+      {
+        "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+        "cycle": 698,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+        "cycle": 387,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+        "cycle": 901,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+        "cycle": 1414,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+        "cycle": 521,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 12,
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+        "cycle": 875,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+        "cycle": 904,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+        "cycle": 1084,
+        "reject": true,
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+        "cycle": 1218,
+        "reject": true,
+        "certificate": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+        "evaluated_valid_opponent_count": 4,
+        "source": "WM",
+        "event": "1218"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+        "cycle": 976,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "WM"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+        "cycle": 992,
+        "reject": false,
+        "certificate": "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE",
+        "evaluated_valid_opponent_count": 11,
+        "source": "WM"
+      }
+    ]
+  },
+  "fixtures_ok": true,
+  "property_false_accepts": 0,
+  "property_empty_set_safe_accepts": 0,
+  "property_perm_mismatches": 0
+}

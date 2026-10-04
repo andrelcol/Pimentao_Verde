@@ -17,6 +17,9 @@ if ! command -v rcssserver >/dev/null 2>&1; then
 fi
 
 server_up() {
+  if pgrep -x rcssserver >/dev/null 2>&1; then
+    return 0
+  fi
   if command -v nc >/dev/null 2>&1; then
     nc -z localhost "$PORT" 2>/dev/null
     return $?
@@ -47,6 +50,14 @@ fi
 pkill -f "${TEAM_DIR}/sample_player" 2>/dev/null || true
 pkill -f "${TEAM_DIR}/sample_coach" 2>/dev/null || true
 sleep 1
+
+# Settings JSON is read from ${TEAM_DIR}/data/settings/ (synced from src/ on build).
+SETTINGS_SRC="${ROOT}/src/data/settings"
+SETTINGS_DST="${TEAM_DIR}/data/settings"
+if [ -d "${SETTINGS_SRC}" ]; then
+  mkdir -p "${SETTINGS_DST}"
+  cp -a "${SETTINGS_SRC}/." "${SETTINGS_DST}/"
+fi
 
 cd "${TEAM_DIR}"
 exec ./start.sh "$@"

@@ -28,6 +28,7 @@
 #define SAMPLE_TRAINER_H
 
 #include <rcsc/trainer/trainer_agent.h>
+#include <rcsc/geom/vector_2d.h>
 
 class SampleTrainer
     : public rcsc::TrainerAgent {
@@ -42,20 +43,27 @@ public:
 
 protected:
 
-    /*!
-      You can override this method.
-      But you must call TrainerAgent::doInit() in this method.
-    */
     virtual
     bool initImpl( rcsc::CmdLineParser & cmd_parser );
 
-    //! main decision
     virtual
     void actionImpl();
 
 
 private:
 
+    void applyPenaltyQuickWinLayout();
+    void applySideAwareShootRightLayout();
+    void applyControlledShootLayout( const char * scenario_name,
+                                     const double dist_to_goal );
+    void writeTrainerScenarioMeta( const char * scenario_name,
+                                   int scenario_start_cycle,
+                                   int cycle_since_start,
+                                   const rcsc::Vector2D & carrier_pos,
+                                   const rcsc::Vector2D & ball_pos,
+                                   const char * opponent_layout ) const;
+    void runControlledShootScenarioLoop( const char * scenario_log_tag,
+                                         const double default_dist_to_goal );
     void sampleAction();
     void recoverForever();
     void doSubstitute();

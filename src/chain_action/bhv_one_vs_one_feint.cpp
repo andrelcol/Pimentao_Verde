@@ -5,6 +5,7 @@
 #endif
 
 #include "bhv_one_vs_one_feint.h"
+#include "../debug/game_analysis_progression_log.h"
 #include "bhv_normal_dribble.h"
 #include "action_chain_holder.h"
 #include "action_chain_graph.h"
@@ -15,6 +16,7 @@
 #include "basic_actions/basic_actions.h"
 #include "../neck/neck_decision.h"
 #include "../setting.h"
+#include "../debug/game_analysis_decision_log.h"
 #include "../lib/pimentao_verde_say_message_builder.h"
 
 #include <rcsc/player/player_agent.h>
@@ -162,6 +164,7 @@ Bhv_OneVsOneFeint::execute( PlayerAgent * agent )
     }
 
     const WorldModel & wm = agent->world();
+    gameAnalysisProgressionOnOneVsOneFeint( wm, true, false );
     const ServerParam & SP = ServerParam::i();
 
     const AbstractPlayerObject * opp = nearest_opponent( wm );
@@ -236,5 +239,15 @@ Bhv_OneVsOneFeint::execute( PlayerAgent * agent )
     }
 
     NeckDecisionWithBall().setNeck( agent, NeckDecisionType::dribbling );
+
+    GameAnalysisKickDecisionRecord rec;
+    rec.decision_path = "one_vs_one_feint";
+    rec.selected_action = "dribble";
+    rec.offensive_kick_variant = "one_vs_one_feint";
+    rec.target_point = feint_ball;
+    rec.target_point_valid = true;
+    rec.dribble_direction = gameAnalysisDribbleDirection( wm, feint_ball );
+    GameAnalysisDecisionLog::logKickDecision( wm, rec );
+    gameAnalysisProgressionOnOneVsOneFeint( wm, true, true );
     return true;
 }

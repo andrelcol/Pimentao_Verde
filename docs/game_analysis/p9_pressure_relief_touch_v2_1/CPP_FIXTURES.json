@@ -1,0 +1,22 @@
+{
+  "document": "CPP_FIXTURES",
+  "FIXTURES_OK": true,
+  "n_cpp_fixture_checks": 22,
+  "interval_path": "INTERVAL_PATH_VALIDATED",
+  "includes": [
+    "angular_gap",
+    "event_1218_wm",
+    "outer_accept",
+    "interval_safe_nodes",
+    "uncertainty_threat_nodes",
+    "node_limit",
+    "depth_limit",
+    "invalid_params",
+    "exponents",
+    "back_dist",
+    "left_right",
+    "boundary",
+    "determinism",
+    "no_mutation"
+  ]
+}

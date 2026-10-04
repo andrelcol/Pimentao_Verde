@@ -1,0 +1,74 @@
+{
+  "matches": [
+    {
+      "index": 1,
+      "port": 47000,
+      "pid": 18542,
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_actuation_sanity_20261003_185413/match_slot_1/match_1_match_20261003_185428_Rinobot-Team_vs_unknown_right",
+      "k0_applied": 9,
+      "classes": {
+        "CONTROLLED_DRIBBLE": 1,
+        "LATERAL_ESCAPE": 8
+      },
+      "lifecycle": "VALID",
+      "score": {
+        "rinobot": 0,
+        "helios": 0
+      },
+      "lifecycle_detail": {
+        "time_over": true,
+        "max_cycle": 6000,
+        "force_play_on": false
+      },
+      "runner_rc": 0,
+      "abort": null
+    },
+    {
+      "index": 2,
+      "port": 47020,
+      "pid": 24757,
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_actuation_sanity_20261003_185413/match_slot_2/match_2_match_20261003_190736_Rinobot-Team_vs_unknown_right",
+      "k0_applied": 11,
+      "classes": {
+        "CONTROLLED_DRIBBLE": 3,
+        "LATERAL_ESCAPE": 8
+      },
+      "lifecycle": "VALID",
+      "score": {
+        "rinobot": 0,
+        "helios": 1
+      },
+      "lifecycle_detail": {
+        "time_over": true,
+        "max_cycle": 6000,
+        "force_play_on": false
+      },
+      "runner_rc": 0,
+      "abort": null
+    },
+    {
+      "index": 3,
+      "port": 47040,
+      "pid": 27036,
+      "match_dir": "/tmp/pv_debug/batch_runs/k0_v212_actuation_sanity_20261003_185413/match_slot_3/match_3_match_20261003_192038_Rinobot-Team_vs_unknown_right",
+      "k0_applied": 5,
+      "classes": {
+        "CONTROLLED_DRIBBLE": 3,
+        "LATERAL_ESCAPE": 2
+      },
+      "lifecycle": "VALID",
+      "score": {
+        "rinobot": 0,
+        "helios": 1
+      },
+      "lifecycle_detail": {
+        "time_over": true,
+        "max_cycle": 6000,
+        "force_play_on": false
+      },
+      "runner_rc": 0,
+      "abort": null
+    }
+  ],
+  "valid_matches": 3
+}

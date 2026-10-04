@@ -1,0 +1,14 @@
+17673:|    opponent=%d(%.1f %.1f) posCount %d velCount %d bodyCount %d
+17719:StrictPass receiver %d pos(%.1f %.1f) inertia=(%.1f %.1f) vel(%.2f %.2f) posCount %d velCount %d bodyCount %d penalty_dist=%.3f penalty_step=%d angle=%.1f
+17787:src/basic_actions/neck_turn_to_low_conf_teammate.cpp: no teammate
+17788:src/basic_actions/neck_turn_to_low_conf_teammate.cpp: no candidate. pos_count=%d
+17789:src/basic_actions/neck_turn_to_low_conf_teammate.cpp: look teammate %d (%.1f, %.1f). pos_count=%d
+17790:src/basic_actions/neck_turn_to_low_conf_teammate.cpp: player_angle=%.0f  left_angle=%.0f  right_angle=%.0f
+17791:src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to max player count. player_angle=%.0f -> %.0f
+17792:src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to left max. player_angle=%.0f -> %.0f
+17793:src/basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to right max. player_angle=%.0f -> %.0f
+17995:src/basic_actions/body_intercept2013.cpp: (doDashWait) check ball. pos_count=%d
+18610:src/neck/neck_default_intercept_neck.cpp: (doTurnToReceiver) receiver[%d] pos_count=%d already seen
+18713:_pos_count,
+19681:UsePredictionDNN
+49:_ZN4rcsc10BallObject15S_pos_count_thrE

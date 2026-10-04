@@ -1,0 +1,16 @@
+{
+  "document": "SECONDARY_ANALYSIS",
+  "manipulation_fresh_rate_t": 0.4603174603174603,
+  "manipulation_fresh_rate_c": 0.22580645161290322,
+  "offered_t": 63,
+  "selected_t": 51,
+  "applied_t": 51,
+  "offered_c_should_be_0": 0,
+  "fail_reasons": {
+    "dribble": 55,
+    "fresh_targeted_pass": 48,
+    "stale_pass": 11,
+    "possession_lost": 10,
+    "no_pass_in_window": 1
+  }
+}

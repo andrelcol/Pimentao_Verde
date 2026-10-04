@@ -1,0 +1,25 @@
+{
+  "manifest_budget_usec": 800,
+  "observed": {
+    "J0": {
+      "runtime_us_p50": 324.5269908802584,
+      "runtime_us_p90": 485.57099944446236,
+      "runtime_us_p99": 848.1119875796139,
+      "runtime_within_budget_p90": true
+    },
+    "J1": {
+      "runtime_us_p50": 17.345999367535114,
+      "runtime_us_p90": 108.89899567700922,
+      "runtime_us_p99": 153.96000526379794,
+      "runtime_within_budget_p90": true
+    },
+    "J2": {
+      "runtime_us_p50": 165.1170023251325,
+      "runtime_us_p90": 255.0310018705204,
+      "runtime_us_p99": 439.37499867752194,
+      "runtime_within_budget_p90": true
+    }
+  },
+  "max_raw": 48,
+  "max_evaluated": 48
+}

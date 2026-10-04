@@ -37,11 +37,18 @@
 #include "sample_field_evaluator.h"
 #include "chain_action/bhv_pass_kick_find_receiver.h"
 #include "chain_action/bhv_open_goal_shoot.h"
+#include "chain_action/bhv_strict_check_shoot.h"
+#include "chain_action/shoot_generator.h"
+#include "chain_action/chain_planned_second_step_shoot.h"
 #include "data_extractor/offensive_data_extractor.h"
 #include "denoising/localization_denoiser_by_action.h"
 #include "roles/soccer_role.h"
 #include "pimentao_team_identity.h"
+#include "debug/game_analysis_context.h"
 #include "debug/game_analysis_logger.h"
+#include "debug/game_analysis_shoot_log.h"
+#include "debug/c3_hybrid_shadow.h"
+#include "debug/p9_pressure_relief_touch_k0.h"
 
 #include "sample_communication.h"
 // #include "keepaway_communication.h" // HEL_LIB
@@ -96,13 +103,100 @@ Setting * Setting::instance = nullptr;
 #include <rcsc/param/param_map.h>
 #include <rcsc/param/cmd_line_parser.h>
 #include "neck/neck_decision.h"
+#include "neck/next_pass_dnn_shadow.h"
+#include "neck/next_pass_dnn_neck_mechanism_probe.h"
 
 #include <iostream>
 #include <sstream>
 #include <string>
 #include <cstdlib>
+#include <algorithm>
+
+#include <rapidjson/stringbuffer.h>
+#include <rapidjson/writer.h>
 
 using namespace rcsc;
+
+namespace {
+
+double
+preHookOpenAngle( const WorldModel & wm )
+{
+    AbstractPlayerObject::Cont opponents;
+    const PlayerObject::Cont & opps = wm.opponentsFromSelf();
+    opponents.reserve( opps.size() );
+    for ( PlayerObject::Cont::const_iterator it = opps.begin(); it != opps.end(); ++it )
+    {
+        if ( *it && ( *it )->posCount() <= 10 )
+        {
+            opponents.push_back( *it );
+        }
+    }
+    return FieldAnalyzer::can_shoot_from( true, wm.self().pos(), opponents, 10 );
+}
+
+void
+logFinalApproachPreHookSnapshot( const WorldModel & wm,
+                                 const char * behavior_path )
+{
+    const Setting * setting = Setting::i();
+    if ( ! setting
+         || ! setting->mGameAnalysis
+         || ! setting->mGameAnalysis->mEnableGameAnalysisLog
+         || ! GameAnalysisLogger::i().ensureMatchDirForPlayer( wm ) )
+    {
+        return;
+    }
+
+    const ShootGenerator::Container & courses = ShootGenerator::instance().courses( wm, 0.0 );
+    const int courses_pushed = static_cast< int >( courses.size() );
+    bool smart_shoot_valid = false;
+    if ( ! courses.empty() )
+    {
+        ShootGenerator::Container::const_iterator best = std::min_element(
+            courses.begin(), courses.end(), ShootGenerator::ScoreCmp() );
+        if ( best != courses.end() && best->score_ >= -100000.0 )
+        {
+            smart_shoot_valid = true;
+        }
+    }
+    const double nearest_opp_dist
+        = wm.opponentsFromSelf().empty() ? 999.0 : wm.opponentsFromSelf().front()->distFromSelf();
+
+    rapidjson::StringBuffer buffer;
+    rapidjson::Writer< rapidjson::StringBuffer > writer( buffer );
+    writer.StartObject();
+    writer.Key( "type" );
+    writer.String( "final_approach_pre_hook_snapshot" );
+    writer.Key( "cycle" ); writer.Int( wm.time().cycle() );
+    writer.Key( "unum" ); writer.Int( wm.self().unum() );
+    writer.Key( "play_mode" ); writer.String( gameAnalysisPlayModeString( wm.gameMode() ).c_str() );
+    writer.Key( "kickable" ); writer.Bool( wm.self().isKickable() );
+    writer.Key( "self_pos" ); writer.StartObject();
+    writer.Key( "x" ); writer.Double( wm.self().pos().x );
+    writer.Key( "y" ); writer.Double( wm.self().pos().y );
+    writer.EndObject();
+    writer.Key( "ball_pos" ); writer.StartObject();
+    writer.Key( "x" ); writer.Double( wm.ball().pos().x );
+    writer.Key( "y" ); writer.Double( wm.ball().pos().y );
+    writer.EndObject();
+    writer.Key( "self_dist_to_goal" ); writer.Double( gameAnalysisDistToGoal( wm, wm.self().pos() ) );
+    writer.Key( "ball_dist_to_goal" ); writer.Double( gameAnalysisDistToGoal( wm, wm.ball().pos() ) );
+    writer.Key( "lane" ); writer.String( gameAnalysisAttackLaneFromPos( wm.self().pos() ) );
+    writer.Key( "abs_y" ); writer.Double( wm.self().pos().absY() );
+    writer.Key( "final_third" ); writer.Bool( gameAnalysisIsFinalThird( wm ) );
+    writer.Key( "internal_field_zone" ); writer.String( gameAnalysisFieldZoneString( gameAnalysisFieldZone( wm ) ).c_str() );
+    writer.Key( "nearest_opponent_dist" ); writer.Double( nearest_opp_dist );
+    writer.Key( "target_points_tested" ); writer.Int( ShootGenerator::instance().diagTargetPointsTested() );
+    writer.Key( "courses_pushed" ); writer.Int( courses_pushed );
+    writer.Key( "smart_shoot_valid" ); writer.Bool( smart_shoot_valid );
+    writer.Key( "open_angle" ); writer.Double( preHookOpenAngle( wm ) );
+    writer.Key( "behavior_path" ); writer.String( behavior_path ? behavior_path : "unknown" );
+    writer.EndObject();
+    GameAnalysisLogger::i().appendPlayerDecisionLine( wm, buffer.GetString() );
+}
+
+}
 
 /*-------------------------------------------------------------------*/
 /*!
@@ -295,6 +389,15 @@ SamplePlayer::initImpl( CmdLineParser & cmd_parser )
 #include <thread>         // std::this_thread::sleep_for
 #include <chrono>         // std::chrono::seconds
 #include "calculate_offensive_opponents.h"
+#include "debug/game_analysis_wing_blocked_corridor_exit_audit.h"
+#include "debug/game_analysis_wing_blocked_corridor_exit_choice_score.h"
+#include "debug/game_analysis_pre_trap_pass_to_9_decision_audit.h"
+#include "debug/game_analysis_pass_to_9_trap_risk_penalty_log.h"
+#include "debug/game_analysis_p9_wing_trap_dribble_penalty_log.h"
+#include "chain_action/p9_explicit_wing_cut_in_candidates.h"
+#include "debug/game_analysis_p9_u10_wing_escape_preference_audit.h"
+#include "debug/game_analysis_blocked_wing_progressive_open_audit.h"
+#include "debug/game_analysis_blocked_wing_inside_dribble_safety_audit.h"
 CalculateOffensiveOpponents* CalculateOffensiveOpponents::instance= nullptr;
 
 void SamplePlayer::update_player_by_denoiser(){
@@ -309,12 +412,42 @@ SamplePlayer::actionImpl()
     SamplePlayer::player_port = this->config().port();
     Setting::i();
     Setting::i()->SetTeamName(this->world().ourTeamName(), this->world().theirTeamName());
+    // Observational neck probe: register setNeckAction hook only when flag true.
+    NextPassDnnNeckMechanismProbe::i().ensureObserverRegistered();
+    gameAnalysisResetMovementTrace( world() );
+    if ( Setting::i()->mGameAnalysis->mEnableGameAnalysisLog )
+    {
+        gameAnalysisProcessPreTrapPassTo9DecisionAuditFollowup( world() );
+        gameAnalysisProcessPassTo9TrapRiskPenaltyFollowup( world() );
+        gameAnalysisProcessP9WingTrapDribblePenaltyFollowup( world() );
+        gameAnalysisProcessP9ExplicitWingCutInFollowup( world() );
+        gameAnalysisProcessP9U10WingEscapePreferenceFollowup( world() );
+    }
+    if ( Setting::i()->mGameAnalysis->mEnableGameAnalysisLog
+         && world().self().unum() == 9 )
+    {
+        gameAnalysisProcessWingBlockedCorridorExitFollowup( world() );
+        gameAnalysisProcessWingBlockedCorridorExitChoiceScoreFollowup( world() );
+        gameAnalysisProcessBlockedWingProgressiveOpenAuditFollowup( world() );
+        gameAnalysisProcessBlockedWingInsideDribbleSafetyAuditFollowup( world() );
+    }
+    struct SupportTraceFinalizer {
+        const rcsc::WorldModel & wm;
+        ~SupportTraceFinalizer() {
+            gameAnalysisFinalizeSupportAssignmentTrace( wm );
+        }
+    } support_trace_finalizer{ world() };
 
     if ( Setting::i()->mGameAnalysis->mEnableGameAnalysisLog
          && world().self().unum() == 1 )
     {
         GameAnalysisLogger::i().onCycle( world() );
     }
+
+    // C3 hybrid shadow: pure evaluate + optional dump. Never mutates behavior.
+    C3HybridShadow::onCycle( this );
+    // K0 possession latch + pending t+1 outcome log (apply only if Use flag).
+    P9PressureReliefTouchK0::onCycle( this );
 
     //
     // update strategy and analyzer
@@ -388,7 +521,7 @@ SamplePlayer::actionImpl()
     {
         role_ptr->execute( this );
         StaminaWithPointto::doPointtoForStamina(this);
-
+        NextPassDnnShadow::i().maybeLogAfterDecision( this );
         return;
     }
 
@@ -403,6 +536,7 @@ SamplePlayer::actionImpl()
         {
             M_communication->execute( this );
         }
+        NextPassDnnShadow::i().maybeLogAfterDecision( this );
         return;
     }
 
@@ -456,6 +590,9 @@ SamplePlayer::handleActionStart()
 void
 SamplePlayer::handleActionEnd()
 {
+    // After makeCommand: observe final turn_neck + counterfactual DNN FOV (log-only).
+    NextPassDnnNeckMechanismProbe::i().maybeLogAfterCommands( this );
+
     if ( world().self().posValid() )
     {
 #if 0
@@ -639,6 +776,11 @@ SamplePlayer::doPreprocess()
     // check simultaneous kick
 
     const WorldModel & wm = this->world();
+    if ( wm.self().isKickable()
+         && wm.gameMode().type() == GameMode::PlayOn )
+    {
+        logFinalApproachPreHookSnapshot( wm, "preprocess_entry" );
+    }
 
     dlog.addText( Logger::TEAM,
                   __FILE__": (doPreProcess)" );
@@ -712,10 +854,23 @@ SamplePlayer::doPreprocess()
     this->setViewAction( new View_Tactical() );
 
     //
+    // planned second-step shoot from prior chain (before generic doShoot / chain)
+    //
+    if ( ChainPlannedSecondStepShoot::tryExecuteBeforeChain( this ) )
+    {
+        logFinalApproachPreHookSnapshot( wm, "planned_second_step_shoot" );
+        OffensiveDataExtractor::i().update_for_shoot( this,
+                                                      Bhv_StrictCheckShoot::target,
+                                                      Bhv_StrictCheckShoot::speed );
+        return true;
+    }
+
+    //
     // check shoot chance
     //
     if ( doShoot() )
     {
+        logFinalApproachPreHookSnapshot( wm, "doShoot" );
         OffensiveDataExtractor::i().update_for_shoot(this, Bhv_StrictCheckShoot::target, Bhv_StrictCheckShoot::speed);
         return true;
     }
@@ -735,6 +890,7 @@ SamplePlayer::doPreprocess()
     //
     if ( doForceKick() )
     {
+        logFinalApproachPreHookSnapshot( wm, "force_kick" );
         return true;
     }
 
@@ -747,6 +903,37 @@ SamplePlayer::doPreprocess()
     }
 
     return false;
+}
+
+namespace {
+
+bool
+tryDoShootSmartThreshold( SamplePlayer * player,
+                          const WorldModel & wm,
+                          const double threshold )
+{
+    if ( wm.gameMode().type() == GameMode::IndFreeKick_
+         || wm.time().stopped() != 0
+         || ! wm.self().isKickable() )
+    {
+        return false;
+    }
+
+    const bool executed = Bhv_SmartShoot( threshold ).execute( player );
+    GameAnalysisShootLog::logDoShootThresholdTry( wm, threshold, executed );
+
+    if ( ! executed )
+    {
+        return false;
+    }
+
+    dlog.addText( Logger::TEAM,
+                  __FILE__": shooted" );
+    player->setIntention( static_cast< SoccerIntention * >( 0 ) );
+    GameAnalysisShootLog::logDoShootSuccess( wm, threshold );
+    return true;
+}
+
 }
 
 /*-------------------------------------------------------------------*/
@@ -762,55 +949,36 @@ SamplePlayer::doShoot()
     //	return false;
     const WorldModel & wm = this->world();
 
-    if ( wm.gameMode().type() != GameMode::IndFreeKick_
-         && wm.time().stopped() == 0
-         && wm.self().isKickable()
-         && Bhv_SmartShoot(0.7).execute( this ) )
-    {
-        dlog.addText( Logger::TEAM,
-                      __FILE__": shooted" );
+    GameAnalysisShootLog::logDoShootInvoked( wm );
 
-        // reset intention
-        this->setIntention( static_cast< SoccerIntention * >( 0 ) );
+    const bool can_try_standard
+        = ( wm.gameMode().type() != GameMode::IndFreeKick_
+            && wm.time().stopped() == 0
+            && wm.self().isKickable() );
+
+    if ( tryDoShootSmartThreshold( this, wm, 0.7 ) )
+    {
         return true;
     }
 
-    if ( wm.gameMode().type() != GameMode::IndFreeKick_
-         && wm.time().stopped() == 0
-         && wm.self().isKickable()
-         && Bhv_SmartShoot(0.4).execute( this ) )
+    if ( tryDoShootSmartThreshold( this, wm, 0.4 ) )
     {
-        dlog.addText( Logger::TEAM,
-                      __FILE__": shooted" );
-
-        // reset intention
-        this->setIntention( static_cast< SoccerIntention * >( 0 ) );
         return true;
     }
 
-    if ( wm.gameMode().type() != GameMode::IndFreeKick_
-         && wm.time().stopped() == 0
-         && wm.self().isKickable()
-         && Bhv_SmartShoot(0.2).execute( this ) )
+    if ( tryDoShootSmartThreshold( this, wm, 0.2 ) )
     {
-        dlog.addText( Logger::TEAM,
-                      __FILE__": shooted" );
-
-        // reset intention
-        this->setIntention( static_cast< SoccerIntention * >( 0 ) );
         return true;
     }
-    if ( wm.gameMode().type() != GameMode::IndFreeKick_
-         && wm.time().stopped() == 0
-         && wm.self().isKickable()
-         && Bhv_SmartShoot(0.0).execute( this ) )
-    {
-        dlog.addText( Logger::TEAM,
-                      __FILE__": shooted" );
 
-        // reset intention
-        this->setIntention( static_cast< SoccerIntention * >( 0 ) );
+    if ( tryDoShootSmartThreshold( this, wm, 0.0 ) )
+    {
         return true;
+    }
+
+    if ( can_try_standard )
+    {
+        GameAnalysisShootLog::logDoShootAllFailed( wm );
     }
 
     if ( wm.gameMode().type() != GameMode::IndFreeKick_

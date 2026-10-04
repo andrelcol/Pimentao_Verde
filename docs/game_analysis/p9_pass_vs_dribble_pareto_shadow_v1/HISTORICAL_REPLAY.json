@@ -1,0 +1,16 @@
+{
+  "document": "HISTORICAL_REPLAY",
+  "note": "Informative only. Continuous pressure/bypass margins were not logged historically; P0 metrics incomplete without WM opponent velocities at decision time.",
+  "p9_carrier_events_parsed": 232,
+  "p9_dribble_with_central_accepted": 58,
+  "expected_target": 58,
+  "complete_p0_metrics": 0,
+  "METRIC_NOT_OBSERVABLE": 58,
+  "partial_p0_exposure": true,
+  "p0_decisions": {},
+  "schema_gap": [
+    "opponent xy/vel at completion not in historical probe candidate rows",
+    "pressure_reserve and bypassed_opponents require prospective WM logger"
+  ],
+  "retune_forbidden": true
+}

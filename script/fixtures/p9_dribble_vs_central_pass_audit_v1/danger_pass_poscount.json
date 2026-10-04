@@ -1,0 +1,8 @@
+{
+  "name": "danger_pass_poscount",
+  "source": "StrictCheckPassGenerator receiver posCount>5 branch",
+  "inputs": {"receiver_pos_count": 11},
+  "formula": "danger += ((posCount - 5)/5 + 1)",
+  "expected_danger_increment": 2,
+  "notes": "Integer division semantics as in C++ ((11-5)/5 + 1) = 2"
+}

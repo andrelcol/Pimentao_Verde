@@ -1,0 +1,37 @@
+{
+  "label": "EXPLORATORY_not_for_selection",
+  "variant_reported": "J0",
+  "accepted_primary_rate": 0.56,
+  "accepted_class_counts": {
+    "D_OPTION_AVAILABLE_NOT_USED": 3,
+    "E_OPTION_USED_NO_PROGRESSION": 2,
+    "G_POSSESSION_ENDED_BEFORE_EFFECT": 4,
+    "A_TARGET_NOT_USEFUL": 12,
+    "F_OPTION_USED_AND_PROGRESSED": 3,
+    "C_OPTION_TOO_SHORT": 1
+  },
+  "rejected_primary_rate": 0.16279069767441862,
+  "rejected_historical_successes": [
+    11,
+    15,
+    22,
+    36,
+    39,
+    59,
+    66
+  ],
+  "accepted_historical_A_failures": [
+    26,
+    27,
+    33,
+    38,
+    41,
+    43,
+    46,
+    47,
+    48,
+    53,
+    54,
+    56
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "document": "SHADOW_VALIDATION",
+  "verdict": "K0_V2_1_2_FULL_SHADOW_VALIDATED",
+  "prior_verdict": "K0_V2_1_2_PROSPECTIVE_LOW_EXPOSURE",
+  "full_match_extension": {
+    "archive": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+    "funnel": {
+      "v1_candidates": 86,
+      "accepts": 84,
+      "rejects": 2,
+      "matches_with_v212": 3,
+      "K0_V212_APPLIED": 0
+    },
+    "n_valid_matches": 3,
+    "parity_events": 86
+  },
+  "actuation_authorized": false
+}

@@ -3285,13 +3285,31 @@ PlayerAgent::setArmAction( ArmAction * act )
 /*!
 
  */
+namespace {
+PlayerAgent::NeckActionObserver S_neck_action_observer = nullptr;
+}
+
+void
+PlayerAgent::setNeckActionObserver( NeckActionObserver observer )
+{
+    S_neck_action_observer = observer;
+}
+
+PlayerAgent::NeckActionObserver
+PlayerAgent::neckActionObserver()
+{
+    return S_neck_action_observer;
+}
+
 void
 PlayerAgent::setNeckAction( NeckAction * act )
 {
+    bool overwritten = false;
     if ( act )
     {
         if ( M_impl->neck_action_ )
         {
+            overwritten = true;
             dlog.addText( Logger::ACTION,
                           __FILE__": (setNeckAction) overwrite exsiting neck action." );
         }
@@ -3300,6 +3318,10 @@ PlayerAgent::setNeckAction( NeckAction * act )
     else
     {
         M_impl->neck_action_.reset();
+    }
+    if ( S_neck_action_observer )
+    {
+        S_neck_action_observer( this, act, overwritten );
     }
 }
 

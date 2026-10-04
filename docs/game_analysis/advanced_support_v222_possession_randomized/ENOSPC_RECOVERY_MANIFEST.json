@@ -1,0 +1,1023 @@
+{
+  "document_type": "ENOSPC_RECOVERY_MANIFEST",
+  "schema_version": 1,
+  "created_at_unix": 1790600763,
+  "created_at_iso_local_note": "host local clock; acquire started_unix from ACQUIRE_LAUNCH",
+  "experiment": {
+    "run_id": "v222_poss_rand_acquire_20260928_063627",
+    "archive_tmp": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627",
+    "archive_persist": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_possession_randomized_acquire_20260928_063627",
+    "tmux_session": "pv-v222-randomized-final",
+    "port_base": 45300
+  },
+  "external_cause": {
+    "class": "ENOSPC",
+    "layer": "filesystem_blocks",
+    "inodes_ok": true,
+    "deleted_open_holding_blocks": false,
+    "note": "Match 15 archive finalization failed with cp ENOSPC; runner log truncated at 4096 bytes"
+  },
+  "process_state_at_audit": {
+    "tmux_session_alive": false,
+    "captured_pids_all_dead": [
+      92429,
+      92444,
+      92485,
+      92487,
+      90731,
+      90749,
+      90892,
+      49540
+    ],
+    "archive_bytes_stable_over_3s": true,
+    "still_writing": false
+  },
+  "disk": {
+    "filesystem": "/dev/nvme0n1p5",
+    "mount": "/",
+    "size_h": "238G",
+    "used_h": "219G",
+    "avail_h": "6.2G",
+    "avail_bytes": 6555619328,
+    "avail_gib": 6.105,
+    "inode_use_pct": 14,
+    "tmp_and_desktop_same_fs": true,
+    "other_writable_fs_mounted": false,
+    "unmounted_candidate_fs": {
+      "device": "/dev/nvme0n1p3",
+      "label": "Acer",
+      "fstype": "ntfs",
+      "size": "233.8G",
+      "mounted": false
+    }
+  },
+  "space_estimate": {
+    "complete_matches_used": 14,
+    "bytes_per_match": {
+      "mean": 120354229.71428572,
+      "median": 116479414.0,
+      "p90": 138665327,
+      "max": 150202081,
+      "per_match": [
+        {
+          "match": 1,
+          "bytes": 138665327
+        },
+        {
+          "match": 2,
+          "bytes": 131860583
+        },
+        {
+          "match": 3,
+          "bytes": 115943834
+        },
+        {
+          "match": 4,
+          "bytes": 117014994
+        },
+        {
+          "match": 5,
+          "bytes": 109975613
+        },
+        {
+          "match": 6,
+          "bytes": 112664392
+        },
+        {
+          "match": 7,
+          "bytes": 150202081
+        },
+        {
+          "match": 8,
+          "bytes": 111018696
+        },
+        {
+          "match": 9,
+          "bytes": 102783117
+        },
+        {
+          "match": 10,
+          "bytes": 121815242
+        },
+        {
+          "match": 11,
+          "bytes": 137266994
+        },
+        {
+          "match": 12,
+          "bytes": 124160851
+        },
+        {
+          "match": 13,
+          "bytes": 104030112
+        },
+        {
+          "match": 14,
+          "bytes": 107557380
+        }
+      ]
+    },
+    "ledger_bytes": 10029,
+    "checkpoint_bytes": 220324,
+    "matches_attempted": 15,
+    "matches_remaining_best_case_note": "Depends on enrollment rate and stopping rule; not used to change design",
+    "matches_remaining_worst_case_to_60": 45,
+    "need_bytes_p90_x2copies_x1_5": 18719819145,
+    "need_gib": 17.434,
+    "initial_15gib_floor_replaced": true,
+    "min_free_gib_before_resume_authorization": 17.434,
+    "current_free_gib": 6.105,
+    "current_sufficient": false
+  },
+  "match_15": {
+    "classification": "INVALID_ENOSPC_AFTER_ENROLLMENT",
+    "evidence": {
+      "match_started": true,
+      "runner_log_bytes": 4096,
+      "runner_log_truncated": true,
+      "cp_enospc_in_runner_log": true,
+      "match_dir_present": false,
+      "rcg_present": false,
+      "rcl_present": false,
+      "worldmodel_logs_present": false,
+      "time_over_observed": false,
+      "last_known_cycle_from_enrollment": 398,
+      "trial_enrolled_index": 18,
+      "assigned_arm": "TREATMENT_APPLY",
+      "possession_id": "01afffa318e3655e",
+      "files_present": [
+        "batch_runner.log",
+        "match_1.runner.log"
+      ]
+    },
+    "itt_policy": "Trial 18 remains consumed ENROLLED; primary missing/censored under incomplete archive (missing RCG) per PRE_EXPERIMENT_MANIFEST missing_rules; do not reuse index; do not reassign arm"
+  },
+  "ledger_reconciliation": {
+    "ok": true,
+    "sequence_parity": true,
+    "n_enrolled": 19,
+    "indices_consumed": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "last_definitively_consumed_index": 18,
+    "next_allowed_trial_index": 19,
+    "plan_arm_at_19": "CONTROL_SHADOW",
+    "RESERVED_without_ENROLLED": 0,
+    "ENROLLED_without_terminal_COMPLETED_INVALID": 19,
+    "note_on_terminal_states": "Protocol allows ENROLLED without COMPLETED until analyzer post-match; crash-after-enroll preserves trial. No RESERVED orphans. No INVALID rows.",
+    "event_state_counts": {
+      "ENROLLED": 19
+    },
+    "observed_arms_prefix": [
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY"
+    ],
+    "expected_arms_prefix": [
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "CONTROL_SHADOW",
+      "TREATMENT_APPLY",
+      "TREATMENT_APPLY"
+    ],
+    "tmp_persist_ledger_sha_match": true,
+    "trials": [
+      {
+        "trial_index": 0,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_1_20260928_063627",
+        "block_id": "acquire_block_1",
+        "possession_id": "e94e1c1916607b62",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 485,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 1,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_2_20260928_063627",
+        "block_id": "acquire_block_2",
+        "possession_id": "a952531c04fe6ad6",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 3385,
+        "outcome": "observable|success=True",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 2,
+        "expected_arm": "CONTROL_SHADOW",
+        "observed_arm": "CONTROL_SHADOW",
+        "arm_match": true,
+        "match_id": "acquire_match_3_20260928_063627",
+        "block_id": "acquire_block_3",
+        "possession_id": "e56f5efd76b8f1a9",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 513,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 3,
+        "expected_arm": "CONTROL_SHADOW",
+        "observed_arm": "CONTROL_SHADOW",
+        "arm_match": true,
+        "match_id": "acquire_match_4_20260928_063627",
+        "block_id": "acquire_block_4",
+        "possession_id": "aeb28756a14533f6",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 2916,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 4,
+        "expected_arm": "CONTROL_SHADOW",
+        "observed_arm": "CONTROL_SHADOW",
+        "arm_match": true,
+        "match_id": "acquire_match_5_20260928_063627",
+        "block_id": "acquire_block_5",
+        "possession_id": "8f552a3dac1a5827",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 4968,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 5,
+        "expected_arm": "CONTROL_SHADOW",
+        "observed_arm": "CONTROL_SHADOW",
+        "arm_match": true,
+        "match_id": "acquire_match_6_20260928_063627",
+        "block_id": "acquire_block_6",
+        "possession_id": "9e52948269accb0f",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 1059,
+        "outcome": "H_NOT_OBSERVABLE",
+        "observable_primary": false,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 6,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_7_20260928_063627",
+        "block_id": "acquire_block_7",
+        "possession_id": "7f42d454819eb39e",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 2265,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 7,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_7_20260928_063627",
+        "block_id": "acquire_block_7",
+        "possession_id": "69cb4ae90baa5882",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 2297,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 8,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_7_20260928_063627",
+        "block_id": "acquire_block_7",
+        "possession_id": "a0f8af6b438baa5b",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 5125,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 9,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_8_20260928_063627",
+        "block_id": "acquire_block_8",
+        "possession_id": "541aab854430d7eb",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 793,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 10,
+        "expected_arm": "CONTROL_SHADOW",
+        "observed_arm": "CONTROL_SHADOW",
+        "arm_match": true,
+        "match_id": "acquire_match_9_20260928_063627",
+        "block_id": "acquire_block_9",
+        "possession_id": "2a0768167235d811",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 3378,
+        "outcome": "observable|success=True",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 11,
+        "expected_arm": "CONTROL_SHADOW",
+        "observed_arm": "CONTROL_SHADOW",
+        "arm_match": true,
+        "match_id": "acquire_match_10_20260928_063627",
+        "block_id": "acquire_block_10",
+        "possession_id": "e2b915a61950113a",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 3782,
+        "outcome": "observable|success=True",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 12,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_11_20260928_063627",
+        "block_id": "acquire_block_11",
+        "possession_id": "26aa286d31ad0ed2",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 1053,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 13,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_11_20260928_063627",
+        "block_id": "acquire_block_11",
+        "possession_id": "804afefac84c12f2",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 4590,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 14,
+        "expected_arm": "CONTROL_SHADOW",
+        "observed_arm": "CONTROL_SHADOW",
+        "arm_match": true,
+        "match_id": "acquire_match_12_20260928_063627",
+        "block_id": "acquire_block_12",
+        "possession_id": "0ef9ff540bec4331",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 4403,
+        "outcome": "observable|success=False",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 15,
+        "expected_arm": "CONTROL_SHADOW",
+        "observed_arm": "CONTROL_SHADOW",
+        "arm_match": true,
+        "match_id": "acquire_match_13_20260928_063627",
+        "block_id": "acquire_block_13",
+        "possession_id": "6a0796028c875192",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 1764,
+        "outcome": "observable|success=True",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 16,
+        "expected_arm": "CONTROL_SHADOW",
+        "observed_arm": "CONTROL_SHADOW",
+        "arm_match": true,
+        "match_id": "acquire_match_14_20260928_063627",
+        "block_id": "acquire_block_14",
+        "possession_id": "bcfb6ea352a41450",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 4025,
+        "outcome": "observable|success=True",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 17,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_14_20260928_063627",
+        "block_id": "acquire_block_14",
+        "possession_id": "a7d2cadaeadef29b",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 4838,
+        "outcome": "observable|success=True",
+        "observable_primary": true,
+        "has_match_dir": true
+      },
+      {
+        "trial_index": 18,
+        "expected_arm": "TREATMENT_APPLY",
+        "observed_arm": "TREATMENT_APPLY",
+        "arm_match": true,
+        "match_id": "acquire_match_15_20260928_063627",
+        "block_id": "acquire_block_15",
+        "possession_id": "01afffa318e3655e",
+        "state": "ENROLLED",
+        "RESERVED": false,
+        "ENROLLED": true,
+        "COMPLETED": false,
+        "INVALID": false,
+        "eligible_cycle": 398,
+        "outcome": "missing_archive",
+        "observable_primary": false,
+        "has_match_dir": false
+      }
+    ]
+  },
+  "prior_matches_1_to_14": {
+    "all_valid_complete": true,
+    "control_contamination_total": 0,
+    "washout_violations": 0,
+    "ledger_sequence_parity": true,
+    "checkpoint_after_match_14": {
+      "match_index": 14,
+      "n_enrolled_total": 18,
+      "obs_T": 9,
+      "obs_C": 8,
+      "stop_met": false
+    },
+    "recomputed_obs_T_C": {
+      "TREATMENT_APPLY": 9,
+      "CONTROL_SHADOW": 8
+    },
+    "checkpoint_vs_recompute_obs_match": true,
+    "enospc_did_not_corrupt_priors": true,
+    "rows": [
+      {
+        "block": 1,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_1/match_1_match_20260928_063641_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "TREATMENT_APPLY"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 2,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_2/match_1_match_20260928_064943_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "TREATMENT_APPLY"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 3,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_3/match_1_match_20260928_070245_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "CONTROL_SHADOW"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 4,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_4/match_1_match_20260928_071547_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "CONTROL_SHADOW"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 5,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_5/match_1_match_20260928_072849_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "CONTROL_SHADOW"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 6,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_6/match_1_match_20260928_074151_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "CONTROL_SHADOW"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 7,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_7/match_1_match_20260928_075453_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 3,
+        "arms": [
+          "TREATMENT_APPLY",
+          "TREATMENT_APPLY",
+          "TREATMENT_APPLY"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 8,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_8/match_1_match_20260928_080755_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "TREATMENT_APPLY"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 9,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_9/match_1_match_20260928_082057_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "CONTROL_SHADOW"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 10,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_10/match_1_match_20260928_083359_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "CONTROL_SHADOW"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 11,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_11/match_1_match_20260928_084701_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 2,
+        "arms": [
+          "TREATMENT_APPLY",
+          "TREATMENT_APPLY"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 12,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_12/match_1_match_20260928_090002_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "CONTROL_SHADOW"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 13,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_13/match_1_match_20260928_091304_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 1,
+        "arms": [
+          "CONTROL_SHADOW"
+        ],
+        "control_contam": 0
+      },
+      {
+        "block": 14,
+        "match_dir": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_14/match_1_match_20260928_092606_Rinobot-Team_vs_unknown_right",
+        "valid_complete": true,
+        "valid_behavioral": true,
+        "force_play_on": 0,
+        "start_count": 2,
+        "time_extended": null,
+        "invalid_reasons": [],
+        "n_enrolled": 2,
+        "arms": [
+          "CONTROL_SHADOW",
+          "TREATMENT_APPLY"
+        ],
+        "control_contam": 0
+      }
+    ]
+  },
+  "budget": {
+    "max_matches": 60,
+    "matches_attempted": 15,
+    "matches_remaining_budget": 45,
+    "max_wall_hours": 14,
+    "started_unix": 1790588187,
+    "smoke_excluded": true
+  },
+  "incomplete_policy": {
+    "match_15": "Do not overwrite acquire_block_15; leave as INVALID_ENOSPC_AFTER_ENROLLMENT evidence; next match must be acquire_block_16",
+    "trial_18": "Remain in ITT as ENROLLED with missing primary (no archive); never reuse trial_index 18",
+    "AVAILABLE_RESERVED_reclaim": "Not applicable; no orphan RESERVED; protocol forbids ad-hoc reclaim of ENROLLED"
+  },
+  "hashes": {
+    "plan_sha256_declared": "ade3c2c8d7e79d927f15a43994fc3a6f5ee9938f63381bbda2b2937e33c504ac",
+    "plan_file_sha256": "492595f35f598929206bd9ad565f6e2095f51e4f3130ad1049fa7a6d49e2f437",
+    "ledger_events_sha256": "67def5a9cc3150020ea8dceb633355b8fa1a4a4f8aabec3f95838a56443b0713",
+    "ledger_header_sha256": "98f69f80318ddbd3e712c6d87d3a7b041c55264f14898b855831f17d544b6915",
+    "persist_ledger_events_sha256": "67def5a9cc3150020ea8dceb633355b8fa1a4a4f8aabec3f95838a56443b0713",
+    "manifest_sha256": "8aff7157ae13fec7299c82f2d8a93f49c8d2c306d6851178599ffcc77a587970",
+    "protocol_sha256": "fdf3c4fe54618bf1fe58b1aa450ea4fabfb30201fb34a33ea7d5d176c54bbfc3",
+    "latest_checkpoint_sha256": "c58fd3af2e7df6a1d108fe94287c6a3f322dcd7a62464d86cef452515c6750ea",
+    "acquire_launch_sha256": "a39b8d10296c7fd50f47ac4942401abe38df9e19b7ba7d60d68a511c63576054"
+  },
+  "stopping_rule_and_outcomes_unchanged": true,
+  "outcomes_definition_unchanged": true,
+  "runner_resume": {
+    "supported_today": false,
+    "blocking_behaviors": [
+      "Always creates new RUN_ID/TS paths",
+      "Asserts empty ledger and next_available_index==0",
+      "Starts match_i at 0",
+      "No --resume / existing archive flags"
+    ],
+    "required_adjustment_not_implemented_this_task": [
+      "Accept existing run_id, tmp_batch, persist, ledger paths",
+      "Skip ledger init; require recover_next_index()==19 and sequence_parity",
+      "Start match_i at 15 (next folder acquire_block_16); never write into acquire_block_15",
+      "Subtract matches_attempted=15 from remaining budget; keep max_matches=60 absolute",
+      "Preflight: free_gib >= min_free_gib; hash checks; ledger reconcile; fail closed otherwise"
+    ]
+  },
+  "prepared_resume_command_NOT_EXECUTED": {
+    "status": "BLOCKED_UNTIL_DISK_AND_RUNNER_RESUME",
+    "pseudo": [
+      "# AFTER freeing >= min_free_gib AND adding resume mode to runner (not done in this audit)",
+      "export PV_V222_RESUME=1",
+      "export PV_V222_RESUME_RUN_ID=v222_poss_rand_acquire_20260928_063627",
+      "export PV_V222_TRIAL_TMP=/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627",
+      "export PV_DEBUG_ARCHIVE_ROOT=$HOME/Desktop/pv_debug_archives",
+      "export PV_V222_RESUME_NEXT_MATCH_INDEX=16",
+      "export PV_V222_RESUME_MATCHES_ALREADY_ATTEMPTED=15",
+      "export PV_PORT_BASE=45300",
+      "# bash script/run_v222_possession_randomized_acquire.sh --resume  # DOES NOT EXIST YET"
+    ]
+  },
+  "space_release_candidates_NOT_EXECUTED": [
+    {
+      "order": 1,
+      "action": "mount_other_fs_and_move_historical_archives",
+      "target_example": "/dev/nvme0n1p3 (Acer NTFS) — currently unmounted",
+      "recoverable_bytes_approx": 4523685965,
+      "risk": "medium (NTFS mount/permissions; verify after move)",
+      "other_copy": false,
+      "verification": "sha256sum recursive manifest before/after; df confirm free",
+      "proposed_commands_not_run": [
+        "# sudo mkdir -p /mnt/acer && sudo mount -t ntfs3 /dev/nvme0n1p3 /mnt/acer",
+        "# rsync -aH --info=progress2 <historical_archive>/ /mnt/acer/pv_debug_archives/<name>/",
+        "# sha256 verification; then remove only after verified (NOT in this task)"
+      ]
+    },
+    {
+      "order": 2,
+      "action": "compress_closed_historical_archives_in_place_or_elsewhere",
+      "recoverable_bytes_approx": "depends on compressibility; often 30-60% of ~4.5GiB historical set",
+      "risk": "low-medium if originals kept until verified extract",
+      "proposed_commands_not_run": [
+        "# tar -cJf hist.tar.xz <archive>  # do not run yet"
+      ]
+    },
+    {
+      "order": 3,
+      "action": "remove_verified_duplicate_tmp_copy",
+      "path": "/tmp/pv_debug/batch_runs/advanced_support_v222_worldmodel_shadow_clean_20260927_195509",
+      "recoverable_bytes_approx": 1189135453,
+      "risk": "low only after full tree hash/rsync checksum vs Desktop persist",
+      "other_copy": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_195509",
+      "verification_done_partial": "PRE_EXPERIMENT_MANIFEST.json sha match only; full tree NOT verified this audit",
+      "proposed_commands_not_run": [
+        "# rsync -anc --delete tmp/ desk/  # inspect; only then rm -rf tmp copy"
+      ]
+    },
+    {
+      "order": 4,
+      "action": "clear_regenerable_build_tree",
+      "path": "/home/andrelcol/Desktop/pimentaoVerde/build",
+      "recoverable_bytes_approx": 730211755,
+      "risk": "low for disk; rebuild cost/time before next acquire",
+      "proposed_commands_not_run": [
+        "# rm -rf build  # NOT executed"
+      ]
+    },
+    {
+      "order": 5,
+      "action": "future_retention_only",
+      "note": "Only if it does not drop artifacts required by frozen manifest; do not thin current acquire or match_15 evidence"
+    }
+  ],
+  "inventory": [
+    {
+      "path": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627",
+      "bytes": 1685252612,
+      "tipo": "current_acquire_tmp",
+      "preservar": true,
+      "candidato_mover_compactar": false,
+      "motivo": "cópia de trabalho da aquisição principal"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_possession_randomized_acquire_20260928_063627",
+      "bytes": 1685330015,
+      "tipo": "current_acquire_persist",
+      "preservar": true,
+      "candidato_mover_compactar": false,
+      "motivo": "archive persistente principal"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_possession_randomized_smoke_20260928_031448",
+      "bytes": 464814938,
+      "tipo": "smoke_validated",
+      "preservar": true,
+      "candidato_mover_compactar": false,
+      "motivo": "smoke VALIDATED; sem segunda cópia verificada"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/advanced_support_v222_worldmodel_shadow_clean_20260927_195509",
+      "bytes": 1189135453,
+      "tipo": "historical_tmp_dup_candidate",
+      "preservar": false,
+      "candidato_mover_compactar": true,
+      "motivo": "cópia /tmp de estudo anterior; Desktop persist existe; verificar hashes antes de remover"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_195509",
+      "bytes": 1400375744,
+      "tipo": "historical_persist",
+      "preservar": true,
+      "candidato_mover_compactar": true,
+      "motivo": "histórico encerrado; candidato a mover p/ outro FS (Acer NTFS não montado) após verificação"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_20260927_133727",
+      "bytes": 925638415,
+      "tipo": "historical_persist",
+      "preservar": true,
+      "candidato_mover_compactar": true,
+      "motivo": "histórico encerrado"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_confirmatory_ab_20260927_070917",
+      "bytes": 818170483,
+      "tipo": "historical_persist",
+      "preservar": true,
+      "candidato_mover_compactar": true,
+      "motivo": "histórico encerrado"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_extension_20260927_103311",
+      "bytes": 695919214,
+      "tipo": "historical_persist",
+      "preservar": true,
+      "candidato_mover_compactar": true,
+      "motivo": "histórico encerrado"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_worldmodel_shadow_clean_20260927_182427",
+      "bytes": 683582109,
+      "tipo": "historical_persist",
+      "preservar": true,
+      "candidato_mover_compactar": true,
+      "motivo": "histórico encerrado"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pimentaoVerde/build",
+      "bytes": 730211755,
+      "tipo": "build_regenerable",
+      "preservar": false,
+      "candidato_mover_compactar": true,
+      "motivo": "árvore de build regenerável (não apagar nesta tarefa)"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/v222_possession_randomized_acquire_20260928_063627/acquire/acquire_block_15",
+      "bytes": 4337,
+      "tipo": "match15_partial",
+      "preservar": true,
+      "candidato_mover_compactar": false,
+      "motivo": "evidência ENOSPC; necessário para auditoria"
+    }
+  ],
+  "verdicts": {
+    "primary": [
+      "INSUFFICIENT_DISK_CAPACITY",
+      "RUNNER_RESUME_NOT_SUPPORTED"
+    ],
+    "negatives_confirmed_absent": {
+      "LEDGER_RECOVERY_AMBIGUOUS": false,
+      "PRIOR_MATCHES_CORRUPTED": false,
+      "ENOSPC_AUDIT_INCONCLUSIVE": false
+    },
+    "SAFE_TO_FREE_SPACE_AND_RESUME": false,
+    "SAFE_TO_FREE_SPACE_AND_RESUME_after_prereqs": "Yes only after (1) free_gib >= min_free_gib_before_resume_authorization, (2) resume-capable runner using same run_id/archive/ledger/next index 19 / next match 16, (3) preflight hash+ledger fail-closed checks pass"
+  }
+}

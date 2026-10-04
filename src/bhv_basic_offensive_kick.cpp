@@ -45,8 +45,83 @@
 #include <rcsc/geom/sector_2d.h>
 
 #include <vector>
+#include <cmath>
+
+#include "debug/game_analysis_decision_log.h"
+#include "debug/game_analysis_context.h"
+#include "setting.h"
+
 using namespace rcsc;
 using namespace std;
+
+namespace {
+
+void
+maybeCentralizeFallbackDribbleTarget( const WorldModel & wm,
+                                      Vector2D & drib_target )
+{
+    const bool enabled
+        = Setting::i()->mChainAction
+        && Setting::i()->mChainAction->mUseCentralizingFinalThirdDribble;
+
+    if ( ! enabled
+         || ! wm.self().isKickable()
+         || ! gameAnalysisIsFinalThird( wm )
+         || wm.self().pos().absY() <= 15.0 )
+    {
+        return;
+    }
+
+    const Vector2D old_target = drib_target;
+    drib_target.y *= 0.7;
+
+    const bool applied = ( std::fabs( drib_target.y - old_target.y ) > 1.0e-6 );
+
+    GameAnalysisDecisionLog::logCentralizingDribble( wm,
+                                                     enabled,
+                                                     applied,
+                                                     old_target,
+                                                     drib_target );
+}
+
+void
+logOffensiveKickDecision( const WorldModel & wm,
+                          const char * variant,
+                          const char * action,
+                          const Vector2D & target = Vector2D::INVALIDATED,
+                          const Vector2D * pass_point = 0 )
+{
+    GameAnalysisKickDecisionRecord rec;
+    rec.decision_path = "basic_offensive_kick";
+    rec.selected_action = action;
+    rec.offensive_kick_variant = variant;
+
+    if ( target.isValid() )
+    {
+        rec.target_point = target;
+        rec.target_point_valid = true;
+        rec.dribble_direction = gameAnalysisDribbleDirection( wm, target );
+    }
+
+    if ( pass_point && pass_point->isValid() )
+    {
+        rec.target_point = *pass_point;
+        rec.target_point_valid = true;
+        const AbstractPlayerObject * receiver
+            = wm.getTeammateNearestTo( *pass_point, 10, 0 );
+        if ( receiver && receiver->unum() > 0 )
+        {
+            gameAnalysisFillPassReceiver( wm,
+                                          receiver->unum(),
+                                          *pass_point,
+                                          rec );
+        }
+    }
+
+    GameAnalysisDecisionLog::logKickDecision( wm, rec );
+}
+
+}
 /*-------------------------------------------------------------------*/
 /*!
 
@@ -93,6 +168,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
                 dlog.addText( Logger::TEAM,
                               __FILE__": (execute) do best pass" );
                 agent->debugClient().addMessage( "OffKickPass(1)" );
+                logOffensiveKickDecision( wm, "best_pass_safe", "pass", Vector2D::INVALIDATED, &pass_point );
                 Body_Pass().execute( agent );
                 agent->setNeckAction( new Neck_TurnToLowConfTeammate() );
                 return true;
@@ -107,6 +183,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
             dlog.addText( Logger::TEAM,
                           __FILE__": (execute) do best pass" );
             agent->debugClient().addMessage( "OffKickPass(2)" );
+            logOffensiveKickDecision( wm, "opp_near_pass", "pass" );
             agent->setNeckAction( new Neck_TurnToLowConfTeammate() );
             return true;
         }
@@ -142,6 +219,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
                 dlog.addText( Logger::TEAM,
                               __FILE__": (execute) dribble to my body dir" );
                 agent->debugClient().addMessage( "OffKickDrib(1)" );
+                logOffensiveKickDecision( wm, "body_dir_dribble", "dribble", body_dir_drib_target );
                 Body_Dribble( body_dir_drib_target,
                               1.0,
                               ServerParam::i().maxDashPower(),
@@ -157,6 +235,9 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
     if ( drib_target.y < 20.0 ) drib_target.y = 20.0;
     if ( drib_target.y > 29.0 ) drib_target.y = 27.0;
     if ( wm.self().pos().y < 0.0 ) drib_target.y *= -1.0;
+
+    maybeCentralizeFallbackDribbleTarget( wm, drib_target );
+
     const AngleDeg drib_angle = ( drib_target - wm.self().pos() ).th();
 
     // opponent is behind of me
@@ -184,6 +265,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
                           drib_target.x, drib_target.y,
                           max_dash_step );
             agent->debugClient().addMessage( "OffKickDrib(2)" );
+            logOffensiveKickDecision( wm, "fast_dribble", "dribble", drib_target );
             Body_Dribble( drib_target,
                           1.0,
                           ServerParam::i().maxDashPower(),
@@ -196,6 +278,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
                           __FILE__": (execute) slow dribble to (%.1f, %.1f)",
                           drib_target.x, drib_target.y );
             agent->debugClient().addMessage( "OffKickDrib(3)" );
+            logOffensiveKickDecision( wm, "slow_dribble", "dribble", drib_target );
             Body_Dribble( drib_target,
                           1.0,
                           ServerParam::i().maxDashPower(),
@@ -214,6 +297,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
                       __FILE__": opp far. dribble(%.1f, %.1f)",
                       drib_target.x, drib_target.y );
         agent->debugClient().addMessage( "OffKickDrib(4)" );
+        logOffensiveKickDecision( wm, "opp_far_dribble", "dribble", drib_target );
         Body_Dribble( drib_target,
                       1.0,
                       ServerParam::i().maxDashPower() * 0.4,
@@ -232,6 +316,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
                       __FILE__": (execute) pass",
                       __LINE__ );
         agent->debugClient().addMessage( "OffKickPass(3)" );
+        logOffensiveKickDecision( wm, "opp_near_pass_retry", "pass" );
         agent->setNeckAction( new Neck_TurnToLowConfTeammate() );
         return true;
     }
@@ -243,6 +328,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
                       __FILE__": (execute) opp far. dribble(%f, %f)",
                       drib_target.x, drib_target.y );
         agent->debugClient().addMessage( "OffKickDrib(5)" );
+        logOffensiveKickDecision( wm, "opp_far_dribble_slow", "dribble", drib_target );
         Body_Dribble( drib_target,
                       1.0,
                       ServerParam::i().maxDashPower() * 0.2,
@@ -257,6 +343,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
         dlog.addText( Logger::TEAM,
                       __FILE__": hold" );
         agent->debugClient().addMessage( "OffKickHold" );
+        logOffensiveKickDecision( wm, "opp_close_hold", "hold" );
         Body_HoldBall().execute( agent );
         agent->setNeckAction( new Neck_TurnToLowConfTeammate() );
         return true;
@@ -266,6 +353,7 @@ Bhv_BasicOffensiveKick::execute( PlayerAgent * agent )
         dlog.addText( Logger::TEAM,
                       __FILE__": clear" );
         agent->debugClient().addMessage( "OffKickAdvance" );
+        logOffensiveKickDecision( wm, "opp_very_close", "clear" );
         Body_AdvanceBall().execute( agent );
         agent->setNeckAction( new Neck_ScanField() );
     }

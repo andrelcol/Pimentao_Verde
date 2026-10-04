@@ -1,0 +1,14 @@
+{
+  "document": "P9_ANALYSIS",
+  "n_completed": 40,
+  "n_comparable": 19,
+  "coverage": {
+    "BOTH_COVER_RECEIVER": 13,
+    "NEITHER_COVERS_RECEIVER": 4,
+    "DNN_BALL_VISIBILITY_CONFLICT": 17,
+    "DNN_GEOMETRY_INFEASIBLE": 4,
+    "CURRENT_ONLY_COVERS_RECEIVER": 2
+  },
+  "top1": 0.55,
+  "observable": true
+}

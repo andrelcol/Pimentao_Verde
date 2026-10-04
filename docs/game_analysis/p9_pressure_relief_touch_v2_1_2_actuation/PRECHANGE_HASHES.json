@@ -1,0 +1,33 @@
+{
+  "captured_at": "2026-09-29T06:55:27.574342+00:00",
+  "note": "Frozen before any V2.1.2 actuation C++ edits. Protocol SHA must remain unchanged during execution.",
+  "protocol_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+  "sha256": {
+    "ACTUATION_PROTOCOL.json": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+    "src/debug/p9_pressure_relief_touch_k0_v212_gate.cpp": "870a06d1f63b15a29bcc79aebbd58aa18b868c4068c5fbfd7746d2424d111aa2",
+    "src/debug/p9_pressure_relief_touch_k0_v212_gate.h": "326cb0262fa6f06a7deba85e544b5d8eae94795791ba9626d46fe61e887ef547",
+    "src/debug/p9_pressure_relief_touch_k0.cpp": "dd61b70a9f9215e11601d93cfc98e7818441268c0fbb85101e7644e053dba0d9",
+    "src/debug/p9_pressure_relief_touch_k0.h": "be4a6ef958545a9b88a0d3629c9e24363186f5180d4cfbedc639b285eed9541c",
+    "src/setting.h": "771201a80497dededf4e911228e05caf1c7806bd3b60d87e380f64154fe827a7",
+    "src/setting.cpp": "d0f2bc2b2889900e41644fd8467fdc647845b29098fd7320882a00c6e4c23943",
+    "src/data/settings/pimentao_verde.json": "d6bda1f70d7ba36a88b8bd68b7ab2882d256053060bc11bba28234b82d77aa32",
+    "docs/game_analysis/p9_pressure_relief_touch_v1/ACTUATION_SANITY_MANIFEST.json": "313bcdebd7d35be4010d06750eeef7350291f2e78be2e60adaa6be3fb1557f75",
+    "docs/game_analysis/p9_pressure_relief_touch_v1/ACTUATION_PROTOCOL.md": "b4b9042d72e0e579902715b52c40f41184be5e8d0645eed982046d495b324b01",
+    "tools/rcssserver-19-audited/bin/rcssserver": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+    "build/src/k0_v212_fixtures": "f042cd9d350e1db6c5c64570b28602a284136ddc2afd6b3b29af01653e6b9d01",
+    "build/src/k0_v212_parity_replay": "edd3d3e9c9e0f324fa543cc00637ebb946d3f3bfecca75d05f45f1adf17a1e2a",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2/DIAGNOSTIC_REPLAY_BEFORE_AFTER.json": "593d3226171a79a9eb41d653df68b5f9692fcbc6e970360917b8062024b00080"
+  },
+  "v1_physics_tolerances_recovered": true,
+  "corpus_confirm": {
+    "fixtures": "FIXTURES_OK",
+    "permutation_mismatches": 0,
+    "diagnostic_replay": "86/86 decisions + diagnostics",
+    "event_1218": "REJECT"
+  },
+  "settings_flags": {
+    "UseP9PressureReliefTouchK0": false,
+    "UseP9PressureReliefTouchK0V21": false,
+    "LogP9PressureReliefTouchK0V212Shadow": false
+  }
+}

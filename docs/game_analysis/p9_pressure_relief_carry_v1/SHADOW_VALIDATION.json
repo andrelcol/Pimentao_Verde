@@ -1,0 +1,34 @@
+{
+  "document": "SHADOW_VALIDATION",
+  "verdict": "D0_ACTUATION_SEMANTICS_CONFLICT",
+  "fail_closed": true,
+  "implementation_started": false,
+  "cpp_evaluator": false,
+  "flags_added": false,
+  "shadow_hook": false,
+  "fixtures_run": false,
+  "c3_v2_replay": false,
+  "prospective_smoke": false,
+  "semantics_audit": "DRIBBLE_PRIMITIVE_SEMANTICS.md",
+  "conflict_summary": {
+    "frozen_actuation": "Body_Dribble(target, 1.0, 0.6*maxPower, dash_count=2, dodge=true)",
+    "frozen_claim": "one decision; next cycle returns to normal Shoot/Pass/Move tree",
+    "actual": "setIntention(IntentionDribble2008) with dash_count remaining dashes; doIntention runs after doShoot and before RolePlayer::doKick",
+    "pass_blocked_while_intention_live": true,
+    "shoot_rechecked_before_intention": true,
+    "silent_dash_count_1_forbidden": true,
+    "new_primitive_forbidden_this_task": true
+  },
+  "clarifications": {
+    "safe_events_41": "geometrically hard-safe candidate presence",
+    "eligible_35": "final funnel after exclusions",
+    "progress_x_pressure_delta": "offline projections only; not causal effects"
+  },
+  "preserved_frozen_hashes": "FROZEN_ARTIFACT_HASHES_BEFORE_SHADOW.json",
+  "apply_c3": false,
+  "apply_d0": false,
+  "f15_v222": false,
+  "pre_experiment": false,
+  "rct": false,
+  "commit": false
+}

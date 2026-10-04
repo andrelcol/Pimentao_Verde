@@ -1,0 +1,54 @@
+{
+  "document": "FULL_MATCH_LIFECYCLE_AUDIT",
+  "valid_matches": [
+    {
+      "match_index": 1,
+      "port": 46000,
+      "lifecycle": {
+        "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529/match_slot_1/match_1_match_20260929_023546_Rinobot-Team_vs_unknown_right",
+        "preflight_exists": true,
+        "valid_complete_match": true,
+        "start_command_count": 2,
+        "normal_time_over_observed": true,
+        "time_extended_observed": false,
+        "invalid_reasons": [],
+        "force_play_on": 0,
+        "oob_frozen": 0
+      },
+      "score": "Rinobot-Team 0 x 0 HELIOS"
+    },
+    {
+      "match_index": 2,
+      "port": 46020,
+      "lifecycle": {
+        "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529/match_slot_2/match_2_match_20260929_024853_Rinobot-Team_vs_unknown_right",
+        "preflight_exists": true,
+        "valid_complete_match": true,
+        "start_command_count": 2,
+        "normal_time_over_observed": true,
+        "time_extended_observed": false,
+        "invalid_reasons": [],
+        "force_play_on": 0,
+        "oob_frozen": 0
+      },
+      "score": "Rinobot-Team 0 x 3 HELIOS"
+    },
+    {
+      "match_index": 3,
+      "port": 46040,
+      "lifecycle": {
+        "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529/match_slot_3/match_3_match_20260929_030158_Rinobot-Team_vs_unknown_right",
+        "preflight_exists": true,
+        "valid_complete_match": true,
+        "start_command_count": 2,
+        "normal_time_over_observed": true,
+        "time_extended_observed": false,
+        "invalid_reasons": [],
+        "force_play_on": 0,
+        "oob_frozen": 0
+      },
+      "score": "Rinobot-Team 0 x 1 HELIOS"
+    }
+  ],
+  "invalid_matches": []
+}

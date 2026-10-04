@@ -1,0 +1,69 @@
+{
+  "document": "PILOT_PROTOCOL",
+  "status": "FROZEN_BEFORE_FIRST_MATCH",
+  "manifest_class": "PILOT_NONCONFIRMATORY",
+  "run_id": "k0_v212_randomized_pilot_20261003_202114",
+  "primary_id": "K0_TOUCH_RETAINED_POSSESSION_WITH_NONNEGATIVE_BALL_PROGRESS_AT_10",
+  "primary_protocol_sha256": "77e532ef146ffe2d40026c1ef9cee3bd09b6737a2d731e354d732edf9d4da662",
+  "actuation_protocol_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+  "server_pin_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+  "server_bin": "tools/rcssserver-19-audited/bin/rcssserver",
+  "randomization_plan_sha256": "e1003e5e1a030753596e8d1a3f03cda5f6fb18964895e7a2e222947b53bfe774",
+  "experiment_seed": 20261004,
+  "flag": "UseP9PressureReliefTouchK0V212RandomizedPilot",
+  "flag_default": false,
+  "runtime_only_true": true,
+  "forbid_unconditional_v212_apply": true,
+  "unit": "first_K0_V2_1_2_SAFE_of_new_P9_possession",
+  "arms": [
+    "TREATMENT_APPLY",
+    "CONTROL_SHADOW"
+  ],
+  "strata": [
+    "CONTROLLED_DRIBBLE",
+    "LATERAL_ESCAPE"
+  ],
+  "washout_cycles_min": 15,
+  "primary_window_cycles": 10,
+  "block_size": 4,
+  "n_pregenerated_per_stratum": 256,
+  "stopping": {
+    "min_observable_treatment": 24,
+    "min_observable_control": 24,
+    "min_cd_per_arm": 4,
+    "min_le_per_arm": 8,
+    "min_valid_matches": 5,
+    "max_complete_matches": 8,
+    "evaluate_only_at_match_end": true
+  },
+  "mechanical_tolerances": {
+    "ball_pos_wm_m": 0.35,
+    "ball_pos_rcg_m": 0.25,
+    "self_pos_wm_m": 0.4,
+    "dist_m": 0.25,
+    "speed_mps": 0.25
+  },
+  "ports": [
+    48000,
+    48020,
+    48040,
+    48060,
+    48080,
+    48100,
+    48120,
+    48140
+  ],
+  "opponent": "helios2025",
+  "half_time": 300,
+  "nr_extra_halfs": 0,
+  "penalty_shoot_outs": false,
+  "golden_goal": false,
+  "reuse_v222_ledger": false,
+  "prior_unresolved_preserved": "PRIMARY_OUTCOME_CONTRACT_UNRESOLVED",
+  "efficacy_claim_authorized": false,
+  "default_enable_authorized": false,
+  "tmp_namespace": "/tmp/pv_debug/batch_runs/k0_v212_randomized_pilot_20261003_202114",
+  "archive_namespace": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_randomized_pilot_20261003_202114",
+  "ledger_namespace": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_randomized_pilot_20261003_202114/ledger",
+  "log_namespace": "k0_v212_pilot"
+}

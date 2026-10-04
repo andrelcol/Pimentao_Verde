@@ -1,0 +1,60 @@
+{
+  "document": "SAMPLE_SIZE_AND_RUNTIME_V1",
+  "protocol_sha256": "77e532ef146ffe2d40026c1ef9cee3bd09b6737a2d731e354d732edf9d4da662",
+  "baseline_descriptive_shadow_observable": 0.5517241379310345,
+  "wilson95_shadow": {
+    "low": 0.37547667068067625,
+    "high": 0.715870888512542
+  },
+  "mde_absolute": 0.15,
+  "alpha_two_sided": 0.05,
+  "power": 0.8,
+  "scenarios": {
+    "lower": {
+      "baseline": 0.37547667068067625,
+      "n_per_arm_raw": 169,
+      "n_per_arm_inflated_missing": 169
+    },
+    "central": {
+      "baseline": 0.5517241379310345,
+      "n_per_arm_raw": 160,
+      "n_per_arm_inflated_missing": 160
+    },
+    "upper": {
+      "baseline": 0.715870888512542,
+      "n_per_arm_raw": 112,
+      "n_per_arm_inflated_missing": 112
+    }
+  },
+  "missing_inflation": {
+    "miss_rate_used": 0.0,
+    "actuation_miss": 0.0,
+    "shadow_miss": 0.0
+  },
+  "clustering_sensitivity": {
+    "icc_assumed": 0.05,
+    "mean_events_per_match": 9.666666666666666,
+    "design_effect": 1.4333333333333333,
+    "n_per_arm_cluster_adjusted": 230
+  },
+  "expected_events_per_match_shadow_first_safe": 9.666666666666666,
+  "matches_per_arm_est": 24,
+  "total_matches_est": 48,
+  "hours_est": 9.600000000000001,
+  "storage_bytes_two_copies_1_5x": 23807062728.0,
+  "storage_GiB": 22.172054953873158,
+  "disk_now_GiB": 13.417236328125,
+  "mean_match_GiB": 0.15397260384634137,
+  "pilot_nonconfirmatory_recommended": true,
+  "pilot_purpose": [
+    "enrollment",
+    "balance",
+    "contamination",
+    "washout",
+    "outcome_completeness",
+    "ledger_resume",
+    "CD_LE_exposure"
+  ],
+  "pilot_cannot_declare_efficacy": true,
+  "causal_comparison_historical": false
+}

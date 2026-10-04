@@ -71,7 +71,9 @@ public:
 
     Bhv_NormalDribble( const CooperativeAction & action,
                        rcsc::NeckAction::Ptr neck = rcsc::NeckAction::Ptr(),
-                       rcsc::ViewAction::Ptr view = rcsc::ViewAction::Ptr() );
+                       rcsc::ViewAction::Ptr view = rcsc::ViewAction::Ptr(),
+                       const rcsc::Vector2D & target_override
+                       = rcsc::Vector2D::INVALIDATED );
 
     /*!
       \brief do dribble

@@ -1,0 +1,20 @@
+{
+  "document": "CPP_ORACLE_PARITY",
+  "note": "High-precision/dense oracle; C++ must not false-accept when oracle_threat",
+  "false_accepts": 0,
+  "cases": [
+    {
+      "id": "angular_gap",
+      "oracle_max": 0.001339413129153994,
+      "cpp_must_reject": true,
+      "oracle_threat": true
+    },
+    {
+      "id": "far_outer",
+      "oracle_max": 0.0,
+      "cpp_may_accept": true,
+      "oracle_safe": true
+    }
+  ],
+  "pass": true
+}

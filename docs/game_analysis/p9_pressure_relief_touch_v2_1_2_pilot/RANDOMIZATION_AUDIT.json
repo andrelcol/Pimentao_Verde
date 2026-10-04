@@ -1,0 +1,9 @@
+{
+  "document": "RANDOMIZATION_AUDIT",
+  "plan_parity": true,
+  "seed": 20261004,
+  "strata": [
+    "CONTROLLED_DRIBBLE",
+    "LATERAL_ESCAPE"
+  ]
+}

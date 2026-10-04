@@ -1,0 +1,304 @@
+{
+  "document": "EXTERNAL_BEHAVIOR_METRICS",
+  "proxy": true,
+  "matches": [
+    {
+      "index": 1,
+      "arm": "MAY20",
+      "opponent": "HELIOS2025",
+      "time_over": true,
+      "kicks_proxy": 427,
+      "dashes_proxy": 33731,
+      "turns_proxy": 37040,
+      "bko_moves_proxy": 34,
+      "passes_est_proxy": 129,
+      "dribble_seq_proxy": 273,
+      "p9_kicks_proxy": 91,
+      "final_third_entries_proxy": 0,
+      "mean_ball_x_proxy": null,
+      "p9_mean_pos_unnormalized": [
+        -5.765854849498328,
+        -1.8544187290969898
+      ],
+      "u10_mean_pos_unnormalized": [
+        -6.388990802675585,
+        -6.442015719063545
+      ],
+      "u11_mean_pos_unnormalized": [
+        -6.029484615384615,
+        -4.268369397993311
+      ],
+      "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+    },
+    {
+      "index": 2,
+      "arm": "CURRENT",
+      "opponent": "HELIOS2025",
+      "time_over": true,
+      "kicks_proxy": 463,
+      "dashes_proxy": 32426,
+      "turns_proxy": 37566,
+      "bko_moves_proxy": 23,
+      "passes_est_proxy": 140,
+      "dribble_seq_proxy": 300,
+      "p9_kicks_proxy": 112,
+      "final_third_entries_proxy": 0,
+      "mean_ball_x_proxy": null,
+      "p9_mean_pos_unnormalized": [
+        6.859509574468086,
+        1.756219452887538
+      ],
+      "u10_mean_pos_unnormalized": [
+        8.498022644376901,
+        5.989398480243161
+      ],
+      "u11_mean_pos_unnormalized": [
+        8.22846914893617,
+        4.032418693009118
+      ],
+      "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+    },
+    {
+      "index": 3,
+      "arm": "CURRENT",
+      "opponent": "HELIOS2025",
+      "time_over": true,
+      "kicks_proxy": 396,
+      "dashes_proxy": 29414,
+      "turns_proxy": 44407,
+      "bko_moves_proxy": 34,
+      "passes_est_proxy": 109,
+      "dribble_seq_proxy": 261,
+      "p9_kicks_proxy": 73,
+      "final_third_entries_proxy": 0,
+      "mean_ball_x_proxy": null,
+      "p9_mean_pos_unnormalized": [
+        -2.2459775919732445,
+        -0.9916784280936454
+      ],
+      "u10_mean_pos_unnormalized": [
+        -1.9104959866220734,
+        -7.2720128762541805
+      ],
+      "u11_mean_pos_unnormalized": [
+        -2.546617391304348,
+        -5.189642474916388
+      ],
+      "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+    },
+    {
+      "index": 4,
+      "arm": "MAY20",
+      "opponent": "HELIOS2025",
+      "time_over": true,
+      "kicks_proxy": 532,
+      "dashes_proxy": 35095,
+      "turns_proxy": 34141,
+      "bko_moves_proxy": 33,
+      "passes_est_proxy": 156,
+      "dribble_seq_proxy": 356,
+      "p9_kicks_proxy": 157,
+      "final_third_entries_proxy": 0,
+      "mean_ball_x_proxy": null,
+      "p9_mean_pos_unnormalized": [
+        6.080686789297659,
+        2.305618060200669
+      ],
+      "u10_mean_pos_unnormalized": [
+        6.770306688963211,
+        7.126376588628762
+      ],
+      "u11_mean_pos_unnormalized": [
+        6.192021237458194,
+        5.1535560200668895
+      ],
+      "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+    },
+    {
+      "index": 5,
+      "arm": "MAY20",
+      "opponent": "TitasDaRobotica",
+      "time_over": true,
+      "kicks_proxy": 618,
+      "dashes_proxy": 32949,
+      "turns_proxy": 40669,
+      "bko_moves_proxy": 33,
+      "passes_est_proxy": 163,
+      "dribble_seq_proxy": 425,
+      "p9_kicks_proxy": 163,
+      "final_third_entries_proxy": 0,
+      "mean_ball_x_proxy": null,
+      "p9_mean_pos_unnormalized": [
+        3.770454255319149,
+        2.104304255319149
+      ],
+      "u10_mean_pos_unnormalized": [
+        3.704883738601824,
+        3.736348936170213
+      ],
+      "u11_mean_pos_unnormalized": [
+        3.925805167173252,
+        3.4052396656534953
+      ],
+      "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+    },
+    {
+      "index": 6,
+      "arm": "CURRENT",
+      "opponent": "TitasDaRobotica",
+      "time_over": true,
+      "kicks_proxy": 407,
+      "dashes_proxy": 33111,
+      "turns_proxy": 37197,
+      "bko_moves_proxy": 34,
+      "passes_est_proxy": 92,
+      "dribble_seq_proxy": 301,
+      "p9_kicks_proxy": 139,
+      "final_third_entries_proxy": 0,
+      "mean_ball_x_proxy": null,
+      "p9_mean_pos_unnormalized": [
+        4.002313043478261,
+        -4.103304682274247
+      ],
+      "u10_mean_pos_unnormalized": [
+        5.243320735785953,
+        -5.065272575250836
+      ],
+      "u11_mean_pos_unnormalized": [
+        4.1996337792642136,
+        -4.5785650501672235
+      ],
+      "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+    },
+    {
+      "index": 7,
+      "arm": "CURRENT",
+      "opponent": "TitasDaRobotica",
+      "time_over": true,
+      "kicks_proxy": 324,
+      "dashes_proxy": 33415,
+      "turns_proxy": 39432,
+      "bko_moves_proxy": 33,
+      "passes_est_proxy": 71,
+      "dribble_seq_proxy": 235,
+      "p9_kicks_proxy": 91,
+      "final_third_entries_proxy": 0,
+      "mean_ball_x_proxy": null,
+      "p9_mean_pos_unnormalized": [
+        -7.059790729483283,
+        4.623612765957446
+      ],
+      "u10_mean_pos_unnormalized": [
+        -8.945936930091184,
+        6.278362917933131
+      ],
+      "u11_mean_pos_unnormalized": [
+        -8.06180425531915,
+        6.046611854103343
+      ],
+      "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+    },
+    {
+      "index": 8,
+      "arm": "MAY20",
+      "opponent": "TitasDaRobotica",
+      "time_over": true,
+      "kicks_proxy": 380,
+      "dashes_proxy": 32434,
+      "turns_proxy": 37368,
+      "bko_moves_proxy": 22,
+      "passes_est_proxy": 86,
+      "dribble_seq_proxy": 278,
+      "p9_kicks_proxy": 147,
+      "final_third_entries_proxy": 0,
+      "mean_ball_x_proxy": null,
+      "p9_mean_pos_unnormalized": [
+        0.8090429765886288,
+        -1.78691889632107
+      ],
+      "u10_mean_pos_unnormalized": [
+        1.8246316053511704,
+        -3.849857357859532
+      ],
+      "u11_mean_pos_unnormalized": [
+        0.9633321070234115,
+        -3.3022309364548494
+      ],
+      "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+    }
+  ],
+  "historical": [
+    {
+      "id": "hist_titas",
+      "side": "LEFT",
+      "gf": 1,
+      "ga": 0,
+      "metrics": {
+        "time_over": true,
+        "kicks_proxy": 398,
+        "dashes_proxy": 32919,
+        "turns_proxy": 40806,
+        "bko_moves_proxy": 33,
+        "passes_est_proxy": 119,
+        "dribble_seq_proxy": 239,
+        "p9_kicks_proxy": 85,
+        "final_third_entries_proxy": 0,
+        "mean_ball_x_proxy": null,
+        "p9_mean_pos_unnormalized": [
+          -5.02561287625418,
+          3.406265050167224
+        ],
+        "u10_mean_pos_unnormalized": [
+          -6.188821906354515,
+          4.941041304347825
+        ],
+        "u11_mean_pos_unnormalized": [
+          -6.025866387959867,
+          4.772184448160535
+        ],
+        "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+      },
+      "startup": {
+        "formation_sha256": "ca53d1b9047ef571a1c2a45e2b72be6670fb5874b0d56e8c22e8281db98e0fa8",
+        "team_graphic_sha256": "9544b525ee81c04729a21e88f9c4e93541b2ab11baa229da7b8e9d3633ac784e",
+        "n_tiles": 224
+      }
+    },
+    {
+      "id": "hist_helios",
+      "side": "RIGHT",
+      "gf": 1,
+      "ga": 0,
+      "metrics": {
+        "time_over": true,
+        "kicks_proxy": 260,
+        "dashes_proxy": 32740,
+        "turns_proxy": 38593,
+        "bko_moves_proxy": 32,
+        "passes_est_proxy": 76,
+        "dribble_seq_proxy": 166,
+        "p9_kicks_proxy": 60,
+        "final_third_entries_proxy": 0,
+        "mean_ball_x_proxy": null,
+        "p9_mean_pos_unnormalized": [
+          7.975353343465046,
+          1.7985256838905777
+        ],
+        "u10_mean_pos_unnormalized": [
+          8.94368951367781,
+          6.995849392097265
+        ],
+        "u11_mean_pos_unnormalized": [
+          9.505904407294834,
+          4.44163282674772
+        ],
+        "note": "All attack/P9 counts are RCL/RCG proxies, not WorldModel."
+      },
+      "startup": {
+        "formation_sha256": "ca53d1b9047ef571a1c2a45e2b72be6670fb5874b0d56e8c22e8281db98e0fa8",
+        "team_graphic_sha256": "9544b525ee81c04729a21e88f9c4e93541b2ab11baa229da7b8e9d3633ac784e",
+        "n_tiles": 224
+      }
+    }
+  ]
+}

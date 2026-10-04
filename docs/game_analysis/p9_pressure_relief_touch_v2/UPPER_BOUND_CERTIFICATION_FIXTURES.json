@@ -1,0 +1,136 @@
+{
+  "document": "UPPER_BOUND_CERTIFICATION_FIXTURES",
+  "frozen_protocol_method": {
+    "description": "max nominal tackle probability over discrete samples",
+    "position_samples": "center + 8 points on uncertainty circle boundary",
+    "body_samples": "body interval at BODY_SWEEP_STEP=5 degrees",
+    "code": "script/k0_v2_collision_gate_offline.py::upper_bound_threat"
+  },
+  "verdict": "K0_V2_UPPER_BOUND_NOT_CERTIFIED",
+  "reject_threshold_frozen": 1e-15,
+  "fixtures": [
+    {
+      "fixture_id": "angular_maximum_exactly_between_5deg_samples",
+      "ball_pos": [
+        1.75,
+        1.25
+      ],
+      "continuous_proxy_max_p": 0.0013394131291540878,
+      "continuous_proxy_argmax_body_deg": 61.800000000000004,
+      "discrete_5deg_max_p": 0.0,
+      "protocol_sampled_upper": 0.0,
+      "continuous_exceeds_reject_threshold": true,
+      "discrete_at_or_below_threshold": true,
+      "false_accept_if_sampled_called_upper_bound": true,
+      "certifies_as_upper_bound": false
+    },
+    {
+      "fixture_id": "ball_inside_uncertainty_disk",
+      "ball_pos": [
+        0.0,
+        0.02
+      ],
+      "pos_radius_m": 0.05,
+      "note": "Center can select back-dist fault when rel_x=0; continuous disk includes near-front states with p\u22481.",
+      "protocol_sampled_upper": 0.9999999999993502,
+      "continuous_disk_proxy_max": 1.0,
+      "continuous_proxy_config": {
+        "pos": [
+          9.797174393178825e-19,
+          0.016
+        ],
+        "body_deg": 60
+      },
+      "samples_are_center_plus_8_boundary_only": true,
+      "interior_searched_by_protocol": false,
+      "sampled_below_continuous": true,
+      "certifies_as_upper_bound": false
+    },
+    {
+      "fixture_id": "maximum_in_interior_not_boundary",
+      "ball_pos": [
+        0.03,
+        0.0
+      ],
+      "pos_radius_m": 0.05,
+      "center_p": 0.9999999999886093,
+      "boundary_toward_ball_p": 0.0,
+      "note": "Boundary +pos_r overshoots into back half (p=0 with tackle_back_dist=0). Optimum is interior.",
+      "interior_opt_r": 0.026326530612244898,
+      "interior_opt_p": 1.0,
+      "protocol_sampled_upper": 0.9999999999886093,
+      "continuous_interior_exceeds_sampled": true,
+      "certifies_as_upper_bound": false
+    },
+    {
+      "fixture_id": "state_immediately_inside_fail_boundary",
+      "ball_x": 1.999,
+      "nominal_p": 0.002996252499062324,
+      "nominal_fail": null
+    },
+    {
+      "fixture_id": "state_immediately_outside_fail_boundary",
+      "ball_x": 2.001,
+      "nominal_p": 0.0,
+      "nominal_fail": null
+    },
+    {
+      "fixture_id": "exponent_1.0",
+      "tackle_exponent": 1.0,
+      "nominal_p": 0.0,
+      "nominal_fail": null
+    },
+    {
+      "fixture_id": "exponent_2.0",
+      "tackle_exponent": 2.0,
+      "nominal_p": 0.27749999999999997,
+      "nominal_fail": null
+    },
+    {
+      "fixture_id": "exponent_6.0",
+      "tackle_exponent": 6.0,
+      "nominal_p": 0.817925484375,
+      "nominal_fail": null
+    },
+    {
+      "fixture_id": "exponent_12.0",
+      "tackle_exponent": 12.0,
+      "nominal_p": 0.9683068707599216,
+      "nominal_fail": null
+    },
+    {
+      "fixture_id": "tackle_back_dist_zero",
+      "tackle_back_dist": 0.0,
+      "nominal_p": 0.0
+    },
+    {
+      "fixture_id": "tackle_back_dist_nonzero",
+      "tackle_back_dist": 0.5,
+      "nominal_p": 0.953343737856,
+      "front_or_back": "back"
+    },
+    {
+      "fixture_id": "uncertainty_radius_gt_ball_opponent_distance",
+      "dist": 0.04,
+      "pos_radius_m": 0.1,
+      "protocol_sampled_upper": 0.999999999936,
+      "continuous_near_coincident_front_p": 1.0,
+      "sampled_below_continuous": true,
+      "certifies_as_upper_bound": false
+    }
+  ],
+  "audit_answers": {
+    "Q1_continuous_or_discrete": "Envelopes are continuous (disk + angle interval); implementation evaluates only discrete samples.",
+    "Q2_sampled_max_is_lower_approx": "Yes. sampled_max \u2264 continuous_max; not a certified upper bound.",
+    "Q3_center_interior_or_boundary": "Center + 8 boundary points only; no interior cover.",
+    "Q4_ball_inside_disk_p1": "No guarantee of finding near-coincident front states; continuous max can be ~1 while samples under-estimate.",
+    "Q5_five_deg_miss": "Yes \u2014 see angular_maximum_exactly_between_5deg_samples (false accept).",
+    "Q6_false_accept_guarantee": "None."
+  },
+  "acceptable_methods_required_for_certification": [
+    "interval_arithmetic",
+    "analytical_conservative_optimization",
+    "branch_and_bound_with_certified_error",
+    "cell_discretization_with_derived_per_cell_bound"
+  ]
+}

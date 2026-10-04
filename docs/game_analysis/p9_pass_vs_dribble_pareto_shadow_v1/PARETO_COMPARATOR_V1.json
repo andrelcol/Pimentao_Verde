@@ -1,0 +1,56 @@
+{
+  "document": "PARETO_COMPARATOR_V1",
+  "primary_name": "P0_PARETO_CENTRAL_RELEASE",
+  "eligibility": [
+    "carrier_unum==9",
+    "selected_action==dribble",
+    "best_central_or_halfspace_pass_exists_in_chain",
+    "pass_accepted_safe_and_danger_le_0",
+    "pass_valid_same_decision_cycle",
+    "pass_direction_FORWARD_dx_ge_0.5",
+    "pass_corridor_in_CENTER_or_HALF_SPACE",
+    "receiver_valid_not_ghost",
+    "production_chain_safety_lane_race_path_offside_reach_via_accepted",
+    "common_metrics_observable_both_actions"
+  ],
+  "pass_preferred_iff": {
+    "all": [
+      "pass_progress_x + eps >= dribble_progress_x",
+      "pass_pressure_reserve + eps >= dribble_pressure_reserve",
+      "pass_bypassed_opponents >= dribble_bypassed_opponents"
+    ],
+    "and_strict_improvement_at_least_one": [
+      "pass_progress_x > dribble_progress_x + eps",
+      "pass_pressure_reserve > dribble_pressure_reserve + eps",
+      "pass_bypassed_opponents > dribble_bypassed_opponents"
+    ]
+  },
+  "otherwise": "DRIBBLE_RETAINED",
+  "reasons": [
+    "PASS_LOWER_PROGRESS",
+    "PASS_LOWER_PRESSURE_RESERVE",
+    "PASS_BYPASSES_FEWER",
+    "EXACT_TIE",
+    "METRIC_NOT_OBSERVABLE",
+    "PASS_INVALID",
+    "NO_CENTRAL_PASS",
+    "NOT_ELIGIBLE_CARRIER",
+    "NOT_ELIGIBLE_ACTION",
+    "RECEIVER_GHOST",
+    "PASS_NOT_FORWARD",
+    "PASS_NOT_CENTRAL_CORRIDOR"
+  ],
+  "no_weighted_sum": true,
+  "no_compensation_across_dimensions": true,
+  "secondary": {
+    "P1_PROGRESS_ONLY": "accepted and pass_progress_x > dribble_progress_x + eps",
+    "P2_PRESSURE_RELIEF_ONLY": "accepted and pass_progress_x + eps >= 0 and pass_pressure_reserve > dribble_pressure_reserve + eps",
+    "P3_LINE_BREAK_ONLY": "accepted and pass_bypassed > dribble_bypassed and pass_progress_x + eps >= dribble_progress_x"
+  },
+  "secondary_cannot_replace_p0": true,
+  "corridors_frozen": {
+    "CENTER": "abs_y<=8.5",
+    "HALF_SPACE": "8.5<abs_y<=20.0"
+  },
+  "forward_frozen": "target_x - ball_x >= 0.5"
+}

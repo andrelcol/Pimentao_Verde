@@ -1,0 +1,8 @@
+{
+  "FIXTURES_OK": true,
+  "fails": [],
+  "gate_fixtures_line": "FIXTURES_OK decision_permutation_mismatches=0 limiting_permutation_mismatches=0 margin_permutation_mismatches=0",
+  "event_1218": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+  "protocol_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+  "symbol_audit": "shared_gate_lib_linked"
+}

@@ -1,0 +1,15 @@
+163:_ZN4rcsc10BallObject15S_pos_count_thrE
+26074:basic_actions/bhv_find_player.cpp: target player side=%c unum=%d (%.2f %.2f) seenCount=%d posCount=%d threshold=%d
+26248:basic_actions/body_intercept2024.cpp: (doWaitTurn) check ball. pos_count=%d
+26433:basic_actions/neck_turn_to_low_conf_teammate.cpp: no teammate
+26434:basic_actions/neck_turn_to_low_conf_teammate.cpp: no candidate. pos_count=%d
+26435:basic_actions/neck_turn_to_low_conf_teammate.cpp: look teammate %d (%.1f, %.1f). pos_count=%d
+26436:basic_actions/neck_turn_to_low_conf_teammate.cpp: player_angle=%.0f  left_angle=%.0f  right_angle=%.0f
+26437:basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to max player count. player_angle=%.0f -> %.0f
+26438:basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to left max. player_angle=%.0f -> %.0f
+26439:basic_actions/neck_turn_to_low_conf_teammate.cpp: changed target angle to right max. player_angle=%.0f -> %.0f
+27516:role_actions/bhv_defender_mark_move.cpp: (execute) mark target ghostCount=%d, posCount=%d
+27837:role_actions/bhv_man_mark_move.cpp: (isValidMarkTarget) mark target ghostCount=%d, posCount=%d
+28777:role_actions/defense_system.cpp:(mark_turn_neck) check mark target(1), posCount=%d
+29004:penalty_shootouts/bhv_savior.cpp:(setDefaultNeckAndViewAction) ball seen_pos_count=0, predict_step=%d
+29702:role_goalie.cpp:(setDefaultNeckAndViewAction) ball seen_pos_count=0, predict_step=%d

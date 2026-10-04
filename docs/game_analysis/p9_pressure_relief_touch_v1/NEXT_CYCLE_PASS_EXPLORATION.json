@@ -1,0 +1,461 @@
+{
+  "primary": false,
+  "must_not_retune_geometry": true,
+  "label_counts": {
+    "STILL_NO_PASS": 21,
+    "PROJECTION_UNRELIABLE": 18,
+    "NO_PASS_TO_LEAD_PASS_CANDIDATE": 8
+  },
+  "among_eligible": {
+    "STILL_NO_PASS": 21,
+    "NO_PASS_TO_LEAD_PASS_CANDIDATE": 8
+  },
+  "events": [
+    {
+      "cycle": 437,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 15.740880719366336,
+      "press_p9_t1": 15.398246817060484
+    },
+    {
+      "cycle": 447,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 10.405923830316409,
+      "press_p9_t1": 10.443805439751248
+    },
+    {
+      "cycle": 453,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 7.526673256878058,
+      "press_p9_t1": 7.380080672436308
+    },
+    {
+      "cycle": 459,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 6.057210999999998,
+      "press_p9_t1": 6.058539349376025
+    },
+    {
+      "cycle": 467,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 6.694254,
+      "press_p9_t1": 6.69441713292277
+    },
+    {
+      "cycle": 475,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 480,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 5.5312118259953875,
+      "press_p9_t1": 5.493549313542184
+    },
+    {
+      "cycle": 483,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 4.293425402339302,
+      "press_p9_t1": 4.187552972242977
+    },
+    {
+      "cycle": 492,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 3.6240117126755624,
+      "press_p9_t1": 3.6750447151577363
+    },
+    {
+      "cycle": 495,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 2.721680999999999,
+      "press_p9_t1": 2.790000494587969
+    },
+    {
+      "cycle": 498,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 3.010309805628711,
+      "press_p9_t1": 3.181753162155341
+    },
+    {
+      "cycle": 500,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 3.844677647405957,
+      "press_p9_t1": 4.088550200888979
+    },
+    {
+      "cycle": 502,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 505,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 508,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 597,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 6.7648214936045035,
+      "press_p9_t1": 6.631305705672149
+    },
+    {
+      "cycle": 1023,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "NO_PASS_TO_LEAD_PASS_CANDIDATE",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": true,
+      "press_p9_t0": 11.7000707326946,
+      "press_p9_t1": 11.950550813412868
+    },
+    {
+      "cycle": 1027,
+      "match": "match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "NO_PASS_TO_LEAD_PASS_CANDIDATE",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": true,
+      "press_p9_t0": 11.045719571522921,
+      "press_p9_t1": 10.82587381477093
+    },
+    {
+      "cycle": 806,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 841,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 1.8258452783089338,
+      "press_p9_t1": 1.8923205918185884
+    },
+    {
+      "cycle": 851,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 860,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 2.9017050487722726,
+      "press_p9_t1": 2.9482808130490885
+    },
+    {
+      "cycle": 865,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 1000,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 6.356101819387773,
+      "press_p9_t1": 6.623576002444433
+    },
+    {
+      "cycle": 1115,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 6.204602323294606,
+      "press_p9_t1": 6.44143952853999
+    },
+    {
+      "cycle": 1118,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 7.354667935546575,
+      "press_p9_t1": 7.086486813589645
+    },
+    {
+      "cycle": 1121,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 1124,
+      "match": "match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 364,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "NO_PASS_TO_LEAD_PASS_CANDIDATE",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": true,
+      "press_p9_t0": 1.825845278310361,
+      "press_p9_t1": 1.8515938386781627
+    },
+    {
+      "cycle": 366,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "NO_PASS_TO_LEAD_PASS_CANDIDATE",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": true,
+      "press_p9_t0": 1.5495733498274473,
+      "press_p9_t1": 1.548605104629
+    },
+    {
+      "cycle": 512,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 4.490855220541377,
+      "press_p9_t1": 4.585037651988665
+    },
+    {
+      "cycle": 532,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 551,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 579,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "NO_PASS_TO_LEAD_PASS_CANDIDATE",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": true,
+      "press_p9_t0": 4.610463004004102,
+      "press_p9_t1": 4.731806550388152
+    },
+    {
+      "cycle": 585,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "NO_PASS_TO_LEAD_PASS_CANDIDATE",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": true,
+      "press_p9_t0": 1.8940595619970892,
+      "press_p9_t1": 1.709328027918422
+    },
+    {
+      "cycle": 623,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 669,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 6.057211,
+      "press_p9_t1": 5.699721453207224
+    },
+    {
+      "cycle": 673,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 5.504255711558283,
+      "press_p9_t1": 5.502854811710822
+    },
+    {
+      "cycle": 675,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 678,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 681,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "STILL_NO_PASS",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": false,
+      "press_p9_t0": 3.3249068917826987,
+      "press_p9_t1": 3.3593191945869525
+    },
+    {
+      "cycle": 686,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 729,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 1542,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "NO_PASS_TO_LEAD_PASS_CANDIDATE",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": true,
+      "press_p9_t0": 3.4422488969130365,
+      "press_p9_t1": 3.5063433224772425
+    },
+    {
+      "cycle": 1553,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 1556,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": false,
+      "label": "PROJECTION_UNRELIABLE",
+      "reason": "not_eligible"
+    },
+    {
+      "cycle": 1559,
+      "match": "match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "eligible": true,
+      "label": "NO_PASS_TO_LEAD_PASS_CANDIDATE",
+      "had_safe_t0": false,
+      "has_safe_t1": false,
+      "lead_candidate": true,
+      "press_p9_t0": 1.8258452783096257,
+      "press_p9_t1": 1.7618708742566438
+    }
+  ],
+  "note": "exploratory physical projection only; not causal retention; not for K0 geometry retune"
+}

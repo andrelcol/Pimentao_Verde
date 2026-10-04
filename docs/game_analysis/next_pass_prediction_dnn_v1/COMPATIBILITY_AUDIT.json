@@ -1,0 +1,25 @@
+{
+  "document": "COMPATIBILITY_AUDIT",
+  "timestamp_utc": "2026-10-04T01:20:00Z",
+  "checks": {
+    "input_exactly_463": true,
+    "architecture_compatible": true,
+    "output_exactly_12": true,
+    "output_mapping_resolved": true,
+    "normalizations_resolved": true,
+    "parser_compatible_ReadFromKeras": true,
+    "model_no_nan_inf_on_valid_inputs": true,
+    "softmax_finite_sum_approx_1": true,
+    "inference_deterministic_bitwise": true,
+    "no_missing_dependency": true,
+    "sha256_match": true,
+    "feature_schema_count_463": true
+  },
+  "verdict": "COMPATIBLE",
+  "blocking_failures": [],
+  "notes": [
+    "Output mapping evidenced in NextPassPredictor::predict_pass (index 0 = no-pass; 1..11 = unum).",
+    "LEFT/RIGHT: no explicit mirror in ODE; WM coordinates used as-is.",
+    "All-sentinel (-2) vectors can numerically overflow Softmax; production mixes -2 with valid features."
+  ]
+}

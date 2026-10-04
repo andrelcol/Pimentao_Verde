@@ -38,6 +38,8 @@
 #include "cooperative_action.h"
 
 #include "shoot_generator.h"
+#include "../debug/game_analysis_shoot_log.h"
+#include "../debug/game_analysis_decision_log.h"
 
 #include "basic_actions/neck_turn_to_goalie_or_scan.h"
 #include "basic_actions/neck_turn_to_point.h"
@@ -79,6 +81,13 @@ Bhv_StrictCheckShoot::execute( PlayerAgent * agent )
     {
         dlog.addText( Logger::SHOOT,
                       __FILE__": no shoot course" );
+        GameAnalysisShootLog::logStrictShoot( wm,
+                                              opp_dist_thr,
+                                              0,
+                                              static_cast< ShootGenerator::Course * >( 0 ),
+                                              true,
+                                              false,
+                                              false );
         return false;
     }
 
@@ -91,12 +100,45 @@ Bhv_StrictCheckShoot::execute( PlayerAgent * agent )
     {
         dlog.addText( Logger::SHOOT,
                       __FILE__": no best shoot" );
+        GameAnalysisShootLog::logStrictShoot( wm,
+                                              opp_dist_thr,
+                                              cont.size(),
+                                              static_cast< ShootGenerator::Course * >( 0 ),
+                                              true,
+                                              false,
+                                              false );
         return false;
     }
-    if(best_shoot->score_ < -100000)
+    if ( best_shoot->score_ < -100000 )
+    {
+        GameAnalysisShootLog::logStrictShoot( wm,
+                                              opp_dist_thr,
+                                              cont.size(),
+                                              & ( *best_shoot ),
+                                              false,
+                                              true,
+                                              false );
         return false;
+    }
 
-    return executeKickForCourse( agent, wm, *best_shoot );
+    const bool kick_executed = executeKickForCourse( agent, wm, *best_shoot );
+    GameAnalysisShootLog::logStrictShoot( wm,
+                                          opp_dist_thr,
+                                          cont.size(),
+                                          & ( *best_shoot ),
+                                          false,
+                                          false,
+                                          kick_executed );
+    if ( kick_executed )
+    {
+        GameAnalysisKickDecisionRecord rec;
+        rec.decision_path = "strict_check_shoot";
+        rec.selected_action = "strict_check_shoot";
+        rec.target_point = best_shoot->target_point_;
+        rec.target_point_valid = true;
+        GameAnalysisDecisionLog::logKickDecision( wm, rec );
+    }
+    return kick_executed;
 }
 
 /*-------------------------------------------------------------------*/

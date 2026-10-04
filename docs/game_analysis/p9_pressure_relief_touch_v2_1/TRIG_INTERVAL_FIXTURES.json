@@ -1,0 +1,269 @@
+{
+  "document": "TRIG_INTERVAL_FIXTURES",
+  "source_file": "src/debug/p9_pressure_relief_touch_k0_v21_gate.cpp::cosSinInterval",
+  "method_observed": "dense_sample_std_sin_cos_plus_90deg_multiples_plus_one_nextafter_clamp",
+  "verdict": "K0_V2_1_TRIG_INTERVAL_NOT_CERTIFIED",
+  "audit_answers": {
+    "Q1_certified_interval_library": false,
+    "Q2_only_nextafter_on_std_sin_cos": true,
+    "Q3_libm_max_error_known_and_consumed": false,
+    "Q4_single_nextafter_sufficient_under_guarantee": false,
+    "Q5_extremes_pi2_pi_3pi2_wrap_handled_correctly_as_certified": false,
+    "Q5_detail": "Full \u00b1180 sweep forces [-1,1]. Critical 90\u00b0 multiples are injected, but evaluation uses non-exact deg\u2192rad and non-certified libm; not a formal certificate that extrema are enclosed."
+  },
+  "fixtures": [
+    {
+      "fixture_id": "contain_90_cos0_sin1",
+      "th_lo": 80.0,
+      "th_hi": 100.0,
+      "cpp_cos": [
+        -0.17364817766693033,
+        0.17364817766693044
+      ],
+      "cpp_sin": [
+        0.9848077530122079,
+        1.0
+      ],
+      "mpfr_dense_cos": [
+        -0.17364817766693036,
+        0.17364817766693036
+      ],
+      "mpfr_dense_sin": [
+        0.984807753012208,
+        1.0
+      ],
+      "cpp_covers_cos_mpfr": true,
+      "cpp_covers_sin_mpfr": true,
+      "includes_sin_extreme": true
+    },
+    {
+      "fixture_id": "contain_180_cosm1_sin0",
+      "th_lo": 170.0,
+      "th_hi": 190.0,
+      "cpp_cos": [
+        -1.0,
+        -0.9848077530122079
+      ],
+      "cpp_sin": [
+        -0.1736481776669305,
+        0.1736481776669303
+      ],
+      "mpfr_dense_cos": [
+        -1.0,
+        -0.984807753012208
+      ],
+      "mpfr_dense_sin": [
+        -0.17364817766693036,
+        0.17364817766693036
+      ],
+      "cpp_covers_cos_mpfr": true,
+      "cpp_covers_sin_mpfr": true,
+      "includes_cos_extreme": true
+    },
+    {
+      "fixture_id": "contain_270_cos0_sinm1",
+      "th_lo": 260.0,
+      "th_hi": 280.0,
+      "cpp_cos": [
+        -0.17364817766693036,
+        0.17364817766693
+      ],
+      "cpp_sin": [
+        -1.0,
+        -0.9848077530122079
+      ],
+      "mpfr_dense_cos": [
+        -0.17364817766693036,
+        0.17364817766693036
+      ],
+      "mpfr_dense_sin": [
+        -1.0,
+        -0.984807753012208
+      ],
+      "cpp_covers_cos_mpfr": true,
+      "cpp_covers_sin_mpfr": true,
+      "includes_sin_extreme": true
+    },
+    {
+      "fixture_id": "contain_0_cos1_sin0",
+      "th_lo": -10.0,
+      "th_hi": 10.0,
+      "cpp_cos": [
+        0.9848077530122079,
+        1.0
+      ],
+      "cpp_sin": [
+        -0.17364817766693036,
+        0.17364817766693036
+      ],
+      "mpfr_dense_cos": [
+        0.984807753012208,
+        1.0
+      ],
+      "mpfr_dense_sin": [
+        -0.17364817766693036,
+        0.17364817766693036
+      ],
+      "cpp_covers_cos_mpfr": true,
+      "cpp_covers_sin_mpfr": true,
+      "includes_cos_extreme": true
+    },
+    {
+      "fixture_id": "wrap_neg180_180",
+      "th_lo": -180.0,
+      "th_hi": 180.0,
+      "cpp_cos": [
+        -1.0,
+        1.0
+      ],
+      "cpp_sin": [
+        -1.0,
+        1.0
+      ],
+      "mpfr_dense_cos": [
+        -1,
+        1
+      ],
+      "mpfr_dense_sin": [
+        -1,
+        1
+      ],
+      "cpp_covers_cos_mpfr": true,
+      "cpp_covers_sin_mpfr": true,
+      "full_sweep_is_unit_box": true
+    },
+    {
+      "fixture_id": "narrow_30.0_30.0000001",
+      "th_lo": 30.0,
+      "th_hi": 30.0000001,
+      "cpp_cos": [
+        0.8660254029117739,
+        0.8660254037844388
+      ],
+      "cpp_sin": [
+        0.4999999999999999,
+        0.5000000015114996
+      ],
+      "mpfr_cos": [
+        0.866025402911774,
+        0.8660254037844386
+      ],
+      "mpfr_sin": [
+        0.5,
+        0.5000000015114995
+      ],
+      "covers_cos": true,
+      "covers_sin": true
+    },
+    {
+      "fixture_id": "narrow_45.0_45.0",
+      "th_lo": 45.0,
+      "th_hi": 45.0,
+      "cpp_cos": [
+        0.7071067811865475,
+        0.7071067811865477
+      ],
+      "cpp_sin": [
+        0.7071067811865474,
+        0.7071067811865476
+      ],
+      "mpfr_cos": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "mpfr_sin": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "covers_cos": true,
+      "covers_sin": true
+    },
+    {
+      "fixture_id": "narrow_89.999_90.001",
+      "th_lo": 89.999,
+      "th_hi": 90.001,
+      "cpp_cos": [
+        -1.745329251917252e-05,
+        1.745329251907294e-05
+      ],
+      "cpp_sin": [
+        0.9999999998476912,
+        1.0
+      ],
+      "mpfr_cos": [
+        -1.7453292519140536e-05,
+        1.7453292519140536e-05
+      ],
+      "mpfr_sin": [
+        0.9999999998476913,
+        1.0
+      ],
+      "covers_cos": true,
+      "covers_sin": true
+    },
+    {
+      "fixture_id": "deg_to_rad_90",
+      "double_rad_of_90": 1.5707963267948966,
+      "math_pi_over_2": 1.5707963267948966,
+      "ulp_gap_vs_pi2": 0.0,
+      "libm_cos_of_double_90deg": 6.123233995736766e-17,
+      "mpfr_cos_of_exact_90deg_times_pi_over_180": 5.358348282422023e-82,
+      "note": "Evaluating cos at (90*pi/180) in double is NOT cos(\u03c0/2); result is not exactly 0."
+    },
+    {
+      "fixture_id": "nextafter_policy",
+      "method": "sample std::sin/std::cos on grid + include 90\u00b0 multiples + one nextafter outward + clamp [-1,1]",
+      "certified_interval_library": false,
+      "cxx_standard_guarantees_correct_rounding_for_sin_cos": false,
+      "glibc_may_be_near_correctly_rounded_but_not_used_as_formal_certificate": true,
+      "single_nextafter_formally_sufficient": false,
+      "reason": "No formal max-error certificate for std::sin/cos under C++/IEEE is consumed by the gate; sampling+1ulp is heuristic."
+    },
+    {
+      "fixture_id": "point_body_RIGHT_facing_body0",
+      "body": 0.0,
+      "cpp_cos": [
+        0.9999999999999999,
+        1.0
+      ],
+      "cpp_sin": [
+        -5e-324,
+        5e-324
+      ]
+    },
+    {
+      "fixture_id": "point_body_LEFT_facing_body180",
+      "body": 180.0,
+      "cpp_cos": [
+        -1.0,
+        -0.9999999999999999
+      ],
+      "cpp_sin": [
+        1.224646799147353e-16,
+        1.2246467991473535e-16
+      ]
+    },
+    {
+      "fixture_id": "coarse_grid_misses_sin_peak_without_critical_injection",
+      "th_lo": 0.0,
+      "th_hi": 180.0,
+      "n_samples": 4,
+      "sample_only_sin": [
+        0.0,
+        0.8660254037844387
+      ],
+      "true_sin_max": 1.0,
+      "undershoots_true_max": true,
+      "note": "Illustrates why critical-point injection matters; C++ does inject 90\u00b0 multiples, but still relies on non-certified libm at those points."
+    },
+    {
+      "fixture_id": "search_underccoverage_vs_mpfr_dense",
+      "found": 0,
+      "examples": [],
+      "note": "Even vs dense mpfr, under-coverage may be rare; absence of hits does not certify \u2014 method remains non-certified."
+    }
+  ],
+  "gate_stop": true,
+  "no_actuation": true,
+  "no_algorithm_change_this_task": true
+}

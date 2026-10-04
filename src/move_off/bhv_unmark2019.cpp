@@ -7,6 +7,7 @@
 
 #include "bhv_unmark2019.h"
 #include "strategy.h"
+#include "../debug/game_analysis_context.h"
 #include <rcsc/common/logger.h>
 #include "basic_actions/body_go_to_point.h"
 #include <rcsc/common/server_param.h>
@@ -473,6 +474,7 @@ bool bhv_unmark_2019::execute(PlayerAgent * agent) {
 //			cout << "UNMARkiiiNG<<endl";
 		}
 //		agent->doPointto(target_pos.x, target_pos.y);
+		gameAnalysisNoteMovementDecision( wm, "unmark", target_pos, "unmark_2019" );
 		Body_GoToPoint(target_pos, 0.3, dash_power).execute(agent);
 //		Bhv_BasicMove().ofensive_body_go_to_point(agent, target_pos, 0.3,
 //				dash_power);
@@ -480,11 +482,19 @@ bool bhv_unmark_2019::execute(PlayerAgent * agent) {
 			|| !ServerParam::i().theirPenaltyArea().contains(target_pos)) {
 //		agent->doPointto(target_pos.x, target_pos.y);
 		agent->debugClient().addMessage("UNMARK_TURNING");
+		gameAnalysisNoteMovementDecision( wm,
+		                                  "unmark",
+		                                  Vector2D::INVALIDATED,
+		                                  "unmark_2019_turn" );
 
 		Body_TurnToAngle(target_body).execute(agent);
 	} else if (self_pos.dist(Vector2D(52.0, 0.0)) < 25.0) {
 //		agent->doPointto(target_pos.x, target_pos.y);
 		agent->debugClient().addMessage("KOSSHER");
+		gameAnalysisNoteMovementDecision( wm,
+		                                  "unmark",
+		                                  Vector2D::INVALIDATED,
+		                                  "unmark_2019_direct_dash" );
 
 		agent->doDash(100, 0);
 	}

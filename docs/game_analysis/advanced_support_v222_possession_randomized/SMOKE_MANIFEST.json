@@ -1,0 +1,80 @@
+{
+  "experiment": "advanced_support_v222_possession_randomized",
+  "phase": "smoke_sanity",
+  "run_id": "v222_poss_rand_smoke_20260928_031448",
+  "written_at": "20260928_040800",
+  "verdict": "RANDOMIZED_TRIAL_IMPLEMENTATION_VALIDATED",
+  "plan_sha256": "492595f35f598929206bd9ad565f6e2095f51e4f3130ad1049fa7a6d49e2f437",
+  "sequence_sha256": "8292eb4fae3bc8bab9eec53bc23a653a2083821165a845e1368b1101236b88f8",
+  "experiment_seed": 20260928,
+  "n_enrolled": 5,
+  "n_matches_run": 4,
+  "max_matches": 4,
+  "min_trials_target": 4,
+  "arms_observed": [
+    "TREATMENT_APPLY",
+    "TREATMENT_APPLY",
+    "CONTROL_SHADOW",
+    "CONTROL_SHADOW",
+    "CONTROL_SHADOW"
+  ],
+  "sequence_parity_100": true,
+  "trial_index_monotonic": true,
+  "matches_with_trials": 4,
+  "has_treatment": true,
+  "has_control": true,
+  "washout_gaps_ok": true,
+  "control_contamination_events": 0,
+  "trial_logs": {
+    "treatment_apply": 2,
+    "control_shadow": 3
+  },
+  "enrolled_trials": [
+    {
+      "trial_index": 0,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "smoke_match_1_20260928_031448",
+      "eligible_cycle": 3750,
+      "runner": 11
+    },
+    {
+      "trial_index": 1,
+      "arm": "TREATMENT_APPLY",
+      "match_id": "smoke_match_2_20260928_031448",
+      "eligible_cycle": 1649,
+      "runner": 11
+    },
+    {
+      "trial_index": 2,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "smoke_match_3_20260928_031448",
+      "eligible_cycle": 3779,
+      "runner": 11
+    },
+    {
+      "trial_index": 3,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "smoke_match_4_20260928_031448",
+      "eligible_cycle": 1647,
+      "runner": 10
+    },
+    {
+      "trial_index": 4,
+      "arm": "CONTROL_SHADOW",
+      "match_id": "smoke_match_4_20260928_031448",
+      "eligible_cycle": 2415,
+      "runner": 11
+    }
+  ],
+  "archive": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_possession_randomized_smoke_20260928_031448",
+  "tmp_batch": "/tmp/pv_debug/batch_runs/v222_possession_randomized_smoke_20260928_031448",
+  "ledger": "/tmp/pv_debug/batch_runs/v222_possession_randomized_smoke_20260928_031448/acquire/trial_ledger",
+  "integrity_report": "/tmp/pv_debug/batch_runs/v222_possession_randomized_smoke_20260928_031448/acquire/integrity_report.json",
+  "acquisition_30_matches": "NOT_STARTED",
+  "prepared_acquire_command": "script/run_v222_possession_randomized_acquire.sh",
+  "notes": [
+    "Initial analyzer false-positive LEDGER_RECOVERY_FAILED due to C++ ENROLLED rows omitting event_sha256; softened and re-audited to OK_SMOKE_ANALYZED with full sequence parity.",
+    "Cross-process washout gate added after earlier pilot showed 8-cycle illegal gap; this smoke shows within-match gap 768 cycles.",
+    "Frozen DESIGN/MANIFEST/PLAN/FEASIBILITY untouched."
+  ]
+}

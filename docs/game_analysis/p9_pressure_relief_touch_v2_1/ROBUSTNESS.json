@@ -1,0 +1,9 @@
+{
+  "document": "ROBUSTNESS",
+  "n": 29,
+  "accept_to_reject_on_inflated_uncertainty": 1,
+  "reject_to_accept_on_inflated_uncertainty": 0,
+  "reject_to_accept_rate": 0.0,
+  "bar_max_reject_to_accept_rate": 0.05,
+  "pass": true
+}

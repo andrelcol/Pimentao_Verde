@@ -1,0 +1,90 @@
+{
+  "document": "SHADOW_PROTOCOL",
+  "shadow_id": "P9_PASS_VS_DRIBBLE_PARETO_SHADOW_V1",
+  "mode": "SHADOW_ONLY",
+  "entry_state": {
+    "prior_audit_verdict": "P9_DRIBBLE_RANKING_BOTTLENECK",
+    "historical_observable_episodes": 58,
+    "post_chain_override": 0,
+    "no_weight_retune": true,
+    "experimental_flags_default": false,
+    "no_commit": true
+  },
+  "forbidden": [
+    "replace_action",
+    "retune_weights",
+    "create_new_candidates",
+    "use_offline_route_evaluator_without_parity",
+    "change_ranking",
+    "alter_choose_better_from_danger",
+    "alter_choose_better_from_safe",
+    "change_existing_thresholds",
+    "use_future_outcomes_in_runtime",
+    "integrate_dnn",
+    "modify_body_neck_view",
+    "execute_counterfactual_pass",
+    "retrain_on_58",
+    "create_rct"
+  ],
+  "universe": {
+    "real_selected_dribble": true,
+    "best_accepted_central_halfspace_pass_in_chain": true,
+    "worldmodel_same_cycle": true,
+    "production_hard_gates_via_chain_accepted": true
+  },
+  "primary_comparator": "P0_PARETO_CENTRAL_RELEASE",
+  "secondary_comparators_descriptive_only": [
+    "P1_PROGRESS_ONLY",
+    "P2_PRESSURE_RELIEF_ONLY",
+    "P3_LINE_BREAK_ONLY"
+  ],
+  "analysis_unit": "match_id|possession_id|carrier_unum=9|first_p0_eligible_cycle",
+  "flag": {
+    "name": "LogP9PassVsDribbleParetoShadow",
+    "default": false
+  },
+  "pareto_applied_always": 0,
+  "ports": {
+    "smoke": [
+      49580,
+      49600
+    ],
+    "acquisition": [
+      49600,
+      49620,
+      49640,
+      49660,
+      49680
+    ]
+  },
+  "note_ports": "Acquisition uses 49600-49680; smoke uses distinct free ports resolved at runtime if conflict",
+  "lifecycle": {
+    "half_time": 300,
+    "extra": 0,
+    "penalties": false,
+    "golden_goal": false,
+    "coach_w_referee": true,
+    "safe_kickoff_two_start": true,
+    "time_over": true,
+    "force_play_on": 0
+  },
+  "stopping_rule": {
+    "min_valid_matches": 3,
+    "min_p9_dribble_central_episodes": 50,
+    "min_p0_pass_preferred": 20,
+    "pass_preferred_in_matches": 3,
+    "max_matches": 5
+  },
+  "historical_58_usage": [
+    "parse_validation",
+    "field_availability",
+    "structural_compat"
+  ],
+  "historical_58_forbidden_usage": [
+    "threshold_selection",
+    "comparator_modification",
+    "outcome_tuning"
+  ],
+  "budget_p99_us": 400,
+  "cpp_replay_parity_required": 1.0
+}

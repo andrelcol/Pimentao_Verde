@@ -1,0 +1,95 @@
+{
+  "document": "FOV_COMPARISON",
+  "protocol_sha256": "68951eaf17b568ac2fbaafa784f9efcba14fda585aeaadfc87f5453cd3511697",
+  "n_event": 1335,
+  "n_episode": 1045,
+  "n_completed_pass_episodes": 530,
+  "n_comparable": 221,
+  "coverage_counts_episode": {
+    "NO_PASS_WITHIN_HORIZON": 199,
+    "NOT_OBSERVABLE": 317,
+    "NEITHER_COVERS_RECEIVER": 50,
+    "DNN_BALL_VISIBILITY_CONFLICT": 261,
+    "DNN_ONLY_COVERS_RECEIVER": 36,
+    "CURRENT_ONLY_COVERS_RECEIVER": 13,
+    "BOTH_COVER_RECEIVER": 122,
+    "DNN_GEOMETRY_INFEASIBLE": 36,
+    "DNN_CRITICAL_OBJECT_CONFLICT": 11
+  },
+  "comparable_counts": {
+    "NEITHER_COVERS_RECEIVER": 50,
+    "DNN_ONLY_COVERS_RECEIVER": 36,
+    "CURRENT_ONLY_COVERS_RECEIVER": 13,
+    "BOTH_COVER_RECEIVER": 122
+  },
+  "dnn_only": 36,
+  "current_only": 13,
+  "both": 122,
+  "neither": 50,
+  "NET_INCREMENTAL_RECEIVER_COVERAGE": 0.10407239819004525,
+  "bootstrap_possession": {
+    "point": 0.10407239819004525,
+    "lo": 0.045248868778280535,
+    "hi": 0.16289592760180996
+  },
+  "bootstrap_match": {
+    "point": 0.10407239819004525,
+    "lo": 0.075,
+    "hi": 0.16417910447761194
+  },
+  "per_match_net": {
+    "valid_acq_match_2": 0.08108108108108109,
+    "valid_acq_match_3": 0.16417910447761194,
+    "valid_acq_match_1": 0.075
+  },
+  "stale_subset": {
+    "n": 101,
+    "dnn_only": 19,
+    "current_only": 7
+  },
+  "horizons": {
+    "h1_3": {
+      "n": 163,
+      "net": 0.09202453987730061,
+      "dnn_only": 0.15337423312883436,
+      "current_only": 0.06134969325153374
+    },
+    "h4_7": {
+      "n": 49,
+      "net": 0.12244897959183675,
+      "dnn_only": 0.1836734693877551,
+      "current_only": 0.061224489795918366
+    },
+    "h8_15": {
+      "n": 9,
+      "net": 0.2222222222222222,
+      "dnn_only": 0.2222222222222222,
+      "current_only": 0.0
+    }
+  },
+  "neck_types": {
+    "TURN_TO_POINT": 800,
+    "TURN_TO_PLAYER": 122,
+    "BALL_OR_SCAN": 51,
+    "TURN_TO_BALL": 66,
+    "KEEP_CURRENT": 3,
+    "NO_COMMAND": 3
+  },
+  "top1_episode": 0.36792452830188677,
+  "actionable_dnn_only": 36,
+  "safety_conflicts": 272,
+  "gates": {
+    "fixtures_and_command_invariance_pass": true,
+    "3_lifecycle_valid_matches": true,
+    ">=100_unique_labeled_pass_episodes": true,
+    ">=80_comparable_episodes": true,
+    ">=30_DNN_ONLY_COVERS_RECEIVER": true,
+    "NET_INCREMENTAL_RECEIVER_COVERAGE > 0": true,
+    "IC95_lower_of_net > 0": true,
+    "net_positive_in_>=2_of_3_matches": true,
+    "zero_actionable_with_ball_or_critical_conflict": true,
+    "not_single_player_concentration": true,
+    "P9_mechanism_observable": true
+  },
+  "verdict": "DNN_NECK_COUNTERFACTUAL_MECHANISM_SUPPORTED"
+}

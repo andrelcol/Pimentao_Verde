@@ -1,0 +1,73 @@
+{
+  "document": "OPPONENT_CONTRACT_PROTOCOL_V2_1_2",
+  "name": "K0_V2_1_2_OPPONENT_CONTRACT_FAIL_CLOSED",
+  "inherits": {
+    "geometry": "K0_V2_1_1_ORIENTATION_INDEPENDENT_OUTER_ENVELOPE",
+    "source_protocol": "docs/game_analysis/p9_pressure_relief_touch_v2_1_1/CONSERVATIVE_GATE_PROTOCOL_V2_1_1.json",
+    "geometry_unchanged": true,
+    "thresholds_unchanged": true,
+    "double_conservative_r_unchanged": true,
+    "numeric_margin": 1e-12,
+    "no_trig_pow_sqrt_hypot_bnb": true
+  },
+  "normative_change_only": {
+    "aggregation": "If evaluated_valid_opponent_count == 0 then REJECT = NO_VALID_OPPONENT",
+    "empty_set_never_safe_accept": true,
+    "NO_VALID_OPPONENT_is_reject": true,
+    "valid_ghost_counts_as_evaluated": true
+  },
+  "SAFE_ACCEPT": [
+    "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE"
+  ],
+  "REJECT": [
+    "NO_VALID_OPPONENT",
+    "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+    "INVALID_SERVER_PARAMS",
+    "INVALID_OPPONENT_STATE",
+    "NUMERIC_CERTIFICATION_FAILED"
+  ],
+  "decision_priority_high_to_low": [
+    "INVALID_SERVER_PARAMS",
+    "INVALID_OPPONENT_STATE",
+    "NUMERIC_CERTIFICATION_FAILED",
+    "NO_VALID_OPPONENT",
+    "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+    "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE"
+  ],
+  "opponent_taxonomy": {
+    "absent_from_world_model": "do_not_invent",
+    "valid_false": "skip_do_not_increment_counter",
+    "valid_true_finite_non_ghost": "evaluate_increment",
+    "valid_true_finite_ghost": "evaluate_with_frozen_ghost_radius_x2_increment",
+    "valid_true_nonfinite_pos": "INVALID_OPPONENT_STATE",
+    "numeric_overflow": "NUMERIC_CERTIFICATION_FAILED"
+  },
+  "determinism": {
+    "normalize_opponents_by_unum_ascending": true,
+    "diagnostic_opponent_stable_under_permutation": true
+  },
+  "geometry": {
+    "Lmax": "max(tackle_dist, tackle_back_dist)",
+    "R_conservative": "Lmax + tackle_width",
+    "pos_radius": "up(0.05 + 0.10 * min(pos_count, 20)); ghost => *2 then up",
+    "T": "up(up(R_conservative + r) + 1e-12)",
+    "SAFE_iff": "lower_d2 > upper_threshold_d2",
+    "double_count_r": "interval expand by r AND threshold includes +r"
+  },
+  "explicit_non_actions": {
+    "do_not_modify_V1_or_pressureAt": true,
+    "do_not_shrink_envelope_for_exposure": true,
+    "no_player_integration": true,
+    "no_flags": true,
+    "no_shadow": true,
+    "no_apply": true,
+    "no_match": true,
+    "no_RCT": true,
+    "no_commit": true
+  },
+  "server_provenance": {
+    "binary": "tools/rcssserver-19-audited/bin/rcssserver",
+    "sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9"
+  },
+  "certified_safe_meaning": "Geometric and numeric certification conditioned on the frozen WorldModel uncertainty model; not an absolute guarantee about the opponent physical pose."
+}

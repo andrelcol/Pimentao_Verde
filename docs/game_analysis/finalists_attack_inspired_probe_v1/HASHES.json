@@ -1,0 +1,11 @@
+{
+  "document": "HASHES",
+  "frozen": {
+    "PROBE_PROTOCOL.json": "2f26fc6bb3820d8e2ce2514fb8c884da46de880bac7eed47b13357ec1831b15b",
+    "DEFENSIVE_SHAPE_CLASSIFIER_V1.json": "1a535152ca42d71167c20b36bc923a24169b9c2f2f268a0447f6eb5cfa2dc280",
+    "ROUTE_DEFINITIONS.json": "75501337eaff6b5f7a783e7a8401ac0eb778891f84376c13fcc62f98d22a4472",
+    "PRE_EXPERIMENT_MANIFEST.json": "0689f7d7b2d86533148dc65a338130586a85fb6426d4488ad7f314116d8fe874"
+  },
+  "dnn_decision_record_sha256": "4d696856bab99ef4fe0853752d65c458e35023f9f3678a63f82b0b6ebe6e1288",
+  "dnn_transfer_audit_final_report_sha256": "36b73284bff1c9525cccd741ea6d09ef2d555baa1f1f2ef6479789f6752ce5ac"
+}

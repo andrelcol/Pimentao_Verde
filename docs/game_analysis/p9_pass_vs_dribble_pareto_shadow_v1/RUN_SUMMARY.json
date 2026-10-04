@@ -1,0 +1,126 @@
+{
+  "run_id": "p9_pass_vs_dribble_pareto_shadow_20261004_120918",
+  "archive": "/home/andrelcol/Desktop/pv_debug_archives/p9_pass_vs_dribble_pareto_shadow_20261004_120918",
+  "verdict": "P9_PASS_DRIBBLE_PARETO_SHADOW_VALIDATED",
+  "smoke": [
+    {
+      "index": 1,
+      "port": 49580,
+      "label": "smoke_A",
+      "log_shadow": false,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 0,
+      "n_events": 0,
+      "p9_dribble_central": 0,
+      "p0_pass_preferred": 0,
+      "p0_dribble_retained": 0,
+      "pareto_applied": 0,
+      "disk_min_gib": 15.690841674804688,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/p9_pass_vs_dribble_pareto_shadow_20261004_120918/valid_smoke_A",
+      "runner_rc": 0
+    },
+    {
+      "index": 2,
+      "port": 49590,
+      "label": "smoke_B",
+      "log_shadow": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 0,
+      "n_events": 18,
+      "p9_dribble_central": 5,
+      "p0_pass_preferred": 2,
+      "p0_dribble_retained": 16,
+      "pareto_applied": 0,
+      "disk_min_gib": 15.655754089355469,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/p9_pass_vs_dribble_pareto_shadow_20261004_120918/valid_smoke_B",
+      "runner_rc": 0
+    }
+  ],
+  "acquisition": [
+    {
+      "index": 1,
+      "port": 49600,
+      "label": "acq_match_1",
+      "log_shadow": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 0,
+      "n_events": 122,
+      "p9_dribble_central": 21,
+      "p0_pass_preferred": 21,
+      "p0_dribble_retained": 101,
+      "pareto_applied": 0,
+      "disk_min_gib": 15.552562713623047,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/p9_pass_vs_dribble_pareto_shadow_20261004_120918/valid_acq_match_1",
+      "runner_rc": 0
+    },
+    {
+      "index": 2,
+      "port": 49620,
+      "label": "acq_match_2",
+      "log_shadow": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 1,
+      "n_events": 114,
+      "p9_dribble_central": 17,
+      "p0_pass_preferred": 15,
+      "p0_dribble_retained": 99,
+      "pareto_applied": 0,
+      "disk_min_gib": 15.410045623779297,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/p9_pass_vs_dribble_pareto_shadow_20261004_120918/valid_acq_match_2",
+      "runner_rc": 0
+    },
+    {
+      "index": 3,
+      "port": 49640,
+      "label": "acq_match_3",
+      "log_shadow": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 1,
+      "n_events": 99,
+      "p9_dribble_central": 22,
+      "p0_pass_preferred": 21,
+      "p0_dribble_retained": 78,
+      "pareto_applied": 0,
+      "disk_min_gib": 15.255626678466797,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/p9_pass_vs_dribble_pareto_shadow_20261004_120918/valid_acq_match_3",
+      "runner_rc": 0
+    },
+    {
+      "index": 4,
+      "port": 49660,
+      "label": "acq_match_4",
+      "log_shadow": true,
+      "lifecycle": "VALID",
+      "rinobot": 0,
+      "helios": 1,
+      "n_events": 108,
+      "p9_dribble_central": 34,
+      "p0_pass_preferred": 31,
+      "p0_dribble_retained": 77,
+      "pareto_applied": 0,
+      "disk_min_gib": 15.117530822753906,
+      "archive_dir": "/home/andrelcol/Desktop/pv_debug_archives/p9_pass_vs_dribble_pareto_shadow_20261004_120918/valid_acq_match_4",
+      "runner_rc": 0
+    }
+  ],
+  "analysis_summary": {
+    "n_units": 55,
+    "decision_counts": {
+      "PASS_PREFERRED": 50,
+      "DRIBBLE_RETAINED": 5
+    },
+    "pass_preferred_matches": [
+      "valid_acq_match_1",
+      "valid_acq_match_2",
+      "valid_acq_match_3",
+      "valid_acq_match_4"
+    ]
+  },
+  "disk_initial_gib": 15.798625946044922,
+  "disk_final_gib": 14.862834930419922
+}

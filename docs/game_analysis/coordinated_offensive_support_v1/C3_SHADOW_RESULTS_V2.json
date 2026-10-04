@@ -1,0 +1,671 @@
+{
+  "n_matches": 3,
+  "match_dirs": [
+    "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_1/match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+    "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_2/match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+    "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_3/match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right"
+  ],
+  "n_events_total": 4996,
+  "n_eligible": 51,
+  "n_OUTLET_AVAILABLE": 4,
+  "n_NO_SUPPORT_REGION": 47,
+  "outlet_rate": 0.0784313725490196,
+  "no_support_rate": 0.9215686274509803,
+  "utility_pass_safety_fail_n": 20,
+  "utility_pass_safety_fail_rate": 0.39215686274509803,
+  "utility_pass_safety_pass_n": 4,
+  "utility_empty_n": 27,
+  "runner_share": {
+    "10": 0.5,
+    "11": 0.5
+  },
+  "fallback_distribution": {
+    "LATERAL_ESCAPE": 18,
+    "CONTROLLED_DRIBBLE": 25,
+    "SAFE_BACK_PASS": 4
+  },
+  "runtime_us_p50": 134,
+  "runtime_us_p90": 193,
+  "runtime_us_p99": 269,
+  "budget_usec": 1200,
+  "purity_ok": true,
+  "schema_incomplete_n": 0,
+  "lifecycle": [
+    {
+      "match": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_1/match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+      "ref": {
+        "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_1/match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+        "referee_present": true,
+        "safe_start_used": true,
+        "force_play_on_count": 0,
+        "first_play_on_cycle": 4,
+        "oob_during_play_on_cycles": 0,
+        "max_oob_streak_during_play_on": 0,
+        "restart_exposure": {
+          "kick_in": 2,
+          "corner_kick": 1,
+          "goal_kick": 0
+        },
+        "restart_status": "observed",
+        "kickoff_to_play_on": true,
+        "stuck_kick_off": false,
+        "coach": true,
+        "coach_w_referee": true,
+        "playmodes_dedup": [
+          [
+            1,
+            "kick_off_l"
+          ],
+          [
+            4,
+            "play_on"
+          ],
+          [
+            25,
+            "kick_in_r"
+          ],
+          [
+            121,
+            "play_on"
+          ],
+          [
+            122,
+            "corner_kick_l"
+          ],
+          [
+            220,
+            "play_on"
+          ],
+          [
+            282,
+            "foul_charge_r"
+          ],
+          [
+            283,
+            "free_kick_l"
+          ],
+          [
+            381,
+            "play_on"
+          ],
+          [
+            508,
+            "foul_charge_l"
+          ],
+          [
+            509,
+            "free_kick_r"
+          ],
+          [
+            587,
+            "play_on"
+          ],
+          [
+            597,
+            "offside_r"
+          ],
+          [
+            598,
+            "free_kick_l"
+          ],
+          [
+            692,
+            "play_on"
+          ],
+          [
+            1173,
+            "foul_charge_l"
+          ],
+          [
+            1174,
+            "free_kick_r"
+          ],
+          [
+            1269,
+            "play_on"
+          ],
+          [
+            1323,
+            "kick_in_r"
+          ],
+          [
+            1419,
+            "play_on"
+          ],
+          [
+            1506,
+            "foul_charge_r"
+          ],
+          [
+            1507,
+            "free_kick_l"
+          ],
+          [
+            1605,
+            "play_on"
+          ]
+        ],
+        "lifecycle": {
+          "first_half_started_legally": true,
+          "halftime_observed": false,
+          "second_half_started_legally": false,
+          "normal_time_over_observed": false,
+          "regulation_time_over_observed": false,
+          "start_command_count": 1,
+          "start_commands": [
+            {
+              "reason": "first_half_start",
+              "cycle": 0,
+              "previous_mode": "before_kick_off"
+            }
+          ],
+          "start_acks": [
+            {
+              "reason": "first_half_start",
+              "cycle": 1,
+              "previous_mode": "before_kick_off",
+              "posterior_mode": "kick_off_l",
+              "source": "trainer_safe_kickoff.log"
+            }
+          ],
+          "both_halves_have_play_on": false,
+          "sides_swapped_as_expected": false,
+          "expected_start_count": 2,
+          "extra_halfs_configured": 0,
+          "penalty_shoot_outs_configured": false,
+          "time_extended_observed": false,
+          "requested_termination": {
+            "nr_extra_halfs": 0,
+            "penalty_shoot_outs": false,
+            "golden_goal": false
+          },
+          "effective_termination": {
+            "nr_extra_halfs": 0,
+            "penalty_shoot_outs": false,
+            "golden_goal": false,
+            "half_time": 300,
+            "nr_normal_halfs": 2,
+            "source": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_1/match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right/logs/20260928203616-HELIOS2025_0-vs-Rinobot-Team_0.rcg"
+          },
+          "valid_complete_match": false
+        },
+        "first_half_started_legally": true,
+        "halftime_observed": false,
+        "second_half_started_legally": false,
+        "normal_time_over_observed": false,
+        "regulation_time_over_observed": false,
+        "start_command_count": 1,
+        "start_commands": [
+          {
+            "reason": "first_half_start",
+            "cycle": 0,
+            "previous_mode": "before_kick_off"
+          }
+        ],
+        "both_halves_have_play_on": false,
+        "extra_halfs_configured": 0,
+        "penalty_shoot_outs_configured": false,
+        "time_extended_observed": false,
+        "valid_complete_match": false,
+        "valid_for_behavioral_analysis": false,
+        "invalid_reasons": [
+          "halftime_not_observed",
+          "second_half_not_started",
+          "missing_play_on_in_one_or_both_halves",
+          "normal_time_over_not_observed",
+          "start_command_count_expected_2_got_1",
+          "sides_not_swapped_as_expected"
+        ],
+        "max_oob_play_on_streak_allowed": 25,
+        "require_complete_lifecycle": true,
+        "start_reasons_seen": [
+          "first_half_start"
+        ]
+      }
+    },
+    {
+      "match": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_2/match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+      "ref": {
+        "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_2/match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+        "referee_present": true,
+        "safe_start_used": true,
+        "force_play_on_count": 0,
+        "first_play_on_cycle": 5,
+        "oob_during_play_on_cycles": 0,
+        "max_oob_streak_during_play_on": 0,
+        "restart_exposure": {
+          "kick_in": 3,
+          "corner_kick": 1,
+          "goal_kick": 0
+        },
+        "restart_status": "observed",
+        "kickoff_to_play_on": true,
+        "stuck_kick_off": false,
+        "coach": true,
+        "coach_w_referee": true,
+        "playmodes_dedup": [
+          [
+            1,
+            "kick_off_l"
+          ],
+          [
+            5,
+            "play_on"
+          ],
+          [
+            26,
+            "kick_in_r"
+          ],
+          [
+            122,
+            "play_on"
+          ],
+          [
+            123,
+            "corner_kick_l"
+          ],
+          [
+            221,
+            "play_on"
+          ],
+          [
+            266,
+            "foul_charge_r"
+          ],
+          [
+            267,
+            "free_kick_l"
+          ],
+          [
+            365,
+            "play_on"
+          ],
+          [
+            403,
+            "kick_in_l"
+          ],
+          [
+            501,
+            "play_on"
+          ],
+          [
+            584,
+            "foul_charge_r"
+          ],
+          [
+            585,
+            "free_kick_l"
+          ],
+          [
+            683,
+            "play_on"
+          ],
+          [
+            1171,
+            "foul_charge_l"
+          ],
+          [
+            1172,
+            "free_kick_r"
+          ],
+          [
+            1242,
+            "play_on"
+          ],
+          [
+            1302,
+            "foul_charge_r"
+          ],
+          [
+            1303,
+            "free_kick_l"
+          ],
+          [
+            1397,
+            "play_on"
+          ],
+          [
+            1491,
+            "kick_in_l"
+          ],
+          [
+            1589,
+            "play_on"
+          ]
+        ],
+        "lifecycle": {
+          "first_half_started_legally": true,
+          "halftime_observed": false,
+          "second_half_started_legally": false,
+          "normal_time_over_observed": false,
+          "regulation_time_over_observed": false,
+          "start_command_count": 1,
+          "start_commands": [
+            {
+              "reason": "first_half_start",
+              "cycle": 0,
+              "previous_mode": "before_kick_off"
+            }
+          ],
+          "start_acks": [
+            {
+              "reason": "first_half_start",
+              "cycle": 1,
+              "previous_mode": "before_kick_off",
+              "posterior_mode": "kick_off_l",
+              "source": "trainer_safe_kickoff.log"
+            }
+          ],
+          "both_halves_have_play_on": false,
+          "sides_swapped_as_expected": false,
+          "expected_start_count": 2,
+          "extra_halfs_configured": 0,
+          "penalty_shoot_outs_configured": false,
+          "time_extended_observed": false,
+          "requested_termination": {
+            "nr_extra_halfs": 0,
+            "penalty_shoot_outs": false,
+            "golden_goal": false
+          },
+          "effective_termination": {
+            "nr_extra_halfs": 0,
+            "penalty_shoot_outs": false,
+            "golden_goal": false,
+            "half_time": 300,
+            "nr_normal_halfs": 2,
+            "source": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_2/match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right/logs/20260928203951-HELIOS2025_0-vs-Rinobot-Team_0.rcg"
+          },
+          "valid_complete_match": false
+        },
+        "first_half_started_legally": true,
+        "halftime_observed": false,
+        "second_half_started_legally": false,
+        "normal_time_over_observed": false,
+        "regulation_time_over_observed": false,
+        "start_command_count": 1,
+        "start_commands": [
+          {
+            "reason": "first_half_start",
+            "cycle": 0,
+            "previous_mode": "before_kick_off"
+          }
+        ],
+        "both_halves_have_play_on": false,
+        "extra_halfs_configured": 0,
+        "penalty_shoot_outs_configured": false,
+        "time_extended_observed": false,
+        "valid_complete_match": false,
+        "valid_for_behavioral_analysis": false,
+        "invalid_reasons": [
+          "halftime_not_observed",
+          "second_half_not_started",
+          "missing_play_on_in_one_or_both_halves",
+          "normal_time_over_not_observed",
+          "start_command_count_expected_2_got_1",
+          "sides_not_swapped_as_expected"
+        ],
+        "max_oob_play_on_streak_allowed": 25,
+        "require_complete_lifecycle": true,
+        "start_reasons_seen": [
+          "first_half_start"
+        ]
+      }
+    },
+    {
+      "match": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_3/match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+      "ref": {
+        "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_3/match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+        "referee_present": true,
+        "safe_start_used": true,
+        "force_play_on_count": 0,
+        "first_play_on_cycle": 4,
+        "oob_during_play_on_cycles": 0,
+        "max_oob_streak_during_play_on": 0,
+        "restart_exposure": {
+          "kick_in": 3,
+          "corner_kick": 1,
+          "goal_kick": 0
+        },
+        "restart_status": "observed",
+        "kickoff_to_play_on": true,
+        "stuck_kick_off": false,
+        "coach": true,
+        "coach_w_referee": true,
+        "playmodes_dedup": [
+          [
+            1,
+            "kick_off_l"
+          ],
+          [
+            4,
+            "play_on"
+          ],
+          [
+            25,
+            "kick_in_r"
+          ],
+          [
+            121,
+            "play_on"
+          ],
+          [
+            122,
+            "corner_kick_l"
+          ],
+          [
+            220,
+            "play_on"
+          ],
+          [
+            258,
+            "goal_l"
+          ],
+          [
+            259,
+            "kick_off_r"
+          ],
+          [
+            349,
+            "play_on"
+          ],
+          [
+            432,
+            "kick_in_r"
+          ],
+          [
+            499,
+            "play_on"
+          ],
+          [
+            623,
+            "foul_charge_l"
+          ],
+          [
+            624,
+            "free_kick_r"
+          ],
+          [
+            636,
+            "play_on"
+          ],
+          [
+            730,
+            "kick_in_r"
+          ],
+          [
+            828,
+            "play_on"
+          ],
+          [
+            1327,
+            "foul_charge_r"
+          ],
+          [
+            1328,
+            "free_kick_l"
+          ],
+          [
+            1426,
+            "play_on"
+          ],
+          [
+            1567,
+            "foul_charge_r"
+          ],
+          [
+            1568,
+            "free_kick_l"
+          ],
+          [
+            1662,
+            "play_on"
+          ]
+        ],
+        "lifecycle": {
+          "first_half_started_legally": true,
+          "halftime_observed": false,
+          "second_half_started_legally": false,
+          "normal_time_over_observed": false,
+          "regulation_time_over_observed": false,
+          "start_command_count": 1,
+          "start_commands": [
+            {
+              "reason": "first_half_start",
+              "cycle": 0,
+              "previous_mode": "before_kick_off"
+            }
+          ],
+          "start_acks": [
+            {
+              "reason": "first_half_start",
+              "cycle": 1,
+              "previous_mode": "before_kick_off",
+              "posterior_mode": "kick_off_l",
+              "source": "trainer_safe_kickoff.log"
+            }
+          ],
+          "both_halves_have_play_on": true,
+          "sides_swapped_as_expected": true,
+          "expected_start_count": 2,
+          "extra_halfs_configured": 0,
+          "penalty_shoot_outs_configured": false,
+          "time_extended_observed": false,
+          "requested_termination": {
+            "nr_extra_halfs": 0,
+            "penalty_shoot_outs": false,
+            "golden_goal": false
+          },
+          "effective_termination": {
+            "nr_extra_halfs": 0,
+            "penalty_shoot_outs": false,
+            "golden_goal": false,
+            "half_time": 300,
+            "nr_normal_halfs": 2,
+            "source": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_3/match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right/logs/20260928204325-HELIOS2025_1-vs-Rinobot-Team_0.rcg"
+          },
+          "valid_complete_match": false
+        },
+        "first_half_started_legally": true,
+        "halftime_observed": false,
+        "second_half_started_legally": false,
+        "normal_time_over_observed": false,
+        "regulation_time_over_observed": false,
+        "start_command_count": 1,
+        "start_commands": [
+          {
+            "reason": "first_half_start",
+            "cycle": 0,
+            "previous_mode": "before_kick_off"
+          }
+        ],
+        "both_halves_have_play_on": true,
+        "extra_halfs_configured": 0,
+        "penalty_shoot_outs_configured": false,
+        "time_extended_observed": false,
+        "valid_complete_match": false,
+        "valid_for_behavioral_analysis": false,
+        "invalid_reasons": [
+          "halftime_not_observed",
+          "second_half_not_started",
+          "normal_time_over_not_observed",
+          "start_command_count_expected_2_got_1"
+        ],
+        "max_oob_play_on_streak_allowed": 25,
+        "require_complete_lifecycle": true,
+        "start_reasons_seen": [
+          "first_half_start"
+        ]
+      }
+    }
+  ],
+  "lifecycle_ok": false,
+  "parity": {
+    "parity": 1.0,
+    "decision_parity": 1.0,
+    "target_exact_parity": 1.0,
+    "candidate_identity_parity": 1.0,
+    "component_parity": 1.0,
+    "target_bit_mismatches_n": 0,
+    "n_events": 4996,
+    "n_matched": 4996,
+    "engine": "c3_parity_replay_cpp",
+    "matches": [
+      {
+        "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_1/match_1_match_20260928_203628_Rinobot-Team_vs_unknown_right",
+        "n_events": 1651,
+        "n_matched": 1651,
+        "parity": 1.0,
+        "decision_parity": 1.0,
+        "candidate_identity_parity": 1.0,
+        "candidate_identity_matched": 1651,
+        "target_exact_matched": 1651,
+        "target_exact_parity": 1.0,
+        "component_parity": 1.0,
+        "target_bit_mismatches_n": 0,
+        "target_bit_mismatches": [],
+        "mismatches": [],
+        "engine": "c3_parity_replay_cpp"
+      },
+      {
+        "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_2/match_1_match_20260928_204004_Rinobot-Team_vs_unknown_right",
+        "n_events": 1677,
+        "n_matched": 1677,
+        "parity": 1.0,
+        "decision_parity": 1.0,
+        "candidate_identity_parity": 1.0,
+        "candidate_identity_matched": 1677,
+        "target_exact_matched": 1677,
+        "target_exact_parity": 1.0,
+        "component_parity": 1.0,
+        "target_bit_mismatches_n": 0,
+        "target_bit_mismatches": [],
+        "mismatches": [],
+        "engine": "c3_parity_replay_cpp"
+      },
+      {
+        "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_203614/match_slot_3/match_1_match_20260928_204337_Rinobot-Team_vs_unknown_right",
+        "n_events": 1668,
+        "n_matched": 1668,
+        "parity": 1.0,
+        "decision_parity": 1.0,
+        "candidate_identity_parity": 1.0,
+        "candidate_identity_matched": 1668,
+        "target_exact_matched": 1668,
+        "target_exact_parity": 1.0,
+        "component_parity": 1.0,
+        "target_bit_mismatches_n": 0,
+        "target_bit_mismatches": [],
+        "mismatches": [],
+        "engine": "c3_parity_replay_cpp"
+      }
+    ]
+  },
+  "max_match_share_among_outlets": 0.75,
+  "flags_apply_outlet": false,
+  "flags_apply_fallback": false,
+  "f15_v222": false,
+  "verdict": "C3_SHADOW_VALIDATED",
+  "schema_version_observed": [
+    "c3_hybrid_shadow_v2"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "document": "COMMON_METRICS_CONTRACT",
+  "attack_frame": "+x our attack (flip when side==RIGHT)",
+  "opponent_control_radius_m": 1.085,
+  "opponent_control_radius_source": "default kickable area = player_size(0.3)+kickable_margin(0.7)+ball_size(0.085)",
+  "float_epsilon": 1e-09,
+  "float_epsilon_role": "floating_point_equality_only_not_tactical_margin",
+  "prediction_model": {
+    "name": "LINEAR_POS_PLUS_VEL_TIMES_CYCLES",
+    "formula": "pos_T = pos_0 + vel_0 * T",
+    "player_decay": "NONE_FROZEN",
+    "invalid_or_ghost": "EXCLUDED_FROM_PRESSURE_AND_BYPASS",
+    "same_model_for_pass_and_dribble": true
+  },
+  "progress_x": {
+    "formula": "predicted_ball_x_at_completion(a) - current_ball_x",
+    "dribble_endpoint": "planned dribble ball trap/target from selected CooperativeAction",
+    "pass_endpoint": "pass receive/target point from Chain candidate CooperativeAction",
+    "forbid": "compare nominal target of one action to predicted endpoint of the other"
+  },
+  "pressure_reserve": {
+    "formula": "min_predicted_opponent_distance_at_completion - opponent_control_radius",
+    "unit": "meters",
+    "higher_is_better": true,
+    "completion_ball_point": "action endpoint in attack frame",
+    "completion_cycle": "action.durationStep() (or equivalent planned cycles)"
+  },
+  "bypassed_opponents": {
+    "type": "non_negative_int",
+    "between_rule": "attack_frame: ball_x < opp_x0 AND opp_x0 <= end_x (forward release); if end_x <= ball_x then bypassed=0",
+    "after_rule": "end_x > opp_x_at_T (strict offensive ahead)",
+    "boundary_ties": "opp_x0 == ball_x NOT between; opp_x0 == end_x IS between; after requires strict >",
+    "goalie": "INCLUDED_IF_VALID_NON_GHOST",
+    "permutation_invariance": true
+  },
+  "descriptive_not_in_p0": [
+    "completion_cycles",
+    "distance",
+    "lane_clearance",
+    "race_margin",
+    "offside_margin",
+    "receiver_observation_age",
+    "receiver_pressure",
+    "carrier_pressure",
+    "path",
+    "target_corridor",
+    "chain_eval",
+    "chain_rank"
+  ],
+  "primary_comparison_forbids": [
+    "chain_eval_as_primary",
+    "danger_as_primary_cross_type"
+  ]
+}

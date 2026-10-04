@@ -1,0 +1,198 @@
+{
+  "protocol_name": "advanced_support_v222_possession_randomized_implementation_protocol",
+  "revision": "V1",
+  "written_at": "20260928_023200",
+  "status": "BINDING_BEFORE_RANDOMIZED_MATCHES",
+  "does_not_change": [
+    "unit_of_randomization",
+    "global_sequence",
+    "arms",
+    "washout_cycles",
+    "F15",
+    "primary_outcome",
+    "secondary_outcomes",
+    "ITT_analysis",
+    "RANDOMIZATION_PLAN.json",
+    "PRE_EXPERIMENT_MANIFEST.json",
+    "DESIGN.md",
+    "OFFLINE_FEASIBILITY.json"
+  ],
+  "purpose": "Define transport, reservation, and persistence of trial_index across runner and player processes. Causal design remains frozen.",
+  "gap_closed": "PRE_EXPERIMENT_MANIFEST.json did not specify how the 128 frozen arms are consumed across separate match processes without reuse/skip/restart.",
+  "ledger": {
+    "owner": "shared_file_append_only",
+    "controller": "player_enrolls_under_flock; runner_initializes_and_audits",
+    "rationale": "Enrollment eligibility is known only inside the player cycle when F15 first-valid fires. Synchronous runner RPC per cycle is not viable. A POSIX-flocked append-only ledger on a shared filesystem preserves monotonic global indices without runner round-trips.",
+    "path_env": "PV_V222_TRIAL_LEDGER_PATH",
+    "path_setting": "GameAnalysis.V222PossessionTrialLedgerPath",
+    "files": {
+      "header": "ledger_header.json",
+      "events": "ledger_events.jsonl",
+      "lock": "ledger.lock"
+    },
+    "header_fields": [
+      "schema_version",
+      "run_id",
+      "plan_path",
+      "plan_sha256",
+      "sequence_sha256",
+      "experiment_seed",
+      "sequence_length",
+      "next_available_index",
+      "created_unix",
+      "header_sha256"
+    ],
+    "event_states": [
+      "AVAILABLE",
+      "RESERVED",
+      "ENROLLED",
+      "COMPLETED",
+      "INVALID"
+    ],
+    "event_required_fields": [
+      "event_id",
+      "unix_ns",
+      "state",
+      "trial_index",
+      "assigned_arm",
+      "run_id",
+      "match_id",
+      "block_id",
+      "possession_id",
+      "trial_id",
+      "eligible_cycle",
+      "runner_unum",
+      "target",
+      "plan_sha256",
+      "prev_event_sha256",
+      "event_sha256"
+    ],
+    "atomic_write": "events appended under flock(LOCK_EX); each line fsynced before unlock; header rewritten via temp+rename under same lock",
+    "checksum": "event_sha256 = sha256(canonical_json_without_event_sha256); chain via prev_event_sha256"
+  },
+  "index_lifecycle": {
+    "AVAILABLE": "Implicit: trial_index == header.next_available_index and index < sequence_length",
+    "RESERVED": "Optional short-lived state written immediately before ENROLLED in the same critical section. May be skipped: a single ENROLLED append is allowed if fsync completes before TREATMENT apply.",
+    "ENROLLED": "Committed consumption of trial_index. Arm is final. Must be persisted and fsynced BEFORE any TREATMENT_APPLY mutation.",
+    "COMPLETED": "Outcome window closed (or censored). Append-only; does not free the index.",
+    "INVALID": "Reserved/enrolled record that failed integrity (duplicate possession, crash before eligible confirm). Index is NOT reused. Document reason. Counts as consumed for sequence advancement only if ENROLLED was already fsynced; otherwise crash-before-enroll leaves next_available_index unchanged."
+  },
+  "enrollment_critical_section": [
+    "1. Verify trial flag on and incompatible flags absent",
+    "2. Confirm play_on, carrier=9, F15 selected_index>=0, first-eligible for possession_id, not in outcome/washout",
+    "3. flock(ledger.lock)",
+    "4. Load header; verify plan_sha256/seed/sequence_length",
+    "5. If possession_id already ENROLLED in events -> unlock; do not consume; latch existing arm locally if same match",
+    "6. If next_available_index >= sequence_length -> fail closed (PLAN_EXHAUSTED)",
+    "7. trial_index = next_available_index; assigned_arm = global_sequence[trial_index]",
+    "8. Append ENROLLED event (may include RESERVED+ENROLLED two-line); fsync events; bump next_available_index; atomic header rewrite; fsync dir",
+    "9. unlock",
+    "10. If TREATMENT_APPLY: run frozen V222 apply path; if apply fails -> noncompliance, remain ITT TREATMENT",
+    "11. If CONTROL_SHADOW: log virtual selection only; zero assignment/hold/owner/command mutation"
+  ],
+  "guarantees": {
+    "monotonic_global_trial_index": true,
+    "no_silent_reuse": true,
+    "no_silent_skip": "Analyzer flags any gap in enrolled indices as violation unless INVALID with audited reason covering the gap — protocol forbids skip; only ENROLLED advances next_available_index",
+    "no_restart_per_match": "header.next_available_index persists across matches in the same run_id ledger directory",
+    "dry_match_consumes_zero": true,
+    "ineligible_event_consumes_zero": true,
+    "restart_referee_consumes_zero": true,
+    "failure_before_enroll_consumes_zero": "Crash/exception before fsync of ENROLLED leaves next_available_index unchanged",
+    "failure_after_enroll_preserves_trial": "ENROLLED row remains; COMPLETED/noncompliance appended later",
+    "crash_cannot_rebind_index": "ENROLLED rows are immutable; recovery never reassigns arm"
+  },
+  "possession_id": {
+    "formula": "sha1(run_id|match_id|poss_start_cycle|carrier=9)[:16]",
+    "poss_start_cycle": "First play_on cycle in the merged possession episode where ball_dist(P9)<=2.5 (flicker gaps<=2 do not reset)",
+    "deterministic": true
+  },
+  "trial_id": {
+    "formula": "TRIAL-{trial_index:04d}-{possession_id}"
+  },
+  "state_machine": {
+    "states": [
+      "IDLE",
+      "P9_POSSESSION_ARMED",
+      "TRIAL_ENROLLED",
+      "OUTCOME_WINDOW",
+      "WASHOUT",
+      "READY_FOR_NEXT_POSSESSION"
+    ],
+    "transitions_summary": {
+      "IDLE->P9_POSSESSION_ARMED": "play_on and ball within 2.5m of P9 and washout clear",
+      "P9_POSSESSION_ARMED->TRIAL_ENROLLED": "first F15 selectable; ledger ENROLLED committed",
+      "P9_POSSESSION_ARMED->IDLE": "possession ends without eligibility",
+      "TRIAL_ENROLLED->OUTCOME_WINDOW": "immediate (window = eligible_cycle..+15)",
+      "OUTCOME_WINDOW->WASHOUT": "cycle > eligible+15 AND possession ended (or at window end if possession still on — washout starts at max(poss_end, eligible+15))",
+      "WASHOUT->READY_FOR_NEXT_POSSESSION": "cycle > washout_end",
+      "READY_FOR_NEXT_POSSESSION->P9_POSSESSION_ARMED": "new possession start",
+      "any->IDLE_or_WASHOUT": "halftime/time_over/referee restart: censor open window; no new enroll until READY"
+    },
+    "observability": "Every transition emits type=v222_possession_trial_state JSONL via game analysis log when LogV222PossessionTrial=true"
+  },
+  "flags": {
+    "versioned_defaults_false": true,
+    "OffensiveMove.UseV222PossessionRandomizedTrial": false,
+    "GameAnalysis.LogV222PossessionTrial": false,
+    "GameAnalysis.V222PossessionTrialPlanPath": "",
+    "GameAnalysis.V222PossessionTrialLedgerPath": "",
+    "GameAnalysis.V222PossessionTrialRunId": "",
+    "env_overrides": {
+      "PV_V222_POSSESSION_RANDOMIZED_TRIAL": "bool -> UseV222PossessionRandomizedTrial",
+      "PV_LOG_V222_POSSESSION_TRIAL": "bool -> LogV222PossessionTrial",
+      "PV_V222_TRIAL_PLAN_PATH": "string",
+      "PV_V222_TRIAL_LEDGER_PATH": "string",
+      "PV_V222_TRIAL_RUN_ID": "string",
+      "PV_V222_TRIAL_MATCH_ID": "string",
+      "PV_V222_TRIAL_BLOCK_ID": "string"
+    },
+    "fail_closed_if": [
+      "trial enabled and plan file missing",
+      "trial enabled and plan_sha256 mismatch vs manifesto/plan",
+      "trial enabled and experiment_seed != 20260928",
+      "trial enabled and UseAdvancedOffensiveSupportV222RegionPocket=true (ambiguous always-apply)",
+      "trial enabled and UseAdvancedOffensiveSupportV221PocketSearch=true",
+      "trial_index out of range",
+      "unknown arm string",
+      "ledger header inconsistent with events",
+      "duplicate ENROLLED for same trial_index"
+    ],
+    "when_trial_active": {
+      "f15_evaluator": "always pure evaluate (same as frozen V222 search)",
+      "apply": "only if assigned_arm==TREATMENT_APPLY after ENROLLED fsync",
+      "control": "CONTROL_SHADOW logs only",
+      "legacy_V222_flag": "must remain false; trial owns apply decision",
+      "legacy_shadow_flag": "may be true for extra dumps but must not independently apply; preferred false during trial smoke"
+    }
+  },
+  "runner_responsibilities": [
+    "Create ledger directory; write initial header with next_available_index=0 and plan hashes",
+    "Never rewrite global_sequence",
+    "Pass run_id/match_id/block_id/ledger/plan paths via env into run_real_match_isolated",
+    "Between matches: audit ledger (no reuse/skip); do not reset next_available_index",
+    "After match: mark any match-local open trials COMPLETED/censored via analyzer if needed",
+    "Refuse acquire if ledger integrity fails"
+  ],
+  "player_responsibilities": [
+    "Load plan once; verify hash/seed",
+    "Run possession state machine",
+    "Enroll under flock before TREATMENT apply",
+    "Emit trial audit JSONL",
+    "CONTROL_SHADOW: zero command/assignment mutation"
+  ],
+  "recovery": {
+    "crash_before_enroll_fsync": "no index consumed; retry enrollment later if still eligible first-of-possession",
+    "crash_after_enroll_fsync_before_apply": "trial remains ENROLLED TREATMENT; actual_action=NOT_APPLIED noncompliance ITT",
+    "crash_mid_header_rewrite": "recover next_available_index = max(enrolled_indices)+1 from events.jsonl",
+    "orphan_RESERVED_without_ENROLLED": "mark INVALID; do not advance if RESERVE was speculative — protocol prefers single ENROLLED append to avoid this"
+  },
+  "preferred_append_shape": "single ENROLLED append per successful enrollment (RESERVED optional, not required)",
+  "smoke_limits": {
+    "max_complete_matches": 4,
+    "min_enrolled_trials": 4,
+    "min_treatment": 1,
+    "min_control": 1,
+    "low_exposure_verdict": "RANDOMIZATION_SMOKE_LOW_EXPOSURE"
+  }
+}

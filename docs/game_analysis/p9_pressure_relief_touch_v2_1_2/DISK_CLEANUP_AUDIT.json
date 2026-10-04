@@ -1,0 +1,528 @@
+{
+  "document": "DISK_CLEANUP_AUDIT",
+  "removed_paths": [],
+  "bytes_reclaimed": 0,
+  "canonical_archives_removed": false,
+  "disk_checks": [
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6359486464,
+      "free_GiB": 5.923,
+      "ts": "2026-09-29T05:35:33Z"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6359486464,
+      "free_GiB": 5.923,
+      "ts": "2026-09-29T05:35:33Z"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6359486464,
+      "free_GiB": 5.923,
+      "ts": "2026-09-29T05:35:33Z",
+      "phase": "after_cleanup"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6359470080,
+      "free_GiB": 5.923,
+      "ts": "2026-09-29T05:35:33Z",
+      "phase": "before_match_1"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6360461312,
+      "free_GiB": 5.924,
+      "ts": "2026-09-29T05:36:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6349131776,
+      "free_GiB": 5.913,
+      "ts": "2026-09-29T05:37:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6338969600,
+      "free_GiB": 5.904,
+      "ts": "2026-09-29T05:38:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6327336960,
+      "free_GiB": 5.893,
+      "ts": "2026-09-29T05:39:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6315671552,
+      "free_GiB": 5.882,
+      "ts": "2026-09-29T05:40:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6303277056,
+      "free_GiB": 5.87,
+      "ts": "2026-09-29T05:41:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6294736896,
+      "free_GiB": 5.862,
+      "ts": "2026-09-29T05:42:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6285279232,
+      "free_GiB": 5.854,
+      "ts": "2026-09-29T05:43:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6306721792,
+      "free_GiB": 5.874,
+      "ts": "2026-09-29T05:44:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6291861504,
+      "free_GiB": 5.86,
+      "ts": "2026-09-29T05:45:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6281314304,
+      "free_GiB": 5.85,
+      "ts": "2026-09-29T05:46:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6278823936,
+      "free_GiB": 5.848,
+      "ts": "2026-09-29T05:47:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6278463488,
+      "free_GiB": 5.847,
+      "ts": "2026-09-29T05:48:33Z",
+      "phase": "heartbeat_match_1_c?"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 6123749376,
+      "free_GiB": 5.703,
+      "ts": "2026-09-29T05:48:35Z",
+      "phase": "before_archive_match_1"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5969047552,
+      "free_GiB": 5.559,
+      "ts": "2026-09-29T05:48:36Z",
+      "phase": "after_archive_match_1"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5969043456,
+      "free_GiB": 5.559,
+      "ts": "2026-09-29T05:48:36Z",
+      "phase": "before_match_2"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5860716544,
+      "free_GiB": 5.458,
+      "ts": "2026-09-29T05:49:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5844815872,
+      "free_GiB": 5.443,
+      "ts": "2026-09-29T05:50:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5831163904,
+      "free_GiB": 5.431,
+      "ts": "2026-09-29T05:51:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5818408960,
+      "free_GiB": 5.419,
+      "ts": "2026-09-29T05:52:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5810003968,
+      "free_GiB": 5.411,
+      "ts": "2026-09-29T05:53:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5797515264,
+      "free_GiB": 5.399,
+      "ts": "2026-09-29T05:54:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5783490560,
+      "free_GiB": 5.386,
+      "ts": "2026-09-29T05:55:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5773393920,
+      "free_GiB": 5.377,
+      "ts": "2026-09-29T05:56:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5761368064,
+      "free_GiB": 5.366,
+      "ts": "2026-09-29T05:57:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5747998720,
+      "free_GiB": 5.353,
+      "ts": "2026-09-29T05:58:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5733752832,
+      "free_GiB": 5.34,
+      "ts": "2026-09-29T05:59:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5728653312,
+      "free_GiB": 5.335,
+      "ts": "2026-09-29T06:00:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5726310400,
+      "free_GiB": 5.333,
+      "ts": "2026-09-29T06:01:36Z",
+      "phase": "heartbeat_match_2_c?"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5564403712,
+      "free_GiB": 5.182,
+      "ts": "2026-09-29T06:01:43Z",
+      "phase": "before_archive_match_2"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5402574848,
+      "free_GiB": 5.032,
+      "ts": "2026-09-29T06:01:43Z",
+      "phase": "after_archive_match_2"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5402570752,
+      "free_GiB": 5.032,
+      "ts": "2026-09-29T06:01:43Z",
+      "phase": "before_match_3"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5292421120,
+      "free_GiB": 4.929,
+      "ts": "2026-09-29T06:02:44Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5286850560,
+      "free_GiB": 4.924,
+      "ts": "2026-09-29T06:03:44Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5276418048,
+      "free_GiB": 4.914,
+      "ts": "2026-09-29T06:04:45Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5260795904,
+      "free_GiB": 4.899,
+      "ts": "2026-09-29T06:05:46Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5246332928,
+      "free_GiB": 4.886,
+      "ts": "2026-09-29T06:06:47Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5236719616,
+      "free_GiB": 4.877,
+      "ts": "2026-09-29T06:07:49Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5219102720,
+      "free_GiB": 4.861,
+      "ts": "2026-09-29T06:08:49Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5207080960,
+      "free_GiB": 4.849,
+      "ts": "2026-09-29T06:09:49Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5198442496,
+      "free_GiB": 4.841,
+      "ts": "2026-09-29T06:10:49Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5164064768,
+      "free_GiB": 4.809,
+      "ts": "2026-09-29T06:11:50Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5151543296,
+      "free_GiB": 4.798,
+      "ts": "2026-09-29T06:12:50Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 5159583744,
+      "free_GiB": 4.805,
+      "ts": "2026-09-29T06:13:50Z",
+      "phase": "heartbeat_match_3_c?"
+    },
+    {
+      "path": "/tmp/pv_debug/batch_runs/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 4988452864,
+      "free_GiB": 4.646,
+      "ts": "2026-09-29T06:14:50Z",
+      "phase": "heartbeat_match_3_c5999"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 4988448768,
+      "free_GiB": 4.646,
+      "ts": "2026-09-29T06:14:50Z",
+      "phase": "before_archive_match_3"
+    },
+    {
+      "path": "/home/andrelcol/Desktop/pv_debug_archives/k0_v212_shadow_full_match_extension_20260929_023529",
+      "filesystem": "/dev/nvme0n1p5",
+      "mountpoint": "/",
+      "total_bytes": 254541824000,
+      "free_bytes": 4817571840,
+      "free_GiB": 4.487,
+      "ts": "2026-09-29T06:14:51Z",
+      "phase": "after_archive_match_3"
+    }
+  ],
+  "cleanup_attempts": [],
+  "cleanup_required": false,
+  "removed_paths_preflight_manual": [
+    "/tmp/pv_debug/batch_runs/k0_v212_shadow_smoke_20260929_020702",
+    "/tmp/pv_debug/batch_runs/k0_v212_shadow_smoke_lifecycle_20260929",
+    "/tmp/pv_debug/batch_runs/k0_v212_shadow_smoke_ext_20260929",
+    "/tmp/pv_debug/batch_runs/k0_v21_shadow_smoke_20260929_011507",
+    "/tmp/pv_debug/batch_runs/k0_touch_actuation_sanity_20260928_233848",
+    "/tmp/pv_debug/batch_runs/k0_touch_actuation_sanity_20260928_233016_ABORTED_LATCH",
+    "/tmp/pv_debug/batch_runs/k0_touch_shadow_smoke_20260928_213653"
+  ],
+  "note": "preflight_manual_redundant_tmp_cleanup_plus_runtime_checks"
+}

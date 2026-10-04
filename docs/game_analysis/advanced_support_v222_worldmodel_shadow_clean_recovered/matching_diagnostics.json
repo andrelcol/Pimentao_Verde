@@ -1,0 +1,838 @@
+{
+  "caliper": 1.5,
+  "min_adequate_pairs": 10,
+  "primary_no_replacement": {
+    "n_matched": 3,
+    "n_treated": 18,
+    "n_control": 67,
+    "unmatched_treated": 15,
+    "pairs": [
+      {
+        "treated_idx": 0,
+        "control_idx": 8,
+        "distance": 1.4102244337117096
+      },
+      {
+        "treated_idx": 2,
+        "control_idx": 13,
+        "distance": 1.4208359854893318
+      },
+      {
+        "treated_idx": 4,
+        "control_idx": 45,
+        "distance": 1.1977008723460656
+      }
+    ],
+    "replacement": false,
+    "balance": {
+      "note": "SMD on normalized matching features; descriptive",
+      "mean_pair_distance": 1.3429204305157023
+    }
+  },
+  "with_replacement_summary": {
+    "n_matched": 3,
+    "n_treated": 18,
+    "n_control": 67,
+    "unmatched_treated": 15,
+    "replacement": true,
+    "balance": {
+      "note": "SMD on normalized matching features; descriptive",
+      "mean_pair_distance": 1.3429204305157023
+    }
+  },
+  "nearest_control": {
+    "caliper": 1.5,
+    "feature_names": [
+      "carrier_x",
+      "carrier_abs_y",
+      "runner_x",
+      "runner_abs_y",
+      "ball_x",
+      "ball_abs_y",
+      "runner_unum",
+      "selected_radial",
+      "selected_angle",
+      "offside_line",
+      "runner_carrier_dist",
+      "target_runner_dist"
+    ],
+    "per_treated_nearest": [
+      {
+        "treated_idx": 0,
+        "block_id": "block_2",
+        "cycle": 866,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 1.4102244337117096,
+        "nearest_any_runner_distance": 1.4102244337117096,
+        "within_caliper_same_runner": true,
+        "within_caliper_any_runner": true,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 0.6904261266932147,
+            "treated": -0.5247020555255751,
+            "control": 0.16572407116763951
+          },
+          {
+            "feature": "selected_angle",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.6744907594765952,
+            "control": 1.3489815189531904
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.0,
+            "control": 0.6744907594765952
+          },
+          {
+            "feature": "ball_abs_y",
+            "abs_diff": 0.4539887129065088,
+            "treated": 1.4960453638381899,
+            "control": 1.9500340767446986
+          },
+          {
+            "feature": "carrier_x",
+            "abs_diff": 0.4309337518480101,
+            "treated": 0.352378980343767,
+            "control": -0.07855477150424305
+          }
+        ],
+        "matched_in_primary": true
+      },
+      {
+        "treated_idx": 1,
+        "block_id": "block_2",
+        "cycle": 1356,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 4.7769354306647465,
+        "nearest_any_runner_distance": 4.7769354306647465,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 3.6335187998673417,
+            "treated": 3.897034171003114,
+            "control": 0.26351537113577217
+          },
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 1.925115867432067,
+            "treated": -2.1595388971460743,
+            "control": -0.23442302971400722
+          },
+          {
+            "feature": "ball_abs_y",
+            "abs_diff": 1.425468473275545,
+            "treated": 0.7010322112736223,
+            "control": -0.7244362620019226
+          },
+          {
+            "feature": "carrier_abs_y",
+            "abs_diff": 1.421284931432186,
+            "treated": 0.9476067526576674,
+            "control": -0.47367817877451857
+          },
+          {
+            "feature": "selected_angle",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.0,
+            "control": 0.6744907594765952
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 2,
+        "block_id": "block_2",
+        "cycle": 2384,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 1.4208359854893318,
+        "nearest_any_runner_distance": 1.4208359854893318,
+        "within_caliper_same_runner": true,
+        "within_caliper_any_runner": true,
+        "dominant_feature_diffs": [
+          {
+            "feature": "selected_angle",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.0,
+            "control": -0.6744907594765952
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.6744907594765952,
+            "control": 0.0
+          },
+          {
+            "feature": "carrier_abs_y",
+            "abs_diff": 0.5309442521834438,
+            "treated": 1.0037150405923996,
+            "control": 0.47277078840895576
+          },
+          {
+            "feature": "carrier_x",
+            "abs_diff": 0.44523781485991953,
+            "treated": -0.9902454629912664,
+            "control": -0.5450076481313468
+          },
+          {
+            "feature": "offside_line",
+            "abs_diff": 0.4362674500297399,
+            "treated": -0.650447680511179,
+            "control": -1.0867151305409188
+          }
+        ],
+        "matched_in_primary": true
+      },
+      {
+        "treated_idx": 3,
+        "block_id": "block_2",
+        "cycle": 3491,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 1.869258447765183,
+        "nearest_any_runner_distance": 1.869258447765183,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_x",
+            "abs_diff": 1.0873307055742352,
+            "treated": -0.3060939299710548,
+            "control": 0.7812367756031805
+          },
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 0.8937972681254565,
+            "treated": 0.7265364921901118,
+            "control": 1.6203337603155683
+          },
+          {
+            "feature": "selected_angle",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.0,
+            "control": 0.6744907594765952
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 0.6744907594765952,
+            "treated": 1.3489815189531904,
+            "control": 0.6744907594765952
+          },
+          {
+            "feature": "carrier_x",
+            "abs_diff": 0.4454402204749007,
+            "treated": -0.8044163961699693,
+            "control": -0.35897617569506857
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 4,
+        "block_id": "block_2",
+        "cycle": 3504,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 1.1977008723460656,
+        "nearest_any_runner_distance": 1.1977008723460656,
+        "within_caliper_same_runner": true,
+        "within_caliper_any_runner": true,
+        "dominant_feature_diffs": [
+          {
+            "feature": "selected_angle",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.0,
+            "control": 0.6744907594765952
+          },
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 0.6653015766450066,
+            "treated": -0.6104651429423213,
+            "control": 0.054836433702685185
+          },
+          {
+            "feature": "carrier_abs_y",
+            "abs_diff": 0.48474121310711704,
+            "treated": 0.11606746656022021,
+            "control": -0.36867374654689683
+          },
+          {
+            "feature": "runner_x",
+            "abs_diff": 0.4104821805844072,
+            "treated": -0.3403047071735803,
+            "control": -0.7507868877579875
+          },
+          {
+            "feature": "ball_abs_y",
+            "abs_diff": 0.28705656819514297,
+            "treated": -0.08687800976447134,
+            "control": -0.3739345779596143
+          }
+        ],
+        "matched_in_primary": true
+      },
+      {
+        "treated_idx": 5,
+        "block_id": "block_2",
+        "cycle": 4823,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 3.3375995095962643,
+        "nearest_any_runner_distance": 3.3375995095962643,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 2.239253156581471,
+            "treated": 2.0264241443667963,
+            "control": -0.2128290122146746
+          },
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 1.3273419342287804,
+            "treated": -1.3503166929129928,
+            "control": -0.022974758684212355
+          },
+          {
+            "feature": "ball_abs_y",
+            "abs_diff": 1.2010240390558349,
+            "treated": -1.689764106402848,
+            "control": -0.488740067347013
+          },
+          {
+            "feature": "carrier_abs_y",
+            "abs_diff": 1.0209062820838353,
+            "treated": -1.4807031995495727,
+            "control": -0.45979691746573753
+          },
+          {
+            "feature": "runner_x",
+            "abs_diff": 0.8954317081384131,
+            "treated": -1.6492196063508235,
+            "control": -0.7537878982124104
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 6,
+        "block_id": "block_2",
+        "cycle": 4825,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 3.0179814518665236,
+        "nearest_any_runner_distance": 3.0179814518665236,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 1.796819233912325,
+            "treated": 1.5839902216976505,
+            "control": -0.2128290122146746
+          },
+          {
+            "feature": "ball_abs_y",
+            "abs_diff": 1.2483167831471802,
+            "treated": -1.7370568504941932,
+            "control": -0.488740067347013
+          },
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 1.2409256957261294,
+            "treated": -1.2639004544103418,
+            "control": -0.022974758684212355
+          },
+          {
+            "feature": "carrier_abs_y",
+            "abs_diff": 1.1584388284000773,
+            "treated": -1.6182357458658148,
+            "control": -0.45979691746573753
+          },
+          {
+            "feature": "runner_x",
+            "abs_diff": 0.7082044399839613,
+            "treated": -1.4619923381963718,
+            "control": -0.7537878982124104
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 7,
+        "block_id": "block_2",
+        "cycle": 4837,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 3.6674575874827955,
+        "nearest_any_runner_distance": 3.6674575874827955,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 2.9665590775070445,
+            "treated": -3.3937326156046876,
+            "control": -0.4271735380976433
+          },
+          {
+            "feature": "selected_angle",
+            "abs_diff": 1.3489815189531904,
+            "treated": 0.0,
+            "control": 1.3489815189531904
+          },
+          {
+            "feature": "carrier_abs_y",
+            "abs_diff": 1.0941223935033784,
+            "treated": -1.930616108885908,
+            "control": -0.8364937153825296
+          },
+          {
+            "feature": "ball_abs_y",
+            "abs_diff": 1.0117990530489327,
+            "treated": -1.9613809749722495,
+            "control": -0.9495819219233168
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 0.6744907594765952,
+            "treated": 1.3489815189531904,
+            "control": 0.6744907594765952
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 8,
+        "block_id": "block_4",
+        "cycle": 3601,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 5.737867523341006,
+        "nearest_any_runner_distance": 5.737867523341006,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 4.292875274729683,
+            "treated": 4.556390645865455,
+            "control": 0.26351537113577217
+          },
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 3.116467631968094,
+            "treated": -3.3508906616821013,
+            "control": -0.23442302971400722
+          },
+          {
+            "feature": "runner_x",
+            "abs_diff": 1.5987513973347032,
+            "treated": -1.954966390153502,
+            "control": -0.3562149928187988
+          },
+          {
+            "feature": "ball_x",
+            "abs_diff": 1.0073546248054874,
+            "treated": -0.16457218444827756,
+            "control": 0.84278244035721
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.6744907594765952,
+            "control": 0.0
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 9,
+        "block_id": "block_4",
+        "cycle": 3605,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 5.127908080121136,
+        "nearest_any_runner_distance": 5.127908080121136,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 3.806914274964578,
+            "treated": 4.063711592013489,
+            "control": 0.2567973170489111
+          },
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 3.012203751620206,
+            "treated": -3.327134552201654,
+            "control": -0.3149308005814483
+          },
+          {
+            "feature": "runner_x",
+            "abs_diff": 1.238973159550771,
+            "treated": -1.5112773479033894,
+            "control": -0.27230418835261844
+          },
+          {
+            "feature": "selected_angle",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.0,
+            "control": 0.6744907594765952
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.6744907594765952,
+            "control": 0.0
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 10,
+        "block_id": "block_4",
+        "cycle": 5180,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 5.311933211802242,
+        "nearest_any_runner_distance": 5.311933211802242,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "offside_line",
+            "abs_diff": 4.976525252907747,
+            "treated": 7.07976239177278,
+            "control": 2.1032371388650333
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 1.3489815189531904,
+            "treated": 0.0,
+            "control": -1.3489815189531904
+          },
+          {
+            "feature": "carrier_abs_y",
+            "abs_diff": 0.8832779823289134,
+            "treated": 1.1911861182046415,
+            "control": 0.3079081358757281
+          },
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 0.8534970150626441,
+            "treated": 1.6221756661024624,
+            "control": 0.7686786510398184
+          },
+          {
+            "feature": "runner_x",
+            "abs_diff": 0.27655123059018005,
+            "treated": 1.4226445364756948,
+            "control": 1.1460933058855147
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 11,
+        "block_id": "block_4",
+        "cycle": 5186,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 6.066574678733322,
+        "nearest_any_runner_distance": 6.066574678733322,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "offside_line",
+            "abs_diff": 3.886766464459683,
+            "treated": 5.990003603324716,
+            "control": 2.1032371388650333
+          },
+          {
+            "feature": "ball_x",
+            "abs_diff": 2.6908057647214334,
+            "treated": 6.0266931911223764,
+            "control": 3.335887426400943
+          },
+          {
+            "feature": "carrier_x",
+            "abs_diff": 2.402759251811327,
+            "treated": 5.482075384684937,
+            "control": 3.0793161328736103
+          },
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 2.18132521770976,
+            "treated": 2.9500038687495787,
+            "control": 0.7686786510398184
+          },
+          {
+            "feature": "carrier_abs_y",
+            "abs_diff": 1.1186385979396722,
+            "treated": 1.4265467338154003,
+            "control": 0.3079081358757281
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 12,
+        "block_id": "block_4",
+        "cycle": 5188,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 7.524671860824814,
+        "nearest_any_runner_distance": 7.524671860824814,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "offside_line",
+            "abs_diff": 3.9472007844808656,
+            "treated": 6.050437923345899,
+            "control": 2.1032371388650333
+          },
+          {
+            "feature": "ball_x",
+            "abs_diff": 3.3645886229717115,
+            "treated": 6.7004760493726545,
+            "control": 3.335887426400943
+          },
+          {
+            "feature": "carrier_x",
+            "abs_diff": 3.084810862839613,
+            "treated": 6.164126995713223,
+            "control": 3.0793161328736103
+          },
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 2.710480136139562,
+            "treated": 3.4791587871793803,
+            "control": 0.7686786510398184
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 2.697963037906381,
+            "treated": 1.3489815189531904,
+            "control": -1.3489815189531904
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 13,
+        "block_id": "block_5",
+        "cycle": 701,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 2.101100415370178,
+        "nearest_any_runner_distance": 2.101100415370178,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 1.235091362706409,
+            "treated": -1.0434857111529523,
+            "control": 0.19160565155345688
+          },
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 1.149809158071165,
+            "treated": 2.331998657346117,
+            "control": 1.1821894992749522
+          },
+          {
+            "feature": "ball_x",
+            "abs_diff": 0.8230551642455385,
+            "treated": 0.5850302581327668,
+            "control": -0.2380249061127717
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 0.6744907594765952,
+            "treated": -0.6744907594765952,
+            "control": -1.3489815189531904
+          },
+          {
+            "feature": "offside_line",
+            "abs_diff": 0.4799989505337682,
+            "treated": -0.5767827174230827,
+            "control": -1.056781667956851
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 14,
+        "block_id": "block_5",
+        "cycle": 1430,
+        "runner_unum": 10,
+        "nearest_same_runner_distance": null,
+        "nearest_any_runner_distance": 6.291554632118284,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 5.396774438562545,
+            "treated": -5.6077705318974065,
+            "control": -0.21099609333486175
+          },
+          {
+            "feature": "runner_carrier_dist",
+            "abs_diff": 2.9901490430737527,
+            "treated": 2.992262883346017,
+            "control": 0.0021138402722640243
+          },
+          {
+            "feature": "runner_unum",
+            "abs_diff": 0.6744907594765952,
+            "treated": -0.6744907594765952,
+            "control": 0.0
+          },
+          {
+            "feature": "carrier_x",
+            "abs_diff": 0.4674380595578099,
+            "treated": -0.6316706109440363,
+            "control": -0.16423255138622642
+          },
+          {
+            "feature": "ball_abs_y",
+            "abs_diff": 0.4484820726597978,
+            "treated": -0.6074497802565052,
+            "control": -0.15896770759670745
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 15,
+        "block_id": "block_5",
+        "cycle": 5341,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 1.5309428311800821,
+        "nearest_any_runner_distance": 1.5309428311800821,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "runner_abs_y",
+            "abs_diff": 0.7890456132572574,
+            "treated": 1.3634382404363465,
+            "control": 2.152483853693604
+          },
+          {
+            "feature": "offside_line",
+            "abs_diff": 0.6783615639110291,
+            "treated": -0.893764962932987,
+            "control": -0.2154033990219579
+          },
+          {
+            "feature": "target_runner_dist",
+            "abs_diff": 0.6744907594765952,
+            "treated": 0.0,
+            "control": 0.6744907594765952
+          },
+          {
+            "feature": "runner_x",
+            "abs_diff": 0.556561940596643,
+            "treated": -0.13689146534236318,
+            "control": 0.4196704752542798
+          },
+          {
+            "feature": "carrier_x",
+            "abs_diff": 0.5026463960107627,
+            "treated": -0.7192046266669956,
+            "control": -0.2165582306562329
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 16,
+        "block_id": "block_5",
+        "cycle": 5343,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 1.5464260471059972,
+        "nearest_any_runner_distance": 1.5464260471059972,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "ball_x",
+            "abs_diff": 0.9194005569740933,
+            "treated": -0.46451275232607747,
+            "control": 0.4548878046480158
+          },
+          {
+            "feature": "runner_x",
+            "abs_diff": 0.8522741743967316,
+            "treated": -0.14646080014097995,
+            "control": 0.7058133742557516
+          },
+          {
+            "feature": "carrier_x",
+            "abs_diff": 0.7308637410741388,
+            "treated": -0.5513174345959556,
+            "control": 0.17954630647818318
+          },
+          {
+            "feature": "offside_line",
+            "abs_diff": 0.3093757260831188,
+            "treated": -0.9660600458354547,
+            "control": -0.6566843197523359
+          },
+          {
+            "feature": "ball_abs_y",
+            "abs_diff": 0.28632484905706734,
+            "treated": 1.6214332953925477,
+            "control": 1.3351084463354803
+          }
+        ],
+        "matched_in_primary": false
+      },
+      {
+        "treated_idx": 17,
+        "block_id": "block_5",
+        "cycle": 5346,
+        "runner_unum": 11,
+        "nearest_same_runner_distance": 1.5177118386523047,
+        "nearest_any_runner_distance": 1.5177118386523047,
+        "within_caliper_same_runner": false,
+        "within_caliper_any_runner": false,
+        "dominant_feature_diffs": [
+          {
+            "feature": "ball_x",
+            "abs_diff": 0.8901355993968758,
+            "treated": -0.43524779474886,
+            "control": 0.4548878046480158
+          },
+          {
+            "feature": "runner_x",
+            "abs_diff": 0.8378143884691109,
+            "treated": -0.1320010142133593,
+            "control": 0.7058133742557516
+          },
+          {
+            "feature": "carrier_x",
+            "abs_diff": 0.7512691020866077,
+            "treated": -0.5717227956084245,
+            "control": 0.17954630647818318
+          },
+          {
+            "feature": "carrier_abs_y",
+            "abs_diff": 0.30224122175196655,
+            "treated": 1.46210933763661,
+            "control": 1.1598681158846436
+          },
+          {
+            "feature": "ball_abs_y",
+            "abs_diff": 0.28590343887407843,
+            "treated": 1.6210118852095587,
+            "control": 1.3351084463354803
+          }
+        ],
+        "matched_in_primary": false
+      }
+    ],
+    "n_beyond_caliper_even_relaxed": 15,
+    "n_beyond_caliper_same_runner_only": 0
+  }
+}

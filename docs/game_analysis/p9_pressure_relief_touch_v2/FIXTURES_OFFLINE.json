@@ -1,0 +1,24 @@
+{
+  "all_pass": true,
+  "failed": [],
+  "n": 17,
+  "cases": [
+    "front_inside",
+    "front_outside_long",
+    "dist_lt_but_lateral_out",
+    "back_disabled",
+    "back_enabled_inside",
+    "long_boundary",
+    "rotated_equiv",
+    "side_symmetry",
+    "body_uncertain_expands",
+    "stale_pos_radius",
+    "multi_opp_reject",
+    "tackle_not_kickable",
+    "event_1218_physics_reject",
+    "event_1218_not_by_id",
+    "determinism",
+    "hex_present",
+    "formula_parity_front_1m"
+  ]
+}

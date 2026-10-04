@@ -1,0 +1,52 @@
+{
+  "document": "ACTUATION_SANITY_MANIFEST",
+  "version": "v1",
+  "label": "K0_ONE_CYCLE_CONTROLLED_TOUCH_ACTUATION_SANITY_NOT_RCT",
+  "written_before_matches": true,
+  "prerequisite_verdict": "K0_SHADOW_VALIDATED",
+  "possession_episode": {
+    "verdict": "FORK_FROM_V222_NO_CONFLICT",
+    "flicker_gap": 2,
+    "start": "first_play_on_p9_kickable_while_inactive",
+    "end": "not_play_on_OR_opp_kickable_OR_(ball_dist_gt_4_AND_nearer_opp_after_flicker)",
+    "poss_end_dist_m": 4.0,
+    "not_end": "p9_not_kickable_alone",
+    "errata": "intercept-only team_probable end premature after touch; replaced with V222 geom end"
+  },
+  "physics_tolerances_preregistered": {
+    "ball_pos_wm_vs_pred_m": 0.35,
+    "ball_pos_rcg_vs_pred_m": 0.25,
+    "self_pos_wm_vs_pred_m": 0.40,
+    "self_ball_dist_wm_vs_pred_m": 0.25,
+    "ball_speed_vs_first_speed_mps": 0.25,
+    "derivation": "RCG quantization + one-cycle server update + kick-rate/accel quantization + WM lag; NOT fit to observed errors",
+    "accepted_apply_physics_fail_rate_max": 0.0
+  },
+  "stopping_rule": {
+    "max_valid_applies": 12,
+    "max_matches": 8,
+    "min_valid_for_validated": 8,
+    "phase_a_matches": 1,
+    "phase_b_match_cap": 8
+  },
+  "lifecycle": {
+    "scenario": "safe_kickoff",
+    "coach_w_referee": true,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "force_play_on": false,
+    "time_over_required": true
+  },
+  "flags_versioned_must_remain_false": [
+    "UseP9PressureReliefTouchK0",
+    "LogP9PressureReliefTouchK0Shadow",
+    "LogP9PressureReliefTouchK0Actuation",
+    "EnableC3HybridShadowEvaluation",
+    "UseAdvancedOffensiveSupportV222RegionPocket",
+    "UseV222PossessionRandomizedTrial"
+  ],
+  "contamination_forbidden": ["C3_OUTLET_APPLY", "F15", "V222_APPLY"],
+  "force_mode": false,
+  "primitive": "Body_KickOneStep"
+}

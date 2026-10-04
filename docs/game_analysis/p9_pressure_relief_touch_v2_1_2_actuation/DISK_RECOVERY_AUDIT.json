@@ -1,0 +1,391 @@
+{
+  "protocol_sha256_before_inventory": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+  "protocol_sha256_verified": true,
+  "inventoried_at": "2026-09-29T10:06:57.534052+00:00",
+  "free_gib_before_recovery": 4.745330810546875,
+  "required_gib": 8.0,
+  "tmux_sessions_raw": "",
+  "screen_raw": "",
+  "candidates": [
+    {
+      "path": "/tmp/pv_parallel_debug",
+      "resolved_path": "/tmp/pv_parallel_debug",
+      "starts_with_tmp_pv_parallel_": true,
+      "is_symlink": false,
+      "symlink_target": null,
+      "bytes": 2261743935,
+      "gib": 2.1064131846651435,
+      "owner": "andrelcol",
+      "uid": 1000,
+      "mtime_newest_iso": "2026-09-29T06:13:12.065997+00:00",
+      "inferred_purpose": "per-match debug logs / support_analysis / temporary match slots",
+      "file_counts": {
+        "rcg": 0,
+        "rcl": 0,
+        "jsonl": 1600,
+        "json": 0,
+        "log": 0,
+        "other": 0
+      },
+      "sample_files": [
+        "match_1_port_47500/match_20260928_234806_Rinobot-Team_vs_unknown_right/player_09_decision.jsonl",
+        "match_1_port_47500/match_20260928_234806_Rinobot-Team_vs_unknown_right/match_meta.jsonl",
+        "match_1_port_47500/match_20260928_234806_Rinobot-Team_vs_unknown_right/player_10_shoot.jsonl",
+        "match_1_port_47500/match_20260928_234806_Rinobot-Team_vs_unknown_right/cycle_snapshot.jsonl",
+        "match_1_port_47500/match_20260928_234806_Rinobot-Team_vs_unknown_right/player_03_shoot.jsonl",
+        "match_1_port_47500/match_20260928_234806_Rinobot-Team_vs_unknown_right/player_05_shoot.jsonl",
+        "match_1_port_47500/match_20260928_234806_Rinobot-Team_vs_unknown_right/player_11_decision.jsonl",
+        "match_1_port_47500/match_20260928_234806_Rinobot-Team_vs_unknown_right/support_analysis.jsonl"
+      ],
+      "child_names_sample": [
+        "match_1_port_47500",
+        "match_1_port_46260",
+        "match_1_port_45780",
+        "match_1_port_46280",
+        "match_3_port_46040",
+        "match_1_port_46100",
+        "match_1_port_45940",
+        "match_1_port_46040",
+        "match_1_port_45800",
+        "match_1_port_47580",
+        "match_1_port_44120",
+        "match_1_port_45660",
+        "match_1_port_46320",
+        "match_1_port_46120",
+        "match_1_port_45620"
+      ],
+      "open_file_processes": [],
+      "process_cmdline_refs": [
+        "281713 andrelc+ Tue Sep 29 07:06:52 2026 /usr/bin/zsh -c builtin export PATH=\"/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}\"; snap=$(command cat <&3); builtin unsetopt aliases 2>/dev/null; builtin unalias -m '*' 2>/dev/null || true; builtin eval \"$snap\" && { builtin unsetopt nounset 2>/dev/null || tr"
+      ],
+      "tmux_screen_refs": [],
+      "canonical_archive": null,
+      "unique_data_examples": [],
+      "has_unique_data": false,
+      "classification": "SAFE_TRANSIENT_INACTIVE",
+      "decision": "DELETE_CANDIDATE",
+      "reason": "inactive debug jsonl workspace; no RCG/RCL; no live holders; prior match debug dumps",
+      "process_cmdline_refs_corrected": [],
+      "open_file_processes_corrected": [],
+      "rcg_rcl_archive_coverage": {
+        "total": 0,
+        "matched": 0,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "decision_final": "REMOVED"
+    },
+    {
+      "path": "/tmp/pv_parallel_logs",
+      "resolved_path": "/tmp/pv_parallel_logs",
+      "starts_with_tmp_pv_parallel_": true,
+      "is_symlink": false,
+      "symlink_target": null,
+      "bytes": 1357620303,
+      "gib": 1.264382435940206,
+      "owner": "andrelcol",
+      "uid": 1000,
+      "mtime_newest_iso": "2026-09-29T06:14:45.104403+00:00",
+      "inferred_purpose": "aggregated stdout/stderr logs for parallel match campaigns",
+      "file_counts": {
+        "rcg": 68,
+        "rcl": 68,
+        "jsonl": 0,
+        "json": 130,
+        "log": 268,
+        "other": 138
+      },
+      "sample_files": [
+        "match_1_port_47500/20260928234753-HELIOS2025_0-vs-Rinobot-Team_0.rcl",
+        "match_1_port_47500/trainer_safe_kickoff.log",
+        "match_1_port_47500/opponent.log",
+        "match_1_port_47500/20260928234753-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "match_1_port_47500/captured_pids.txt",
+        "match_1_port_47500/referee_runtime.json",
+        "match_1_port_47500/rcssserver_cmdline.txt",
+        "match_1_port_47500/rinobot.log"
+      ],
+      "child_names_sample": [
+        "match_1_port_47500",
+        "match_1_port_46260",
+        "match_1_port_45780",
+        "match_1_port_46280",
+        "match_3_port_46040",
+        "match_1_port_46100",
+        "match_1_port_45940",
+        "match_1_port_46040",
+        "match_1_port_45800",
+        "match_1_port_47580",
+        "match_1_port_44120",
+        "match_1_port_45660",
+        "match_1_port_46320",
+        "match_1_port_46120",
+        "match_1_port_45620"
+      ],
+      "open_file_processes": [],
+      "process_cmdline_refs": [
+        "281713 andrelc+ Tue Sep 29 07:06:52 2026 /usr/bin/zsh -c builtin export PATH=\"/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}\"; snap=$(command cat <&3); builtin unsetopt aliases 2>/dev/null; builtin unalias -m '*' 2>/dev/null || true; builtin eval \"$snap\" && { builtin unsetopt nounset 2>/dev/null || tr"
+      ],
+      "tmux_screen_refs": [],
+      "canonical_archive": null,
+      "unique_data_examples": [
+        "incomplete.rcl",
+        "incomplete.rcg",
+        "20260928195523-HELIOS2025_0-vs-Rinobot-Team_0.rcl",
+        "20260928195523-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+        "20260928233618-HELIOS2025_0-vs-Rinobot-Team_0.rcg"
+      ],
+      "has_unique_data": true,
+      "classification": "UNIQUE_DATA_DO_NOT_DELETE",
+      "decision": "KEEP",
+      "reason": "RCG/RCL basenames not in archives: ['20260928195523-HELIOS2025_0-vs-Rinobot-Team_0.rcg', '20260928233618-HELIOS2025_0-vs-Rinobot-Team_0.rcg', '20260928215503-HELIOS2025_0-vs-Rinobot-Team_0.rcg', '20260928233318-HELIOS2025_0-vs-Rinobot-Team_0.rcg', '20260928204325-HELIOS2025_1-vs-Rinobot-Team_0.rcg']",
+      "process_cmdline_refs_corrected": [],
+      "open_file_processes_corrected": [],
+      "rcg_rcl_archive_coverage": {
+        "total": 136,
+        "matched": 104,
+        "missing_count": 32,
+        "missing_sample": [
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_46100/incomplete.rcg",
+            "reason": "incomplete_stub_basename"
+          },
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_44120/20260928195523-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+            "reason": "basename_not_in_archives"
+          },
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_47280/20260928233618-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+            "reason": "basename_not_in_archives"
+          },
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_46400/20260928215503-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+            "reason": "basename_not_in_archives"
+          },
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_47260/20260928233318-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+            "reason": "basename_not_in_archives"
+          },
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_44080/20260928204325-HELIOS2025_1-vs-Rinobot-Team_0.rcg",
+            "reason": "basename_not_in_archives"
+          },
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_44040/20260928203951-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+            "reason": "basename_not_in_archives"
+          },
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_45080/incomplete.rcg",
+            "reason": "incomplete_stub_basename"
+          },
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_44000/20260928203616-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+            "reason": "basename_not_in_archives"
+          },
+          {
+            "file": "/tmp/pv_parallel_logs/match_1_port_47200/20260928233017-HELIOS2025_0-vs-Rinobot-Team_0.rcg",
+            "reason": "basename_not_in_archives"
+          }
+        ]
+      }
+    },
+    {
+      "path": "/tmp/pv_parallel_opponent",
+      "resolved_path": "/tmp/pv_parallel_opponent",
+      "starts_with_tmp_pv_parallel_": true,
+      "is_symlink": false,
+      "symlink_target": null,
+      "bytes": 5150514108,
+      "gib": 4.796790059655905,
+      "owner": "andrelcol",
+      "uid": 1000,
+      "mtime_newest_iso": "2026-09-29T06:01:45.124178+00:00",
+      "inferred_purpose": "HELIOS/opponent binary + team trees for parallel match runners",
+      "file_counts": {
+        "rcg": 0,
+        "rcl": 0,
+        "jsonl": 0,
+        "json": 1449,
+        "log": 0,
+        "other": 13800
+      },
+      "sample_files": [
+        "match_1_port_45880_helios/helios_coach",
+        "match_1_port_45880_helios/start.sh",
+        "match_1_port_45880_helios/player.conf",
+        "match_1_port_45880_helios/20250720-180811",
+        "match_1_port_45880_helios/kill",
+        "match_1_port_45880_helios/start",
+        "match_1_port_45880_helios/helios_player",
+        "match_1_port_45880_helios/common.conf"
+      ],
+      "child_names_sample": [
+        "match_1_port_45880_helios",
+        "match_5_port_49400_helios",
+        "match_1_port_46160_helios",
+        "match_1_port_45800_helios",
+        "match_1_port_45740_helios",
+        "match_1_port_47460_helios",
+        "match_1_port_45640_helios",
+        "match_1_port_46280_helios",
+        "match_1_port_46140_helios",
+        "match_1_port_46080_helios",
+        "match_1_port_46240_helios",
+        "match_1_port_45940_helios",
+        "match_1_port_46120_helios",
+        "match_1_port_46260_helios",
+        "match_1_port_45860_helios"
+      ],
+      "open_file_processes": [],
+      "process_cmdline_refs": [
+        "281713 andrelc+ Tue Sep 29 07:06:52 2026 /usr/bin/zsh -c builtin export PATH=\"/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}\"; snap=$(command cat <&3); builtin unsetopt aliases 2>/dev/null; builtin unalias -m '*' 2>/dev/null || true; builtin eval \"$snap\" && { builtin unsetopt nounset 2>/dev/null || tr"
+      ],
+      "tmux_screen_refs": [],
+      "canonical_archive": null,
+      "unique_data_examples": [],
+      "has_unique_data": false,
+      "classification": "SAFE_TRANSIENT_INACTIVE",
+      "decision": "DELETE_CANDIDATE",
+      "reason": "inactive owned parallel opponent/runtime workspace; no RCG/RCL; rebuildable; no live holders",
+      "process_cmdline_refs_corrected": [],
+      "open_file_processes_corrected": [],
+      "rcg_rcl_archive_coverage": {
+        "total": 0,
+        "matched": 0,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "decision_final": "REMOVED"
+    },
+    {
+      "path": "/tmp/pv_parallel_runtime",
+      "resolved_path": "/tmp/pv_parallel_runtime",
+      "starts_with_tmp_pv_parallel_": true,
+      "is_symlink": false,
+      "symlink_target": null,
+      "bytes": 2280724193,
+      "gib": 2.1240899274125695,
+      "owner": "andrelcol",
+      "uid": 1000,
+      "mtime_newest_iso": "2026-09-29T06:13:12.159999+00:00",
+      "inferred_purpose": "player/team runtime copies for parallel matches",
+      "file_counts": {
+        "rcg": 0,
+        "rcl": 0,
+        "jsonl": 0,
+        "json": 759,
+        "log": 1,
+        "other": 37280
+      },
+      "sample_files": [
+        "match_1_port_47500/sample_trainer",
+        "match_1_port_47500/start.sh",
+        "match_1_port_47500/train.sh",
+        "match_1_port_47500/c3_parity_replay",
+        "match_1_port_47500/player.conf",
+        "match_1_port_47500/sample_player",
+        "match_1_port_47500/keepaway.sh",
+        "match_1_port_47500/github.sh"
+      ],
+      "child_names_sample": [
+        "match_1_port_47500",
+        "match_1_port_46260",
+        "match_1_port_45780",
+        "match_1_port_46280",
+        "match_3_port_46040",
+        "match_1_port_46100",
+        "match_1_port_45940",
+        "match_1_port_46040",
+        "match_1_port_45800",
+        "match_1_port_47580",
+        "match_1_port_44120",
+        "match_1_port_45660",
+        "match_1_port_46320",
+        "match_1_port_46120",
+        "match_1_port_45620"
+      ],
+      "open_file_processes": [],
+      "process_cmdline_refs": [
+        "281713 andrelc+ Tue Sep 29 07:06:52 2026 /usr/bin/zsh -c builtin export PATH=\"/usr/bin:/bin:/usr/sbin:/sbin${PATH:+:$PATH}\"; snap=$(command cat <&3); builtin unsetopt aliases 2>/dev/null; builtin unalias -m '*' 2>/dev/null || true; builtin eval \"$snap\" && { builtin unsetopt nounset 2>/dev/null || tr"
+      ],
+      "tmux_screen_refs": [],
+      "canonical_archive": null,
+      "unique_data_examples": [],
+      "has_unique_data": false,
+      "classification": "SAFE_TRANSIENT_INACTIVE",
+      "decision": "DELETE_CANDIDATE",
+      "reason": "inactive owned parallel opponent/runtime workspace; no RCG/RCL; rebuildable; no live holders",
+      "process_cmdline_refs_corrected": [],
+      "open_file_processes_corrected": [],
+      "rcg_rcl_archive_coverage": {
+        "total": 0,
+        "matched": 0,
+        "missing_count": 0,
+        "missing_sample": []
+      },
+      "decision_final": "REMOVED"
+    }
+  ],
+  "removals": [
+    {
+      "removed_path": "/tmp/pv_parallel_opponent",
+      "bytes": 5150514108,
+      "gib": 4.796790059655905,
+      "classification": "SAFE_TRANSIENT_INACTIVE",
+      "justification": "inactive owned parallel opponent/runtime workspace; no RCG/RCL; rebuildable; no live holders",
+      "removed_at": "2026-09-29T10:07:54.472814+00:00",
+      "free_gib_after": 9.573280334472656,
+      "status": "REMOVED",
+      "sync": true
+    },
+    {
+      "removed_path": "/tmp/pv_parallel_runtime",
+      "bytes": 2280724193,
+      "gib": 2.1240899274125695,
+      "classification": "SAFE_TRANSIENT_INACTIVE",
+      "justification": "inactive owned parallel opponent/runtime workspace; no RCG/RCL; rebuildable; no live holders",
+      "removed_at": "2026-09-29T10:07:56.038298+00:00",
+      "free_gib_after": 11.785324096679688,
+      "status": "REMOVED",
+      "sync": true
+    },
+    {
+      "removed_path": "/tmp/pv_parallel_debug",
+      "bytes": 2261743935,
+      "gib": 2.1064131846651435,
+      "classification": "SAFE_TRANSIENT_INACTIVE",
+      "justification": "inactive debug jsonl workspace; no RCG/RCL; no live holders; prior match debug dumps",
+      "removed_at": "2026-09-29T10:07:57.121832+00:00",
+      "free_gib_after": 13.898262023925781,
+      "status": "REMOVED",
+      "sync": true
+    }
+  ],
+  "reclassified_at": "2026-09-29T10:07:37.611704+00:00",
+  "false_positive_note": "Initial ACTIVE flags were inventory shell cmdline embedding paths; corrected with live_refs filter.",
+  "removal_phase": {
+    "started_at": "2026-09-29T10:07:53.918953+00:00",
+    "before_gib": 4.744579315185547,
+    "finished_at": "2026-09-29T10:07:57.582438+00:00",
+    "after_gib": 13.898262023925781,
+    "removed_gib": 9.027293171733618,
+    "required_gib": 8.0,
+    "DISK_CAPACITY_RECOVERED": true
+  },
+  "kept": [
+    {
+      "path": "/tmp/pv_parallel_logs",
+      "status": "KEPT",
+      "classification": "UNIQUE_DATA_DO_NOT_DELETE",
+      "reason": "RCG/RCL basenames not in archives: ['20260928195523-HELIOS2025_0-vs-Rinobot-Team_0.rcg', '20260928233618-HELIOS2025_0-vs-Rinobot-Team_0.rcg', '20260928215503-HELIOS2025_0-vs-Rinobot-Team_0.rcg', '20260928233318-HELIOS2025_0-vs-Rinobot-Team_0.rcg', '20260928204325-HELIOS2025_1-vs-Rinobot-Team_0.rcg']",
+      "gib": 1.264382435940206
+    }
+  ],
+  "protocol_sha256_after_cleanup": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+  "final": {
+    "after_matches_free_gib": 13.482074737548828,
+    "verdict": "K0_V2_1_2_ACTUATION_SANITY_VALIDATED",
+    "protocol_sha256": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+    "finished_at": "2026-10-03T22:37:18.673175+00:00"
+  }
+}

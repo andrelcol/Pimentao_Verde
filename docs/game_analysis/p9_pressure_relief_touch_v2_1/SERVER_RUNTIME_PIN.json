@@ -1,0 +1,11 @@
+{
+  "document": "SERVER_RUNTIME_PIN",
+  "PV_RCSSSERVER_BIN": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited/bin/rcssserver",
+  "realpath": "/home/andrelcol/Desktop/pimentaoVerde/tools/rcssserver-19-audited/bin/rcssserver",
+  "sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+  "expected_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+  "version": "rcssserver-19.0.0",
+  "match": true,
+  "source_commit": "ce870013f2c6",
+  "verdict": "SERVER_PIN_OK"
+}

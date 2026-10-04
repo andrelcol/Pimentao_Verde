@@ -1,0 +1,34 @@
+{
+  "match_dir": "/tmp/pv_debug/batch_runs/c3_hybrid_shadow_smoke_20260928_191835/match_slot_1/match_1_match_20260928_191850_Rinobot-Team_vs_unknown_right",
+  "n_events": 1733,
+  "n_matched": 1731,
+  "parity": 0.9988459319099827,
+  "mismatches": [
+    {
+      "cycle": 298,
+      "runtime": [
+        "OUTLET_AVAILABLE",
+        11,
+        "utility_pass_safety_pass"
+      ],
+      "replay": [
+        "OUTLET_AVAILABLE",
+        10,
+        "utility_pass_safety_pass"
+      ]
+    },
+    {
+      "cycle": 967,
+      "runtime": [
+        "OUTLET_AVAILABLE",
+        10,
+        "utility_pass_safety_pass"
+      ],
+      "replay": [
+        "NO_SUPPORT_REGION",
+        10,
+        "utility_pass_safety_fail"
+      ]
+    }
+  ]
+}

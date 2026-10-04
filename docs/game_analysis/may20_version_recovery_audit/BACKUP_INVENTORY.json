@@ -1,0 +1,19 @@
+{
+  "document": "BACKUP_INVENTORY",
+  "timeshift": "not_configured_or_not_present_at_/timeshift_and_/run/timeshift",
+  "trash": {
+    "path": "/home/andrelcol/.local/share/Trash",
+    "relevant_pimentao_or_rinobot_entries": []
+  },
+  "bak_old_orig_in_repo_maxdepth_3": [],
+  "dated_archives_on_desktop": [],
+  "renamed_project_copies": [
+    "/home/andrelcol/Desktop/pimentaoVerde_center_inside_clean",
+    "/home/andrelcol/Desktop/Rinobot",
+    "/home/andrelcol/Desktop/binaries/Rinobot",
+    "/home/andrelcol/Downloads/Rinobot",
+    "/home/andrelcol/Downloads/Pimentao_Verde(1)"
+  ],
+  "devices_mounted": false,
+  "files_restored": false
+}

@@ -1,0 +1,78 @@
+{
+  "document": "SCREENING_PROTOCOL",
+  "experiment_id": "MAY20_CANDIDATE_ISOLATED_SCREENING_V1",
+  "nature": "competition_screening_not_statistical_confirmation",
+  "PARETO_APPLIED": 0,
+  "LogP9PassVsDribbleParetoShadow": false,
+  "seed_shared": false,
+  "seed_limitation": "No shared seed; player types assigned by server; not a historical reproduction.",
+  "arms": {
+    "A": {
+      "name": "MAY20_CANDIDATE",
+      "git": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+      "overlay": "StC7.json -> src/data/settings/pimentao_verde.json only"
+    },
+    "B": {
+      "name": "CURRENT_WORKTREE",
+      "source": "dirty worktree as-is",
+      "settings": "src/data/settings/pimentao_verde.json",
+      "experimental_flags": false
+    }
+  },
+  "kickoff": {
+    "coach": true,
+    "coach_w_referee": true,
+    "auto_mode": false,
+    "starts": 2,
+    "command": "(start)",
+    "force_play_on": false,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "helper": "python screening kickoff (not Arm A C++); probe=off"
+  },
+  "canonical_fingerprint": {
+    "version": "v1",
+    "formation": "JSON array of {unum:int,x:float rounded 3 decimals,y:float rounded 3} sorted by unum, separators=(',', ':'), UTF-8 SHA256",
+    "team_graphic": "Extract inner (team_graphic_[lr] PAYLOAD) strings for Rinobot side, sort lexicographically, join with \\n, SHA256"
+  },
+  "decision_rules": [
+    "MAY20_SCREEN_FAVORS_CANDIDATE",
+    "CURRENT_SCREEN_FAVORS_CURRENT",
+    "NO_CLEAR_WINNER_SCREENING",
+    "MAY20_CANDIDATE_BUILD_FAILED",
+    "MAY20_CANDIDATE_INVALID_RECONSTRUCTION"
+  ],
+  "disk_policy": {
+    "required_gib_floor": 8,
+    "formula": "max(8 GiB, p90_match_size * remaining_matches * 2 * 1.5)",
+    "p90_match_size_bytes_estimate": 40000000,
+    "never_delete": [
+      "historical May20 logs",
+      "canonical archives",
+      "StC7",
+      "current worktree",
+      "needed candidate build"
+    ]
+  },
+  "forbidden_git": [
+    "reset",
+    "checkout",
+    "switch",
+    "restore",
+    "clean",
+    "stash",
+    "commit",
+    "merge",
+    "cherry-pick"
+  ],
+  "stc7_sha256": "cad306bef02a105234173caca8d23eccd0ae41b53066ef6ae4da61cd4d991d44",
+  "settings_b_sha256": "aa6b70a1722e77f9368c339ee8b8cc22da449b8109e8f121c86dd251c403f5e3",
+  "server": {
+    "path": "/usr/local/bin/rcssserver",
+    "sha256": "640ecb363670c4c8b143e6d1beccd79fcc0d69ce443b290a73440ba8913ac903",
+    "size": 22120080,
+    "mtime": 1772802533.5437207
+  },
+  "created_local": "2026-10-04T10:29:26.446730"
+}

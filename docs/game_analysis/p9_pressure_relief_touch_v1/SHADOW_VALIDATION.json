@@ -1,0 +1,44 @@
+{
+  "verdict": "K0_SHADOW_VALIDATED",
+  "fails": [],
+  "arms": {
+    "A": {
+      "lifecycle_ok": true,
+      "n_c3": 0,
+      "n_k0": 0,
+      "n_k0_eligible": 0,
+      "K0_APPLIED": 0,
+      "execute_called": 0,
+      "runtime_us_p50": null,
+      "runtime_us_p90": null,
+      "runtime_us_p99": null
+    },
+    "B": {
+      "lifecycle_ok": true,
+      "n_c3": 859,
+      "n_k0": 0,
+      "n_k0_eligible": 0,
+      "K0_APPLIED": 0,
+      "execute_called": 0,
+      "runtime_us_p50": null,
+      "runtime_us_p90": null,
+      "runtime_us_p99": null
+    },
+    "C": {
+      "lifecycle_ok": true,
+      "n_c3": 1685,
+      "n_k0": 2,
+      "n_k0_eligible": 1,
+      "K0_APPLIED": 0,
+      "execute_called": 0,
+      "runtime_us_p50": 158,
+      "runtime_us_p90": 158,
+      "runtime_us_p99": 158
+    }
+  },
+  "control_margin_audit": "APPROVED_B_net_control_reserve",
+  "fixtures": "FIXTURES_OK",
+  "historical_parity": "HISTORICAL_PARITY_OK",
+  "k0_applied_total": 0,
+  "use_flag_forced_false": true
+}

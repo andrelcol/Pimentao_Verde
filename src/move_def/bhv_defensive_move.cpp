@@ -7,6 +7,7 @@
 #include "bhv_defensive_move.h"
 
 #include "strategy.h"
+#include "debug/game_analysis_context.h"
 
 #include "move_def/bhv_basic_tackle.h"
 #include "move_off/bhv_unmark.h"
@@ -192,6 +193,10 @@ bool Bhv_DefensiveMove::execute(rcsc::PlayerAgent *agent) {
     if (mark_or_block) {
         dlog.addText(Logger::BLOCK, "block or mark");
         if (bhv_mark_execute().execute(agent)){
+            gameAnalysisNoteMovementDecision( wm,
+                                              "defensive_move",
+                                              Vector2D::INVALIDATED,
+                                              "mark_execute" );
             agent->debugClient().addMessage("MarkEx");
             return true;
         }
@@ -266,6 +271,10 @@ bool Bhv_DefensiveMove::execute(rcsc::PlayerAgent *agent) {
     agent->debugClient().addMessage("BasicMoveDef%.0f", dash_power);
     agent->debugClient().setTarget(target_point);
     agent->debugClient().addCircle(target_point, dist_thr);
+    gameAnalysisNoteMovementDecision( wm,
+                                      "defensive_move",
+                                      target_point,
+                                      "defensive_home_target" );
     double base_def_pos_x = Strategy::i().getPosition(2).x;
     if (wm.self().stamina() < 4500 && wm.self().pos().x < base_def_pos_x) {
         agent->addSayMessage(new WaitRequestMessage());

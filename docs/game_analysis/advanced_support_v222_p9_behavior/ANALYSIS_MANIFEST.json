@@ -1,0 +1,225 @@
+{
+  "analysis": "advanced_support_v222_p9_behavior_retrospective",
+  "written_before_outcomes": true,
+  "written_at_unix": 1790526349,
+  "version": "v1",
+  "changelog": [],
+  "archives_included": {
+    "exploratory": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_region_pocket_ab_20260927_013852",
+    "confirmatory": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_confirmatory_ab_20260927_070917",
+    "extension": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v222_extension_20260927_103311",
+    "acquire_v22p": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_v22p_acquire_20260926_223748",
+    "feasible_region": "/home/andrelcol/Desktop/pv_debug_archives/advanced_support_feasible_region_20260927"
+  },
+  "fingerprints": {
+    "f15_params_sha256": "71ba9ee39b6a4871404fdb12ff0d3453f049afea6ebc3f661fd961b0ff6b130e",
+    "f15_helpers_sha256": "4be754e08cbcebe3824156ab49401ce434b092124ae90257cfc6eeb80f097b33",
+    "git_hash": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f"
+  },
+  "f15_frozen": {
+    "radials": [
+      0.95,
+      0.8,
+      0.65
+    ],
+    "angles_deg": [
+      0.0,
+      15.0,
+      -15.0,
+      30.0,
+      -30.0
+    ],
+    "max_candidates": 15,
+    "selection": "first_valid",
+    "center": "runner"
+  },
+  "episode_definition": {
+    "treated": [
+      "V222 search_selected",
+      "assignment_created",
+      "carrier_unum==9",
+      "PlayOn at index",
+      "player 9 likely possession (ball within 2.5m of P9 on RCG)",
+      "RCG reconstructable for >=15 cycles after index"
+    ],
+    "canonical_key": "archive_id + match_id + runner_unum + assignment_created_cycle"
+  },
+  "treatment_definition": "V2.2.2 region-aware pocket selected and assignment created for runner while P9 carries",
+  "control_definition": "shadow_selectable_control: V222=false arm states where ideal+primary rejected, frozen F15 would select a valid candidate, carrier=9, equivalent context; shadow target NOT applied to gameplay",
+  "parity_gate": {
+    "min_rate": 0.95,
+    "scope": "treated experimental episodes: offline F15 first-valid must match runtime selected pos within 0.35m OR same (radial,angle,index)",
+    "on_fail": "stop before matching"
+  },
+  "windows": {
+    "PRE": [
+      -10,
+      -1
+    ],
+    "INDEX": [
+      0,
+      0
+    ],
+    "EARLY": [
+      1,
+      3
+    ],
+    "POST7": [
+      1,
+      7
+    ],
+    "POST15": [
+      1,
+      15
+    ],
+    "ACTIVE": "while assignment_active in logs or until release/censor",
+    "POSSESSION": "until possession end from index"
+  },
+  "censor_reasons": [
+    "not_play_on",
+    "goal",
+    "ball_out",
+    "opponent_possession",
+    "carrier_not_9",
+    "missing_data",
+    "eof"
+  ],
+  "numeric_thresholds_preregistered": {
+    "likely_possession_ball_dist_m": 2.5,
+    "ahead_x_margin_m": 1.0,
+    "forward_pass_min_dx_m": 1.5,
+    "lateral_abs_dy_min_m": 1.0,
+    "backward_max_dx_m": -1.0,
+    "reach_useful_m": 3.0,
+    "option_persist_min_cycles": 2,
+    "geometric_lane_min_clearance_m": 2.0,
+    "geometric_lane_receiver_margin_m": 0.5,
+    "ball_speed_proxy_mps": 12.0,
+    "player_speed_proxy_mps": 1.0,
+    "cycle_dt_s": 0.1,
+    "parity_pos_tol_m": 0.35,
+    "matching_caliper_smd": 1.5
+  },
+  "pass_lane_method": {
+    "name": "geometric_pass_lane",
+    "not_equivalent_to": "SimplePassChecker / runtime pass generator",
+    "formula": "segment clearance = min distance of opponents to segment P9\u2192receiver; blocked if clearance < geometric_lane_min_clearance_m; arrival margin = time_ball vs time_opp_to_recv using proxies; offside via OFFSIDE_MARGIN=1.0; forward if dx>=forward_pass_min_dx_m"
+  },
+  "primary_outcomes": [
+    "REAL_FORWARD_OPTION_CREATED",
+    "ANY_REAL_PASS_OPTION_CREATED",
+    "RUNNER_REACHED_USEFUL_REGION",
+    "OPTION_LIFETIME",
+    "POSSESSION_PROGRESSION",
+    "P9_ACTION_AFTER_OPTION"
+  ],
+  "secondary_outcomes": [
+    "runner_target_distances",
+    "min_dist_3_7_15",
+    "time_to_option",
+    "time_to_reach",
+    "support_gap",
+    "ahead_flags",
+    "safe_forward_proxy",
+    "possession_duration",
+    "ball_max_x",
+    "final_third",
+    "inside_30",
+    "shot",
+    "turnover_windows",
+    "release_reason"
+  ],
+  "matching": {
+    "method": "nearest_neighbor",
+    "replacement": false,
+    "caliper_euclidean_on_standardized": 1.5,
+    "prefer_same_runner_unum": true,
+    "prefer_same_slot_origin": true,
+    "variables": [
+      "carrier_x",
+      "carrier_abs_y",
+      "ball_x",
+      "ball_abs_y",
+      "runner_unum",
+      "runner_x",
+      "runner_abs_y",
+      "runner_carrier_dist",
+      "target_dist",
+      "nearest_opp_carrier",
+      "nearest_opp_target",
+      "opp_count_5",
+      "opp_count_8",
+      "opp_count_12",
+      "tm_count_5",
+      "tm_count_8",
+      "tm_count_12",
+      "offside_line_x",
+      "slot_origin_code",
+      "possession_age",
+      "existing_forward_options",
+      "existing_lateral_options",
+      "score_diff",
+      "game_time_bucket"
+    ],
+    "sensitivity_with_replacement_separate": true
+  },
+  "exclusion_rules": [
+    "invalid_* attempt dirs skipped",
+    "non-PlayOn index excluded",
+    "carrier!=9 excluded from treated/shadow P9 study",
+    "insufficient RCG POST15 excluded from primary tables but counted as NOT_OBSERVABLE"
+  ],
+  "dedup_rules": [
+    "canonical key archive_id|match_id|runner_unum|assignment_created_cycle",
+    "prefer support event with assignment_created over actuation duplicates",
+    "one treated episode per canonical key"
+  ],
+  "episode_classes": [
+    "A_TARGET_NOT_USEFUL",
+    "B_RUNNER_DID_NOT_ARRIVE",
+    "C_OPTION_TOO_SHORT",
+    "D_OPTION_AVAILABLE_NOT_USED",
+    "E_OPTION_USED_NO_PROGRESSION",
+    "F_OPTION_USED_AND_PROGRESSED",
+    "G_POSSESSION_ENDED_BEFORE_EFFECT",
+    "H_NOT_OBSERVABLE"
+  ],
+  "decision_bottleneck_labels": [
+    "TARGET_GEOMETRY",
+    "ARRIVAL",
+    "OPTION_PERSISTENCE",
+    "CARRIER_DECISION",
+    "CONTINUATION",
+    "POSSESSION_HORIZON",
+    "MIXED",
+    "DATA_INSUFFICIENT"
+  ],
+  "evidence_labels": [
+    "BEHAVIORAL_SIGNAL_POSITIVE",
+    "BEHAVIORAL_SIGNAL_NEGATIVE",
+    "BEHAVIORAL_SIGNAL_MIXED",
+    "BEHAVIORAL_DATA_INSUFFICIENT"
+  ],
+  "evidence_thresholds": {
+    "min_treated_p9": 15,
+    "min_balanced_shadow_controls": 10,
+    "min_f15_parity": 0.95
+  },
+  "limitations": [
+    "retrospective non-interventional",
+    "no shared server seed between arms",
+    "shadow control is geometric counterfactual only",
+    "geometric_pass_lane != runtime SimplePassChecker",
+    "P9 action classification from RCG kinematics is approximate",
+    "does not enable production flag"
+  ],
+  "outputs": {
+    "script": "script/analyze_advanced_support_v222_p9_behavior.py",
+    "test": "script/test_advanced_support_v222_p9_behavior.py",
+    "report": "docs/game_analysis/advanced_support_v222_p9_behavior.md",
+    "dir": "docs/game_analysis/advanced_support_v222_p9_behavior/"
+  },
+  "no_cpp_json_flag_changes": true,
+  "no_new_matches": true,
+  "no_commit": true
+}

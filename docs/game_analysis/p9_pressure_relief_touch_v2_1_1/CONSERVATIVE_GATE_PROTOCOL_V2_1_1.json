@@ -1,0 +1,108 @@
+{
+  "document": "CONSERVATIVE_GATE_PROTOCOL_V2_1_1",
+  "version": "v2.1.1",
+  "written_before_offline_counting": true,
+  "label": "K0_V2_1_1_ORIENTATION_INDEPENDENT_OUTER_ENVELOPE",
+  "lineage": {
+    "v1_verdict_immutable": "K0_PHYSICS_PREDICTION_FAILED",
+    "v2_not_certified": "sampled_max_not_upper_bound",
+    "v2_1_blocked": "K0_V2_1_TRIG_INTERVAL_NOT_CERTIFIED",
+    "motivation": "Accept K0 only when tackle impossibility is proven without trig/pow/hypot/sqrt/sampling/BnB"
+  },
+  "decision_codes": {
+    "SAFE_ACCEPT": [
+      "CERTIFIED_SAFE_CONSERVATIVE_OUTER_ENVELOPE"
+    ],
+    "REJECT": [
+      "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+      "INVALID_SERVER_PARAMS",
+      "INVALID_OPPONENT_STATE",
+      "NUMERIC_CERTIFICATION_FAILED"
+    ],
+    "not_reused_from_v21": [
+      "CERTIFIED_SAFE_INTERVAL",
+      "NOMINAL_TACKLE_THREAT",
+      "UNCERTAINTY_TACKLE_THREAT",
+      "sampled_max",
+      "body_angle_sweep",
+      "C2",
+      "C3"
+    ]
+  },
+  "geometry": {
+    "server_region": "(|x|/L)^e + (|y|/W)^e < 1 implies |x|<L and |y|<W",
+    "body_rectangle": "[-L,L] x [-W,W]",
+    "euclidean_reach_strict": "sqrt(L^2+W^2)",
+    "conservative_no_sqrt": "R_conservative = L + W  (since sqrt(L^2+W^2) <= L+W)",
+    "Lmax": "max(tackle_dist, tackle_back_dist)",
+    "R_conservative": "Lmax + tackle_width",
+    "R_total": "R_conservative + positional_uncertainty + numeric_margin",
+    "accept_iff": "certified_min_squared_distance > (R_total)^2 with outward rounding",
+    "body_angle_required_for_accept": false
+  },
+  "server_params": {
+    "source": "live ServerParam / RCG — never hardcode 2.0/0.0/1.25/6",
+    "consume": ["tackle_dist", "tackle_back_dist", "tackle_width", "tackle_exponent"],
+    "exponent_role": "validated finite >0 only; not used in L+W magnitude",
+    "offline_default_from_audited_rcssserver_19": {
+      "tackle_dist": 2.0,
+      "tackle_back_dist": 0.0,
+      "tackle_width": 1.25,
+      "tackle_exponent": 6.0
+    },
+    "provenance": {
+      "version": "rcssserver-19.0.0",
+      "source_commit": "ce870013f2c6",
+      "audited_binary_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+      "future_pin_env": "PV_RCSSSERVER_BIN"
+    }
+  },
+  "positional_uncertainty": {
+    "preserved_from_v2_v21": true,
+    "pos_radius_m": "0.05 + 0.10 * min(pos_count, 20); ghost doubles; computed with upper rounding",
+    "body_uncertainty_in_decision": false,
+    "opponent_policy": {
+      "valid_true": "evaluate",
+      "ghost_valid": "evaluate with expanded radius",
+      "invalid_or_nonfinite_in_considered_set": "INVALID_OPPONENT_STATE reject",
+      "absent_from_wm": "not invented; not evaluated"
+    }
+  },
+  "numeric": {
+    "format": "IEEE754 binary64",
+    "require_iec559": true,
+    "rounding_mode": "FE_TONEAREST",
+    "fp_contract": "off",
+    "fast_math": "forbidden",
+    "ops": "nextafter outward on +,*, abs construction, squaring, threshold",
+    "compare": "lower_d2 > upper_threshold_d2",
+    "equality_or_overlap": "WITHIN_CONSERVATIVE_TACKLE_ENVELOPE",
+    "overflow_nan": "NUMERIC_CERTIFICATION_FAILED or INVALID_* reject",
+    "numeric_margin_frozen_before_counting": 1e-12,
+    "numeric_margin_derivation": "absolute pad larger than a few ulps of metre-scale coordinates; chosen BEFORE dataset evaluation; NOT fit to exposure",
+    "forbidden_in_decision_path": ["sin", "cos", "tan", "pow", "sqrt", "hypot", "sampling", "BnB", "continuous_opt"]
+  },
+  "diagnostic_nominal_probability": {
+    "decision_path": false,
+    "optional_offline_only": true,
+    "if_requires_trig": "omit"
+  },
+  "exposure_bars": {
+    "min_NO_SUPPORT_events": 30,
+    "min_K0_V2_1_1_eligible": 12,
+    "max_dry_rate_among_structural_prefilter": 0.60,
+    "do_not_shrink_envelope_for_exposure": true
+  },
+  "runtime_bars": {
+    "budget_usec_p99": 400
+  },
+  "allowed_verdicts": [
+    "K0_V2_1_1_CONSERVATIVE_GATE_FEASIBLE",
+    "K0_V2_1_1_EXPOSURE_TOO_LOW",
+    "K0_V2_1_1_DRY_RATE_TOO_HIGH",
+    "K0_V2_1_1_NUMERIC_CERTIFICATION_FAILED",
+    "K0_V2_1_1_FALSE_ACCEPT_DETECTED",
+    "K0_V2_1_1_COMPUTE_BUDGET_FAILED",
+    "K0_V2_1_1_SERVER_PROVENANCE_FAILED"
+  ]
+}

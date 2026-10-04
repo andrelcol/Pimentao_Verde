@@ -1,0 +1,448 @@
+{
+  "document": "mechanism_summary",
+  "label_primary_confirmation": "CONFIRMATORY_ITT_UNCHANGED",
+  "secondary_analyses": "EXPLORATORY",
+  "reproduce": {
+    "n_trials": 69,
+    "T_enrolled": 34,
+    "C_enrolled": 35,
+    "obs_T": 32,
+    "obs_C": 34,
+    "succ_T": 9,
+    "succ_C": 12,
+    "rate_T": 0.28125,
+    "rate_C": 0.35294117647058826,
+    "RD_exact": -0.07169117647058826,
+    "RD_ci95_exact": [
+      -0.2954577100410424,
+      0.15207535709986583
+    ],
+    "ci_upper_minus_mde": 0.0020753570998658377,
+    "ci_upper_equals_mde_exactly": false,
+    "permutation_p": 0.605,
+    "n_perm": 5000,
+    "sequence_parity": true,
+    "ledger_ok": true,
+    "contamination": 0,
+    "washout": [],
+    "both_arm_matches": 10,
+    "missing": [
+      {
+        "trial_index": 5,
+        "arm": "CONTROL_SHADOW",
+        "reason": "H_NOT_OBSERVABLE"
+      },
+      {
+        "trial_index": 18,
+        "arm": "TREATMENT_APPLY",
+        "reason": "no_dir"
+      },
+      {
+        "trial_index": 51,
+        "arm": "TREATMENT_APPLY",
+        "reason": "H_NOT_OBSERVABLE"
+      }
+    ],
+    "stop_reason": "targets_met_observable_primaries",
+    "hashes": {
+      "plan": "492595f35f598929206bd9ad565f6e2095f51e4f3130ad1049fa7a6d49e2f437",
+      "ledger_events": "7183bdb1eb8fe9ba095d8ffe680888aaa259900d2366a00467181b5e13edce4a",
+      "ledger_header": "25594e0bd02d0f46413c4f8b00b4f37e04c0b36bbe29961330c58fcb9776510c",
+      "manifest": "8aff7157ae13fec7299c82f2d8a93f49c8d2c306d6851178599ffcc77a587970",
+      "p9_analysis_manifest": "deecb00117c1d00043fd2514ab1b313f7556c90156f88062681365f7dca5b831"
+    }
+  },
+  "funnel": {
+    "TREATMENT_APPLY": {
+      "SELECTED": {
+        "n": 33,
+        "N": 33,
+        "rate": 1.0
+      },
+      "APPLIED_OR_SHADOW": {
+        "n": 33,
+        "N": 33,
+        "rate": 1.0
+      },
+      "APPROACHED": {
+        "n": 23,
+        "N": 32,
+        "rate": 0.71875
+      },
+      "REACHED": {
+        "n": 10,
+        "N": 32,
+        "rate": 0.3125
+      },
+      "REAL_OPTION": {
+        "n": 10,
+        "N": 32,
+        "rate": 0.3125
+      },
+      "REAL_OPTION_PERSISTED_GE_2": {
+        "n": 9,
+        "N": 32,
+        "rate": 0.28125
+      },
+      "PASS_TO_RUNNER": {
+        "n": 3,
+        "N": 32,
+        "rate": 0.09375
+      },
+      "PROGRESSED": {
+        "n": 18,
+        "N": 32,
+        "rate": 0.5625
+      },
+      "USED_AND_PROGRESSED": {
+        "n": 1,
+        "N": 32,
+        "rate": 0.03125
+      },
+      "POSSESSION_ENDED_EARLY": {
+        "n": 7,
+        "N": 32,
+        "rate": 0.21875
+      },
+      "H_NOT_OBSERVABLE": {
+        "n": 1,
+        "N": 33,
+        "rate": 0.030303030303030304
+      }
+    },
+    "CONTROL_SHADOW": {
+      "SELECTED": {
+        "n": 35,
+        "N": 35,
+        "rate": 1.0
+      },
+      "APPLIED_OR_SHADOW": {
+        "n": 35,
+        "N": 35,
+        "rate": 1.0
+      },
+      "APPROACHED": {
+        "n": 11,
+        "N": 34,
+        "rate": 0.3235294117647059
+      },
+      "REACHED": {
+        "n": 5,
+        "N": 34,
+        "rate": 0.14705882352941177
+      },
+      "REAL_OPTION": {
+        "n": 14,
+        "N": 34,
+        "rate": 0.4117647058823529
+      },
+      "REAL_OPTION_PERSISTED_GE_2": {
+        "n": 12,
+        "N": 34,
+        "rate": 0.35294117647058826
+      },
+      "PASS_TO_RUNNER": {
+        "n": 4,
+        "N": 34,
+        "rate": 0.11764705882352941
+      },
+      "PROGRESSED": {
+        "n": 24,
+        "N": 34,
+        "rate": 0.7058823529411765
+      },
+      "USED_AND_PROGRESSED": {
+        "n": 2,
+        "N": 34,
+        "rate": 0.058823529411764705
+      },
+      "POSSESSION_ENDED_EARLY": {
+        "n": 9,
+        "N": 34,
+        "rate": 0.2647058823529412
+      },
+      "H_NOT_OBSERVABLE": {
+        "n": 1,
+        "N": 35,
+        "rate": 0.02857142857142857
+      }
+    },
+    "note": "EXPLORATORY/descriptive for intermediate stages; primary remains REAL_OPTION_PERSISTED_GE_2 ITT"
+  },
+  "class_counts_observable": {
+    "G_POSSESSION_ENDED_BEFORE_EFFECT": 16,
+    "D_OPTION_AVAILABLE_NOT_USED": 3,
+    "A_TARGET_NOT_USEFUL": 40,
+    "E_OPTION_USED_NO_PROGRESSION": 2,
+    "F_OPTION_USED_AND_PROGRESSED": 3,
+    "C_OPTION_TOO_SHORT": 2
+  },
+  "treated_failure_classes": {
+    "G_POSSESSION_ENDED_BEFORE_EFFECT": 7,
+    "D_OPTION_AVAILABLE_NOT_USED": 1,
+    "A_TARGET_NOT_USEFUL": 21,
+    "E_OPTION_USED_NO_PROGRESSION": 1,
+    "C_OPTION_TOO_SHORT": 1
+  },
+  "first_bottleneck_counts": {
+    "G": 16,
+    "E": 3,
+    "A_TARGET_GEOM": 29,
+    "H": 3,
+    "C": 11,
+    "F": 2,
+    "D": 2
+  },
+  "first_bottleneck_by_arm": {
+    "TREATMENT_APPLY": {
+      "G": 7,
+      "E": 1,
+      "C": 9,
+      "F": 1,
+      "H": 2,
+      "A_TARGET_GEOM": 12,
+      "D": 1
+    },
+    "CONTROL_SHADOW": {
+      "A_TARGET_GEOM": 17,
+      "G": 9,
+      "H": 1,
+      "E": 2,
+      "F": 1,
+      "C": 2,
+      "D": 1
+    }
+  },
+  "geometry": {
+    "label": "EXPLORATORY",
+    "TREATMENT_APPLY": {
+      "n": 32,
+      "frac_target_useful": 0.15625,
+      "frac_target_forward": 0.125,
+      "mean_dist0": 7.524925208568662,
+      "mean_min_dist": 3.859187517091386,
+      "mean_gain_x": -0.78633350178054,
+      "mean_clearance": 2.3711520833237514,
+      "frac_reached": 0.3125,
+      "frac_primary": 0.28125
+    },
+    "CONTROL_SHADOW": {
+      "n": 34,
+      "frac_target_useful": 0.17647058823529413,
+      "frac_target_forward": 0.14705882352941177,
+      "mean_dist0": 7.387594482064904,
+      "mean_min_dist": 5.524154981478198,
+      "mean_gain_x": 0.38027387791607964,
+      "mean_clearance": 2.0639932005895427,
+      "frac_reached": 0.14705882352941177,
+      "frac_primary": 0.35294117647058826
+    }
+  },
+  "runner_actuation": {
+    "label": "EXPLORATORY",
+    "n": 32,
+    "frac_approached": 0.71875,
+    "frac_reached": 0.3125,
+    "mean_close_rate": 0.3556074741510093,
+    "among_useful_targets": {
+      "n": 5,
+      "frac_approached": 1.0,
+      "frac_reached": 0.2,
+      "frac_primary": 0.6
+    }
+  },
+  "p9_decision": {
+    "label": "EXPLORATORY",
+    "n_persist2": 21,
+    "by_arm": {
+      "TREATMENT_APPLY": {
+        "n": 9,
+        "passed_to_runner": 3,
+        "actions": {
+          "turnover": 3,
+          "pass_to_support_runner": 3,
+          "hold": 2,
+          "backward_pass": 1
+        }
+      },
+      "CONTROL_SHADOW": {
+        "n": 12,
+        "passed_to_runner": 4,
+        "actions": {
+          "backward_pass": 5,
+          "turnover": 2,
+          "pass_to_support_runner": 4,
+          "hold": 1
+        }
+      }
+    },
+    "note": "Few trials reach persist2; do not attribute primary failure to P9 pass decision."
+  },
+  "verdict": "TARGET_GEOMETRY_BOTTLENECK",
+  "verdict_reason": "dominant treated failure class A_TARGET_NOT_USEFUL share=0.677 (21/31)",
+  "n_persist2_treatment": 9,
+  "representative_cases": [
+    {
+      "set": "treat_best",
+      "trial_index": 33,
+      "arm": "TREATMENT_APPLY",
+      "class": "A_TARGET_NOT_USEFUL",
+      "first_bottleneck": "A_TARGET_GEOM",
+      "figure": "figures/treat_best_0_trial33.png",
+      "offsets": [
+        0,
+        15
+      ]
+    },
+    {
+      "set": "treat_best",
+      "trial_index": 66,
+      "arm": "TREATMENT_APPLY",
+      "class": "A_TARGET_NOT_USEFUL",
+      "first_bottleneck": "A_TARGET_GEOM",
+      "figure": "figures/treat_best_1_trial66.png",
+      "offsets": [
+        0,
+        5,
+        10
+      ]
+    },
+    {
+      "set": "treat_best",
+      "trial_index": 62,
+      "arm": "TREATMENT_APPLY",
+      "class": "F_OPTION_USED_AND_PROGRESSED",
+      "first_bottleneck": "SUCCESS",
+      "figure": "figures/treat_best_2_trial62.png",
+      "offsets": [
+        0,
+        11,
+        15
+      ]
+    },
+    {
+      "set": "treat_worst",
+      "trial_index": 20,
+      "arm": "TREATMENT_APPLY",
+      "class": "A_TARGET_NOT_USEFUL",
+      "first_bottleneck": "C",
+      "figure": "figures/treat_worst_0_trial20.png",
+      "offsets": [
+        0,
+        8,
+        10
+      ]
+    },
+    {
+      "set": "treat_worst",
+      "trial_index": 13,
+      "arm": "TREATMENT_APPLY",
+      "class": "A_TARGET_NOT_USEFUL",
+      "first_bottleneck": "C",
+      "figure": "figures/treat_worst_1_trial13.png",
+      "offsets": [
+        0,
+        9,
+        10
+      ]
+    },
+    {
+      "set": "treat_worst",
+      "trial_index": 61,
+      "arm": "TREATMENT_APPLY",
+      "class": "A_TARGET_NOT_USEFUL",
+      "first_bottleneck": "A_TARGET_GEOM",
+      "figure": "figures/treat_worst_2_trial61.png",
+      "offsets": [
+        0,
+        8,
+        10
+      ]
+    },
+    {
+      "set": "control_success",
+      "trial_index": 11,
+      "arm": "CONTROL_SHADOW",
+      "class": "A_TARGET_NOT_USEFUL",
+      "first_bottleneck": "A_TARGET_GEOM",
+      "figure": "figures/control_success_0_trial11.png",
+      "offsets": [
+        0,
+        11,
+        15
+      ]
+    },
+    {
+      "set": "control_success",
+      "trial_index": 36,
+      "arm": "CONTROL_SHADOW",
+      "class": "A_TARGET_NOT_USEFUL",
+      "first_bottleneck": "A_TARGET_GEOM",
+      "figure": "figures/control_success_1_trial36.png",
+      "offsets": [
+        0,
+        6,
+        10
+      ]
+    },
+    {
+      "set": "control_success",
+      "trial_index": 58,
+      "arm": "CONTROL_SHADOW",
+      "class": "F_OPTION_USED_AND_PROGRESSED",
+      "first_bottleneck": "SUCCESS",
+      "figure": "figures/control_success_2_trial58.png",
+      "offsets": [
+        0,
+        10,
+        14
+      ]
+    },
+    {
+      "set": "control_no_option",
+      "trial_index": 2,
+      "arm": "CONTROL_SHADOW",
+      "class": "A_TARGET_NOT_USEFUL",
+      "first_bottleneck": "A_TARGET_GEOM",
+      "figure": "figures/control_no_option_0_trial2.png",
+      "offsets": [
+        0,
+        6,
+        10
+      ]
+    },
+    {
+      "set": "control_no_option",
+      "trial_index": 3,
+      "arm": "CONTROL_SHADOW",
+      "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+      "first_bottleneck": "G",
+      "figure": "figures/control_no_option_1_trial3.png",
+      "offsets": [
+        0,
+        9,
+        13
+      ]
+    },
+    {
+      "set": "control_no_option",
+      "trial_index": 4,
+      "arm": "CONTROL_SHADOW",
+      "class": "G_POSSESSION_ENDED_BEFORE_EFFECT",
+      "first_bottleneck": "G",
+      "figure": "figures/control_no_option_2_trial4.png",
+      "offsets": [
+        0,
+        4,
+        8
+      ]
+    }
+  ],
+  "dataset_reuse_policy": {
+    "diagnostic_ok": true,
+    "threshold_confirmation_forbidden": true,
+    "requires_new_prospective_acquire": true,
+    "may_reuse_randomization_infra_with_new_run_id": true
+  },
+  "next_experiment_one_liner": "Prospective possession-randomized trial of a new target-utility gate (replace/filter A_TARGET_NOT_USEFUL geometries) with frozen runner/F15 actuation, primary REAL_OPTION_PERSISTED_GE_2, new run_id/plan/archive."
+}

@@ -1,0 +1,11 @@
+{
+  "document": "COMPUTE_BUDGET",
+  "n": 10000,
+  "warmup": 200,
+  "p50_us": 9.185,
+  "p90_us": 9.516,
+  "p99_us": 14.009,
+  "max_us": 38.447,
+  "bar_p99_us": 400,
+  "pass": true
+}

@@ -1,0 +1,184 @@
+{
+  "verdict": "K0_V2_1_CERTIFIED_GATE_FEASIBLE",
+  "fails": [],
+  "v1_verdict_immutable": "K0_PHYSICS_PREDICTION_FAILED",
+  "v2_offline_verdict_immutable": "K0_V2_COLLISION_GATE_FEASIBLE",
+  "compute_status": "CERTIFIED_OFFLINE_RUNTIME_BUDGET_PENDING",
+  "production_ready": false,
+  "server_params_used": {
+    "tackle_dist": 2.0,
+    "tackle_back_dist": 0.0,
+    "tackle_width": 1.25,
+    "tackle_exponent": 6.0
+  },
+  "funnel": {
+    "n_NO_SUPPORT": 47,
+    "n_structural_prefilter": 41,
+    "n_K0_V1_eligible": 29,
+    "n_nominal_threats": 0,
+    "n_uncertainty_threats": 0,
+    "n_unresolved": 0,
+    "n_certified_safe_outer_radius": 29,
+    "n_certified_safe_interval": 0,
+    "n_K0_V2_1_eligible": 29,
+    "selection_rate_v21_of_v1": 1.0,
+    "dry_rate_structural": 0.29268292682926833,
+    "class_mix_v21": {
+      "LATERAL_ESCAPE": 12,
+      "CONTROLLED_DRIBBLE": 17
+    },
+    "certificate_type_counts_v1_eligible": {
+      "CERTIFIED_SAFE_OUTER_RADIUS": 29
+    }
+  },
+  "event_1218_wm": {
+    "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+    "cycle": 1218,
+    "v1_applied": true,
+    "note": "WM_REPLAY",
+    "v2_1_would_reject": true,
+    "max_nominal": 0.9760718551680158,
+    "max_certified_upper": 0.9760718551680158,
+    "gate_decision": "REJECT",
+    "certificate_type": "NOMINAL_TACKLE_THREAT",
+    "event": "1218"
+  },
+  "actuation_v1_eleven": {
+    "n": 11,
+    "would_reject": 1,
+    "would_accept": 10,
+    "unknown": 0,
+    "rows": [
+      {
+        "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+        "cycle": 698,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+        "cycle": 387,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+        "cycle": 901,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+        "cycle": 1414,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+        "cycle": 521,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+        "cycle": 875,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+        "cycle": 904,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+        "cycle": 1084,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+        "cycle": 1218,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": true,
+        "max_nominal": 0.9760718551680158,
+        "max_certified_upper": 0.9760718551680158,
+        "gate_decision": "REJECT",
+        "certificate_type": "NOMINAL_TACKLE_THREAT",
+        "event": "1218"
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+        "cycle": 976,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      },
+      {
+        "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+        "cycle": 992,
+        "v1_applied": true,
+        "note": "WM_REPLAY",
+        "v2_1_would_reject": false,
+        "max_nominal": 0.0,
+        "max_certified_upper": 0.0,
+        "gate_decision": "CERTIFIED_SAFE_OUTER_RADIUS",
+        "certificate_type": null
+      }
+    ]
+  },
+  "prospective_shadow_nosupport_available": 18,
+  "runtime_us_summary": {
+    "n": 47,
+    "p50_us": 132.01299589127302,
+    "p90_us": 192.50520272180438,
+    "p99_us": 569.895761145744,
+    "max_us": 830.8050018968061
+  }
+}

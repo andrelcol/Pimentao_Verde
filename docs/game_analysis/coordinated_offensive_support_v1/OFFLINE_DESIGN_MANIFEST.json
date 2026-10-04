@@ -1,0 +1,152 @@
+{
+  "document": "OFFLINE_DESIGN_MANIFEST",
+  "version": "v1",
+  "written_before_variant_comparison": true,
+  "label": "DESIGN_FREEZE_NOT_RCT_MANIFEST",
+  "parent_closeout": "docs/game_analysis/advanced_support_joint_generator_v1/DECISION_RECORD.md",
+  "historical_data_policy": {
+    "v222_archive": "development set only; exploratory",
+    "primary_outcome_not_for_parameter_selection": true,
+    "rcg_proxy_offline_only": true,
+    "rcg_proxy_limitation": "Historical dumps lack full perceived opponents; lane/ETA/defense use RCG proxy. Not runtime validation. Full WM dump + 100% parity required before any RCT."
+  },
+  "forbidden": [
+    "Implement J0 post-hoc",
+    "Relax joint hard gates to manufacture exposure",
+    "Use future cycles / historical outcomes as runtime inputs",
+    "RCG as runtime input",
+    "Approve 50/50 runner share as tactical requirement without structural diagnosis",
+    "Alter P9 behavior in this offline task",
+    "Freeze confirmatory RCT manifesto in this task"
+  ],
+  "attack_frame": {
+    "convention": "team_attack_plus_x",
+    "units": "meters; seconds; degrees",
+    "cycle_dt_s": 0.1,
+    "horizon_cycles": 15,
+    "horizon_s": 1.5,
+    "v_run_mps": 7.0
+  },
+  "roles": {
+    "OUTLET": {
+      "definition": "Safe reachable pass option; lateral or lightly regressive allowed; lane/race favorable; preserves possession and enables continuation. Immediate progression NOT required.",
+      "hard": [
+        "in_field",
+        "onside_margin_ge_1.0",
+        "pass_dist_in_[3,28]",
+        "team_sep_ge_2.5",
+        "reachable_anisotropic_eta_le_1.5",
+        "lane_clearance_ge_2.0",
+        "race_margin_ge_0.20",
+        "outlet_exit_ok: gain_x>=-4.0 OR abs(dy)>=1.0"
+      ],
+      "note": "Progression measured on subsequent possession sequence, not as outlet hard gate."
+    },
+    "STRETCH": {
+      "definition": "Creates depth and/or width; may drag marker; need not be immediate pass; must preserve team shape and defensive transition safety.",
+      "hard": [
+        "in_field",
+        "onside_margin_ge_1.0",
+        "reachable_anisotropic_eta_le_1.5",
+        "team_sep_ge_2.5",
+        "stretch_geometry: depth_gain_x_ge_2.0 OR width_abs_dy_from_carrier_ge_4.0",
+        "formation_displacement_from_home_proxy_le_12.0",
+        "distinct_from_outlet_runner",
+        "target_sep_from_outlet_target_ge_4.0"
+      ],
+      "same_player_both_roles_same_cycle": false
+    }
+  },
+  "eligible_players_primary": [10, 11],
+  "eligible_players_exploratory_only": {
+    "candidates": [7, 8],
+    "note": "Evaluated separately; may recommend only if tactical role ok, defensive risk measured, formation displacement limited, no role collision. Not mixed into primary C0–C3 specs."
+  },
+  "j0_reference": {
+    "generator": "REACHABLE_LATTICE polar as frozen in joint_generator_v1",
+    "runner": "historical enroll runner_unum only",
+    "role": "diagnostic column; not a candidate for approval"
+  },
+  "variants": {
+    "C0_BEST_SINGLE_RUNNER": {
+      "method": "For unums {10,11}, run OUTLET lattice (J0 geometry) independently; pick best full-pass OUTLET by outlet_score; other player keeps original/home behavior (no second assignment)."
+    },
+    "C1_OUTLET_PLUS_STATIC_STRETCH": {
+      "method": "Select best OUTLET as C0; evaluate other player natural position as STRETCH if already provides width/depth under STRETCH hard gates; no second assignment command."
+    },
+    "C2_COORDINATED_PAIR": {
+      "method": "Enumerate (outlet_runner, outlet_target, stretch_runner, stretch_target) with distinct runners; joint hard constraints; select max joint_score among full-pass pairs. Stretch targets from small lattice around non-outlet runner."
+    },
+    "C3_SUPPORT_OR_CARRIER_FALLBACK": {
+      "method": "Try C2 then C1 then C0; if none viable emit shadow-only NO_SUPPORT_REGION (P9 unchanged in this task)."
+    }
+  },
+  "compute_budget": {
+    "max_outlet_raw_per_runner": 48,
+    "max_stretch_raw_per_runner": 24,
+    "max_pair_evals": 96,
+    "spatial_resolution_m_nominal": 1.5,
+    "estimated_usec_budget_per_cycle": 1200,
+    "on_budget_exhausted": "stop; keep best full structure seen; else NO_SUPPORT_REGION",
+    "deterministic_order": true,
+    "tie_break": "generation_index ascending"
+  },
+  "outlet_score_order": [
+    "race_margin desc",
+    "lane_clearance desc",
+    "runner_eta asc",
+    "abs_gain_x_near_zero_prefer_safer_exit asc_abs_after_safety",
+    "team_sep desc",
+    "generation_index asc"
+  ],
+  "joint_score_order": [
+    "outlet_race_margin desc",
+    "outlet_lane_clearance desc",
+    "outlet_eta asc",
+    "stretch_depth_or_width desc",
+    "target_separation desc",
+    "formation_cost asc",
+    "defensive_recovery_eta asc",
+    "generation_index asc"
+  ],
+  "score_cannot_rescue_hard_failure": true,
+  "exposure_bars_pre_registered": {
+    "min_outlet_selection_rate": 0.40,
+    "min_useful_among_outlet_selected": 0.50,
+    "max_dry_match_fraction": 0.45,
+    "max_match_share_among_outlets": 0.20,
+    "zero_offside_proxy": true,
+    "zero_hard_gate_violations": true,
+    "runtime_p90_usec_le": 1200,
+    "role_specialization_policy": "Do not fail solely on max_runner_share if role coverage (10 vs 11 as OUTLET or STRETCH across states) is explained by formation/side and both roles can be filled when needed.",
+    "min_states_with_outlet_plus_stretch_for_C2": 0.25,
+    "max_no_support_region_rate_for_C3_alone_as_primary": 0.55
+  },
+  "defensive_safety_bars_pre_registered": {
+    "method": "Simulate instantaneous turnover at carrier; evaluate post-move positions of assigned players vs pre-move",
+    "max_mean_players_ahead_of_ball_after_turnover": 2.5,
+    "max_fraction_open_central_corridor": 0.35,
+    "max_mean_home_displacement_m": 10.0,
+    "max_mean_recovery_eta_s": 2.5,
+    "zero_offside_among_selected_structures": true
+  },
+  "coordination_bars": {
+    "min_outlet_stretch_target_sep_m": 4.0,
+    "max_mean_formation_deformation_m": 10.0,
+    "distinct_runners_required_for_pair": true
+  },
+  "carrier_fallback_classes_shadow_only": [
+    "SHIELD_AND_WAIT",
+    "LATERAL_ESCAPE",
+    "SAFE_BACK_PASS",
+    "CONTROLLED_DRIBBLE",
+    "NO_SAFE_ACTION"
+  ],
+  "support_vs_carrier_decision_rule_pre_registered": {
+    "prefer_support_structure_if": "outlet_selection_rate>=0.40 AND dry_match_fraction<=0.45 AND defensive_safety_ok",
+    "prefer_carrier_fallback_if": "no_support_region_rate>=0.55 AND carrier_safe_escape_rate_among_no_support>=0.50",
+    "hybrid_if": "outlet recovers dry vs J0 by >=0.15 absolute AND residual no_support still >=0.25 with carrier_safe_escape>=0.40",
+    "no_feasible_if": "no variant clears exposure+defense bars and carrier_safe_escape_among_no_support<0.35"
+  },
+  "f15_v222": "remain_disabled"
+}

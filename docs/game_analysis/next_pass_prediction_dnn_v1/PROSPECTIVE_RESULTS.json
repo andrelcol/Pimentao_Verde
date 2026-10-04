@@ -1,0 +1,36 @@
+{
+  "document": "PROSPECTIVE_RESULTS",
+  "verdict": "NEXT_PASS_DNN_SHADOW_VALIDATED",
+  "n_valid_matches": 3,
+  "dnn_eval": 1014,
+  "labeled_pass_proxy": 446,
+  "distinct_receivers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "top1_accuracy": 0.3901345291479821,
+  "top3_accuracy": 0.6928251121076233,
+  "wilson95_top1": [
+    0.345986474871548,
+    0.43615906257985704
+  ],
+  "label_status_counts": {
+    "no_pass_in_window": 245,
+    "pass_completed_proxy": 446,
+    "pass_without_receiver_control_t10": 323
+  },
+  "stopping_rule_met": true,
+  "label_method": "rcl_Recv_Team_unum_kick_window_t10_proxy",
+  "exploratory": true,
+  "no_chain_coupling": true,
+  "no_default_enable": true
+}

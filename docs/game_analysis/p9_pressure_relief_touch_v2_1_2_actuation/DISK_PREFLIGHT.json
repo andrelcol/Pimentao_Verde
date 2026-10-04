@@ -1,0 +1,31 @@
+{
+  "captured_at": "2026-09-29T06:55:27.675044+00:00",
+  "phase": "before_cleanup",
+  "filesystem": "/dev/nvme0n1p5",
+  "mount": "/",
+  "free_bytes": 4586295296,
+  "free_gib": 4.271320343017578,
+  "total_gib": 237.060546875,
+  "inodes_free": 13609037,
+  "inodes_total": 15859712,
+  "estimated_gib_per_match": 0.55,
+  "estimated_bytes_per_match": 590558003,
+  "required_free_gib": 8.0,
+  "post_match_reserve_gib": 3.0,
+  "campaign_estimate_gib_3_matches": 1.65,
+  "sufficient_for_matches": false,
+  "cleanup_allowed_root": "/tmp/pv_debug/batch_runs/",
+  "note_blocked_capacity_outside_policy": {
+    "/tmp/pv_parallel_opponent": "~4.9G",
+    "/tmp/pv_parallel_runtime": "~2.3G",
+    "/tmp/pv_parallel_debug": "~2.2G",
+    "/tmp/pv_parallel_logs": "~1.3G",
+    "policy": "NOT eligible for automatic removal under ACTUATION_PROTOCOL disk_policy"
+  },
+  "after_cleanup": {
+    "free_bytes": 5208612864,
+    "free_gib": 4.850898742675781,
+    "sufficient_for_matches": false,
+    "gib_freed": 0.5806083921343088
+  }
+}

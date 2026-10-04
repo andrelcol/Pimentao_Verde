@@ -1,0 +1,17 @@
+{
+  "document": "PRECHANGE_HASHES",
+  "frozen_at": "2026-10-03T23:21:14.306629+00:00",
+  "run_id": "k0_v212_randomized_pilot_20261003_202114",
+  "hashes": {
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_rct/PRIMARY_OUTCOME_PROTOCOL_V1.json": "77e532ef146ffe2d40026c1ef9cee3bd09b6737a2d731e354d732edf9d4da662",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_actuation/ACTUATION_PROTOCOL.json": "25d9f5deb591571e1b7495cac3fd4e699f91f703162a8e599dcc393ff36f5baa",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_pilot/PILOT_PROTOCOL.json": "31944e4cfc551a830cb691c27504db327ed3985be8d6c274164d14a089594c80",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_pilot/PRE_EXPERIMENT_MANIFEST.json": "fbdc07c669cbeeacfd2d6d64a391da9af783d27430f6aaba7d6f9f2c49669dbf",
+    "docs/game_analysis/p9_pressure_relief_touch_v2_1_2_pilot/RANDOMIZATION_PLAN.json": "e1003e5e1a030753596e8d1a3f03cda5f6fb18964895e7a2e222947b53bfe774",
+    "tools/rcssserver-19-audited/bin/rcssserver": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+    "src/debug/p9_pressure_relief_touch_k0_v212_gate.cpp": "870a06d1f63b15a29bcc79aebbd58aa18b868c4068c5fbfd7746d2424d111aa2",
+    "src/debug/p9_pressure_relief_touch_k0_v212_gate.h": "326cb0262fa6f06a7deba85e544b5d8eae94795791ba9626d46fe61e887ef547",
+    "src/debug/p9_pressure_relief_touch_k0.cpp": "ace86fceeb7115fa40deba69a72e7dd7885be005711b2cf069a85fc84f7fbfde",
+    "src/debug/p9_pressure_relief_touch_k0.h": "eb3c025110fe224f0d2553dd7262fbe34f27a774c6a3ecc18cf115de42d12ac1"
+  }
+}

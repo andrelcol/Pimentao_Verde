@@ -1,0 +1,103 @@
+{
+  "G0": {
+    "label": "EXPLORATORY_not_for_selection",
+    "accepted_n_with_hist": 0,
+    "accepted_primary_rate": 0.0,
+    "accepted_class_counts": {},
+    "rejected_n_with_hist": 68,
+    "rejected_primary_rate": 0.3088235294117647,
+    "rejected_historical_successes": [
+      1,
+      10,
+      11,
+      15,
+      16,
+      17,
+      22,
+      27,
+      28,
+      30,
+      33,
+      36,
+      38,
+      39,
+      41,
+      47,
+      48,
+      58,
+      59,
+      62
+    ],
+    "accepted_historical_failures_A": []
+  },
+  "G1": {
+    "label": "EXPLORATORY_not_for_selection",
+    "accepted_n_with_hist": 1,
+    "accepted_primary_rate": 0.0,
+    "accepted_class_counts": {
+      "A_TARGET_NOT_USEFUL": 1
+    },
+    "rejected_n_with_hist": 67,
+    "rejected_primary_rate": 0.31343283582089554,
+    "rejected_historical_successes": [
+      1,
+      10,
+      11,
+      15,
+      16,
+      17,
+      22,
+      27,
+      28,
+      30,
+      33,
+      36,
+      38,
+      39,
+      41,
+      47,
+      48,
+      58,
+      59,
+      62
+    ],
+    "accepted_historical_failures_A": [
+      56
+    ]
+  },
+  "G2": {
+    "label": "EXPLORATORY_not_for_selection",
+    "accepted_n_with_hist": 1,
+    "accepted_primary_rate": 0.0,
+    "accepted_class_counts": {
+      "A_TARGET_NOT_USEFUL": 1
+    },
+    "rejected_n_with_hist": 67,
+    "rejected_primary_rate": 0.31343283582089554,
+    "rejected_historical_successes": [
+      1,
+      10,
+      11,
+      15,
+      16,
+      17,
+      22,
+      27,
+      28,
+      30,
+      33,
+      36,
+      38,
+      39,
+      41,
+      47,
+      48,
+      58,
+      59,
+      62
+    ],
+    "accepted_historical_failures_A": [
+      56
+    ]
+  }
+}

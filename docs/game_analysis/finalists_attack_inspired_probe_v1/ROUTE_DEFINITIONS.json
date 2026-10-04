@@ -1,0 +1,68 @@
+{
+  "document": "ROUTE_DEFINITIONS",
+  "version": 1,
+  "corridors": {
+    "CENTER": {"abs_y_max": 8.5},
+    "HALF_SPACE": {"abs_y_gt": 8.5, "abs_y_max": 20.0},
+    "WING": {"abs_y_gt": 20.0}
+  },
+  "direction": {
+    "FORWARD": "target_x - ball_x >= +0.5",
+    "LATERAL": "abs(target_x - ball_x) < 0.5",
+    "BACKWARD": "target_x - ball_x <= -0.5"
+  },
+  "action_types": {
+    "DIRECT_PASS": {
+      "source": "CooperativeAction::Pass with description containing Direct/direct/actgenDirect OR lead_point_absent",
+      "target_vs_receiver": "target near current receiver position (dist < 1.5m) OR description indicates direct"
+    },
+    "LEAD_PASS": {
+      "source": "Pass whose target point differs from receiver current position by >= 1.5m and description indicates Lead/lead, using production predict/intercept already available",
+      "if_not_exposed": "NOT_OBSERVABLE — do not invent a new movement model"
+    },
+    "THROUGH_PASS": {
+      "source": "Pass description indicates Through/through OR (forward pass targeting space beyond receiver with dx_target_receiver >= 3.0 and description strictThrough)"
+    },
+    "DRIBBLE": {"source": "CooperativeAction::Dribble"},
+    "HOLD": {"source": "no pass/dribble/shoot selected; hold/turn/intention hold"},
+    "RECYCLE": {"source": "backward or lateral safe pass (direction BACKWARD or LATERAL) accepted"},
+    "SHOT": {"source": "CooperativeAction::Shoot"},
+    "OTHER": {"source": "fallback"}
+  },
+  "central_or_halfspace_route": {
+    "definition": "accepted Pass with target corridor in {CENTER, HALF_SPACE} and direction FORWARD",
+    "safe": "safeWithNoise true OR offline hard-gates pass"
+  },
+  "hard_gates_reference": {
+    "module": "SimplePassChecker + ActGen_DirectPass production constants",
+    "do_not_retune": true,
+    "constants_observed": {
+      "PASS_SPEED_THRESHOLD": 1.5,
+      "NEAR_PASS_DIST_THR": 4.0,
+      "FAR_PASS_DIST_THR": 35.0,
+      "VALID_TEAMMATE_ACCURACY": 8,
+      "OPPONENT_DIST_THR": 5.0,
+      "receiver_not_beyond_offside_line": true
+    }
+  },
+  "pass_fields": [
+    "receiver",
+    "receiver_current_position",
+    "target_point",
+    "target_corridor",
+    "direction",
+    "progression_dx",
+    "first_speed",
+    "intercept_race",
+    "lane",
+    "opponent_pressure",
+    "offside",
+    "receiver_reachability",
+    "expected_receive_cycle",
+    "score_total",
+    "score_components",
+    "accepted_rejected",
+    "rejection_reason",
+    "rank"
+  ]
+}

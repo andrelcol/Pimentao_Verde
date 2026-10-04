@@ -1,0 +1,141 @@
+{
+  "type": "c3_hybrid_shadow",
+  "schema_version": "c3_hybrid_shadow_v1",
+  "decision": "NO_SUPPORT_REGION",
+  "purity_markers": {
+    "assignment_created": false,
+    "behavior_applied": false,
+    "commands_mutated": false,
+    "p9_decision_mutated": false,
+    "randomization_consumed": false
+  },
+  "budget_usec": 1200,
+  "budget_exhausted": false,
+  "elapsed_usec": 0,
+  "not_eligible_reason": null,
+  "selected": {
+    "runner_unum": 10,
+    "target": [
+      24.795090120899072,
+      -8.441018992871294
+    ],
+    "utility": {
+      "full_utility": true,
+      "stage": "utility_pass",
+      "onside_margin": 5.1672720872484135,
+      "pass_dist": 21.542488478836063,
+      "team_sep": 11.002155012183609,
+      "runner_eta": 0.3690476190476191,
+      "runner_dist": 2.0000000000000004,
+      "clearance": 2.099732945278198,
+      "race_margin": 0.43605686538001404,
+      "gain_x": -1.9133551920790595
+    },
+    "defensive_safety": {
+      "pass": false,
+      "failed_gates": [
+        "open_central_corridor"
+      ],
+      "players_ahead_of_ball": 0,
+      "open_central_corridor": true,
+      "home_displacement_m": 7.506008060557797,
+      "recovery_eta_s": 0.0,
+      "offside_n": 0,
+      "central_cover_n": 1
+    },
+    "selection_reason": null,
+    "classification": "utility_pass_safety_fail"
+  },
+  "no_support": {
+    "outlet_rejection_reasons": {
+      "10": "utility_pass_safety_fail",
+      "11": "defender_race"
+    },
+    "carrier_fallback_class": "LATERAL_ESCAPE",
+    "carrier_fallback_features": {
+      "class": "LATERAL_ESCAPE",
+      "pressure_m": 6.062019462413593,
+      "n_free_dirs": 4,
+      "free_dirs_deg": [
+        0,
+        45,
+        90,
+        180
+      ],
+      "sideline_dist_m": 4.101630710092294,
+      "frontal_opponents": 0,
+      "safe_back_pass_available": true,
+      "fallback_executed": false
+    },
+    "fallback_executed": false
+  },
+  "per_runner_funnel": {
+    "10": {
+      "n_raw": 35,
+      "n_after_reach": 35,
+      "n_after_lane": 7,
+      "n_after_race": 1,
+      "n_after_onside": 33,
+      "n_after_utility": 1,
+      "n_after_defensive_safety": 0,
+      "empty_reason": "utility_pass_safety_fail",
+      "best_utility": {
+        "pos": [
+          24.795090120899072,
+          -8.441018992871294
+        ],
+        "eval": {
+          "full_utility": true,
+          "stage": "utility_pass",
+          "onside_margin": 5.1672720872484135,
+          "pass_dist": 21.542488478836063,
+          "team_sep": 11.002155012183609,
+          "runner_eta": 0.3690476190476191,
+          "runner_dist": 2.0000000000000004,
+          "clearance": 2.099732945278198,
+          "race_margin": 0.43605686538001404,
+          "gain_x": -1.9133551920790595
+        },
+        "gen_index": 6,
+        "runner_unum": 10,
+        "defensive_safety": {
+          "pass": false,
+          "failed_gates": [
+            "open_central_corridor"
+          ],
+          "players_ahead_of_ball": 0,
+          "open_central_corridor": true,
+          "home_displacement_m": 7.506008060557797,
+          "recovery_eta_s": 0.0,
+          "offside_n": 0,
+          "central_cover_n": 1
+        }
+      },
+      "best_full": null,
+      "stage_counts": {
+        "pass_lane": 26,
+        "utility_pass": 1,
+        "defender_race": 6,
+        "onside": 2
+      }
+    },
+    "11": {
+      "n_raw": 35,
+      "n_after_reach": 35,
+      "n_after_lane": 16,
+      "n_after_race": 0,
+      "n_after_onside": 34,
+      "n_after_utility": 0,
+      "n_after_defensive_safety": 0,
+      "empty_reason": "defender_race",
+      "best_utility": null,
+      "best_full": null,
+      "stage_counts": {
+        "pass_lane": 12,
+        "defender_race": 16,
+        "pass_distance": 6,
+        "onside": 1
+      }
+    }
+  }
+}

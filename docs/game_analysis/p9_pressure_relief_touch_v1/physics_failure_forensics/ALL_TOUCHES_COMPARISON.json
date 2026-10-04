@@ -1,0 +1,1228 @@
+{
+  "n": 11,
+  "touches": [
+    {
+      "touch_id": "k0touch-k0poss-live-521-521-dir-90_r5.0_k0",
+      "candidate_id": "dir-90_r5.0_k0",
+      "relief_class": "LATERAL_ESCAPE",
+      "block": "match_block_1",
+      "match_id": "match_1_match_20260928_234203_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 521,
+      "cycle_command_rcl": 521,
+      "cycle_rcg_pre": 521,
+      "cycle_rcg_first_affected": 522,
+      "first_speed": 1.3535563536488535,
+      "first_speed_hex": "hex:3ff5a82ab5036ff8",
+      "kick_power_cmd": 45.785000000000004,
+      "kick_dir_cmd": 70.04001902886546,
+      "rcl_kick": {
+        "power": 45.785,
+        "dir": 70.04
+      },
+      "ball_initial_vel_team": [
+        1.0952,
+        -1.2885
+      ],
+      "ball_speed_t": 1.6910633607289822,
+      "raw_reserve": 0.19376006267638402,
+      "net_reserve": 0.031010062676384065,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.7426534925522104,
+          "pos_raw": [
+            17.3989,
+            16.5707
+          ],
+          "vel_raw": [
+            0.0649,
+            -0.0635
+          ],
+          "body": -68.057,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": false
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": 0.002371391930473976,
+        "dy": -0.04268389527733163,
+        "mag": 0.04274971831175184,
+        "dx_hex": "hex:3f636d2b59324000",
+        "dy_hex": "hex:bfa5daa9dc906600",
+        "mag_hex": "hex:3fa5e34a841fd6e8"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": 0.03451842487838164,
+        "dy": 0.01419063501585427,
+        "mag": 0.03732151897012856,
+        "dx_hex": "hex:3fa1ac6623ec9600",
+        "dy_hex": "hex:3f8d0ffaca6ba800",
+        "mag_hex": "hex:3fa31bce5ed3d67c"
+      },
+      "residual_plan_rcg": {
+        "dx": 0.03688981680885561,
+        "dy": -0.02849326026147736,
+        "mag": 0.046612492579985586,
+        "dx_hex": "hex:3fa2e338d97fba00",
+        "dy_hex": "hex:bf9d2d5653eaf800",
+        "mag_hex": "hex:3fa7dd97b66ea223"
+      },
+      "residual_plan_wm": {
+        "dx": 0.032998951912311725,
+        "dy": -0.05057453210990559,
+        "mag": 0.060388029653623686,
+        "dx_hex": "hex:3fa0e53d16880400",
+        "dy_hex": "hex:bfa9e4e7b2d85800",
+        "mag_hex": "hex:3faeeb2e08dd4843"
+      },
+      "wm_rcg_align_t1": {
+        "dx": 0.0038908648965438886,
+        "dy": 0.02208127184842823,
+        "mag": 0.02242144946446029,
+        "dx_hex": "hex:3f6fdfbc2f7b6000",
+        "dy_hex": "hex:3f969c7911c5b800",
+        "mag_hex": "hex:3f96f5a600b71071"
+      },
+      "ball_err_wm_reported": 0.06038802965362368,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-858-875-dir-90_r3.5_k0",
+      "candidate_id": "dir-90_r3.5_k0",
+      "relief_class": "LATERAL_ESCAPE",
+      "block": "match_block_1",
+      "match_id": "match_1_match_20260928_234203_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 875,
+      "cycle_command_rcl": 875,
+      "cycle_rcg_pre": 875,
+      "cycle_rcg_first_affected": 876,
+      "first_speed": 0.3151908451502996,
+      "first_speed_hex": "hex:3fd42c1638fad324",
+      "kick_power_cmd": 80.376,
+      "kick_dir_cmd": -132.75519002191268,
+      "rcl_kick": {
+        "power": 80.376,
+        "dir": -132.755
+      },
+      "ball_initial_vel_team": [
+        1.5768,
+        -0.0286
+      ],
+      "ball_speed_t": 1.577059352085393,
+      "raw_reserve": 0.16275319936144605,
+      "net_reserve": 3.199361446104554e-06,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.5001409801246037,
+          "pos_raw": [
+            -7.132,
+            28.5048
+          ],
+          "vel_raw": [
+            -0.2764,
+            0.0256
+          ],
+          "body": 143.164,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": false
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": -0.009185925644542792,
+        "dy": 0.05530831562148819,
+        "mag": 0.05606595229578486,
+        "dx_hex": "hex:bf82d01211d07c00",
+        "dy_hex": "hex:3fac515f1d951000",
+        "mag_hex": "hex:3facb4ad2f0f1996"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": -0.009014026226675576,
+        "dy": -0.019565179978261682,
+        "mag": 0.021541795106187575,
+        "dx_hex": "hex:bf8275f21eca7600",
+        "dy_hex": "hex:bf9408e500968400",
+        "mag_hex": "hex:3f960f0d65e9af7c"
+      },
+      "residual_plan_rcg": {
+        "dx": -0.018199951871218367,
+        "dy": 0.03574313564322651,
+        "mag": 0.04010997374375548,
+        "dx_hex": "hex:bf92a302184d7900",
+        "dy_hex": "hex:3fa24cec9d49ce00",
+        "mag_hex": "hex:3fa4894b62f21932"
+      },
+      "residual_plan_wm": {
+        "dx": -0.04154927177928602,
+        "dy": 0.0059181418128950725,
+        "mag": 0.04196863576418122,
+        "dx_hex": "hex:bfa545f236ede680",
+        "dy_hex": "hex:3f783d9f18a1b000",
+        "mag_hex": "hex:3fa57ce9bc2139d4"
+      },
+      "wm_rcg_align_t1": {
+        "dx": 0.023349319908067656,
+        "dy": 0.029824993830331437,
+        "mag": 0.0378777110864502,
+        "dx_hex": "hex:3f97e8e2558e5400",
+        "dy_hex": "hex:3f9e8a71746b3000",
+        "mag_hex": "hex:3fa364b514ba2f0e"
+      },
+      "ball_err_wm_reported": 0.041968635764181215,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-904-904-dir-90_r2.0_k0",
+      "candidate_id": "dir-90_r2.0_k0",
+      "relief_class": "LATERAL_ESCAPE",
+      "block": "match_block_1",
+      "match_id": "match_1_match_20260928_234203_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 904,
+      "cycle_command_rcl": 904,
+      "cycle_rcg_pre": 904,
+      "cycle_rcg_first_affected": 905,
+      "first_speed": 0.8373298645019531,
+      "first_speed_hex": "hex:3feacb6800000000",
+      "kick_power_cmd": 23.75,
+      "kick_dir_cmd": 103.97800574832685,
+      "rcl_kick": {
+        "power": 23.75,
+        "dir": 103.978
+      },
+      "ball_initial_vel_team": [
+        0.0087,
+        -1.4723
+      ],
+      "ball_speed_t": 1.4723257044553695,
+      "raw_reserve": 0.16275002023731355,
+      "net_reserve": 2.0237313602677887e-08,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.5275547364966033,
+          "pos_raw": [
+            -17.2553,
+            29.7257
+          ],
+          "vel_raw": [
+            -0.1227,
+            -0.1471
+          ],
+          "body": 168.064,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": false
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": -0.023252956106777134,
+        "dy": -0.0012456882835820693,
+        "mag": 0.023286298696949623,
+        "dx_hex": "hex:bf97cf9f780e4400",
+        "dy_hex": "hex:bf5468cb9c188000",
+        "mag_hex": "hex:3f97d85d0d64a519"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": -0.018803915816505423,
+        "dy": 0.055293220241456,
+        "mag": 0.05840314593157103,
+        "dx_hex": "hex:bf9341556ddfe000",
+        "dy_hex": "hex:3fac4f6499415200",
+        "mag_hex": "hex:3fade7046384ec00"
+      },
+      "residual_plan_rcg": {
+        "dx": -0.04205687192328256,
+        "dy": 0.05404753195787393,
+        "mag": 0.06848296274774329,
+        "dx_hex": "hex:bfa5887a72f71200",
+        "dy_hex": "hex:3fabac1e3c608e00",
+        "mag_hex": "hex:3fb188197555b1c4"
+      },
+      "residual_plan_wm": {
+        "dx": -0.00947470081806756,
+        "dy": 0.08800540753278341,
+        "mag": 0.08851396336512776,
+        "dx_hex": "hex:bf836778d1395000",
+        "dy_hex": "hex:3fb68785bb397600",
+        "mag_hex": "hex:3fb6a8d9e1e47f32"
+      },
+      "wm_rcg_align_t1": {
+        "dx": -0.032582171105214996,
+        "dy": -0.03395787557490948,
+        "mag": 0.04706097308269922,
+        "dx_hex": "hex:bfa0ae9c3ea8be00",
+        "dy_hex": "hex:bfa162ed3a125e00",
+        "mag_hex": "hex:3fa81860389dc325"
+      },
+      "ball_err_wm_reported": 0.08851396336512776,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-698-698-dir-90_r2.0_k0",
+      "candidate_id": "dir-90_r2.0_k0",
+      "relief_class": "LATERAL_ESCAPE",
+      "block": "match_block_2",
+      "match_id": "match_1_match_20260928_234504_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 698,
+      "cycle_command_rcl": 698,
+      "cycle_rcg_pre": 698,
+      "cycle_rcg_first_affected": 699,
+      "first_speed": 0.5947700003079051,
+      "first_speed_hex": "hex:3fe3085b187edc0e",
+      "kick_power_cmd": 28.616,
+      "kick_dir_cmd": -28.416704834397507,
+      "rcl_kick": {
+        "power": 28.616,
+        "dir": -28.4167
+      },
+      "ball_initial_vel_team": [
+        -0.1522,
+        0.1301
+      ],
+      "ball_speed_t": 0.20022699618183357,
+      "raw_reserve": 0.1627807013943129,
+      "net_reserve": 3.07013943129375e-05,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.38496162146375157,
+          "pos_raw": [
+            -10.0152,
+            29.6375
+          ],
+          "vel_raw": [
+            -0.0004,
+            0.0002
+          ],
+          "body": 130.699,
+          "flags": "0x441",
+          "within_tackle_dist": true,
+          "is_opp": false
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": 0.01819079563844994,
+        "dy": 0.004196449323011109,
+        "mag": 0.018668562689196234,
+        "dx_hex": "hex:3f92a09ba16be400",
+        "dy_hex": "hex:3f71304bc9a06000",
+        "mag_hex": "hex:3f931dda08da8bba"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": -0.0062158860925976,
+        "dy": 0.029740450968258614,
+        "mag": 0.03038308186658396,
+        "dx_hex": "hex:bf7975d437bbe000",
+        "dy_hex": "hex:3f9e7447e11b9c00",
+        "mag_hex": "hex:3f9f1cbe1bdfeab3"
+      },
+      "residual_plan_rcg": {
+        "dx": 0.011974909545852341,
+        "dy": 0.03393690029126972,
+        "mag": 0.03598765982959893,
+        "dx_hex": "hex:3f88864d26f9d800",
+        "dy_hex": "hex:3fa1602d69c1da00",
+        "mag_hex": "hex:3fa26cf97c0e2ebd"
+      },
+      "residual_plan_wm": {
+        "dx": 0.001326482102864901,
+        "dy": 0.007823286543477082,
+        "mag": 0.007934945942510917,
+        "dx_hex": "hex:3f55bbab5008c000",
+        "dy_hex": "hex:3f8005a7becfd000",
+        "mag_hex": "hex:3f8040326a8c8499"
+      },
+      "wm_rcg_align_t1": {
+        "dx": 0.01064842744298744,
+        "dy": 0.02611361374779264,
+        "mag": 0.02820123809298934,
+        "dx_hex": "hex:3f85ced7bcf8c000",
+        "dy_hex": "hex:3f9abd86f41bcc00",
+        "mag_hex": "hex:3f9ce0c90d43af5b"
+      },
+      "ball_err_wm_reported": 0.007934945942510917,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-976-976-dir-60_r5.0_k0",
+      "candidate_id": "dir-60_r5.0_k0",
+      "relief_class": "LATERAL_ESCAPE",
+      "block": "match_block_4",
+      "match_id": "match_1_match_20260928_235106_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 976,
+      "cycle_command_rcl": 976,
+      "cycle_rcg_pre": 976,
+      "cycle_rcg_first_affected": 977,
+      "first_speed": 0.7614247058380756,
+      "first_speed_hex": "hex:3fe85d97583e1c4e",
+      "kick_power_cmd": 20.52,
+      "kick_dir_cmd": -95.90284597040716,
+      "rcl_kick": {
+        "power": 20.52,
+        "dir": -95.9028
+      },
+      "ball_initial_vel_team": [
+        -0.0567,
+        -0.7149
+      ],
+      "ball_speed_t": 0.7171449644249062,
+      "raw_reserve": 0.1734878379872039,
+      "net_reserve": 0.010737837987203958,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.6032636654067615,
+          "pos_raw": [
+            -20.0887,
+            27.6263
+          ],
+          "vel_raw": [
+            -0.013,
+            -0.1502
+          ],
+          "body": -74.841,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": false
+        },
+        {
+          "side": "l",
+          "unum": 10,
+          "dist": 4.910854329951157,
+          "pos_raw": [
+            -21.6884,
+            23.3444
+          ],
+          "vel_raw": [
+            -0.2709,
+            0.3597
+          ],
+          "body": 125.587,
+          "flags": "0x1",
+          "within_tackle_dist": false,
+          "is_opp": true
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": -0.002972468397235417,
+        "dy": 0.016408437493865335,
+        "mag": 0.016675502671963115,
+        "dx_hex": "hex:bf6859b7d1bea000",
+        "dy_hex": "hex:3f90cd5f99a89000",
+        "mag_hex": "hex:3f9113620a7b5533"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": 0.021877275043337363,
+        "dy": -0.011459403603772955,
+        "mag": 0.02469682356652362,
+        "dx_hex": "hex:3f9666ff1358d000",
+        "dy_hex": "hex:bf8778071dadd000",
+        "mag_hex": "hex:3f994a1fc62219aa"
+      },
+      "residual_plan_rcg": {
+        "dx": 0.018904806646101946,
+        "dy": 0.00494903389009238,
+        "mag": 0.019541869172926708,
+        "dx_hex": "hex:3f935bc81920fc00",
+        "dy_hex": "hex:3f7445702b46a000",
+        "mag_hex": "hex:3f9402c8a40070ed"
+      },
+      "residual_plan_wm": {
+        "dx": 0.007667423316117805,
+        "dy": 0.011747169371599142,
+        "mag": 0.014028020835227754,
+        "dx_hex": "hex:3f7f67e046327000",
+        "dy_hex": "hex:3f880ee6622c3800",
+        "mag_hex": "hex:3f8cbab915b822a2"
+      },
+      "wm_rcg_align_t1": {
+        "dx": 0.01123738332998414,
+        "dy": -0.006798135481506762,
+        "mag": 0.013133675423502997,
+        "dx_hex": "hex:3f8703a00f28c000",
+        "dy_hex": "hex:bf7bd85c9911d000",
+        "mag_hex": "hex:3f8ae5d4135c9e92"
+      },
+      "ball_err_wm_reported": 0.014028020835227752,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-992-992-dir90_r2.0_k0",
+      "candidate_id": "dir90_r2.0_k0",
+      "relief_class": "LATERAL_ESCAPE",
+      "block": "match_block_5",
+      "match_id": "match_1_match_20260928_235408_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 992,
+      "cycle_command_rcl": 992,
+      "cycle_rcg_pre": 992,
+      "cycle_rcg_first_affected": 993,
+      "first_speed": 0.3361766165182127,
+      "first_speed_hex": "hex:3fd583eaed680ac3",
+      "kick_power_cmd": 89.66,
+      "kick_dir_cmd": -18.907190795281252,
+      "rcl_kick": {
+        "power": 89.66,
+        "dir": -18.9072
+      },
+      "ball_initial_vel_team": [
+        1.726,
+        -0.8791
+      ],
+      "ball_speed_t": 1.9369803328893145,
+      "raw_reserve": 0.5439195197240606,
+      "net_reserve": 0.38116951972406066,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.8470618454398695,
+          "pos_raw": [
+            9.0645,
+            30.8829
+          ],
+          "vel_raw": [
+            0.3276,
+            -0.0102
+          ],
+          "body": -15.749,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": false
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": -0.02750988620171313,
+        "dy": -0.04079700451694279,
+        "mag": 0.04920558318307646,
+        "dx_hex": "hex:bf9c2b8d36365000",
+        "dy_hex": "hex:bfa4e35850599e00",
+        "mag_hex": "hex:3fa93179651a9563"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": 0.06364621337970178,
+        "dy": -0.007472643056054551,
+        "mag": 0.06408338998381508,
+        "dx_hex": "hex:3fb04b1e44fae500",
+        "dy_hex": "hex:bf7e9ba258a5a000",
+        "mag_hex": "hex:3fb067c4e032823c"
+      },
+      "residual_plan_rcg": {
+        "dx": 0.03613632717798865,
+        "dy": -0.04826964757299734,
+        "mag": 0.060297537418504986,
+        "dx_hex": "hex:3fa28075eedaa200",
+        "dy_hex": "hex:bfa8b6cc9b6e5200",
+        "mag_hex": "hex:3faedf519e7bcf33"
+      },
+      "residual_plan_wm": {
+        "dx": 0.01418738472233727,
+        "dy": -0.037020524959181955,
+        "mag": 0.03964594750429132,
+        "dx_hex": "hex:3f8d0e468b2f8800",
+        "dy_hex": "hex:bfa2f45aaff5fc00",
+        "mag_hex": "hex:3fa44c793fe65494"
+      },
+      "wm_rcg_align_t1": {
+        "dx": 0.021948942455651377,
+        "dy": -0.011249122613815388,
+        "mag": 0.02466371493717336,
+        "dx_hex": "hex:3f9679c8981d8000",
+        "dy_hex": "hex:bf8709c7ade15800",
+        "mag_hex": "hex:3f994171e4364c85"
+      },
+      "ball_err_wm_reported": 0.03964594750429132,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-383-387-dir-90_r2.0_k0",
+      "candidate_id": "dir-90_r2.0_k0",
+      "relief_class": "LATERAL_ESCAPE",
+      "block": "match_block_6",
+      "match_id": "match_1_match_20260928_235709_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 387,
+      "cycle_command_rcl": 387,
+      "cycle_rcg_pre": 387,
+      "cycle_rcg_first_affected": 388,
+      "first_speed": 0.18372510754604726,
+      "first_speed_hex": "hex:3fc7844de82ea336",
+      "kick_power_cmd": 21.528,
+      "kick_dir_cmd": 168.0716176023887,
+      "rcl_kick": {
+        "power": 21.528,
+        "dir": 168.072
+      },
+      "ball_initial_vel_team": [
+        0.3573,
+        -0.4391
+      ],
+      "ball_speed_t": 0.5661025525467979,
+      "raw_reserve": 0.1627503850450579,
+      "net_reserve": 3.8504505794900723e-07,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.9960480008513642,
+          "pos_raw": [
+            -9.5797,
+            29.2934
+          ],
+          "vel_raw": [
+            -0.3374,
+            0.1396
+          ],
+          "body": 155.454,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": false
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": 0.005570084718943491,
+        "dy": 0.007379973520087901,
+        "mag": 0.009246072297651928,
+        "dx_hex": "hex:3f76d0a83b42d000",
+        "dy_hex": "hex:3f7e3a768ea04000",
+        "mag_hex": "hex:3f82ef9ad11434f2"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": -0.054283558932601395,
+        "dy": 0.02297459367247967,
+        "mag": 0.058945201032864006,
+        "dx_hex": "hex:bfabcb0dfca6eb00",
+        "dy_hex": "hex:3f9786a6e1d94800",
+        "mag_hex": "hex:3fae2e10bd6274aa"
+      },
+      "residual_plan_rcg": {
+        "dx": -0.048713474213657904,
+        "dy": 0.030354567192567572,
+        "mag": 0.05739688423087801,
+        "dx_hex": "hex:bfa8f0f8f53e9100",
+        "dy_hex": "hex:3f9f154485815800",
+        "mag_hex": "hex:3fad631fd953ed37"
+      },
+      "residual_plan_wm": {
+        "dx": -0.040247845003030136,
+        "dy": -0.009877971538266195,
+        "mag": 0.041442289380519685,
+        "dx_hex": "hex:bfa49b5d940b8400",
+        "dy_hex": "hex:bf843ae6e5a95000",
+        "mag_hex": "hex:3fa537ec7b1f1417"
+      },
+      "wm_rcg_align_t1": {
+        "dx": -0.008465629210627768,
+        "dy": 0.04023253873083377,
+        "mag": 0.04111355069389985,
+        "dx_hex": "hex:bf81566d84cc3400",
+        "dy_hex": "hex:3fa4995bfc2b0000",
+        "mag_hex": "hex:3fa50cd5d74e33ac"
+      },
+      "ball_err_wm_reported": 0.041442289380519685,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-901-901-dir-30_r5.0_k0",
+      "candidate_id": "dir-30_r5.0_k0",
+      "relief_class": "CONTROLLED_DRIBBLE",
+      "block": "match_block_6",
+      "match_id": "match_1_match_20260928_235709_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 901,
+      "cycle_command_rcl": 901,
+      "cycle_rcg_pre": 901,
+      "cycle_rcg_first_affected": 902,
+      "first_speed": 0.75,
+      "first_speed_hex": "hex:3fe8000000000000",
+      "kick_power_cmd": 24.688,
+      "kick_dir_cmd": 173.81952673039535,
+      "rcl_kick": {
+        "power": 24.688,
+        "dir": 173.82
+      },
+      "ball_initial_vel_team": [
+        1.1284,
+        -0.4592
+      ],
+      "ball_speed_t": 1.2182574440568792,
+      "raw_reserve": 0.19198651815973367,
+      "net_reserve": 0.029236518159733715,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.9056149292055623,
+          "pos_raw": [
+            -16.2603,
+            29.6926
+          ],
+          "vel_raw": [
+            -0.4134,
+            0.022
+          ],
+          "body": 174.39,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": false
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": -0.004383341336719582,
+        "dy": -0.024404364762212083,
+        "mag": 0.024794892633792417,
+        "dx_hex": "hex:bf71f4443b03c000",
+        "dy_hex": "hex:bf98fd7532222800",
+        "mag_hex": "hex:3f9963d513e13fbf"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": 0.08801538612940618,
+        "dy": -0.019524303119506925,
+        "mag": 0.09015490340414577,
+        "dx_hex": "hex:3fb6882d24f87a00",
+        "dy_hex": "hex:bf93fe2dcd807c00",
+        "mag_hex": "hex:3fb7146449b1e15f"
+      },
+      "residual_plan_rcg": {
+        "dx": 0.0836320447926866,
+        "dy": -0.04392866788171901,
+        "mag": 0.09446717301829408,
+        "dx_hex": "hex:3fb568e8e1483e00",
+        "dy_hex": "hex:bfa67dd17fd15200",
+        "mag_hex": "hex:3fb82f002aa8bdd6"
+      },
+      "residual_plan_wm": {
+        "dx": 0.12804302795158407,
+        "dy": -0.07896976035660686,
+        "mag": 0.15043683078883993,
+        "dx_hex": "hex:3fc063b6c4c43500",
+        "dy_hex": "hex:bfb4375cba1ac600",
+        "mag_hex": "hex:3fc341839a2d0ccf"
+      },
+      "wm_rcg_align_t1": {
+        "dx": -0.044410983158897466,
+        "dy": 0.03504109247488785,
+        "mag": 0.05657043032338994,
+        "dx_hex": "hex:bfa6bd0950805800",
+        "dy_hex": "hex:3fa1f0e7f4643a00",
+        "mag_hex": "hex:3facf6cca851b7f1"
+      },
+      "ball_err_wm_reported": 0.15043683078883993,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-1414-1414-dir90_r5.0_k0",
+      "candidate_id": "dir90_r5.0_k0",
+      "relief_class": "LATERAL_ESCAPE",
+      "block": "match_block_6",
+      "match_id": "match_1_match_20260928_235709_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 1414,
+      "cycle_command_rcl": 1414,
+      "cycle_rcg_pre": 1414,
+      "cycle_rcg_first_affected": 1415,
+      "first_speed": 1.3029191884327647,
+      "first_speed_hex": "hex:3ff4d8c1ca7a64b4",
+      "kick_power_cmd": 59.332,
+      "kick_dir_cmd": -30.514073681591242,
+      "rcl_kick": {
+        "power": 59.332,
+        "dir": -30.5141
+      },
+      "ball_initial_vel_team": [
+        -0.1831,
+        0.0588
+      ],
+      "ball_speed_t": 0.192309776142556,
+      "raw_reserve": 0.16276599667507086,
+      "net_reserve": 1.5996675070906186e-05,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.38500412984798194,
+          "pos_raw": [
+            -1.1715,
+            28.2183
+          ],
+          "vel_raw": [
+            -0.0083,
+            0.0077
+          ],
+          "body": -68.433,
+          "flags": "0x441",
+          "within_tackle_dist": true,
+          "is_opp": false
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": 0.04919788308676898,
+        "dy": -0.00883959884048835,
+        "mag": 0.04998570003391122,
+        "dx_hex": "hex:3fa9307705c7bbc0",
+        "dy_hex": "hex:bf821a7edf6ff000",
+        "mag_hex": "hex:3fa997b9c5d39dff"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": 0.003284948672737098,
+        "dy": -0.04155632453965907,
+        "mag": 0.04168595683234329,
+        "dx_hex": "hex:3f6ae90963ca4c00",
+        "dy_hex": "hex:bfa546deddadfa00",
+        "mag_hex": "hex:3fa557dc9a98427a"
+      },
+      "residual_plan_rcg": {
+        "dx": 0.05248283175950608,
+        "dy": -0.05039592338014742,
+        "mag": 0.07276123090516205,
+        "dx_hex": "hex:3faadf079c046080",
+        "dy_hex": "hex:bfa9cd7e9589f600",
+        "mag_hex": "hex:3fb2a07ae3278527"
+      },
+      "residual_plan_wm": {
+        "dx": -0.010165704590819225,
+        "dy": -0.020392014767033118,
+        "mag": 0.022785429907875333,
+        "dx_hex": "hex:bf84d1c1c6112200",
+        "dy_hex": "hex:bf94e1a4f2188800",
+        "mag_hex": "hex:3f975510511e55fa"
+      },
+      "wm_rcg_align_t1": {
+        "dx": 0.0626485363503253,
+        "dy": -0.030003908613114305,
+        "mag": 0.0694627500096429,
+        "dx_hex": "hex:3fb009bc06c45480",
+        "dy_hex": "hex:bf9eb95838fb6400",
+        "mag_hex": "hex:3fb1c84f8f94e65b"
+      },
+      "ball_err_wm_reported": 0.022785429907875337,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-1084-1084-dir-30_r5.0_k0",
+      "candidate_id": "dir-30_r5.0_k0",
+      "relief_class": "CONTROLLED_DRIBBLE",
+      "block": "match_block_8",
+      "match_id": "match_1_match_20260929_000024_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 1084,
+      "cycle_command_rcl": 1084,
+      "cycle_rcg_pre": 1084,
+      "cycle_rcg_first_affected": 1085,
+      "first_speed": 0.75,
+      "first_speed_hex": "hex:3fe8000000000000",
+      "kick_power_cmd": 5.636,
+      "kick_dir_cmd": -57.63277453429674,
+      "rcl_kick": {
+        "power": 5.636,
+        "dir": -57.6328
+      },
+      "ball_initial_vel_team": [
+        0.5235,
+        -0.2747
+      ],
+      "ball_speed_t": 0.5911956867231019,
+      "raw_reserve": 0.17684213822024764,
+      "net_reserve": 0.014092138220247685,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.5305263895415588,
+          "pos_raw": [
+            -27.9028,
+            25.8236
+          ],
+          "vel_raw": [
+            -0.4899,
+            -0.1327
+          ],
+          "body": -174.596,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": false
+        },
+        {
+          "side": "l",
+          "unum": 5,
+          "dist": 2.50187925567962,
+          "pos_raw": [
+            -26.1891,
+            24.6865
+          ],
+          "vel_raw": [
+            -0.3605,
+            -0.0283
+          ],
+          "body": -176.215,
+          "flags": "0x1",
+          "within_tackle_dist": false,
+          "is_opp": true
+        }
+      ],
+      "opp_in_tackle_range_t": [],
+      "opp_tackle_same_cycle": [],
+      "residual_plan_effector": {
+        "dx": -0.009328103398384968,
+        "dy": -0.006532196966219317,
+        "mag": 0.011387849235762039,
+        "dx_hex": "hex:bf831a9cd83cf800",
+        "dy_hex": "hex:bf7ac18145748000",
+        "mag_hex": "hex:3f8752834050a4a7"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": -0.015801996103736116,
+        "dy": -0.004573689271900605,
+        "mag": 0.016450584014508118,
+        "dx_hex": "hex:bf902e6601e88400",
+        "dy_hex": "hex:bf72bbdc5d84a000",
+        "mag_hex": "hex:3f90d86c015ea173"
+      },
+      "residual_plan_rcg": {
+        "dx": -0.025130099502121084,
+        "dy": -0.011105886238119922,
+        "mag": 0.027474763149489892,
+        "dx_hex": "hex:bf99bbb46e070000",
+        "dy_hex": "hex:bf86beaed17c9000",
+        "mag_hex": "hex:3f9c225824c505d4"
+      },
+      "residual_plan_wm": {
+        "dx": -0.07160307368689445,
+        "dy": 0.02067505549098314,
+        "mag": 0.07452823680301358,
+        "dx_hex": "hex:bfb254943bc73e00",
+        "dy_hex": "hex:3f952bd77cb50000",
+        "mag_hex": "hex:3fb3144853b28e81"
+      },
+      "wm_rcg_align_t1": {
+        "dx": 0.046472974184773364,
+        "dy": -0.03178094172910306,
+        "mag": 0.056300671281675284,
+        "dx_hex": "hex:3fa7cb4e408afc00",
+        "dy_hex": "hex:bfa0459772b9a400",
+        "mag_hex": "hex:3facd3710bcb97b3"
+      },
+      "ball_err_wm_reported": 0.07452823680301358,
+      "physics_fail_v1": false,
+      "p9_kickable_t1_wm": true,
+      "causal_tags": []
+    },
+    {
+      "touch_id": "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+      "candidate_id": "dir-90_r5.0_k0",
+      "relief_class": "LATERAL_ESCAPE",
+      "block": "match_block_8",
+      "match_id": "match_1_match_20260929_000024_Rinobot-Team_vs_unknown_right",
+      "side": "RIGHT",
+      "unum": 9,
+      "cycle_plan": 1218,
+      "cycle_command_rcl": 1218,
+      "cycle_rcg_pre": 1218,
+      "cycle_rcg_first_affected": 1219,
+      "first_speed": 0.7015730938355593,
+      "first_speed_hex": "hex:3fe673496ab8df5e",
+      "kick_power_cmd": 100.0,
+      "kick_dir_cmd": 1.2527815323529836,
+      "rcl_kick": {
+        "power": 100.0,
+        "dir": 1.25278
+      },
+      "ball_initial_vel_team": [
+        -0.3817,
+        1.561
+      ],
+      "ball_speed_t": 1.6069896981623746,
+      "raw_reserve": 0.19672378831540127,
+      "net_reserve": 0.03397378831540132,
+      "nearest_players_t": [
+        {
+          "side": "r",
+          "unum": 9,
+          "dist": 0.5405926100123838,
+          "pos_raw": [
+            -49.7593,
+            23.359
+          ],
+          "vel_raw": [
+            0.1249,
+            -0.24
+          ],
+          "body": 98.512,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": false
+        },
+        {
+          "side": "l",
+          "unum": 5,
+          "dist": 1.0421641425418553,
+          "pos_raw": [
+            -49.687,
+            22.1848
+          ],
+          "vel_raw": [
+            0.1562,
+            0.3335
+          ],
+          "body": 65.451,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": true
+        }
+      ],
+      "opp_in_tackle_range_t": [
+        {
+          "side": "l",
+          "unum": 5,
+          "dist": 1.0421641425418553,
+          "pos_raw": [
+            -49.687,
+            22.1848
+          ],
+          "vel_raw": [
+            0.1562,
+            0.3335
+          ],
+          "body": 65.451,
+          "flags": "0x1",
+          "within_tackle_dist": true,
+          "is_opp": true
+        }
+      ],
+      "opp_tackle_same_cycle": [
+        {
+          "team": "HELIOS2025",
+          "unum": 5,
+          "dir": 0.0,
+          "raw": "(tackle 0)(turn_neck -39)(attentionto our 10)"
+        }
+      ],
+      "residual_plan_effector": {
+        "dx": -0.06419427217286255,
+        "dy": -0.010114403306722863,
+        "mag": 0.0649861964885975,
+        "dx_hex": "hex:bfb06f092b92ae00",
+        "dy_hex": "hex:bf84b6dc3b5e1000",
+        "mag_hex": "hex:3fb0a2ef749c2619"
+      },
+      "residual_effector_nominal": {
+        "dx": 0.0,
+        "dy": 0.0,
+        "mag": 0.0,
+        "dx_hex": "hex:0000000000000000",
+        "dy_hex": "hex:0000000000000000",
+        "mag_hex": "hex:0000000000000000"
+      },
+      "residual_nominal_rcg": {
+        "dx": 0.8217962878705265,
+        "dy": 0.46674468305942085,
+        "mag": 0.9450924494048275,
+        "dx_hex": "hex:3fea4c27ba8c1980",
+        "dy_hex": "hex:3fdddf2517549d40",
+        "mag_hex": "hex:3fee3e32853c7d15"
+      },
+      "residual_plan_rcg": {
+        "dx": 0.7576020156976639,
+        "dy": 0.456630279752698,
+        "mag": 0.8845744889924142,
+        "dx_hex": "hex:3fe83e469519c3c0",
+        "dy_hex": "hex:3fdd396e3579acc0",
+        "mag_hex": "hex:3fec4e6f28a32587"
+      },
+      "residual_plan_wm": {
+        "dx": 0.7650815324593836,
+        "dy": 0.44157194036624503,
+        "mag": 0.8833660225689063,
+        "dx_hex": "hex:3fe87b8c4415f8c0",
+        "dy_hex": "hex:3fdc42b6f4ad1300",
+        "mag_hex": "hex:3fec4488d22a97f7"
+      },
+      "wm_rcg_align_t1": {
+        "dx": -0.007479516761719651,
+        "dy": 0.015058339386452957,
+        "mag": 0.01681358843514512,
+        "dx_hex": "hex:bf7ea2d77e1a8000",
+        "dy_hex": "hex:3f8ed6e819933800",
+        "mag_hex": "hex:3f913794d1d4541c"
+      },
+      "ball_err_wm_reported": 0.8833660225689063,
+      "physics_fail_v1": true,
+      "p9_kickable_t1_wm": false,
+      "causal_tags": [
+        "UNMODELED_PLAYER_BALL_COLLISION",
+        "MAXPOWER_SATURATION"
+      ]
+    }
+  ],
+  "classification": {
+    "primary_cause": "UNMODELED_PLAYER_BALL_COLLISION",
+    "secondary_contributors": [
+      "MAXPOWER_SATURATION_CONTEXT",
+      "HIGH_INCOMING_BALL_SPEED",
+      "DETERMINISTIC_MODEL_OMITS_SERVER_RANDOMNESS"
+    ],
+    "eliminated": [
+      "ANALYZER_CYCLE_ALIGNMENT_BUG",
+      "RCG_PARSER_BUG",
+      "COORDINATE_TRANSFORM_BUG",
+      "ACTUATOR_PLAN_DIVERGENCE"
+    ],
+    "evidence_summary": {
+      "opp_dist_t_m": 1.0421641425418553,
+      "tackle_dist_m": 2.0,
+      "opp_tackle_rcl": [
+        {
+          "team": "HELIOS2025",
+          "unum": 5,
+          "dir": 0.0,
+          "raw": "(tackle 0)(turn_neck -39)(attentionto our 10)"
+        }
+      ],
+      "noise_envelope_m": 0.5939696961967,
+      "observed_error_m": 0.8845744889924142,
+      "rcl_matches_logged_command": true,
+      "analyzer_t1_align_m": 0.01681358843514512
+    },
+    "continuation_verdict": "K0_COLLISION_GATE_REDESIGN_REQUIRED",
+    "v1_verdict_remains": "K0_PHYSICS_PREDICTION_FAILED",
+    "v2_note": "Any fix requires protocol V2 + new archive; do not amend V1 approval. Possible V2 gate (NOT implemented): reject K0 if any opponent within tackle_dist (+margin) at decision time."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "verdict": "K0_PHYSICS_PREDICTION_FAILED",
+  "fails": [
+    "K0_PHYSICS_PREDICTION_FAILED"
+  ],
+  "safety_stops": [],
+  "phase_a": {
+    "lifecycle_ok": true,
+    "n_shadow": 1
+  },
+  "phase_b": {
+    "lifecycle_ok": true,
+    "n_actuation_events": 69,
+    "n_applied": 11,
+    "n_blocked_already": 58,
+    "n_execution_failed": 0,
+    "n_outcomes_t1": 11,
+    "plan_field_present_rate": 1.0,
+    "assoc_miss": 0
+  },
+  "observational": {
+    "p9_kickable_t1": 10,
+    "our_poss_t1": 11,
+    "p9_not_kickable_t1": 1
+  },
+  "next_cycle_hints": {
+    "normal_tree": 11
+  },
+  "physics_fail_count": 3,
+  "physics_fail_samples": [
+    [
+      "ball_pos",
+      "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+      0.8833660225689063
+    ],
+    [
+      "dist",
+      "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+      0.841300788315401
+    ],
+    [
+      "speed",
+      "k0touch-k0poss-live-1218-1218-dir-90_r5.0_k0",
+      0.7086731556606998
+    ]
+  ],
+  "flags_versioned_false": true,
+  "tolerances": {
+    "ball_pos_wm_vs_pred_m": 0.35,
+    "ball_pos_rcg_vs_pred_m": 0.25,
+    "self_pos_wm_vs_pred_m": 0.4,
+    "self_ball_dist_wm_vs_pred_m": 0.25,
+    "ball_speed_vs_first_speed_mps": 0.25,
+    "derivation": "RCG quantization + one-cycle server update + kick-rate/accel quantization + WM lag; NOT fit to observed errors",
+    "accepted_apply_physics_fail_rate_max": 0.0
+  }
+}

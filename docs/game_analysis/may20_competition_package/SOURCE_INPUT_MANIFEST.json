@@ -1,0 +1,97 @@
+{
+  "document": "SOURCE_INPUT_MANIFEST",
+  "utc": "2026-10-04T16:59:26.422674+00:00",
+  "commit": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+  "worktree": "/tmp/pv_may20_candidate_20261004_102943",
+  "stc7_path": "/home/andrelcol/.config/Cursor/User/History/6c8c3c70/StC7.json",
+  "stc7_sha256": "cad306bef02a105234173caca8d23eccd0ae41b53066ef6ae4da61cd4d991d44",
+  "overlay_sha256": "cad306bef02a105234173caca8d23eccd0ae41b53066ef6ae4da61cd4d991d44",
+  "git_status": " M src/data/settings/pimentao_verde.json\n?? build_iso/\n?? lib/build_iso/\n",
+  "overlay_diff_vs_commit": [
+    {
+      "path": "ChainAction.UseShootSafe.",
+      "commit": true,
+      "stc7": false
+    },
+    {
+      "path": "ChainAction.UseSideAwareShootGoal",
+      "commit": null,
+      "stc7": true
+    },
+    {
+      "path": "ChainAction.UseSmartShoot.",
+      "commit": false,
+      "stc7": true
+    },
+    {
+      "path": "GameAnalysis.EnableGameAnalysisLog.",
+      "commit": false,
+      "stc7": true
+    },
+    {
+      "path": "_comment.",
+      "commit": "Pimentao_Verde: config base da equipa (forma\u00e7\u00e3o, risco, set plays).",
+      "stc7": "Pimentao_Verde: config base da equipe (forma\u00e7\u00e3o, risco, set plays)."
+    }
+  ],
+  "compiler": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "cmake_build_type": "Release",
+  "arch": "x86_64",
+  "os": "Linux 7.0.0-34-generic",
+  "MAY20_SOURCE_COMMIT_OK": true,
+  "STC7_HASH_OK": true,
+  "UNEXPECTED_SOURCE_CHANGES": 0,
+  "unexpected_lines": [],
+  "EXPERIMENTAL_CODE_IMPORTED": 0,
+  "experimental_keys_in_stc7": [],
+  "effective_settings_chain": {
+    "ChainNodeNumber": 1000,
+    "ChainDeph": 2,
+    "UseShootSafe": false,
+    "UseSmartShoot": true,
+    "UseSideAwareShootGoal": true,
+    "DribblePosCountLow": 0.7,
+    "DribblePosCountHigh": 0.8,
+    "DribbleAlwaysDangerExceptPrioritiseDribble": true,
+    "UseOneVsOneFeint": true,
+    "DangerEvalForward": [
+      32,
+      26,
+      20,
+      14,
+      10,
+      6,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "DangerEvalPenalty": [
+      12,
+      9,
+      6,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "SlowPass": false,
+    "TryFindOneKickPassOppClose": false
+  },
+  "file_hash_count": 989,
+  "validated_elf_sha256": "eb29ecd61b41e3faf605a2c22ecd443974880efa87717917ebe8bb528fbc8c0a",
+  "file_hashes_sidecar": "SOURCE_INPUT_FILE_HASHES.json"
+}

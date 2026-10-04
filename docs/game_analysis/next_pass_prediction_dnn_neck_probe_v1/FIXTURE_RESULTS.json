@@ -1,0 +1,25 @@
+{
+  "document": "FIXTURE_RESULTS",
+  "result": "FIXTURES_OK",
+  "binary": "/tmp/next_pass_dnn_neck_probe_fixtures",
+  "cases_covered": [
+    "1_explicit_player",
+    "2_point",
+    "3_ball",
+    "4_scan",
+    "5_player_or_scan",
+    "6_final_wins",
+    "7_clamp_pos_neg_angle",
+    "8_9_fov_edges",
+    "10_left_right",
+    "11_view_widths",
+    "12_ghost",
+    "13_nopass",
+    "14_ball_conflict",
+    "15_critical_conflict",
+    "16_no_command",
+    "command_invariance_flag_false_true"
+  ],
+  "stale_rule": "STALE_POS_COUNT_GE_2",
+  "protocol_sha256": "68951eaf17b568ac2fbaafa784f9efcba14fda585aeaadfc87f5453cd3511697"
+}

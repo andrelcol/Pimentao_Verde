@@ -1,0 +1,86 @@
+{
+  "document": "COLLISION_GATE_PROTOCOL_V2_DRAFT",
+  "version": "v2",
+  "written_before_offline_counting": true,
+  "label": "K0_V2_SAME_CYCLE_TACKLE_CAPABILITY_GATE",
+  "lineage": {
+    "v1_verdict_immutable": "K0_PHYSICS_PREDICTION_FAILED",
+    "forensic_primary_cause": "UNMODELED_PLAYER_BALL_COLLISION",
+    "continuation": "K0_COLLISION_GATE_REDESIGN_REQUIRED",
+    "v1_archive_not_reapproved": true
+  },
+  "server_params_frozen_from_archive_rcg": {
+    "tackle_dist": 2.0,
+    "tackle_back_dist": 0.0,
+    "tackle_width": 1.25,
+    "tackle_exponent": 6.0,
+    "source": "k0_touch_actuation_sanity_20260928_233848 match_block_8 RCG server_param"
+  },
+  "numeric_epsilon": {
+    "value": 1e-15,
+    "derivation": "IEEE754 double comparison margin only; chosen BEFORE dataset evaluation; NOT fit to selection rate",
+    "reject_if": "upper_bound_same_cycle_tackle_probability > numeric_epsilon"
+  },
+  "primary_gate": {
+    "id": "SAME_CYCLE_TACKLE_CAPABILITY",
+    "rule": "Reject K0 if any valid non-ghost opponent has upper_bound_same_cycle_tackle_probability > epsilon under the perceived uncertainty envelope.",
+    "formal": "exists opponent: upper_bound_tackle_probability > 1e-15",
+    "equivalent_region": "exists opponent orientation/state in envelope with fail_prob < 1 - 1e-15",
+    "uses_future_rcl_command": false,
+    "uses_euclidean_disk": false,
+    "forbidden_calibrations": [
+      "opponent_distance < tackle_dist alone",
+      "threshold fit on 11 actuation touches",
+      "distance chosen to preserve exposure",
+      "knowledge of observed future tackle command"
+    ]
+  },
+  "evaluateSameCycleTackleThreat": {
+    "inputs": ["opponent_pos", "opponent_body_deg", "ball_pos", "server_params"],
+    "outputs": [
+      "relative_ball_x_body",
+      "relative_ball_y_body",
+      "front_or_back",
+      "normalized_longitudinal_term",
+      "normalized_lateral_term",
+      "nominal_tackle_probability",
+      "tackle_region_reachable",
+      "observation_uncertainty",
+      "upper_bound_tackle_probability",
+      "threat_reason"
+    ]
+  },
+  "worldmodel_uncertainty_envelope_preregistered": {
+    "pos_radius_m": "0.05 + 0.10 * min(pos_count, 20)",
+    "vel_ignored_for_same_cycle_static_region": true,
+    "body_halfwidth_deg": "min(180, 15 * body_count) if body_count > 0 else 0",
+    "body_unknown_full_sweep_if": "body_count >= 8 OR body invalid",
+    "body_sweep_step_deg": 5,
+    "ghost_policy": "still evaluate if valid==true; expand body to full sweep and double pos radius",
+    "side_transform": "evaluate in the same team frame as K0 geometry (attack +x)",
+    "note": "Envelope NOT tuned to reject only cycle 1218; conservative perception ageing model"
+  },
+  "upper_bound_definition": {
+    "method": "max nominal_tackle_probability over discrete samples of opponent position on pos-circle and body angles in body half-width (or full sweep)",
+    "conservative": true
+  },
+  "exposure_bars_reused_from_k0_v1": {
+    "source": "docs/game_analysis/p9_pressure_relief_touch_v1/OFFLINE_DESIGN_MANIFEST.json",
+    "min_K0_eligible": 12,
+    "max_dry_rate_among_structural_prefilter": 0.60,
+    "min_NO_SUPPORT_events": 30,
+    "do_not_relax_tackle_gate_for_exposure": true
+  },
+  "runtime_bars": {
+    "budget_usec": 400,
+    "note": "offline estimate of tackle-gate overhead; must remain compatible with K0+C3 envelope"
+  },
+  "allowed_verdicts": [
+    "K0_V2_COLLISION_GATE_FEASIBLE",
+    "K0_V2_EXPOSURE_TOO_LOW",
+    "K0_V2_DRY_RATE_TOO_HIGH",
+    "K0_V2_TACKLE_MODEL_PARITY_FAILED",
+    "K0_V2_UNCERTAINTY_TOO_LARGE",
+    "K0_V2_COMPUTE_BUDGET_FAILED"
+  ]
+}

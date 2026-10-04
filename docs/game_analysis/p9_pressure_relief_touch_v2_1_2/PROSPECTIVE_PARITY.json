@@ -1,0 +1,64 @@
+{
+  "document": "PROSPECTIVE_PARITY",
+  "verdict": "K0_V2_1_2_PROSPECTIVE_LOW_EXPOSURE",
+  "arms": {
+    "A": {
+      "n_events": 0,
+      "K0_V212_APPLIED": 0
+    },
+    "B": {
+      "n_events": 0,
+      "K0_V212_APPLIED": 0
+    },
+    "C_lifecycle_valid_matches": {
+      "n_matches": 6,
+      "valid_complete": 6,
+      "n_v212_events": 0,
+      "note": "PV_SERVER_HALF_TIME=25; coach_w_referee lifecycle OK; sparse NO_SUPPORT"
+    },
+    "C_opportunistic_corpus": {
+      "n_events": 8,
+      "accepts": 5,
+      "rejects": 3,
+      "K0_V212_APPLIED": 0,
+      "source": "truncated half_time=300 wall-clock match (referee incomplete)"
+    }
+  },
+  "silence_A_B": true,
+  "zero_actuation": true,
+  "lifecycle_ok_short_half_arm_C": true,
+  "parity_on_opportunistic_events": {
+    "n": 8,
+    "ok": 8,
+    "mismatches": 0,
+    "rates": {
+      "event_input_reconstruction": 1.0,
+      "evaluated_opponent_set": 1.0,
+      "v1_eligibility": 1.0,
+      "v212_decision": 1.0,
+      "reason_code": 1.0,
+      "limiting_opponent": 1.0,
+      "numeric_certificate_bits": 1.0
+    },
+    "mismatch_samples": []
+  },
+  "exposure": {
+    "lifecycle_valid_v212_events": 0,
+    "opportunistic_v1_candidates": 8,
+    "opportunistic_accepts": 5,
+    "opportunistic_rejects": 3,
+    "desired": {
+      "v1_ge": 12,
+      "accepts_ge": 8,
+      "rejects_ge": 2,
+      "matches_ge": 2
+    },
+    "note": "Match budget exhausted (6 lifecycle-valid + infra smokes); exposure bars unmet on valid matches."
+  },
+  "gate_runtime_us_logged": {
+    "n": 8,
+    "max": 28.0,
+    "p99_est": 21.254
+  },
+  "actuation_authorized": false
+}

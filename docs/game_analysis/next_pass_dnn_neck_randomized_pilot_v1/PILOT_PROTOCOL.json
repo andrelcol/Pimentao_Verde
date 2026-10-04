@@ -1,0 +1,183 @@
+{
+  "document": "PILOT_PROTOCOL",
+  "schema_version": "next_pass_dnn_neck_randomized_pilot_v1",
+  "frozen_before_implementation": true,
+  "immutable_after_first_enrolled_trial": true,
+  "created_utc": "2026-10-04T09:09:47Z",
+  "prior_verdict": "DNN_NECK_ACTUATION_SANITY_VALIDATED",
+  "prior_actuation_protocol_sha256": "58007086b488c25acbf2ca0c711a9839c5b9f1e760376edb562d42dfeb428e1d",
+  "model": {
+    "path": "src/data/deep/pass_prediction_yushan_w_fw.txt",
+    "sha256": "21817c0fcaaba91381174633f927ace75b0f10ee2ee62007660ca4e8478a19a2"
+  },
+  "source_hashes_pre_impl": {
+    "next_pass_predictor.cpp": "a083aa486f8c42fe4e943bf550ae8754b0498c13cbc90d1559e96ff989c6de22",
+    "next_pass_predictor.h": "a0adf1485ca262565c5ecab35a1d43fc37a406c83ed2ac6f3801eef1e54fd6f4",
+    "neck_decision.cpp": "3efd50365b23c6b79104d3d104d94eb7b376c6b97555d0c1055c3b1766710e45",
+    "neck_decision.h": "13348c9d297788f0bba54faa1d19e8d7716de90657e6feccb579991f9bfcb52c",
+    "next_pass_dnn_neck_actuation.cpp": "ffdca0092ddd5f1b8f09fd743889fcf4fd26a5421e0eecd5587fc116cba0f619",
+    "next_pass_dnn_neck_actuation.h": "d1c1e90f97a5fd866f353b3f59cb8faefe5003381f768a8e076abdff88ee8a64"
+  },
+  "treatment": {
+    "arm": "DNN_CANDIDATE_ENABLED",
+    "offer_once_via_addTarget": true,
+    "normal_selector_decides": true,
+    "one_cycle_actuation": true,
+    "no_force_Neck_TurnToPlayer": true,
+    "no_body_ActionChain_pass_view_change": true,
+    "offered_not_selected_remains_ITT_treatment": true
+  },
+  "control": {
+    "arm": "NORMAL_NECK_CONTROL_SHADOW",
+    "same_dnn_eval_and_logging": true,
+    "candidate_not_inserted": true,
+    "zero_application": true
+  },
+  "excluded_from_this_pilot": [
+    "doTurnToReceiver",
+    "IntentionFindReceiver",
+    "Neck_ChaseBall",
+    "HELIOS_derived_candidates",
+    "tobocup2026_finalists_reverse_ideas",
+    "K0",
+    "formation_changes",
+    "dribble_or_pass_rule_changes"
+  ],
+  "randomization": {
+    "unit": "match_id|possession_id|carrier_unum|first_eligible_cycle",
+    "seed": 20261004,
+    "block_size": 4,
+    "n_arms": 256,
+    "plan_sha256": "aea2b1ff6e1d35b54d3d93964ac940709078934a90a7fff0041d14da92d1cf64",
+    "order": [
+      "eligibility_without_arm",
+      "pre_randomization_snapshot",
+      "atomic_consume_next_arm",
+      "ENROLLED",
+      "reveal_arm",
+      "apply_treatment_or_control"
+    ]
+  },
+  "eligibility": {
+    "reuse_actuation_sanity_funnel": true,
+    "rules": [
+      "with_ball_advancedWithBall",
+      "identifiable_possession",
+      "first_eligible_of_possession",
+      "top1_in_1_11",
+      "teammate_valid_non_ghost",
+      "STALE_POS_COUNT_GE_2",
+      "outside_control_FOV",
+      "neck_geometry_feasible",
+      "ball_preserved",
+      "no_critical_object_loss"
+    ],
+    "forbidden": [
+      "future_receiver",
+      "pass_outcome",
+      "outcome",
+      "future_RCG",
+      "score",
+      "arm_before_enrollment"
+    ]
+  },
+  "latch_washout": {
+    "no_new_trial_until_possession_changed_AND_ge_15_cycles_since_prior_enrollment": true,
+    "washout_cycles": 15,
+    "one_trial_per_possession": true
+  },
+  "primary": {
+    "name": "FRESH_TARGETED_PASS_WITHIN_15",
+    "contract_json_sha256": "9d526d8a25c89e0ce1e88b7c6eac83d4c0c34c25b374a5ad4c1dd0d60eb9beb2",
+    "contract_md_sha256": "89e148fa3881683a7e614e3a172c27b9db7bf89415a9303eecb817c1130e3ebc",
+    "analysis": "ITT_by_assigned_arm"
+  },
+  "secondary": {
+    "manipulation_check": "DNN_TARGET_FRESH_WITHIN_3",
+    "mechanism": [
+      "offered",
+      "selected",
+      "applied",
+      "target_in_fov",
+      "obs_age",
+      "dnn_top1_eq_future_receiver",
+      "actual_receiver_fresh_at_pass"
+    ],
+    "behavior": [
+      "any_pass_15",
+      "pass_completed",
+      "pass_direction",
+      "ball_progress_10",
+      "possession_retained_10",
+      "possession_lost",
+      "shot",
+      "persistent_pass_option",
+      "P9_carrier",
+      "P9_receiver"
+    ]
+  },
+  "safety_gates": [
+    "control_contamination_zero",
+    "repeats_zero",
+    "body_mutation_zero",
+    "view_width_mutation_zero",
+    "SoccerIntention_from_treatment_zero",
+    "ball_critical_loss_attributable_zero",
+    "arm_sequence_equals_plan_100"
+  ],
+  "lifecycle": {
+    "server_bin": "tools/rcssserver-19-audited/bin/rcssserver",
+    "server_sha256": "e80ceab4ad996508405d9146e7348a1d19f5e96b31ef2711257a0d3af60ee9a9",
+    "half_time": 300,
+    "nr_extra_halfs": 0,
+    "penalty_shoot_outs": false,
+    "golden_goal": false,
+    "coach_w_referee": true,
+    "safe_kickoff_two_start": true,
+    "require_time_over": true,
+    "force_play_on_count_must_be_zero": true
+  },
+  "ports": {
+    "match_1": 49300,
+    "match_2": 49320,
+    "match_3": 49340,
+    "match_4": 49360,
+    "match_5": 49380,
+    "match_6": 49400,
+    "match_7": 49420,
+    "match_8": 49440,
+    "match_9": 49460,
+    "match_10": 49480
+  },
+  "stopping_rule": {
+    "min_valid_matches": 6,
+    "min_enrolled_per_arm": 60,
+    "min_primary_observable_per_arm": 55,
+    "max_attempted_matches": 10,
+    "max_wall_hours": 3,
+    "check_only_after_valid_match": true
+  },
+  "disk_policy": {
+    "required_gib": "max(8, p90_match_size_gib * remaining_matches * 2 * 1.5)",
+    "p90_match_size_gib_prior": 0.12
+  },
+  "flags_default_false": [
+    "UseNextPassDNNNeckRandomizedPilot",
+    "LogNextPassDNNNeckRandomizedPilot",
+    "UsePredictionDNN",
+    "UseNextPassDNNNeckActuationSanity",
+    "LogNextPassDNNNeckActuation",
+    "all_K0"
+  ],
+  "verdicts": [
+    "DNN_NECK_RANDOMIZED_PILOT_PROMISING",
+    "DNN_NECK_INFORMATION_GAIN_WITHOUT_BEHAVIORAL_TRANSFER",
+    "DNN_NECK_RANDOMIZED_PILOT_NULL_OR_NEGATIVE",
+    "DNN_NECK_RANDOMIZED_PILOT_DATA_INSUFFICIENT",
+    "DNN_NECK_RANDOMIZED_PILOT_INTEGRITY_FAILED",
+    "DNN_NECK_RANDOMIZED_PILOT_SAFETY_FAILED"
+  ],
+  "no_default_enable": true,
+  "no_confirmatory_manifest": true,
+  "no_commit": true
+}

@@ -28,7 +28,9 @@
 
 #include "sample_field_evaluator.h"
 
+#include "debug/game_analysis_goal_terminal_rescore.h"
 #include "field_analyzer.h"
+#include "setting.h"
 #include "simple_pass_checker.h"
 #include <rcsc/player/player_evaluator.h>
 #include <rcsc/common/server_param.h>
@@ -46,6 +48,8 @@
 using namespace rcsc;
 
 static const int VALID_PLAYER_THRESHOLD = 8;
+
+static const rcsc::WorldModel * S_eval_world_model = 0;
 
 
 /*-------------------------------------------------------------------*/
@@ -84,6 +88,7 @@ SampleFieldEvaluator::operator()( const PredictState & state,
 								  const WorldModel & wm,
                                   const std::vector< ActionStatePair > & path ) const
 {
+    S_eval_world_model = &wm;
 
     double final_state_evaluation = evaluate_state( state );
 
@@ -143,7 +148,28 @@ evaluate_state( const PredictState & state )
         dlog.addText( Logger::ACTION_CHAIN,
                       "(eval) *** in opponent goal" );
 #endif
-        return 1000 * state.M_shoot_open_angle;
+        double point = 1000.0 * state.M_shoot_open_angle;
+        const ChainActionSetting * chain_setting = Setting::i()->mChainAction;
+        if ( chain_setting && chain_setting->mUseGoalTerminalRescore
+             && S_eval_world_model )
+        {
+            const Vector2D & ball_pos = state.ball().pos();
+            if ( ball_pos.x >= chain_setting->mGoalTerminalMinBallX
+                 && ball_pos.absY() <= chain_setting->mGoalTerminalMaxAbsY
+                 && point < chain_setting->mGoalTerminalApplyOnlyWhenRawBelow )
+            {
+                const double score_before = point;
+                point = chain_setting->mGoalTerminalBaseScore
+                        + chain_setting->mGoalTerminalOpenAngleMultiplier
+                          * state.M_shoot_open_angle;
+                gameAnalysisRecordGoalTerminalRescore( *S_eval_world_model,
+                                                     ball_pos,
+                                                     score_before,
+                                                     point,
+                                                     state.M_shoot_open_angle );
+            }
+        }
+        return point;
     }
 
     //

@@ -1,0 +1,18 @@
+{
+  "document": "FROZEN_ARTIFACT_HASHES_BEFORE_SHADOW",
+  "frozen_at": "2026-09-28T21:25:00-03:00",
+  "note": "Hashes before any C++/flag/shadow work. Do not mutate these artifacts to fit runtime.",
+  "control_margin_audit": "APPROVED_B_net_control_reserve",
+  "sha256": {
+    "PRIMITIVE_SEMANTICS.md": "c0b7274e664c0e7f545d3b3936fd20aeeff58f70f7077edd35abb635d979158d",
+    "OFFLINE_DESIGN_MANIFEST.json": "5bda9948e889a12eeb9491ba8c42a0f50f9fe3645f28d5c251196df5a7127159",
+    "DESIGN.md": "2a2568e17dbe9e1e2d881167fe9f646ae2665211b9c217b24c7874cabc9a3e2d",
+    "OFFLINE_RESULTS.json": "11205b631a3280c61df35adfaff17a3182204f5fdaf574aae9e7a316d3433f96",
+    "ROBUSTNESS.json": "078ea2b00e02548af53752a9cbe97b0ee92e30aaf0f6b42e16ccf653eca74341",
+    "OUTCOME_DEFINITION_REVIEW.md": "fb0b6fc13d0338c72c1547a571cf599219a38e204613f26660cefb8a1317c92e",
+    "FIXTURES_OFFLINE.json": "76144aaf6f877fe47e530bc2732f8ce893550db4ff5decb96340ca5d2a9a9d83",
+    "DECISION_RECORD.md": "167adf2cecfaa8e753965598bf7ec48e299fead272a1d9e66b70d259729df542",
+    "NEXT_CYCLE_PASS_EXPLORATION.json": "cd238296a0d10b9c38c319d7c6bf6cac30504fdcc594ee0fe74ad27bbeb83371",
+    "CONTROL_MARGIN_AUDIT.md": "78a166e1602110c0e007167e9c36365e9d4883fec6d3304ddf8fe64a7ab5dd61"
+  }
+}

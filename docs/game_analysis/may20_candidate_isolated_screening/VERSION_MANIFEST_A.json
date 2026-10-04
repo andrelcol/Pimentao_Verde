@@ -1,0 +1,21 @@
+{
+  "document": "VERSION_MANIFEST_A",
+  "arm": "MAY20_CANDIDATE",
+  "git": "2a7d8450f7bd8d2a2727607144e0d67c1fee030f",
+  "overlay_source": "/home/andrelcol/.config/Cursor/User/History/6c8c3c70/StC7.json",
+  "overlay_original_path": "/home/andrelcol/Desktop/pimentaoVerde/src/data/settings/pimentao_verde.json",
+  "overlay_timestamp_local": "2026-05-19T18:00:07",
+  "stc7_sha256": "cad306bef02a105234173caca8d23eccd0ae41b53066ef6ae4da61cd4d991d44",
+  "expected_keys": {
+    "UseSmartShoot": true,
+    "UseShootSafe": false,
+    "UseSideAwareShootGoal": true
+  },
+  "elf_sha256": "eb29ecd61b41e3faf605a2c22ecd443974880efa87717917ebe8bb528fbc8c0a",
+  "build_id": "714d56e18237a6f2a49e96e93716013e9a3de347",
+  "note": "ELF hashes filled after isolated build",
+  "elf": "/tmp/pv_may20_candidate_20261004_102943/build_iso/src/sample_player",
+  "size": 2818272,
+  "libdir": "/tmp/pv_may20_candidate_20261004_102943/pimentao_verde_lib/lib",
+  "compiler": "g++ 13.3.0"
+}
